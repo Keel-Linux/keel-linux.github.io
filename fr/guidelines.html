@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Règles, Keel Linux</title>
+  <meta name="description" content="Comment les dépôts Keel Linux sont organisés, ce que chaque modification doit respecter et comment utiliser le logo.">
+  <link rel="canonical" href="https://keellinux.org/fr/guidelines.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://keellinux.org/guidelines.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://keellinux.org/pt-br/guidelines.html">
+  <link rel="alternate" hreflang="es" href="https://keellinux.org/es/guidelines.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://keellinux.org/zh-cn/guidelines.html">
+  <link rel="alternate" hreflang="fr" href="https://keellinux.org/fr/guidelines.html">
+  <link rel="alternate" hreflang="ru" href="https://keellinux.org/ru/guidelines.html">
+  <link rel="alternate" hreflang="ar" href="https://keellinux.org/ar/guidelines.html">
+  <link rel="alternate" hreflang="x-default" href="https://keellinux.org/guidelines.html">
+  <!-- /i18n:alternates -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F9FC">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07182B">
+  <link rel="icon" type="image/svg+xml" href="../assets/keel-mark.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../assets/keel-mark-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Keel Linux">
+  <meta property="og:url" content="https://keellinux.org/fr/guidelines.html">
+  <meta property="og:title" content="Règles de Keel Linux">
+  <meta property="og:description" content="Comment les dépôts sont organisés, ce que chaque modification doit respecter et comment utiliser le logo.">
+  <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
+  <meta property="og:image:alt" content="Le logo de Keel Linux">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Règles de Keel Linux">
+  <meta name="twitter:description" content="Comment les dépôts sont organisés, ce que chaque modification doit respecter et comment utiliser le logo.">
+  <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
+  <link rel="stylesheet" href="../style.css?v=2026120401">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.className += " js";
+      try {
+        var saved = localStorage.getItem("keel-theme");
+        if (saved === "light" || saved === "dark") { root.setAttribute("data-theme", saved); }
+      } catch (e) {}
+      if (window.matchMedia && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+        root.className += " js-motion";
+        setTimeout(function () { if (!window.keelReady) { root.className = root.className.replace(" js-motion", ""); } }, 2500);
+      }
+    })();
+  </script>
+  <script defer src="../assets/js/site.js?v=2026120401"></script>
+  <script defer data-domain="keellinux.org" src="https://analytics.pop.coop/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js"></script>
+  <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Keel Linux, accueil">
+        <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
+        <span>Keel Linux</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Menu principal">
+        <ul>
+          <li><a href="start.html">Commencer ici</a></li>
+          <li><a href="appliances.html">Appliances</a></li>
+          <li><a href="architecture.html">Architecture</a></li>
+          <li><a href="security.html">Sécurité</a></li>
+          <li><a href="cloud.html">Cloud &amp; réplication</a></li>
+          <li><a href="roadmap.html">Feuille de route</a></li>
+          <li><a href="community.html">Communauté</a></li>
+        </ul>
+      </nav>
+      <!-- i18n:menu -->
+      <details class="lang-menu">
+        <summary class="icon-btn" aria-label="Langue: Français" title="Langue"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>FR</span></summary>
+        <ul aria-label="Langue">
+          <li><a href="../guidelines.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="../pt-br/guidelines.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="../es/guidelines.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="../zh-cn/guidelines.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+          <li><a href="../fr/guidelines.html" hreflang="fr" lang="fr" aria-current="page">Français</a></li>
+          <li><a href="../ru/guidelines.html" hreflang="ru" lang="ru">Русский</a></li>
+          <li><a href="../ar/guidelines.html" hreflang="ar" lang="ar">العربية</a></li>
+        </ul>
+      </details>
+      <!-- /i18n:menu -->
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Changer de thème" data-label-light="Passer au thème clair" data-label-dark="Passer au thème sombre" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Ouvrir le menu" data-label-open="Ouvrir le menu" data-label-close="Fermer le menu" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- i18n:notice -->
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>Cette traduction n'a pas encore été relue par une personne de langue maternelle française. <a href="../guidelines.html" hreflang="en">La page en anglais</a> fait référence.</p></div></aside>
+    <!-- /i18n:notice -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="wrap">
+        <p class="crumbs"><a href="index.html">Accueil</a> / Règles</p>
+        <span class="eyebrow">Règles</span>
+        <h1 id="page-title">Comment le projet est organisé</h1>
+        <p class="lead">Courtes à dessein. Les règles ci-dessous s'appliquent à chaque dépôt de l'organisation.</p>
+      </div>
+    </section>
+
+    <div class="wrap doc">
+      <nav class="toc" aria-label="Sur cette page">
+        <h2>Sur cette page</h2>
+        <ol>
+          <li><a href="#organization">Une seule organisation</a></li>
+          <li><a href="#issues">Tickets et décisions</a></li>
+          <li><a href="#tests">Tests et couverture</a></li>
+          <li><a href="#conventions">Conventions</a></li>
+          <li><a href="#upstream">Projets amont</a></li>
+          <li><a href="#the-mark">Le logo</a></li>
+        </ol>
+      </nav>
+
+      <div class="prose guide">
+        <section id="organization" aria-labelledby="organization-title">
+          <h2 id="organization-title">Une seule organisation pour tout</h2>
+          <ul>
+            <li>Les dépôts d'infrastructure gardent leurs noms amont : <code>common</code>, <code>fab</code>, <code>buildtasks</code>, <code>inithooks</code>, <code>confconsole</code>, <code>tkldev</code>, <code>webmin</code>, <code>tklbam</code>, et <code>keel</code> pour la spec et la commande.</li>
+            <li>Les dépôts d'appliances portent le préfixe <code>keel-</code> : <code>keel-core</code>, <code>keel-wordpress</code>, <code>keel-odoo</code>, <code>keel-mariadb</code>, <code>keel-postgresql</code>, <code>keel-redis</code>, <code>keel-moodle</code>, <code>keel-ejabberd</code>.</li>
+            <li>Dans l'architecture de composition, un composant partagé par deux images ou plus est un overlay dans <code>common</code>, livré comme son propre paquet. <code>keel-lamp</code>, <code>keel-lapp</code> et <code>keel-nginx-php-fastcgi</code> ne sont plus des appliances et sont conservés comme historique de l'organisation.</li>
+          </ul>
+        </section>
+
+        <section id="issues" aria-labelledby="issues-title">
+          <h2 id="issues-title">Tickets et décisions</h2>
+          <ul>
+            <li>Les tickets se trouvent dans le dépôt qu'ils concernent.</li>
+            <li>Le travail qui touche plusieurs dépôts, l'ordre du travail et les décisions se trouvent dans le <a href="https://github.com/Keel-Linux/tracker">tracker</a>. La feuille de route est <a href="https://github.com/Keel-Linux/tracker/issues/46">tracker#46</a>.</li>
+            <li>Chaque orientation prise est une décision numérotée qui indique quelles décisions antérieures elle modifie.</li>
+          </ul>
+        </section>
+
+        <section id="tests" aria-labelledby="tests-title">
+          <h2 id="tests-title">Tests et couverture</h2>
+          <ul>
+            <li>Chaque dépôt a des tests.</li>
+            <li>La couverture est mesurée sur chaque pull request dans GitHub, et la vérification est obligatoire.</li>
+            <li>Au moins 90 pour cent pour tout dépôt ; 95 pour cent pour le code écrit par le projet.</li>
+            <li>Une pull request qui échoue aux tests ou au seuil ne peut pas être fusionnée.</li>
+            <li>Une phase de la feuille de route n'est terminée que si elle tient sur une image construite, pas sur une machine assemblée à la main.</li>
+          </ul>
+        </section>
+
+        <section id="conventions" aria-labelledby="conventions-title">
+          <h2 id="conventions-title">Conventions</h2>
+          <ul>
+            <li>IPv6 dans chaque exemple et chaque valeur par défaut, par exemple <code>[2001:db8:4b1::10]:443</code>.</li>
+            <li>L'anglais dans les commits, le code et la documentation.</li>
+            <li>L'historique n'est jamais réécrit.</li>
+            <li>Uniquement des conteneurs système.</li>
+          </ul>
+        </section>
+
+        <section id="upstream" aria-labelledby="upstream-title">
+          <h2 id="upstream-title">Projets amont</h2>
+          <ul>
+            <li>Les forks gardent TurnKey Linux comme dépôt distant amont.</li>
+            <li>Les modifications sont proposées en amont quand elles s'y appliquent.</li>
+            <li>Ce que Keel empaquette et qui manque à Debian est proposé à Debian, en coordination avec les personnes qui l'empaquettent déjà.</li>
+          </ul>
+        </section>
+
+        <section id="the-mark" aria-labelledby="mark-title">
+          <h2 id="mark-title">Le logo</h2>
+          <p>Le logo est une quille vue de face : deux ailes en flèche qui se rejoignent sur un mât, une ligne de flottaison qui croise leur point de rencontre, et une lame qui descend vers une pointe. C'est la partie d'un bateau que personne ne voit et dont tout dépend. Chaque fichier est un export du dessin maître ; une modification du logo est un nouvel export, jamais la retouche d'un export.</p>
+          <div class="mark-row">
+            <figure><img src="../assets/keel-mark.svg" alt="Le logo de Keel Linux sur fond clair" width="96" height="96"></figure>
+            <figure class="dark"><img src="../assets/keel-mark-dark.svg" alt="Le logo de Keel Linux pour fond sombre" width="96" height="96"></figure>
+            <figure><img src="../assets/keel-mark-mono.svg" alt="Le logo de Keel Linux en une couleur" width="96" height="96"></figure>
+          </div>
+          <ul class="swatches">
+            <li><span class="chip-color" style="--c:#0B2847"></span><p><strong>Marine</strong><br><code>#0B2847</code>, le symbole</p></li>
+            <li><span class="chip-color" style="--c:#0072C9"></span><p><strong>Ligne de flottaison</strong><br><code>#0072C9</code>, la bande uniquement</p></li>
+            <li><span class="chip-color" style="--c:#7F8D9D"></span><p><strong>Gris</strong><br><code>#7F8D9D</code>, le sous-titre uniquement</p></li>
+          </ul>
+          <ul>
+            <li><a href="../assets/keel-mark.svg">Logo, vectoriel</a>, pour fond clair.</li>
+            <li><a href="../assets/keel-mark-dark.svg">Logo, vectoriel, pour fond sombre</a>.</li>
+            <li><a href="../assets/keel-mark-mono.svg">Logo, vectoriel, en une couleur</a>, où la ligne de flottaison est un vide : un pochoir ou une gravure.</li>
+            <li><a href="../assets/keel-mark-512.png">Logo, 512 pixels</a>, pour un support qui n'accepte pas le vectoriel.</li>
+          </ul>
+          <p>Gardez tout autour une marge égale à la hauteur de la bande de la ligne de flottaison. Ne changez pas la couleur du logo, n'ajoutez pas un second bleu et ne le déformez pas. Le symbole seul reste lisible jusqu'à 16 pixels ; en dessous de 140 pixels de largeur, utilisez le symbole plutôt que la version horizontale.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
+          <p>Des appliances composables et nativement en maillage sur Debian 13. IPv6 d'abord et déclaratives. Un fork indépendant de TurnKey Linux 19.</p>
+        </div>
+        <nav aria-label="Site">
+          <h2>Site</h2>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="start.html">Commencer ici</a></li>
+            <li><a href="appliances.html">Appliances</a></li>
+            <li><a href="architecture.html">Architecture</a></li>
+            <li><a href="security.html">Sécurité</a></li>
+            <li><a href="cloud.html">Cloud &amp; réplication</a></li>
+            <li><a href="packages.html">Paquets et Debian</a></li>
+            <li><a href="community.html">Communauté</a></li>
+            <li><a href="roadmap.html">Feuille de route</a></li>
+            <li><a href="guidelines.html">Règles</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Source">
+          <h2>Source</h2>
+          <ul>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop, la source</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux, le miroir</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">Fil du forum Proxmox</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel, la spec et la commande</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">Le tracker</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">Feuille de route, tracker#46</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="legal">Keel Linux est compatible avec les appliances TurnKey Linux. TurnKey Linux est une marque de ses propriétaires ; Keel Linux est un projet indépendant.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuvem e replicação, Keel Linux</title>
+  <meta name="description" content="Como os appliances Keel Linux formam uma nuvem privada: três modos de instalação, uma malha WireGuard com IPv6 em primeiro lugar, um registro etcd, um primário e um standby ativo, replicação de diretórios, backup e monitoramento.">
+  <link rel="canonical" href="https://keellinux.org/pt-br/cloud.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://keellinux.org/cloud.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://keellinux.org/pt-br/cloud.html">
+  <link rel="alternate" hreflang="es" href="https://keellinux.org/es/cloud.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://keellinux.org/zh-cn/cloud.html">
+  <link rel="alternate" hreflang="fr" href="https://keellinux.org/fr/cloud.html">
+  <link rel="alternate" hreflang="ru" href="https://keellinux.org/ru/cloud.html">
+  <link rel="alternate" hreflang="ar" href="https://keellinux.org/ar/cloud.html">
+  <link rel="alternate" hreflang="x-default" href="https://keellinux.org/cloud.html">
+  <!-- /i18n:alternates -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F9FC">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07182B">
+  <link rel="icon" type="image/svg+xml" href="../assets/keel-mark.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../assets/keel-mark-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Keel Linux">
+  <meta property="og:url" content="https://keellinux.org/pt-br/cloud.html">
+  <meta property="og:title" content="Keel Linux: nuvem e replicação">
+  <meta property="og:description" content="De uma máquina a uma nuvem privada com a mesma imagem: a malha, o registro, o failover, a replicação e o backup.">
+  <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
+  <meta property="og:image:alt" content="A marca Keel Linux">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Keel Linux: nuvem e replicação">
+  <meta name="twitter:description" content="De uma máquina a uma nuvem privada com a mesma imagem: a malha, o registro, o failover, a replicação e o backup.">
+  <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
+  <link rel="stylesheet" href="../style.css?v=2026120401">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.className += " js";
+      try {
+        var saved = localStorage.getItem("keel-theme");
+        if (saved === "light" || saved === "dark") { root.setAttribute("data-theme", saved); }
+      } catch (e) {}
+      if (window.matchMedia && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+        root.className += " js-motion";
+        setTimeout(function () { if (!window.keelReady) { root.className = root.className.replace(" js-motion", ""); } }, 2500);
+      }
+    })();
+  </script>
+  <script defer src="../assets/js/site.js?v=2026120401"></script>
+  <script defer data-domain="keellinux.org" src="https://analytics.pop.coop/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js"></script>
+  <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+</head>
+<body>
+  <a class="skip" href="#main">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Keel Linux, início">
+        <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
+        <span>Keel Linux</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Principal">
+        <ul>
+          <li><a href="start.html">Comece aqui</a></li>
+          <li><a href="appliances.html">Appliances</a></li>
+          <li><a href="architecture.html">Arquitetura</a></li>
+          <li><a href="security.html">Segurança</a></li>
+          <li><a href="cloud.html" aria-current="page">Nuvem &amp; replicação</a></li>
+          <li><a href="roadmap.html">Roteiro</a></li>
+          <li><a href="community.html">Comunidade</a></li>
+        </ul>
+      </nav>
+      <!-- i18n:menu -->
+      <details class="lang-menu">
+        <summary class="icon-btn" aria-label="Idioma: Português (Brasil)" title="Idioma"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>PT</span></summary>
+        <ul aria-label="Idioma">
+          <li><a href="../cloud.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="../pt-br/cloud.html" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português (Brasil)</a></li>
+          <li><a href="../es/cloud.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="../zh-cn/cloud.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+          <li><a href="../fr/cloud.html" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="../ru/cloud.html" hreflang="ru" lang="ru">Русский</a></li>
+          <li><a href="../ar/cloud.html" hreflang="ar" lang="ar">العربية</a></li>
+        </ul>
+      </details>
+      <!-- /i18n:menu -->
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Trocar tema" data-label-light="Mudar para o tema claro" data-label-dark="Mudar para o tema escuro" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Abrir menu" data-label-open="Abrir menu" data-label-close="Fechar menu" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- i18n:notice -->
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>Esta tradução ainda não foi revisada por um falante nativo. <a href="../cloud.html" hreflang="en">A página em inglês</a> é a referência.</p></div></aside>
+    <!-- /i18n:notice -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="wrap">
+        <p class="crumbs"><a href="index.html">Início</a> / Nuvem &amp; replicação</p>
+        <span class="eyebrow">Nuvem &amp; replicação</span>
+        <h1 id="page-title">De uma máquina a uma nuvem privada, com a mesma imagem</h1>
+        <p class="lead">O appliance que roda sozinho é o mesmo que entra em uma malha. O que muda é o modo escolhido no primeiro boot e o que os nós escrevem sobre si mesmos em um registro compartilhado. A maior parte desta página está decidida e no roteiro; cada parte diz isso.</p>
+      </div>
+    </section>
+
+    <div class="wrap doc">
+      <nav class="toc" aria-label="Nesta página">
+        <h2>Nesta página</h2>
+        <ol>
+          <li><a href="#modes">Modos de instalação</a></li>
+          <li><a href="#mesh">A malha</a></li>
+          <li><a href="#registry">O registro</a></li>
+          <li><a href="#failover">Bancos de dados e failover</a></li>
+          <li><a href="#directories">Replicação de diretórios</a></li>
+          <li><a href="#backup">Backup e armazenamento de objetos</a></li>
+          <li><a href="#monitoring">Monitoramento</a></li>
+          <li><a href="#limits">O que não é prometido</a></li>
+        </ol>
+      </nav>
+
+      <div class="prose">
+        <section id="modes" aria-labelledby="modes-title">
+          <h2 id="modes-title">Modos de instalação</h2>
+          <p>O instalador usa dois termos, instalação simples e avançada, e oferece três modos no primeiro boot. <span class="badge badge-decided">Decidido, 0028</span></p>
+          <div class="grid grid-3">
+            <div class="card mode">
+              <p class="nodes" aria-hidden="true"><span class="node primary">LXC</span></p>
+              <h3>Simple</h3>
+              <p>Tudo em um LXC. Sem malha e sem etcd. Os serviços de dados ficam embutidos na máquina.</p>
+            </div>
+            <div class="card mode">
+              <p class="nodes" aria-hidden="true"><span class="node primary">primário</span><span class="node">standby</span></p>
+              <h3>Cloud simple</h3>
+              <p>O banco de dados replicado de um primário para um standby; os arquivos da aplicação em um único LXC. O failover é manual.</p>
+            </div>
+            <div class="card mode">
+              <p class="nodes" aria-hidden="true"><span class="node primary">nó</span><span class="node">nó</span><span class="node voter">árbitro</span></p>
+              <h3>Cloud advanced</h3>
+              <p>Pelo menos três LXC, um quórum etcd e replicação de diretórios. Três sites, ou dois mais um árbitro externo.</p>
+            </div>
+          </div>
+          <ul>
+            <li><strong>O primário gera o que a réplica precisa:</strong> a chave, a senha e o endpoint WireGuard. A réplica continua sendo configurada na própria réplica.</li>
+            <li><strong>Quando os três nós do cloud advanced estão no mesmo host,</strong> o instalador avisa em uma linha: três cópias em um host falham juntas.</li>
+            <li><strong>Instalação por descoberta.</strong> No cloud advanced, um nó novo pede duas coisas: o endereço de um nó da malha e um segredo de entrada. Ele lê o registro, lista o que existe, como um MariaDB, um Redis e dois Nginx, e o operador seleciona o que esta máquina consome. Só o primeiro appliance de uma malha dá trabalho de verdade. <span class="badge badge-decided">Decidido, 0026</span></li>
+          </ul>
+        </section>
+
+        <section id="mesh" aria-labelledby="mesh-title">
+          <h2 id="mesh-title">A malha é a base, não um extra</h2>
+          <p><span class="badge badge-live">Dois nós entram, na release 2026-11-10</span> <span class="badge badge-partial">WireGuard no Core; o resto decidido, 0024</span></p>
+          <ul class="checks">
+            <li><strong>O WireGuard vem no Keel Core,</strong> então todo appliance pode entrar em uma malha, mesmo quando está sozinho. <code>keel network wireguard key</code> mostra a chave pública deste nó e nunca a privada.</li>
+            <li><strong>Os túneis são abertos de dentro para fora,</strong> então um nó atrás de NAT ou de um firewall só precisa de UDP de saída.</li>
+            <li><strong>IPv6 em primeiro lugar.</strong> O IPv6 nativo vai direto entre os nós, de <code>2001:db8:a::10</code> para <code>2001:db8:c::10</code>. Os nós somente IPv4 entram por um ponto de encontro que faz a tradução, com NAT64.</li>
+            <li><strong>Os pontos de encontro</strong> são nós com uma borda real e endereçamento fixo.</li>
+            <li><strong>Um endereço de serviço na malha,</strong> por enquanto só para appliances de banco de dados. O WireGuard é de camada 3, sem ARP, então o endereço é uma rota <code>/128</code> em <code>AllowedIPs</code> que um controlador move para o nó ativo. A replicação e o tráfego entre nós sempre usam os endereços reais dos nós.</li>
+          </ul>
+          <div class="callout">
+            <strong>Situação em 3 de outubro de 2026</strong>
+            <p>A fase 5 começou. Dois nós Keel Web em locais diferentes estão ligados por um overlay WireGuard, declarado na spec da instância de cada nó e confirmado pela janela de segurança de rede. O próximo passo é a entrada com um só comando, <code>keel mesh invite</code> em um nó da malha e depois <code>keel mesh join</code> no nó novo (decisão 0048), e o etcd se forma quando o terceiro nó entra.</p>
+            <p><strong>10 de novembro de 2026.</strong> A entrada com um só comando está no keel. Cada aplicação da release 2026-11-10 passou no teste do cloud simple (2 nós em 2 sites) e no teste do cloud advanced (2 nós e uma testemunha).</p>
+          </div>
+          <p class="hint">Em aberto: o sucessor do HubDNS para nós atrás de NAT cujo prefixo IPv6 muda. Um overlay PowerDNS alimentado pelo etcd é o formato provável, ainda não decidido.</p>
+        </section>
+
+        <section id="registry" aria-labelledby="registry-title">
+          <h2 id="registry-title">O etcd é o registro da malha</h2>
+          <p><span class="badge badge-decided">Decidido, 0025; fase 5</span></p>
+          <ul>
+            <li>Cada appliance se anuncia no etcd: o que oferece, onde está e o site dele, que é o rótulo de zona de disponibilidade.</li>
+            <li>O etcd é só plano de controle. Ele guarda o estado do cluster, nunca dados de aplicação; algumas escritas por minuto toleram uma ida e volta de 30 ms.</li>
+            <li>O quórum precisa de um número ímpar de votantes. Dois nós não conseguem eleger, então um terceiro voto é necessário para o failover automático.</li>
+            <li>Os rótulos de site são obrigatórios: duas réplicas dos mesmos dados nunca ficam no mesmo site.</li>
+            <li>O etcd vem parado, então uma instalação simples nunca o executa, e o cloud simple também não.</li>
+          </ul>
+        </section>
+
+        <section id="failover" aria-labelledby="failover-title">
+          <h2 id="failover-title">Bancos de dados: um primário e um standby ativo</h2>
+          <p>PostgreSQL, MariaDB e Redis são appliances próprios, em pares de primário e standby. Um par MariaDB, com a carga inicial da réplica e uma réplica somente leitura, está quase pronto no keel 0.11, e <code>keel database promote</code> transforma uma réplica em primário manualmente. <span class="badge badge-partial">Parcialmente pronto; fase 2</span></p>
+          <ul>
+            <li><strong>O standby está ativo e não atende tráfego</strong> até ser promovido.</li>
+            <li><strong>A replicação é síncrona:</strong> um commit só é confirmado depois que o standby o recebe. O PostgreSQL usa <code>synchronous_commit</code>; o MariaDB usa replicação semissíncrona, esperando até o standby receber a transação, não aplicá-la.</li>
+            <li><strong>O failover é decisão do operador</strong> no cloud simple, em que dois nós não conseguem eleger. No cloud advanced, a eleição roda nos próprios nós.</li>
+          </ul>
+          <h3>Escolhido pelo operador quando o conjunto é formado</h3>
+          <div class="table-wrap" role="region" aria-label="Tabela com rolagem" tabindex="0">
+            <table>
+              <thead><tr><th scope="col">Escolha</th><th scope="col">Opções</th><th scope="col">Padrão</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Failover: uma réplica assume quando o primário se perde</th><td>automático, manual</td><td>automático, ativo só quando há três votantes</td></tr>
+                <tr><th scope="row">Reingresso: o antigo primário volta como réplica</th><td>automático, manual</td><td>manual; o automático primeiro guarda uma cópia do que o nó tinha</td></tr>
+                <tr><th scope="row">Failback: o papel de primário volta ao nó original</th><td>automático, manual, nunca</td><td>manual</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>O failback automático é uma meta: o Keel o implementa para que essa escolha funcione, com uma condição rígida: o papel só volta depois que o primário original alcança tudo o que o standby escreveu enquanto era primário. <span class="badge badge-goal">Meta, fases 2 e 5</span></p>
+        </section>
+
+        <section id="directories" aria-labelledby="directories-title">
+          <h2 id="directories-title">Replicação de diretórios</h2>
+          <p><span class="badge badge-decided">Decidido, 0032; fase 5</span></p>
+          <ul>
+            <li>Um serviço genérico da malha, entregue por um overlay Syncthing, no cloud advanced.</li>
+            <li>Cada appliance declara os caminhos do estado durável, <code>replicate:</code>, e o que deixar de fora, <code>exclude:</code>: sessões, caches, arquivos temporários, locks, logs e índices que podem ser reconstruídos.</li>
+            <li>Com um único escritor, as pastas são somente envio no primário e somente recebimento no standby, e se invertem na promoção, no mesmo passo que promove o banco de dados.</li>
+            <li>As sessões vão para o banco de dados ou para o Redis, nunca para um diretório replicado, e dados com replicação própria, como um banco de dados ou um índice de busca, nunca são replicados por arquivo.</li>
+          </ul>
+        </section>
+
+        <section id="backup" aria-labelledby="backup-title">
+          <h2 id="backup-title">Backup e armazenamento de objetos</h2>
+          <p><span class="badge badge-decided">Decidido, 0037 e 0038; fase 7</span></p>
+          <ul>
+            <li><strong>O Keel Backup</strong> é um appliance: um backend de armazenamento e um serviço de chaves, instalável como LXC ou VM. O TKLBAM continua como cliente, com uma abstração de backend para usar o Keel Backup. As imagens da release 2026-11-10 não trazem nem o TKLBAM nem o agente do TurnKey Hub; o Keel Backup e o Keel Cloud os substituem depois.</li>
+            <li><strong>Fora do site, por regra.</strong> Um destino de backup nunca fica no mesmo site dos dados: ele recusa ou, em uma instalação simples, avisa em destaque.</li>
+            <li><strong>Feito a partir do standby,</strong> para que o primário não pague o custo.</li>
+            <li><strong>As restaurações são testadas</strong> periodicamente em um contêiner descartável, e o resultado é informado ao etcd.</li>
+            <li><strong>Armazenamento de objetos no Garage,</strong> feito para nós em links desiguais, com as zonas mapeadas para o rótulo de site e um fator de replicação 3 em três zonas. É o lugar recomendado para mídia, anexos e backups.</li>
+          </ul>
+        </section>
+
+        <section id="monitoring" aria-labelledby="monitoring-title">
+          <h2 id="monitoring-title">Monitoramento</h2>
+          <p><span class="badge badge-decided">Decidido, 0040</span></p>
+          <ul>
+            <li>O Monit vigia cada máquina e reinicia o que pode, com um limite por processo, para que um ciclo de reinícios seja informado em vez de escondido. As verificações dele são geradas a partir do manifesto.</li>
+            <li>Um agente escreve um resumo compacto do estado do Monit na chave do nó no registro; a visão do site é uma visão sobre o etcd, e um nó que para de escrever o resumo é o nó que não consegue falar por si.</li>
+            <li>O Prometheus é opcional; o mesmo agente pode expô-lo.</li>
+          </ul>
+        </section>
+
+        <section id="limits" aria-labelledby="limits-title">
+          <h2 id="limits-title">O que não é prometido</h2>
+          <ul>
+            <li>Cada commit paga a ida e volta até o standby. O MariaDB volta para a replicação assíncrona quando nenhuma confirmação chega a tempo, e um primário PostgreSQL com um standby síncrono para de fazer commits enquanto o standby está fora. A política de timeout dos dois ainda precisa ser escrita.</li>
+            <li>Os clientes públicos encontram o serviço por DNS com uma verificação de saúde, e o DNS leva minutos para acompanhar um failover; alguns resolvedores ignoram TTLs baixos.</li>
+            <li>Em um contêiner LXC não há watchdog, então o isolamento depende de o processo se rebaixar a tempo. Uma VM pode ter um.</li>
+            <li>O Keel configura o papel de cada nó. Ele não projeta um layout de banco de dados nem um esquema de partições.</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
+          <p>Appliances componíveis e nativos de malha sobre Debian 13. IPv6 em primeiro lugar e declarativos. Um fork independente do TurnKey Linux 19.</p>
+        </div>
+        <nav aria-label="Site">
+          <h2>Site</h2>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="start.html">Comece aqui</a></li>
+            <li><a href="appliances.html">Appliances</a></li>
+            <li><a href="architecture.html">Arquitetura</a></li>
+            <li><a href="security.html">Segurança</a></li>
+            <li><a href="cloud.html">Nuvem &amp; replicação</a></li>
+            <li><a href="packages.html">Pacotes e Debian</a></li>
+            <li><a href="community.html">Comunidade</a></li>
+            <li><a href="roadmap.html">Roteiro</a></li>
+            <li><a href="guidelines.html">Diretrizes</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Código-fonte">
+          <h2>Código-fonte</h2>
+          <ul>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop, o código-fonte</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux, o espelho</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">Tópico do fórum Proxmox</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel, a spec e o comando</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">O tracker</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">Roteiro, tracker#46</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="legal">O Keel Linux é compatível com os appliances TurnKey Linux. TurnKey Linux é uma marca registrada de seus donos; o Keel Linux é um projeto independente.</p>
+    </div>
+  </footer>
+</body>
+</html>

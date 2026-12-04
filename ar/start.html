@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ابدأ من هنا، Keel Linux</title>
+  <meta name="description" content="ابدأ مع Keel Linux: احصل على صورة موقّعة من القناة المستقرة، وأجب على أسئلة الإقلاع الأول، واتصل عبر شبكة الوصول WireGuard، وطبّق ملف المثيل، وأنشئ مجموعة سحابية.">
+  <link rel="canonical" href="https://keellinux.org/ar/start.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://keellinux.org/start.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://keellinux.org/pt-br/start.html">
+  <link rel="alternate" hreflang="es" href="https://keellinux.org/es/start.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://keellinux.org/zh-cn/start.html">
+  <link rel="alternate" hreflang="fr" href="https://keellinux.org/fr/start.html">
+  <link rel="alternate" hreflang="ru" href="https://keellinux.org/ru/start.html">
+  <link rel="alternate" hreflang="ar" href="https://keellinux.org/ar/start.html">
+  <link rel="alternate" hreflang="x-default" href="https://keellinux.org/start.html">
+  <!-- /i18n:alternates -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F9FC">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07182B">
+  <link rel="icon" type="image/svg+xml" href="../assets/keel-mark.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../assets/keel-mark-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Keel Linux">
+  <meta property="og:url" content="https://keellinux.org/ar/start.html">
+  <meta property="og:title" content="Keel Linux: ابدأ من هنا">
+  <meta property="og:description" content="من التنزيل إلى عقدة تتحكم فيها: الصورة، والإقلاع الأول، ووصول المشرف عبر WireGuard، وملف المثيل، وأوضاع السحابة.">
+  <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
+  <meta property="og:image:alt" content="شعار Keel Linux">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Keel Linux: ابدأ من هنا">
+  <meta name="twitter:description" content="من التنزيل إلى عقدة تتحكم فيها: الصورة، والإقلاع الأول، ووصول المشرف عبر WireGuard، وملف المثيل، وأوضاع السحابة.">
+  <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
+  <link rel="stylesheet" href="../style.css?v=2026120401">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.className += " js";
+      try {
+        var saved = localStorage.getItem("keel-theme");
+        if (saved === "light" || saved === "dark") { root.setAttribute("data-theme", saved); }
+      } catch (e) {}
+      if (window.matchMedia && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+        root.className += " js-motion";
+        setTimeout(function () { if (!window.keelReady) { root.className = root.className.replace(" js-motion", ""); } }, 2500);
+      }
+    })();
+  </script>
+  <script defer src="../assets/js/site.js?v=2026120401"></script>
+  <script defer data-domain="keellinux.org" src="https://analytics.pop.coop/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js"></script>
+  <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+</head>
+<body>
+  <a class="skip" href="#main">انتقل إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Keel Linux، الصفحة الرئيسية">
+        <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
+        <span>Keel Linux</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="الرئيسية">
+        <ul>
+          <li><a href="start.html" aria-current="page">ابدأ من هنا</a></li>
+          <li><a href="appliances.html">الأجهزة الجاهزة</a></li>
+          <li><a href="architecture.html">البنية</a></li>
+          <li><a href="security.html">الأمان</a></li>
+          <li><a href="cloud.html">السحابة والنسخ المتماثل</a></li>
+          <li><a href="roadmap.html">خارطة الطريق</a></li>
+          <li><a href="community.html">المجتمع</a></li>
+        </ul>
+      </nav>
+      <!-- i18n:menu -->
+      <details class="lang-menu">
+        <summary class="icon-btn" aria-label="اللغة: العربية" title="اللغة"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>AR</span></summary>
+        <ul aria-label="اللغة">
+          <li><a href="../start.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="../pt-br/start.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="../es/start.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="../zh-cn/start.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+          <li><a href="../fr/start.html" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="../ru/start.html" hreflang="ru" lang="ru">Русский</a></li>
+          <li><a href="../ar/start.html" hreflang="ar" lang="ar" aria-current="page">العربية</a></li>
+        </ul>
+      </details>
+      <!-- /i18n:menu -->
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="تبديل السمة" data-label-light="التبديل إلى السمة الفاتحة" data-label-dark="التبديل إلى السمة الداكنة" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="فتح القائمة" data-label-open="فتح القائمة" data-label-close="إغلاق القائمة" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- i18n:notice -->
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>لم يراجع متحدث أصلي هذه الترجمة بعد. <a href="../start.html" hreflang="en">الصفحة الإنجليزية</a> هي المرجع.</p></div></aside>
+    <!-- /i18n:notice -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="wrap">
+        <p class="crumbs"><a href="index.html">الرئيسية</a> / ابدأ من هنا</p>
+        <span class="eyebrow">ابدأ من هنا</span>
+        <h1 id="page-title">من التنزيل إلى عقدة تتحكم فيها</h1>
+        <p class="lead">تأخذك هذه الصفحة من صورة من القناة المستقرة إلى عقدة عاملة. تحصل على الصورة، وتجيب على أسئلة الإقلاع الأول، وتوصل حاسوبك عبر WireGuard، وتغيّر العقدة بملف YAML واحد. بعد ذلك يمكنك إنشاء زوج أو مجموعة من ثلاث عقد.</p>
+      </div>
+    </section>
+
+    <div class="wrap doc">
+      <nav class="toc" aria-label="في هذه الصفحة">
+        <h2>في هذه الصفحة</h2>
+        <ol>
+          <li><a href="#get">الحصول على صورة</a></li>
+          <li><a href="#first-boot">الإقلاع الأول</a></li>
+          <li><a href="#access">وصول المشرف عبر WireGuard</a></li>
+          <li><a href="#instance">ملف المثيل</a></li>
+          <li><a href="#cloud">أوضاع السحابة</a></li>
+          <li><a href="#turnkey">القادمون من TurnKey</a></li>
+        </ol>
+      </nav>
+
+      <div class="prose">
+        <section id="get" aria-labelledby="get-title">
+          <h2 id="get-title">1. احصل على صورة</h2>
+          <p>يحتوي الإصدار 2026-12-03 من القناة المستقرة على 11 تطبيقًا. كل تطبيق قالب LXC لـ Proxmox VE وملف ISO لآلة افتراضية أو حقيقية. الصور الـ 22 كلها موقّعة. تعطي صفحة كل تطبيق أسماء ملفاته وبصماتها بالضبط.</p>
+          <div class="table-wrap" role="region" aria-label="جدول قابل للتمرير" tabindex="0">
+            <table>
+              <thead><tr><th scope="col">التطبيق</th><th scope="col">الإصدار</th><th scope="col">الاسم في keel-pve</th></tr></thead>
+              <tbody>
+                <tr><th scope="row"><a href="../apps/core/">Keel Core</a></th><td>19.0-16</td><td><code>keel-core</code></td></tr>
+                <tr><th scope="row"><a href="../apps/web/">Keel Web</a></th><td>19.0-16</td><td><code>keel-web</code></td></tr>
+                <tr><th scope="row"><a href="../apps/lnmp/">Keel LNMP</a></th><td>19.0-9</td><td><code>keel-lnmp</code></td></tr>
+                <tr><th scope="row"><a href="../apps/lnpp/">Keel LNPP</a></th><td>19.0-12</td><td><code>keel-lnpp</code></td></tr>
+                <tr><th scope="row"><a href="../apps/postgresql/">Keel PostgreSQL</a></th><td>19.0-12</td><td><code>keel-postgresql</code></td></tr>
+                <tr><th scope="row"><a href="../apps/mariadb/">Keel MariaDB</a></th><td>19.0-14</td><td><code>keel-mariadb</code></td></tr>
+                <tr><th scope="row"><a href="../apps/redis/">Keel Redis</a></th><td>19.0-15</td><td><code>keel-redis</code></td></tr>
+                <tr><th scope="row"><a href="../apps/laravel/">Keel Laravel</a></th><td>19.0-10</td><td><code>keel-laravel</code></td></tr>
+                <tr><th scope="row"><a href="../apps/wordpress/">Keel WordPress</a></th><td>19.0-24</td><td><code>keel-wordpress</code></td></tr>
+                <tr><th scope="row"><a href="../apps/odoo/">Keel Odoo</a></th><td>19.0-21</td><td><code>keel-odoo</code></td></tr>
+                <tr><th scope="row"><a href="../apps/ntfy/">Keel ntfy</a></th><td>19.0-9</td><td><code>keel-ntfy</code></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Keel Nextcloud 19.0-6 وKeel NodeBB 19.0-11 في قناة الاختبار فقط. لا تقدّم قناة الاختبار أي وعد.</p>
+
+          <h3>قالب LXC، باستخدام keel-pve</h3>
+          <p>لا تعرض نافذة القوالب (Templates) في واجهة الويب لـ Proxmox قوالب Keel. يحصل <code>keel-pve</code> على الفهرس الموقّع لقوالب Keel ويتحقق من كل قالب بمقارنته به. ثبّت <code>keel-pve</code> على عقدة Proxmox من أرشيف Keel، المجموعة <code>trixie-testing</code>، كما يذكر <a href="https://git.pop.coop/Keel-Linux/keel-pve">ملف README الخاص به</a>. ثم شغّل هذه الأوامر على عقدة Proxmox:</p>
+          <pre class="code" tabindex="0" aria-label="أوامر تنزّل قالب Keel WordPress باستخدام keel-pve"><span class="c"># example: Keel WordPress. Change keel-wordpress for another application.</span>
+keel-pve update
+keel-pve available
+keel-pve download local keel-wordpress</pre>
+
+          <h3>قالب LXC، باستخدام الملف</h3>
+          <ol>
+            <li>نزّل القالب وملف <code>.sha512</code> الخاص به وملف <code>.sha512.asc</code> الخاص به من المرآة.</li>
+            <li>تحقّق من التوقيع.</li>
+            <li>تحقّق من البصمة الرقمية (digest).</li>
+            <li>انسخ القالب إلى <code>/var/lib/vz/template/cache/</code> على عقدة Proxmox.</li>
+            <li>أنشئ الحاوية.</li>
+          </ol>
+          <pre class="code" tabindex="0" aria-label="أوامر تنزّل قالب Keel WordPress وتتحقق منه، ثم تنشئ حاوية"><span class="c"># example: Keel WordPress 19.0-24. Change the names for another image.</span>
+M=https://mirror.keellinux.org/images
+F=debian-13-keel-wordpress_19.0-24_amd64.tar.zst
+curl -fLO $M/$F -O $M/$F.sha512 -O $M/$F.sha512.asc
+curl -fLO https://archive.keellinux.org/keel-images-keyring.asc
+
+sqv --keyring keel-images-keyring.asc $F.sha512.asc $F.sha512
+sha512sum -c $F.sha512
+
+cp $F /var/lib/vz/template/cache/
+pct create 200 local:vztmpl/$F --hostname wordpress \
+  --unprivileged 1 --features nesting=1 \
+  --net0 name=eth0,bridge=vmbr0,ip6=auto</pre>
+          <p>إذا طبع <code>sqv</code> البصمة <code>E71DB9C3CA6AC18075395CC3ED3A709C4F3E2F3C</code>، فالتوقيع صحيح. ويطبع <code>sqv</code> أيضًا "Missing key" لمفتاح الأرشيف. هذا متوقع.</p>
+
+          <h3>ملف ISO</h3>
+          <p>لملف ISO الملفات الثلاثة نفسها: غيّر <code>.tar.zst</code> إلى <code>.iso</code> في الأسماء. تحقّق منه بالطريقة نفسها. أقلِع الجهاز من ملف ISO وثبّت النظام. بعد ذلك يبدأ النظام المثبَّت إقلاعه الأول.</p>
+        </section>
+
+        <section id="first-boot" aria-labelledby="first-boot-title">
+          <h2 id="first-boot-title">2. الإقلاع الأول</h2>
+          <p>يطرح الإقلاع الأول مجموعة قصيرة من الأسئلة في نوافذ حوار نصية. لا تطرح العقدة إلا أسئلة وضعها ودورها.</p>
+          <ol>
+            <li>شغّل الحاوية: <code>pct start 200</code>.</li>
+            <li>افتح وحدة التحكم الخاصة بها: <code>pct console 200</code>. وللآلة الافتراضية، افتح وحدة التحكم الخاصة بالآلة الافتراضية.</li>
+            <li>عندما تعرض وحدة التحكم "press Enter within 5 s to answer first-boot questions"، اضغط Enter.</li>
+            <li>أجب على الأسئلة.</li>
+          </ol>
+          <p>الأسئلة، بالترتيب الذي تطرحه به العقدة:</p>
+          <ul>
+            <li><strong>كلمة مرور root.</strong> ولّد كلمة مرور قوية، أو اكتب كلمتك. تظهر كلمة المرور المولّدة مرة واحدة. احفظها قبل أن تتابع.</li>
+            <li><strong>كلمات مرور التطبيق.</strong> مثلًا كلمة مرور MariaDB وكلمة مرور WordPress. تنشئ كل عقدة كلماتها الخاصة.</li>
+            <li><strong>اسم النطاق.</strong> الاسم الكامل للعقدة، مثلًا blog.example.org. اتركه فارغًا للإبقاء على الاسم. بدون نطاق، لا تستطيع العقدة الحصول على شهادة.</li>
+            <li><strong>وضع التثبيت.</strong> simple أو cloud simple أو cloud advanced. اختر الوضع نفسه في كل عقدة من المجموعة.</li>
+            <li><strong>دور هذه العقدة.</strong> Primary (أساسي) أو Replica (نسخة متماثلة) أو Witness (شاهد)، في أوضاع السحابة فقط.</li>
+            <li><strong>Invite a node</strong> على الخادم الأساسي، و<strong>Join a mesh</strong> على العقد الأخرى، في أوضاع السحابة فقط.</li>
+            <li><strong>إشعارات النظام.</strong> عنوان بريد إلكتروني للتنبيهات الأمنية، أو Skip للتخطي.</li>
+            <li><strong>تحديثات الأمان.</strong> ثبّتها الآن، أو اختر Skip. تثبّت العقدة تحديثات الأمان كل يوم.</li>
+          </ul>
+          <p>إذا لم يضغط أحد Enter، فلا يطرح الإقلاع الأول أي سؤال في وحدة التحكم. عندئذ يبدأ أول تسجيل دخول بصفة root الأمر <code>keel-init</code>، الذي يطرح الأسئلة في تلك الطرفية. يمكنك أيضًا تشغيل <code>keel-init</code> بنفسك. وحتى يكتمل الإقلاع الأول، تعرض منافذ الويب في العقدة صفحة تذكر ذلك.</p>
+          <p>على الآلة الافتراضية، يقرأ الإقلاع الأول قرص cloud-init الخاص بـ Proxmox VE، إن وُجد. ولا يأخذ منه إلا مفاتيح SSH وكلمة المرور والاسم. بمفتاح SSH من القرص، سجّل الدخول عبر SSH بصفة root، فيطرح <code>keel-init</code> الأسئلة هناك.</p>
+        </section>
+
+        <section id="access" aria-labelledby="access-title">
+          <h2 id="access-title">3. وصول المشرف عبر WireGuard</h2>
+          <p>تدير عقدة Keel عبر شبكة الوصول الخاصة بـ Keel. هذه شبكة WireGuard بين العقدة وحواسيب مشرفيها. تجيب خدمات الإدارة على هذه الشبكة، لا على العناوين العامة للعقدة. لا يستخدم Keel أي نفق SSH: تبقى إعادة التوجيه في SSH معطّلة. <span class="badge badge-live">القرار 0098، في الصور المستقرة</span></p>
+          <div class="callout">
+            <p><strong>لم يعد Webmin مستخدمًا</strong>يتوقف Keel عن استخدام Webmin (القرار 0094). لا تستخدمه كطريق للإدارة. استخدم SSH و<code>confconsole</code> وSFTP وملف المثيل. ولقاعدة البيانات، استخدم أداة قواعد بيانات على حاسوبك عبر شبكة الوصول.</p>
+          </div>
+          <h3>أضف حاسوبك</h3>
+          <p>يحتاج حاسوبك إلى Linux أو macOS، مع <code>wireguard-tools</code> و<code>curl</code> و<code>openssl</code>. وتحتاج العقدة إلى عنوان IPv6 عام ثابت ومسار IPv6 افتراضي.</p>
+          <p class="hint">التسجيل مُختبر على Linux. ولم يُختبر بعد على macOS.</p>
+          <ol>
+            <li>سجّل الدخول في وحدة التحكم الخاصة بالعقدة بصفة root.</li>
+            <li>شغّل <code>keel access invite --name laptop</code>. يمكنك أيضًا فتح <code>confconsole</code> واختيار Instance، ثم Admin access.</li>
+            <li>انسخ السطر الذي تطبعه العقدة. وهو صالح مرة واحدة، لمدة 15 دقيقة.</li>
+            <li>الصق السطر في طرفية على حاسوبك. يطلب منك كلمة مرور <code>sudo</code>.</li>
+            <li>اقرأ الأسطر الأخيرة من السكربت. تعطي عنوان العقدة على شبكة الوصول.</li>
+            <li>اتصل: <code>ssh root@ADDRESS</code>، مع العنوان من الخطوة 5.</li>
+          </ol>
+          <pre class="code" tabindex="0" aria-label="أوامر التسجيل، على العقدة وعلى الحاسوب"><span class="c"># on the node, as root</span>
+keel access invite --name laptop
+
+<span class="c"># on your computer: paste the line that the node printed.</span>
+<span class="c"># The script makes the key pair on your computer. At the end it prints:</span>
+keel access: ka-4fd423d922 is up; the node is fd4f:d423:d922::1
+keel access: SSH answers on fd4f:d423:d922::1 port 22
+
+ssh root@fd4f:d423:d922::1</pre>
+          <p>الأسماء والعناوين أعلاه مثال. الواجهة على حاسوبك هي <code>ka-</code> مع جزء من بادئة الوصول الخاصة بالعقدة. وعلى العقدة، الواجهة هي <code>keel-access</code>، وللعقدة العنوان <code>::1</code> في شبكة /64 محلية فريدة خاصة بها.</p>
+          <p>يبقى المفتاح الخاص لحاسوبك على حاسوبك. ولا تحتفظ العقدة إلا بالمفتاح العام.</p>
+          <h3>العناية بشبكة الوصول</h3>
+          <ul>
+            <li>يعرض <code>keel access list</code> كل حاسوب، وعنوانه، ويوم تسجيله، وآخر مصافحة له.</li>
+            <li>يزيل <code>keel access remove NAME</code> حاسوبًا. ومن ذلك الحين، لا تجيب العقدة على حزمه.</li>
+            <li>يعرض <code>keel access invites</code> التسجيلات المنتظرة، ويلغي <code>keel access cancel ID</code> واحدًا منها.</li>
+            <li>إذا لم يكن للعقدة عنوان IPv6 عام قابل للاستخدام، فأعطِ العنوان باستخدام <code>keel access invite --name laptop --endpoint ADDRESS</code>.</li>
+          </ul>
+          <p>في الزوج، لكل عقدة شبكة وصول خاصة بها. سجّل حاسوبك على كل عقدة. للكتابة، وصّل أداة قواعد البيانات بعنوان الوصول للخادم الأساسي: MariaDB على المنفذ 3306، وPostgreSQL على المنفذ 5432.</p>
+          <p>يقبل SSH أيضًا تسجيل دخول root على عنوان IPv6 العام للعقدة. على العقدة التي لها عنوان IPv6 عام، يغلق جدار الحماية المنفذ TCP 22 على IPv4 عند اكتمال الإقلاع الأول. وقبل ذلك، يكون TCP 22 مفتوحًا على IPv4 أيضًا. ولا تزال شاشة وحدة التحكم في العقدة تعرض سطر SSH عبر IPv4.</p>
+        </section>
+
+        <section id="instance" aria-labelledby="instance-title">
+          <h2 id="instance-title">4. ملف المثيل</h2>
+          <p>يعلن الملف <code>/etc/keel/instance.yaml</code> عن العقدة: اسمها، وشبكتها، ومستخدميها، وشهادتها، ودور قاعدة بياناتها، وشبكة الوصول الخاصة بها، ووضعها. يكتبه الإقلاع الأول عندما تجيب عن وضع التثبيت. يقارن <code>keel</code> العقدة بالملف ويغيّر العقدة لتطابقه. والتشغيل الثاني لا يغيّر شيئًا.</p>
+          <p>في عقدة Keel Core جديدة في الوضع simple، يحتوي الملف على اسم الجهاز الجاهز، والوضع، والطبقات الإضافية، و<code>firewall.state: enforce</code>. ويضيف التسجيل الأول <code>network.access</code>.</p>
+          <ol>
+            <li>اعرض الانحراف بين الملف والعقدة: <code>keel diff</code>.</li>
+            <li>عدّل <code>/etc/keel/instance.yaml</code>.</li>
+            <li>اعرض الخطة دون تغيير أي شيء: <code>keel spec apply --system-only --dry-run</code>.</li>
+            <li>طبّق الملف: <code>keel spec apply --system-only</code>.</li>
+            <li>شغّل <code>keel diff</code> مرة أخرى. لا يبلّغ عن أي انحراف.</li>
+          </ol>
+          <pre class="code" tabindex="0" aria-label="أوامر تقارن العقدة بملف المثيل الخاص بها وتطبّقه"><span class="c"># as root on the node</span>
+keel diff
+editor /etc/keel/instance.yaml
+keel spec apply --system-only --dry-run
+keel spec apply --system-only
+keel diff</pre>
+          <div class="callout warn">
+            <p><strong>تغيير الشبكة ينتظرك</strong>إذا غيّر الملف الشبكة، فشغّل <code>keel network confirm</code> خلال 120 ثانية. وإن لم تفعل، تعود العقدة إلى شبكتها السابقة.</p>
+          </div>
+          <p>الخيار <code>--system-only</code> للعقدة التي أكملت إقلاعها الأول. إذا لم يكن الملف موجودًا، فإن <code>keel inspect --output /etc/keel/instance.yaml</code> يكتبه من العقدة. يعطي <a href="https://git.pop.coop/Keel-Linux/keel/src/branch/main/docs/spec.md">مرجع المواصفة</a> كل حقل.</p>
+        </section>
+
+        <section id="cloud" aria-labelledby="cloud-title">
+          <h2 id="cloud-title">5. أوضاع السحابة</h2>
+          <p>الصورة واحدة في كل وضع. والوضع الذي تختاره في الإقلاع الأول يقرّر ما يعمل.</p>
+          <div class="grid grid-3">
+            <div class="card mode">
+              <p class="nodes" aria-hidden="true"><span class="node primary">عقدة</span></p>
+              <h3>simple</h3>
+              <p>عقدة واحدة. كل شيء على هذا الجهاز، بدون شبكة متداخلة.</p>
+            </div>
+            <div class="card mode">
+              <p class="nodes" aria-hidden="true"><span class="node primary">الأساسي</span><span class="node">النسخة المتماثلة</span></p>
+              <h3>cloud simple</h3>
+              <p>خادم أساسي ونسخة متماثلة على شبكة WireGuard متداخلة. تتبع البيانات الخادم الأساسي. عندما يتوقف الخادم الأساسي، ترقّي النسخة المتماثلة يدويًا.</p>
+            </div>
+            <div class="card mode">
+              <p class="nodes" aria-hidden="true"><span class="node primary">الأساسي</span><span class="node">النسخة المتماثلة</span><span class="node voter">الشاهد</span></p>
+              <h3>cloud advanced</h3>
+              <p>عقدتا بيانات وشاهد، في ثلاثة مواقع، مع etcd من ثلاثة أعضاء. عندما يتوقف الخادم الأساسي، تتولى النسخة المتماثلة العمل بنفسها.</p>
+            </div>
+          </div>
+          <h3>أنشئ مجموعة من ثلاث عقد</h3>
+          <p>يحتاج cloud advanced إلى 3 حاويات LXC أو 3 آلات افتراضية: عقدتان من التطبيق وعقدة Keel Core واحدة كشاهد. ضع كل عقدة في موقع خاص بها، إن استطعت.</p>
+          <p class="hint">شغّل اختبار الاعتماد أوضاع السحابة على LXC. ولم تُختبر بعد مجموعة من 3 آلات افتراضية من ملف ISO.</p>
+          <ol>
+            <li>أنشئ الأجهزة الثلاثة: اثنان من صورة التطبيق، وواحد من Keel Core.</li>
+            <li>على العقدة 1، اختر Cloud advanced، ثم Primary. تعرض سطرًا للنسخة المتماثلة.</li>
+            <li>على العقدة 2، اختر Cloud advanced، ثم Replica. الصق السطر في شاشة Join a mesh.</li>
+            <li>على العقدة 1، انسخ السطر الثاني، للشاهد.</li>
+            <li>على العقدة 3، عقدة Keel Core، اختر Cloud advanced، ثم Witness. الصق السطر الثاني.</li>
+          </ol>
+          <p>كل سطر صالح مرة واحدة ولوقت قصير. السطر سر: يسمح لعقدة واحدة بالانضمام إلى الشبكة المتداخلة. لا تنتقل أي كلمة مرور من عقدة إلى أخرى. ويحمل السطر أيضًا عنوان خدمة الزوج، أي عنوان VIP.</p>
+          <p>في cloud simple، أنشئ عقدتين وتخطَّ الشاهد. إذا توقف الخادم الأساسي، فشغّل <code>keel database promote</code> على النسخة المتماثلة. وإذا لم يجب الخادم الأساسي القديم وكنت تعرف أنه انتهى، فأضف <code>--old-primary-gone</code>.</p>
+          <p>تشرح <a href="cloud.html">صفحة السحابة</a> كيف تعمل الشبكة المتداخلة والسجل والتحويل عند العطل والنسخ المتماثل. في صفحة كل تطبيق دليل لكل وضع، مع عمود لكل عقدة.</p>
+        </section>
+
+        <section id="turnkey" aria-labelledby="turnkey-title">
+          <h2 id="turnkey-title">القادمون من TurnKey</h2>
+          <p>بدأ Keel Linux كتفرّع من TurnKey Linux 19. جعل فريق TurnKey فكرة الجهاز الجاهز تعمل لسنوات طويلة: صورة تقلع وتطرح بضعة أسئلة، ثم تقدّم تطبيقًا. يحتفظ Keel بهذه الفكرة، وبالأدوات التي تحققها: البناء بواسطة <code>fab</code>، و<code>inithooks</code> للإقلاع الأول، و<code>confconsole</code> في وحدة التحكم. نشكر فريق TurnKey على هذا العمل. TurnKey Linux علامة تجارية لمالكيها، وKeel Linux مشروع مستقل.</p>
+          <h3>ما الذي يختلف</h3>
+          <p>يشترك TurnKey Linux 19 وKeel Linux في الأساس نفسه، Debian 13. يقارن هذا الجدول فقط ما تُظهره الوثائق العامة والشيفرة الخاصة بـ TurnKey.</p>
+          <div class="table-wrap" role="region" aria-label="جدول قابل للتمرير" tabindex="0">
+            <table>
+              <thead><tr><th scope="col">الموضوع</th><th scope="col">TurnKey Linux</th><th scope="col">Keel Linux</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">الحزم</th><td>Debian وأرشيف TurnKey</td><td>Debian وأرشيف Keel الموقّع فقط</td></tr>
+                <tr><th scope="row">خادم الويب</th><td>Apache أو nginx، حسب الجهاز الجاهز</td><td>nginx فقط، مع Coraza WAF وAnubis</td></tr>
+                <tr><th scope="row">الإدارة</th><td>Webmin على TCP 12321، الذي تسمح قواعد جدار الحماية الخاصة به بالوصول إليه من الشبكة</td><td>SSH و<code>confconsole</code> وSFTP، عبر شبكة الوصول WireGuard. لم يعد Webmin مستخدمًا</td></tr>
+                <tr><th scope="row">النسخ الاحتياطي</th><td>TKLBAM، مع TurnKey Hub</td><td>غير مضمّن. Keel Backup في خارطة الطريق</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="hint">المصادر: <a href="https://github.com/turnkeylinux/common">شيفرة TurnKey المشتركة (common)</a> (الأرشيف في <code>conf/bootstrap_apt</code>، وWebmin وقواعد جدار الحماية الخاصة به في <code>conf/turnkey.d/webmin-fw</code>)، وصفحتا الجهازين الجاهزين <a href="https://www.turnkeylinux.org/lamp">LAMP</a> و<a href="https://www.turnkeylinux.org/nginx-php-fastcgi">nginx PHP FastCGI</a>، وصفحة <a href="https://www.turnkeylinux.org/tklbam">TKLBAM</a>.</p>
+          <p>يضيف Keel أيضًا ما تُظهره الأقسام الأخرى من هذه الصفحة: ملف مثيل واحد معلن، وأوضاع السحابة مع التحويل عند العطل، وجدار حماية يكتبه keel من المنافذ المعلنة، وتوقيعين مع اختبار اعتماد قبل كل إصدار.</p>
+          <h3>المساعدة في الترحيل</h3>
+          <p>دليل للترحيل من TurnKey مخطط له، بدءًا بـ Odoo. ليس له موعد بعد. للمساعدة الآن، أرسل بريدًا إلكترونيًا إلى <a href="mailto:navigator@keellinux.org">navigator@keellinux.org</a>، أو اسأل على القوائم عندما تعمل. تذكر <a href="community.html">صفحة المجتمع</a> الطرق.</p>
+          <p>لجهاز TurnKey 19.0، تكتب الأداة <a href="https://git.pop.coop/Keel-Linux/keel-transition">keel-transition</a> ملف مثيل Keel وتبلّغ عما تجده. ومرحلتها الأولى لا تغيّر أي مصدر apt ولا تثبّت أي شيء.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
+          <p>أجهزة جاهزة قابلة للتركيب ومبنية أصلًا للشبكة المتداخلة على Debian 13. تضع IPv6 أولًا، وتعتمد على الوصف التصريحي. تفرّع مستقل من TurnKey Linux 19.</p>
+        </div>
+        <nav aria-label="الموقع">
+          <h2>الموقع</h2>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="start.html">ابدأ من هنا</a></li>
+            <li><a href="appliances.html">الأجهزة الجاهزة</a></li>
+            <li><a href="architecture.html">البنية</a></li>
+            <li><a href="security.html">الأمان</a></li>
+            <li><a href="cloud.html">السحابة والنسخ المتماثل</a></li>
+            <li><a href="packages.html">الحزم وDebian</a></li>
+            <li><a href="community.html">المجتمع</a></li>
+            <li><a href="roadmap.html">خارطة الطريق</a></li>
+            <li><a href="guidelines.html">الإرشادات</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="المصدر">
+          <h2>المصدر</h2>
+          <ul>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop، المصدر</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux، المرآة</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">موضوع منتدى Proxmox</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel، المواصفة والأمر</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">متتبّع المهام</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">خارطة الطريق، tracker#46</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="legal">Keel Linux متوافق مع أجهزة TurnKey Linux الجاهزة. TurnKey Linux علامة تجارية لمالكيها؛ وKeel Linux مشروع مستقل.</p>
+    </div>
+  </footer>
+</body>
+</html>

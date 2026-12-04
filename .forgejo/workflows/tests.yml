@@ -22,3 +22,4 @@ jobs:
       threshold: 95
       package: tools
       tests: tests
+      apt-packages: gettext

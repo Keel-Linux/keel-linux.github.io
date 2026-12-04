@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keel Linux: أجهزة جاهزة قابلة للتركيب ومبنية أصلًا للشبكة المتداخلة على Debian</title>
+  <meta name="description" content="Keel Linux: أجهزة جاهزة قابلة للتركيب، ومبنية أصلًا للشبكة المتداخلة، وتضع IPv6 أولًا، وتعتمد على الوصف التصريحي، على Debian 13. تفرّع من TurnKey Linux 19 تعمل أجهزته وحدها أو تنضم إلى سحابة خاصة عبر شبكة WireGuard متداخلة.">
+  <link rel="canonical" href="https://keellinux.org/ar/">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://keellinux.org/">
+  <link rel="alternate" hreflang="pt-BR" href="https://keellinux.org/pt-br/">
+  <link rel="alternate" hreflang="es" href="https://keellinux.org/es/">
+  <link rel="alternate" hreflang="zh-CN" href="https://keellinux.org/zh-cn/">
+  <link rel="alternate" hreflang="fr" href="https://keellinux.org/fr/">
+  <link rel="alternate" hreflang="ru" href="https://keellinux.org/ru/">
+  <link rel="alternate" hreflang="ar" href="https://keellinux.org/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://keellinux.org/">
+  <!-- /i18n:alternates -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F9FC">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07182B">
+  <link rel="icon" type="image/svg+xml" href="../assets/keel-mark.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../assets/keel-mark-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Keel Linux">
+  <meta property="og:url" content="https://keellinux.org/ar/">
+  <meta property="og:title" content="Keel Linux: أجهزة جاهزة قابلة للتركيب ومبنية أصلًا للشبكة المتداخلة على Debian">
+  <meta property="og:description" content="أجهزة جاهزة تضع IPv6 أولًا وتعتمد على الوصف التصريحي، تعمل وحدها أو تنضم إلى سحابة خاصة عبر شبكة WireGuard متداخلة. تفرّع من TurnKey Linux 19 على Debian 13.">
+  <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
+  <meta property="og:image:alt" content="شعار Keel Linux">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Keel Linux: أجهزة جاهزة قابلة للتركيب ومبنية أصلًا للشبكة المتداخلة على Debian">
+  <meta name="twitter:description" content="أجهزة جاهزة تضع IPv6 أولًا وتعتمد على الوصف التصريحي، تعمل وحدها أو تنضم إلى سحابة خاصة عبر شبكة WireGuard متداخلة.">
+  <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
+  <link rel="stylesheet" href="../style.css?v=2026120401">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.className += " js";
+      try {
+        var saved = localStorage.getItem("keel-theme");
+        if (saved === "light" || saved === "dark") { root.setAttribute("data-theme", saved); }
+      } catch (e) {}
+      if (window.matchMedia && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+        root.className += " js-motion";
+        setTimeout(function () { if (!window.keelReady) { root.className = root.className.replace(" js-motion", ""); } }, 2500);
+      }
+    })();
+  </script>
+  <script defer src="../assets/js/site.js?v=2026120401"></script>
+  <script defer data-domain="keellinux.org" src="https://analytics.pop.coop/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js"></script>
+  <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+</head>
+<body>
+  <a class="skip" href="#main">انتقل إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Keel Linux، الصفحة الرئيسية">
+        <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
+        <span>Keel Linux</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="الرئيسية">
+        <ul>
+          <li><a href="start.html">ابدأ من هنا</a></li>
+          <li><a href="appliances.html">الأجهزة الجاهزة</a></li>
+          <li><a href="architecture.html">البنية</a></li>
+          <li><a href="security.html">الأمان</a></li>
+          <li><a href="cloud.html">السحابة والنسخ المتماثل</a></li>
+          <li><a href="roadmap.html">خارطة الطريق</a></li>
+          <li><a href="community.html">المجتمع</a></li>
+        </ul>
+      </nav>
+      <!-- i18n:menu -->
+      <details class="lang-menu">
+        <summary class="icon-btn" aria-label="اللغة: العربية" title="اللغة"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>AR</span></summary>
+        <ul aria-label="اللغة">
+          <li><a href="../index.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="../pt-br/index.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="../es/index.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="../zh-cn/index.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+          <li><a href="../fr/index.html" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="../ru/index.html" hreflang="ru" lang="ru">Русский</a></li>
+          <li><a href="../ar/index.html" hreflang="ar" lang="ar" aria-current="page">العربية</a></li>
+        </ul>
+      </details>
+      <!-- /i18n:menu -->
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="تبديل السمة" data-label-light="التبديل إلى السمة الفاتحة" data-label-dark="التبديل إلى السمة الداكنة" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="فتح القائمة" data-label-open="فتح القائمة" data-label-close="إغلاق القائمة" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- i18n:notice -->
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>لم يراجع متحدث أصلي هذه الترجمة بعد. <a href="../index.html" hreflang="en">الصفحة الإنجليزية</a> هي المرجع.</p></div></aside>
+    <!-- /i18n:notice -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <a class="status-pill" href="#status"><strong>مستقر</strong> القناة المستقرة: 11 تطبيقًا، موقّعة. اقرأ الحالة</a>
+          <h1 id="hero-title">أجهزة جاهزة قابلة للتركيب، <span class="accent">مبنية أصلًا للشبكة المتداخلة</span>، على Debian.</h1>
+          <p class="sub">Keel Linux مجموعة من الأجهزة الجاهزة الموقّعة المبنية على Debian 13 لـ Proxmox VE، تعمل على عقدة واحدة، أو كزوج أو مجموعة من ثلاث عقد تتحول عند العطل.</p>
+          <ul class="checks" aria-label="ثلاثة أشياء يمكنك التحقق منها">
+            <li><strong>كل شيء معلن في YAML.</strong> ملف واحد، <code>/etc/keel/instance.yaml</code>، يعلن عن العقدة. يُظهر <code>keel diff</code> الانحراف، ويزيله <code>keel spec apply</code>.</li>
+            <li><strong>وصول المشرف عبر WireGuard فقط.</strong> تجيب خدمات الإدارة على شبكة الوصول الخاصة بـ Keel، لا على العناوين العامة. لا نفق SSH ولا منفذ Webmin عام.</li>
+            <li><strong>أوضاع السحابة مع التحويل عند العطل.</strong> خادم أساسي ونسخة متماثلة على شبكة WireGuard متداخلة، مع عنوان VIP. ومع شاهد كعقدة ثالثة، تتولى النسخة المتماثلة العمل بنفسها.</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" href="start.html">ابدأ من هنا
+              <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="appliances.html">التطبيقات</a>
+          </div>
+        </div>
+        <figure class="mesh-panel" data-module="mesh" data-src="../assets/js/mesh.js?v=2026120401" style="margin:0">
+          <div class="panel-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>wg0 · الشبكة المتداخلة · IPv6</span>
+            <span data-mesh-count data-label="أنفاق عاملة" aria-hidden="true">17 نفقًا</span>
+          </div>
+          <div class="mesh-stage">
+            <canvas role="img" aria-label="شبكة متداخلة متحركة: ثمانية أجهزة جاهزة بعناوين IPv6 مثل 2001:db8:a::10 تفتح أنفاق WireGuard بينها واحدًا تلو الآخر وتتبادل الحزم. تفتح عقدة خلف NAT نفقها من الداخل."></canvas>
+          </div>
+          <ul class="mesh-legend">
+            <li><i aria-hidden="true"></i>نفق WireGuard</li>
+            <li><i class="nat" aria-hidden="true"></i>مفتوح من داخل NAT</li>
+            <li><i class="dot" aria-hidden="true"></i>الحركة بين العقد</li>
+          </ul>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="now" aria-labelledby="now-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">الآن</span>
+          <h2 id="now-title">أجهزة جاهزة تُبقي قاعدة البيانات عاملة عبر موقعين</h2>
+          <p class="lead">تحتوي القناة المستقرة على 11 تطبيقًا لـ Proxmox VE: Core وWeb وLNMP وLNPP وPostgreSQL وMariaDB وRedis وntfy وLaravel وWordPress وOdoo. يعمل Laravel وWordPress وOdoo فوق مجموعتي LNMP وLNPP.</p>
+        </div>
+        <ul class="grid grid-3">
+          <li class="card" data-reveal>
+            <h3 style="margin-top:0">nginx فقط</h3>
+            <p>لم يعد Apache مستخدمًا. nginx هو خادم الويب الوحيد. LNMP هو nginx وMariaDB وPHP. وLNPP هو nginx وPostgreSQL وPython.</p>
+          </li>
+          <li class="card" data-reveal data-reveal-delay="1">
+            <h3 style="margin-top:0">التوافر العالي على الشبكات الضعيفة</h3>
+            <p>يعمل زوج قواعد بيانات وعنوان VIP وetcd عبر موقعين، بدون Kubernetes. استخدمت الاختبارات تأخيرًا قدره 250 ms وفقدانًا بنسبة 1.5 %، ولم تُفقد أي عملية كتابة مؤكدة (0).</p>
+          </li>
+          <li class="card" data-reveal data-reveal-delay="2">
+            <h3 style="margin-top:0">صور موقّعة</h3>
+            <p>تحمل الصور الـ 22 في القناة المستقرة، قالب وملف ISO لكل تطبيق، توقيعين: واحدًا بمفتاح الأرشيف وواحدًا بمفتاح الصور.</p>
+          </li>
+        </ul>
+        <div class="actions" style="margin-top:1.5rem">
+          <a class="btn btn-primary" href="appliances.html">الأجهزة الجاهزة والاختبارات والتنزيلات</a>
+          <a class="btn btn-ghost" href="https://forum.proxmox.com/threads/186841/">موضوع منتدى Proxmox</a>
+        </div>
+        <p class="compose-note">المصدر على <a href="https://git.pop.coop/Keel-Linux">git.pop.coop</a>. والنسخة على <a href="https://github.com/Keel-Linux">GitHub</a> مرآة. تشرح <a href="community.html">صفحة المجتمع</a> كيف تحصل على حساب، وتبلّغ عن خلل، وتساهم.</p>
+      </div>
+    </section>
+
+    <section class="section" id="news" aria-labelledby="news-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">الأخبار</span>
+          <h2 id="news-title">الأحدث</h2>
+        </div>
+        <ul class="grid grid-2">
+          <li class="card" data-reveal>
+            <p class="hint" style="margin:0"><time datetime="2026-12-03">3 ديسمبر 2026</time></p>
+            <h3>الإصدار 2026-12-03: 11 تطبيقًا مستقرًا مع وصول المشرف عبر WireGuard</h3>
+            <p>يعطي الإصدار 2026-12-03 من القناة المستقرة مراجعة جديدة للتطبيقات الـ 11: Keel Core 19.0-16 وWeb 19.0-16 وLNMP 19.0-9 وLNPP 19.0-12 وPostgreSQL 19.0-12 وMariaDB 19.0-14 وRedis 19.0-15 وLaravel 19.0-10 وWordPress 19.0-24 وOdoo 19.0-21 وntfy 19.0-9. كل صورة من الصور الـ 22 موقّعة. في كل صورة، تجيب خدمات الإدارة على شبكة الوصول الخاصة بـ Keel فقط (القرار 0098)، ولا يخدم أي منفذ عام Webmin. يوجد Keel Nextcloud 19.0-6 وKeel NodeBB 19.0-11 في قناة الاختبار. قبل الإصدار، اجتازت كل صورة اختبار الاعتماد في موقعين.</p>
+            <p class="refs"><a href="start.html">ابدأ من هنا</a><a href="start.html#access">وصول المشرف</a><a href="appliances.html">الصور</a></p>
+          </li>
+          <li class="card" data-reveal data-reveal-delay="1">
+            <p class="hint" style="margin:0"><time datetime="2026-11-13">13 نوفمبر 2026</time></p>
+            <h3>الإصدار 2026-11-12: تصحيح لـ Coraza WAF في 7 صور</h3>
+            <p>يعطي الإصدار 2026-11-12 من القناة المستقرة مراجعة جديدة للصور السبع التي تحتوي على Coraza WAF: Keel Web 19.0-14 وKeel LNMP 19.0-7 وKeel LNPP 19.0-10 وKeel Laravel 19.0-8 وKeel WordPress 19.0-22 وKeel Odoo 19.0-19 وKeel ntfy 19.0-7. تحتوي كل منها على keel-overlay-coraza 0.1.5، الذي يصحّح فحص جسم الطلب الذي ليس له Content-Type. قبل الإصدار، اجتازت كل صورة اختبار الاعتماد مرة أخرى في موقعين، BR1 وBR2. العقدة التي تشغّل صورة سابقة تحصل على التصحيح عبر <code>apt upgrade</code>.</p>
+            <p class="refs"><a href="appliances.html#web">Keel Web</a><a href="appliances.html#lnmp">Keel LNMP</a><a href="appliances.html#odoo">Keel Odoo</a></p>
+          </li>
+          <li class="card" data-reveal data-reveal-delay="1">
+            <p class="hint" style="margin:0"><time datetime="2026-11-10">10 نوفمبر 2026</time></p>
+            <h3>الإصدار 2026-11-11: MariaDB وRedis وntfy، مستقرة وموقّعة</h3>
+            <p>يضيف الإصدار 2026-11-11 من القناة المستقرة Keel MariaDB 19.0-12 وKeel Redis 19.0-13 وKeel ntfy 19.0-6. كل منها قالب LXC لـ Proxmox VE وملف ISO، وكل صورة من الصور الست موقّعة. تحتوي القناة المستقرة الآن على 11 تطبيقًا. قبل الإصدار، اجتازت كل صورة اختبار الاعتماد في موقعين، BR1 وBR2.</p>
+            <p class="refs"><a href="appliances.html#mariadb">Keel MariaDB</a><a href="appliances.html#redis">Keel Redis</a><a href="appliances.html#ntfy">Keel ntfy</a></p>
+          </li>
+          <li class="card" data-reveal data-reveal-delay="1">
+            <p class="hint" style="margin:0"><time datetime="2026-11-10">10 نوفمبر 2026</time></p>
+            <h3>الإصدار 2026-11-10: 8 تطبيقات، مستقرة وموقّعة</h3>
+            <p>يحتوي الإصدار 2026-11-10 من القناة المستقرة على Core وWeb وLNMP وLNPP وPostgreSQL وLaravel وWordPress وOdoo. كل تطبيق قالب LXC لـ Proxmox VE وملف ISO، وكل صورة من الصور الـ 16 موقّعة. قبل الإصدار، اجتازت كل صورة اختبار الاعتماد في موقعين، BR1 وBR2.</p>
+            <p class="refs"><a href="appliances.html#list">الصور</a><a href="appliances.html#how-tested">كيف اختُبرت الصور</a><a href="appliances.html#get">التنزيل</a></p>
+          </li>
+          <li class="card" data-reveal data-reveal-delay="1">
+            <p class="hint" style="margin:0"><time datetime="2026-11-04">4 نوفمبر 2026</time></p>
+            <h3>ترقية keel 0.23.82 إلى المسار المستقر</h3>
+            <p>وصلت الحزمة الأساسية إلى المسار المستقر بعد اختبار زوج MariaDB على عقد حقيقية عبر BR1 وBR2 مع netem بتأخير 250&thinsp;ms. نجحت ستة سيناريوهات: نسخ الكتابة، وتعطل الخادم الأساسي (تبقى النسخة المتماثلة للقراءة فقط)، والتحويل الكامل للعقدة عند العطل مع انتقال عنوان VIP، وعودة الخادم الأساسي عبر GTID، والنسخ المتماثل شبه المتزامن مع التأخير، والاسترجاع اليدوي. لم تُفقد أي عملية كتابة مؤكدة (0).</p>
+            <p class="refs"><a href="https://archive.keellinux.org/">الأرشيف</a></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="what-changes" aria-labelledby="what-changes-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">ما الذي يتغير</span>
+          <h2 id="what-changes-title">ستة أشياء يجب أن يفعلها الجهاز الجاهز أصلًا</h2>
+          <p class="lead">أجهزة TurnKey الجاهزة ممتازة في اليوم الأول ومبنية لجهاز واحد. يحتفظ Keel بالأجهزة الجاهزة ويغيّر النموذج المحيط بها. كل نقطة تذكر مدى ما بُني منها.</p>
+        </div>
+        <ul class="grid grid-3">
+          <li class="card lift" data-reveal>
+            <div class="card-top">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7l8-4 8 4-8 4-8-4zm0 5l8 4 8-4M4 17l8 4 8-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+              <span class="badge badge-decided">تقرّر</span>
+            </div>
+            <h3>مُركّبة، لا جاهزة مسبقًا</h3>
+            <p>PostgreSQL وMariaDB وRedis وNginx وبيئات تشغيل اللغات مكونات مستقلة، يستطيع كل منها العمل وحده أو خدمة جهاز جاهز آخر. الجهاز الجاهز بيان يذكر ما بُني عليه. لم يعد Apache مستخدمًا. nginx هو خادم الويب الوحيد، وLNMP وLNPP هما المجموعتان الأساسيتان.</p>
+            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/28">0023</a><a href="https://github.com/Keel-Linux/tracker/issues/41">0036</a><a href="https://github.com/Keel-Linux/tracker/issues/39">0041، البيان</a></p>
+          </li>
+          <li class="card lift" data-reveal data-reveal-delay="1">
+            <div class="card-top">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="19" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7.2 6h9.6M6 8l5 8m7-8-5 8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>
+              <span class="badge badge-partial">مبني جزئيًا</span>
+            </div>
+            <h3>الشبكة المتداخلة مدمجة</h3>
+            <p>يُشحن WireGuard في Keel Core، لذلك يمكن لكل جهاز جاهز الانضمام إلى شبكة متداخلة، حتى وهو وحده. تُفتح الأنفاق من الداخل إلى الخارج، لذلك تحتاج العقدة خلف NAT إلى UDP صادر فقط. يمر IPv6 الأصلي مباشرة، من <code>2001:db8:a::10</code> إلى <code>2001:db8:b::10</code>؛ وتدخل العقد التي تعمل بـ IPv4 فقط عبر نقطة التقاء تترجم العناوين.</p>
+            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/29">0024</a><a href="cloud.html#mesh">كيف تعمل الشبكة المتداخلة</a></p>
+          </li>
+          <li class="card lift" data-reveal data-reveal-delay="2">
+            <div class="card-top">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="badge badge-partial">مبني جزئيًا</span>
+            </div>
+            <h3>آمن افتراضيًا</h3>
+            <p>تُصدَّر الطبقات بدون مفاتيح مضيف أو شهادات أو machine-id، وينشئ كل جهاز ما يخصه في الإقلاع الأول. يُشحن CrowdSec في Core؛ ويضيف Keel Web جدار حماية لتطبيقات الويب (WAF) وAnubis. كل منفذ استماع معلن على أنه loopback أو mesh أو public، وجدار الحماية مشتق من ذلك.</p>
+            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/34">0029</a><a href="https://github.com/Keel-Linux/tracker/issues/35">0030</a><a href="security.html">الأمان بالتفصيل</a></p>
+          </li>
+          <li class="card lift" data-reveal>
+            <div class="card-top">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="13" y="4" width="8" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="8" y="14" width="8" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 10v2h10v-2m-5 2v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>
+              <span class="badge badge-partial">مبني جزئيًا</span>
+            </div>
+            <h3>سحابة حقيقية، لا جهاز واحد</h3>
+            <p>خادم أساسي وخادم احتياطي جاهز، يُهيَّأ الاحتياطي من الأساسي ويبقى للقراءة فقط. التحويل عند العطل قرار المشغّل، والاسترجاع التلقائي بعد اللحاق الكامل هدف. تُنسخ المجلدات عبر الشبكة المتداخلة، ويسجل سجل etcd كل عقدة وموقعها.</p>
+            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/36">0031</a><a href="https://github.com/Keel-Linux/tracker/issues/37">0032</a><a href="https://github.com/Keel-Linux/tracker/issues/30">0025</a></p>
+          </li>
+          <li class="card lift" data-reveal data-reveal-delay="1">
+            <div class="card-top">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3v4h4M9 12h6M9 16h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+              <span class="badge badge-live">يعمل اليوم</span>
+            </div>
+            <h3>ملف واحد هو الحقيقة</h3>
+            <p>تعلن مواصفة المثيل بصيغة YAML عن الجهاز: اسمه وشبكة IPv6 والشهادات والمستخدمين ودور قاعدة البيانات والمراقبة. يكتبها <code>keel inspect</code> من جهاز عامل، ويُظهر <code>keel diff</code> الانحراف حقلًا بحقل، ويطبّقها <code>keel spec apply</code>. وإعادة التطبيق لا تغيّر شيئًا.</p>
+            <p class="refs"><a href="https://github.com/Keel-Linux/keel">keel</a><a href="https://github.com/Keel-Linux/tracker/issues/32">0027</a></p>
+          </li>
+          <li class="card lift" data-reveal data-reveal-delay="2">
+            <div class="card-top">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v11m-4-4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 15v4h16v-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+              <span class="badge badge-decided">تقرّر</span>
+            </div>
+            <h3>يُرقّى بواسطة apt، ويُنسخ احتياطيًا خارج الموقع</h3>
+            <p>كل ما يثبّته Keel يصبح حزمة <code>.deb</code> في مستودع Keel، على مسار stable أو testing معلن في ملف YAML. يسلّم الخادم الأساسي لقاعدة البيانات الدور قبل أن يترقّى. تذهب النسخ الاحتياطية إلى جهاز Keel Backup الجاهز في موقع آخر، وتُختبر الاستعادات وفق جدول زمني.</p>
+            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/44">0039</a><a href="https://github.com/Keel-Linux/tracker/issues/42">0037</a><a href="https://github.com/Keel-Linux/tracker/issues/43">0038</a></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="composition" aria-labelledby="composition-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">التركيب</span>
+          <h2 id="composition-title">مكونات صغيرة، تربطها الشبكة المتداخلة</h2>
+          <p class="lead">يقوم التطبيق على بيئة تشغيل، وبيئة التشغيل على Keel Web، وKeel Web على Keel Core. وتقف خدمات البيانات بجانب المجموعة كأجهزة جاهزة مستقلة، وتربطها شبكة WireGuard المتداخلة.</p>
+        </div>
+        <div class="compose" data-reveal>
+          <div>
+            <p class="stack-title" id="stack-label">الجهاز الجاهز، من الأعلى إلى الأسفل</p>
+            <ul class="stack" aria-labelledby="stack-label">
+              <li class="layer layer-app"><strong>التطبيق</strong><span>Laravel وWordPress وOdoo في الإصدار 2026-11-10؛ وNextcloud وMastodon مخطط لهما</span><em>مستقر</em></li>
+              <li class="layer layer-runtime"><strong>بيئة التشغيل</strong><span>LNMP (PHP-FPM) وLNPP (Python) في الإصدار 2026-11-10؛ وRuby وNode.js وGo مخطط لها</span><em>مستقر</em></li>
+              <li class="layer layer-web"><strong>Keel Web</strong><span>Nginx وCoraza WAF وAnubis</span><em>التركيز الآن</em></li>
+              <li class="layer layer-core"><strong>Keel Core</strong><span>Debian 13 وWireGuard وetcd وCrowdSec والمثبِّت</span><em>التركيز الآن</em></li>
+            </ul>
+          </div>
+          <div class="mesh-link" aria-hidden="true"><i class="flow"></i><i class="flow two"></i><span>شبكة WireGuard<br>المتداخلة</span></div>
+          <div>
+            <p class="services-title" id="services-label">خدمات البيانات، بجانبه</p>
+            <ul class="services" aria-labelledby="services-label">
+              <li class="layer service"><strong>PostgreSQL وMariaDB</strong><span>خادم أساسي وخادم احتياطي جاهز</span></li>
+              <li class="layer service"><strong>Redis</strong><span>الجلسات وقوائم الانتظار وذاكرات التخزين المؤقت</span></li>
+              <li class="layer service"><strong>البحث</strong><span>بيانات مشتقة، يُعاد بناؤها عند انضمام عقدة</span></li>
+              <li class="layer service"><strong>تخزين الكائنات</strong><span>Garage، للوسائط والمرفقات والنسخ الاحتياطية</span></li>
+            </ul>
+          </div>
+        </div>
+        <p class="compose-note">في التثبيت البسيط تكون خدمات البيانات مدمجة في الجهاز نفسه. وفي التثبيت المتقدم تكون أجهزة جاهزة مستقلة، تُكتشف على الشبكة المتداخلة. <a href="architecture.html#composition">التركيب بالتفصيل</a>.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="modes" aria-labelledby="modes-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">أوضاع التثبيت</span>
+          <h2 id="modes-title">صورة واحدة، وثلاث طرق لتثبيتها</h2>
+          <p class="lead">الصورة واحدة في كل وضع؛ والوضع المختار في الإقلاع الأول يقرّر ما يعمل. <span class="badge badge-decided">تقرّر، 0028</span></p>
+        </div>
+        <ul class="grid grid-3">
+          <li class="card mode" data-reveal>
+            <p class="nodes" aria-hidden="true"><span class="node primary">LXC</span></p>
+            <h3>simple</h3>
+            <ul>
+              <li>كل شيء في حاوية LXC واحدة</li>
+              <li>لا شبكة متداخلة ولا etcd</li>
+              <li>CrowdSec مثبّت ومعطّل</li>
+              <li>Keel Web هو Nginx فقط</li>
+            </ul>
+          </li>
+          <li class="card mode" data-reveal data-reveal-delay="1">
+            <p class="nodes" aria-hidden="true"><span class="node primary">الأساسي</span><span class="node">الاحتياطي</span></p>
+            <h3>متقدم، cloud simple</h3>
+            <ul>
+              <li>قاعدة البيانات منسوخة من خادم أساسي إلى خادم احتياطي</li>
+              <li>ملفات التطبيق في حاوية LXC واحدة</li>
+              <li>يعطي الخادم الأساسي الخادم الاحتياطي مفتاحه وكلمة مروره ونقطة نهاية WireGuard</li>
+              <li>لا تستطيع عقدتان الانتخاب، لذلك التحويل عند العطل يدوي</li>
+            </ul>
+          </li>
+          <li class="card mode" data-reveal data-reveal-delay="2">
+            <p class="nodes" aria-hidden="true"><span class="node primary">عقدة</span><span class="node">عقدة</span><span class="node voter">الحَكَم</span></p>
+            <h3>متقدم، cloud advanced</h3>
+            <ul>
+              <li>ثلاث حاويات LXC على الأقل، مع نصاب etcd</li>
+              <li>نسخ المجلدات عبر الشبكة المتداخلة</li>
+              <li>ثلاثة مواقع، أو موقعان مع حَكَم خارجي</li>
+              <li>تُثبَّت العقد اللاحقة بالاكتشاف، لا بالكتابة</li>
+            </ul>
+          </li>
+        </ul>
+        <p class="compose-note"><a href="cloud.html#modes">أوضاع التثبيت والنسخ المتماثل بالتفصيل</a>.</p>
+      </div>
+    </section>
+
+    <section class="section" id="security" aria-labelledby="security-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">الأمان</span>
+          <h2 id="security-title">ثلاث بوابات قبل التطبيق</h2>
+          <p class="lead">في التثبيت المتقدم، يمر الطلب أولًا على CrowdSec، ثم على Nginx مع جدار حماية تطبيقات الويب في المسار، ثم على Anubis، وبعد ذلك فقط يصل إلى التطبيق. <span class="badge badge-decided">تقرّر، 0030</span></p>
+        </div>
+        <figure class="pipeline" data-module="pipeline" data-src="../assets/js/pipeline.js?v=2026120401" style="margin:0" data-reveal>
+          <div class="pipeline-stage"><canvas aria-hidden="true"></canvas></div>
+          <ol class="pipeline-steps">
+            <li><strong>الإنترنت</strong>يصل طلب، عبر IPv6 أولًا.</li>
+            <li><strong>CrowdSec</strong>يحظر العناوين السيئة المعروفة قبل تشغيل أي شيء آخر.</li>
+            <li><strong>Nginx + WAF</strong>ينهي TLS، ويقدّم الملفات الثابتة، ويشغّل Coraza مع مجموعة قواعد OWASP Core Rule Set.</li>
+            <li><strong>Anubis</strong>إثبات العمل، خلف Nginx وليس على الحافة أبدًا. زواحف البحث مستثناة.</li>
+            <li><strong>التطبيق</strong>لا يصل إليه إلا ما اجتاز البوابات.</li>
+          </ol>
+          <figcaption class="pipeline-foot">
+            <span><i class="ban" aria-hidden="true"></i>محظور من CrowdSec</span>
+            <span><i class="waf" aria-hidden="true"></i>مرفوض من WAF</span>
+            <span><i class="pow" aria-hidden="true"></i>مطلوب منه تحدٍّ من Anubis</span>
+            <span><i class="ok" aria-hidden="true"></i>زاحف مستثنى</span>
+            <span>في التثبيت البسيط، Keel Web هو Nginx فقط وCrowdSec متوقف.</span>
+          </figcaption>
+        </figure>
+        <p class="compose-note"><a href="security.html">المفاتيح، وخط الإنتاج، وفئات التعرّض، وما يفعّله كل وضع</a>.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="declarative" aria-labelledby="declarative-title">
+      <div class="wrap split">
+        <div data-reveal>
+          <span class="eyebrow">تصريحي</span>
+          <h2 id="declarative-title">معلن في ملف واحد، ويُطبَّق بأمر واحد</h2>
+          <p class="lead">مواصفة المثيل، <code>/etc/keel/instance.yaml</code>، هي الجهاز مكتوبًا. يقرأ Keel الجهاز إليها، ويقارن بينهما، ويجعل الجهاز مطابقًا لها.</p>
+          <ul class="checks">
+            <li><strong>الفحص (Inspect).</strong> يكتب مواصفة من جهاز عامل، مع مصدر كل حقل، ولا يقرأ الأسرار أبدًا.</li>
+            <li><strong>المقارنة (Diff).</strong> يبلّغ عن الانحراف حقلًا بحقل: مطابق، أو منحرف، أو غير معروف، أو غير معلن.</li>
+            <li><strong>التطبيق (Apply).</strong> يطبّق ما يختلف فقط. والتشغيل الثاني لا يغيّر شيئًا.</li>
+            <li><strong>الإصدار (Emit).</strong> سيكتب كل تثبيت ملف YAML الكامل الخاص به، بما في ذلك القيم الافتراضية، حتى يعيد ملف إجابات واحد تشغيل تثبيتات كثيرة. <span class="badge badge-decided">تقرّر، 0027</span></li>
+          </ul>
+        </div>
+        <div data-reveal data-reveal-delay="1">
+          <div class="terminal" data-module="terminal" data-src="../assets/js/terminal.js?v=2026120401">
+            <div class="panel-bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span>root@blog: ~</span>
+              <span class="terminal-tools"><button type="button" data-replay hidden>إعادة التشغيل</button></span>
+            </div>
+<pre tabindex="0" aria-label="جلسة keel: فحص الجهاز، وإعلان اسم، وإيجاد الانحراف، وتطبيقه، ثم مقارنة نظيفة"><span data-line="cmd"><span class="prompt">$ </span><span class="cmd">keel inspect --output /etc/keel/instance.yaml</span>
+</span><span data-line="out" class="same">instance.hostname: blog (from /etc/hostname)
+</span><span data-line="out" class="same">instance.fqdn: shop.example.org (from /etc/hosts)
+</span><span data-line="out" class="same">network.interfaces.eth0.ipv6: static 2001:db8:1::10/64 gateway fe80::1
+</span><span data-line="out">inspect: 20 inferred, 1 not inferred (0 required), 2 secrets to provide; spec complete
+</span><span data-line="out" class="note"># declare the name this machine should have
+</span><span data-line="cmd"><span class="prompt">$ </span><span class="cmd">sed -i 's/shop.example.org/blog.example.org/' /etc/keel/instance.yaml</span>
+</span><span data-line="cmd"><span class="prompt">$ </span><span class="cmd">keel diff</span>
+</span><span data-line="out" class="same">instance.hostname: same (blog)
+</span><span data-line="out" class="drift">instance.fqdn: drift (declared blog.example.org, observed shop.example.org)
+</span><span data-line="out" class="same">network.interfaces.eth0.ipv6.address: same (2001:db8:1::10/64)
+</span><span data-line="out" class="drift">diff: 12 same, 1 drift, 0 unknown, 1 not declared, 2 not compared; drift found
+</span><span data-line="cmd"><span class="prompt">$ </span><span class="cmd">keel spec apply --system-only</span>
+</span><span data-line="out">apply --system-only: /etc/inithooks.conf not read or written
+</span><span data-line="out" class="done">instance.fqdn: write /etc/hosts with '127.0.1.1 blog.example.org blog' (mode 0644): done
+</span><span data-line="out">apply --system-only: 1 change(s), 0 failed
+</span><span data-line="cmd"><span class="prompt">$ </span><span class="cmd">keel diff | tail -n 1</span>
+</span><span data-line="out" class="done">diff: 13 same, 0 drift, 0 unknown, 1 not declared, 2 not compared; no drift
+</span></pre>
+          </div>
+          <p class="hint">الأوامر وأسطر المخرجات كما تعطيها <a href="https://github.com/Keel-Linux/keel">وثائق keel</a>؛ والجلسة مختصرة.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-is-built" aria-labelledby="how-title">
+      <div class="wrap split">
+        <div data-reveal>
+          <span class="eyebrow">كيف يُبنى</span>
+          <h2 id="how-title">طبقات موقّعة، يُعنوَن كل منها بمحتواه</h2>
+          <p class="lead">يُجمَّع كل جهاز جاهز من طبقات للقراءة فقط. كل طبقة أرشيف tar حتمي مع sha256، مُدرج في بيان طبقات نصي بسيط موقّع بمفتاح المشروع ومرتبط بإيداع git.</p>
+          <ul class="checks">
+            <li><strong>قابل لإعادة الإنتاج.</strong> الإيداع نفسه والبيان نفسه يعطيان البايتات نفسها.</li>
+            <li><strong>تدريجي.</strong> ينزّل التحديث الطبقة التي تغيّرت فقط: إصدار WordPress جديد هو طبقة التطبيق، لا الأساس.</li>
+            <li><strong>مُتحقَّق منه.</strong> يتحقق <code>keel pull</code> من كل بصمة، ويتحقق <code>keel verify</code> من الطبقات المثبتة مقابل بياناتها.</li>
+          </ul>
+        </div>
+        <div class="card" data-reveal data-reveal-delay="1">
+          <h3 style="margin-top:0">مُقاس على مضيف البناء</h3>
+          <p class="hint">وصفات TurnKey 19.0 غير المعدلة مبنية كطبقات، قبل إعادة تصميم التركيب. مضيف بناء واحد، وقياس واحد لكل بند.</p>
+          <ul class="bars" aria-label="أحجام الطبقات">
+            <li><p class="label"><span>طبقة core</span><span>326 MB</span></p><span class="track"><span class="fill" style="--w:100%"></span></span></li>
+            <li><p class="label"><span>فرق مجموعة LAMP</span><span>80 MB</span></p><span class="track"><span class="fill" style="--w:24.5%"></span></span></li>
+            <li><p class="label"><span>فرق تطبيق WordPress</span><span>133 MB</span></p><span class="track"><span class="fill" style="--w:40.8%"></span></span></li>
+          </ul>
+          <ul class="bars" aria-label="زمن بناء WordPress">
+            <li><p class="label"><span>WordPress، مُعاد بناؤه على طبقات مخزنة مؤقتًا</span><span>69 s</span></p><span class="track"><span class="fill" style="--w:15.3%"></span></span></li>
+            <li><p class="label"><span>WordPress، مبني من الصفر</span><span>451 s</span></p><span class="track"><span class="fill slow" style="--w:100%"></span></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="standards" aria-labelledby="standards-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">المعايير</span>
+          <h2 id="standards-title">قواعد يتبعها كل تغيير</h2>
+        </div>
+        <ul class="standards" data-reveal>
+          <li>
+            <strong>تغطية اختبارات 90 بالمئة كحد أدنى، و95 لشيفرة المشروع</strong>
+            <p>يُشحن كل تغيير مع اختبارات. تحافظ المستودعات المتفرعة على تغطية 90 بالمئة على الأقل؛ وتحافظ الشيفرة التي يكتبها المشروع على 95 بالمئة. الفحص إلزامي في كل طلب دمج.</p>
+          </li>
+          <li>
+            <strong>IPv6 في كل مثال</strong>
+            <p>تستخدم الأوامر والقيم الافتراضية وأمثلة الإعدادات عناوين IPv6، مثل <code>[2001:db8:4b1::10]:22</code>. IPv4 اختياري ولا يُفترض أبدًا.</p>
+          </li>
+          <li>
+            <strong>الإنجليزية</strong>
+            <p>تُكتب الإيداعات وتعليقات الشيفرة والوثائق وطلبات الدمج بالإنجليزية.</p>
+          </li>
+          <li>
+            <strong>لا يُعاد كتابة السجل أبدًا</strong>
+            <p>تحتفظ التفرعات بسجل المصدر الأعلى ومستودعه البعيد. لا دمج للإيداعات (squash)، ولا دفع قسري، والانتقاء (cherry-pick) مع ذكر المصدر.</p>
+          </li>
+          <li>
+            <strong>حاويات النظام فقط</strong>
+            <p>نظام init كامل، وjournal، وcron، وSSH، ونسخ احتياطي على مستوى نظام الملفات. تعمل الاختبارات على LXC مع systemd أصلي مقابل قواعد بيانات حقيقية. لا يُستخدم أي نموذج حاويات آخر.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="status" aria-labelledby="status-title">
+      <div class="wrap status-grid">
+        <div data-reveal>
+          <span class="eyebrow">الحالة</span>
+          <h2 id="status-title">منشور، وبوضوح</h2>
+          <p>تحتوي القناة المستقرة على 11 تطبيقًا، من الإصدار 2026-12-03: Core وWeb وLNMP وLNPP وPostgreSQL وMariaDB وRedis وLaravel وWordPress وOdoo وntfy. كل تطبيق قالب LXC لـ Proxmox VE وملف ISO. الصور الـ 22 كلها موقّعة. Nextcloud وNodeBB في قناة الاختبار. تسرد <a href="appliances.html">صفحة الأجهزة الجاهزة</a> كل صورة والاختبار الذي وراءها.</p>
+          <p>اجتازت كل صورة اختبار الاعتماد في موقعين، BR1 وBR2، في كل وضع تثبيت للتطبيق.</p>
+          <p>تأتي الحزم من <a href="https://archive.keellinux.org/">archive.keellinux.org</a>، موقّعة، على مسار testing يصل إليه كل شيء أولًا، ومسار stable يرقّي إليه المشرف.</p>
+          <p>اختبارات التحويل عند العطل السابقة، على إصدارات بناء سابقة، قطعت أو أوقفت عقدة قاعدة بيانات واحدة من زوج عبر موقعين، بما في ذلك إيقاف حاوية بالكامل، ولم تُفقد أي عملية كتابة مؤكدة. تبقى النسخة المتماثلة المنفصلة للقراءة فقط حتى يعود الخادم الأساسي أو ينتقل عنوان VIP.</p>
+          <p>تقرّرت بنية التركيب في هذا الموقع في 30 سبتمبر 2026. حيث تقول نقطة <em>تقرّر</em> أو <em>هدف</em>، فهي في خارطة الطريق وليست في الشيفرة بعد.</p>
+          <div class="actions" style="margin-top:1.5rem">
+            <a class="btn btn-primary" href="roadmap.html">خارطة الطريق، مرحلة بمرحلة</a>
+            <a class="btn btn-ghost" href="https://github.com/Keel-Linux/tracker/issues/46">tracker#46</a>
+          </div>
+        </div>
+        <div data-reveal data-reveal-delay="1">
+          <h3>التركيز الآن</h3>
+          <ol class="focus-list">
+            <li><span class="num">P4</span><div><strong>Laravel وWordPress وOdoo على nginx</strong><p>الثلاثة كلها في القناة المستقرة، فوق LNMP وLNPP. لكل منها الأوضاع simple وcloud simple وcloud advanced.</p></div></li>
+            <li><span class="num">P5</span><div><strong>الشبكة المتداخلة والزوج</strong><p>في صور القناة المستقرة، ينشئ الإقلاع الأول لعقدة سحابية الشبكة المتداخلة أو ينضم إليها. تعرض العقدة الأولى سطر دعوة، وتنضم العقدة التالية بهذا السطر.</p></div></li>
+            <li><span class="num">P1</span><div><strong>إصدارات التطبيقات</strong><p>أعطى الإصدار 2026-12-03 مراجعة جديدة للتطبيقات الـ 11 في القناة المستقرة. Nextcloud وNodeBB في قناة الاختبار فقط.</p></div></li>
+          </ol>
+          <p class="hint" style="margin-top:1rem">القرارات: <a href="https://github.com/Keel-Linux/tracker/issues?q=is%3Aissue+ADR">من 0023 إلى 0040 في متتبّع المهام</a>، و<a href="https://github.com/Keel-Linux/tracker/issues/39">البيان، tracker#39</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="cta-title">
+      <div class="wrap">
+        <div class="cta" data-reveal>
+          <h2 id="cta-title">اقرأ كيف تترابط الأجزاء</h2>
+          <p>البنية ونموذج الأمان والسحابة لكل منها صفحة خاصة، وكل ادعاء فيها مرتبط بالشيفرة أو بقرار في متتبّع المهام.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="architecture.html">البنية</a>
+            <a class="btn btn-ghost" href="security.html">الأمان</a>
+            <a class="btn btn-ghost" href="cloud.html">السحابة والنسخ المتماثل</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
+          <p>أجهزة جاهزة قابلة للتركيب ومبنية أصلًا للشبكة المتداخلة على Debian 13. تضع IPv6 أولًا، وتعتمد على الوصف التصريحي. تفرّع مستقل من TurnKey Linux 19.</p>
+        </div>
+        <nav aria-label="الموقع">
+          <h2>الموقع</h2>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="start.html">ابدأ من هنا</a></li>
+            <li><a href="appliances.html">الأجهزة الجاهزة</a></li>
+            <li><a href="architecture.html">البنية</a></li>
+            <li><a href="security.html">الأمان</a></li>
+            <li><a href="cloud.html">السحابة والنسخ المتماثل</a></li>
+            <li><a href="packages.html">الحزم وDebian</a></li>
+            <li><a href="community.html">المجتمع</a></li>
+            <li><a href="roadmap.html">خارطة الطريق</a></li>
+            <li><a href="guidelines.html">الإرشادات</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="المصدر">
+          <h2>المصدر</h2>
+          <ul>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop، المصدر</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux، المرآة</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">موضوع منتدى Proxmox</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel، المواصفة والأمر</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">متتبّع المهام</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">خارطة الطريق، tracker#46</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="legal">Keel Linux متوافق مع أجهزة TurnKey Linux الجاهزة. TurnKey Linux علامة تجارية لمالكيها؛ وKeel Linux مشروع مستقل.</p>
+    </div>
+  </footer>
+</body>
+</html>

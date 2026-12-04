@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Архитектура, Keel Linux</title>
+  <meta name="description" content="Архитектура Keel Linux: устройства собираются из оверлеев поверх Keel Core и Keel Web, службы данных работают рядом с ними, mesh-сеть WireGuard, один файл YAML на машину и подписанные слои с адресацией по содержимому.">
+  <link rel="canonical" href="https://keellinux.org/ru/architecture.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://keellinux.org/architecture.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://keellinux.org/pt-br/architecture.html">
+  <link rel="alternate" hreflang="es" href="https://keellinux.org/es/architecture.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://keellinux.org/zh-cn/architecture.html">
+  <link rel="alternate" hreflang="fr" href="https://keellinux.org/fr/architecture.html">
+  <link rel="alternate" hreflang="ru" href="https://keellinux.org/ru/architecture.html">
+  <link rel="alternate" hreflang="ar" href="https://keellinux.org/ar/architecture.html">
+  <link rel="alternate" hreflang="x-default" href="https://keellinux.org/architecture.html">
+  <!-- /i18n:alternates -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F9FC">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07182B">
+  <link rel="icon" type="image/svg+xml" href="../assets/keel-mark.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../assets/keel-mark-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Keel Linux">
+  <meta property="og:url" content="https://keellinux.org/ru/architecture.html">
+  <meta property="og:title" content="Архитектура Keel Linux: композиция в mesh-сети">
+  <meta property="og:description" content="Оверлеи, устройства и приложения; манифест и спецификация; сеть с приоритетом IPv6 и подписанные слои.">
+  <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
+  <meta property="og:image:alt" content="Знак Keel Linux">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Архитектура Keel Linux: композиция в mesh-сети">
+  <meta name="twitter:description" content="Оверлеи, устройства и приложения; манифест и спецификация; сеть с приоритетом IPv6 и подписанные слои.">
+  <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
+  <link rel="stylesheet" href="../style.css?v=2026120401">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.className += " js";
+      try {
+        var saved = localStorage.getItem("keel-theme");
+        if (saved === "light" || saved === "dark") { root.setAttribute("data-theme", saved); }
+      } catch (e) {}
+      if (window.matchMedia && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+        root.className += " js-motion";
+        setTimeout(function () { if (!window.keelReady) { root.className = root.className.replace(" js-motion", ""); } }, 2500);
+      }
+    })();
+  </script>
+  <script defer src="../assets/js/site.js?v=2026120401"></script>
+  <script defer data-domain="keellinux.org" src="https://analytics.pop.coop/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js"></script>
+  <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Keel Linux, главная">
+        <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
+        <span>Keel Linux</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Главное меню">
+        <ul>
+          <li><a href="start.html">С чего начать</a></li>
+          <li><a href="appliances.html">Устройства</a></li>
+          <li><a href="architecture.html" aria-current="page">Архитектура</a></li>
+          <li><a href="security.html">Безопасность</a></li>
+          <li><a href="cloud.html">Облако &amp; репликация</a></li>
+          <li><a href="roadmap.html">План развития</a></li>
+          <li><a href="community.html">Сообщество</a></li>
+        </ul>
+      </nav>
+      <!-- i18n:menu -->
+      <details class="lang-menu">
+        <summary class="icon-btn" aria-label="Язык: Русский" title="Язык"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>RU</span></summary>
+        <ul aria-label="Язык">
+          <li><a href="../architecture.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="../pt-br/architecture.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="../es/architecture.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="../zh-cn/architecture.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+          <li><a href="../fr/architecture.html" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="../ru/architecture.html" hreflang="ru" lang="ru" aria-current="page">Русский</a></li>
+          <li><a href="../ar/architecture.html" hreflang="ar" lang="ar">العربية</a></li>
+        </ul>
+      </details>
+      <!-- /i18n:menu -->
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Сменить тему" data-label-light="Включить светлую тему" data-label-dark="Включить тёмную тему" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню" data-label-open="Открыть меню" data-label-close="Закрыть меню" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- i18n:notice -->
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>Этот перевод ещё не проверен носителем языка. Основной текст: <a href="../architecture.html" hreflang="en">страница на английском</a>.</p></div></aside>
+    <!-- /i18n:notice -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="wrap">
+        <p class="crumbs"><a href="index.html">Главная</a> / Архитектура</p>
+        <span class="eyebrow">Архитектура</span>
+        <h1 id="page-title">Композиция в mesh-сети</h1>
+        <p class="lead">Keel Linux собирает устройства из небольших компонентов, а не выпускает один образ на каждый стек. Каждый компонент представляет собой пакет Debian, каждая машина описана одним файлом YAML, и машины находят друг друга через mesh-сеть WireGuard с приоритетом IPv6.</p>
+        <p><span class="badge badge-decided">Решено 2026-09-30</span> <span class="badge badge-live">spec, inspect, diff, apply работают уже сегодня</span></p>
+      </div>
+    </section>
+
+    <div class="wrap doc">
+      <nav class="toc" aria-label="На этой странице">
+        <h2>На этой странице</h2>
+        <ol>
+          <li><a href="#composition">Композиция</a></li>
+          <li><a href="#overlays">Оверлеи</a></li>
+          <li><a href="#appliances">Устройства</a></li>
+          <li><a href="#applications">Приложения</a></li>
+          <li><a href="#manifest">Манифест</a></li>
+          <li><a href="#spec">Спецификация</a></li>
+          <li><a href="#ipv6">Сначала IPv6</a></li>
+          <li><a href="#layers">Слои</a></li>
+          <li><a href="#upgrades">Обновления</a></li>
+        </ol>
+      </nav>
+
+      <div class="prose">
+        <section id="composition" aria-labelledby="composition-title">
+          <h2 id="composition-title">Композиция</h2>
+          <p>Каждая служба (PostgreSQL, MariaDB, Redis или Nginx) является полноценным компонентом, который работает отдельно или используется другим устройством. Стек, который раньше назывался LAMP, становится LEMP (Linux, Nginx, PHP-FPM и база данных), и LEMP представляет собой рецепт из компонентов, а не образ с собственной идентичностью.</p>
+          <div class="callout">
+            <strong>Правило</strong>
+            <p>То, что используют два образа или больше, является оверлеем и хранится в <code>common</code> с его конфигурацией и сценариями первой загрузки. Именованная комбинация с собственной идентичностью является устройством.</p>
+          </div>
+          <div class="compose" data-reveal>
+            <div>
+              <p class="stack-title" id="stack-label">Устройство сверху вниз</p>
+              <ul class="stack" aria-labelledby="stack-label">
+                <li class="layer layer-app"><strong>Приложение</strong><span>манифест и inithook приложения</span><em>Фазы 4 и 6</em></li>
+                <li class="layer layer-runtime"><strong>Среда выполнения</strong><span>Keel PHP, Python, Ruby или Node: Keel Web и среда выполнения</span><em>Фаза 4</em></li>
+                <li class="layer layer-web"><strong>Keel Web</strong><span>Core, nginx, coraza, anubis</span><em>Фаза 3</em></li>
+                <li class="layer layer-core"><strong>Keel Core</strong><span>Debian, wireguard, etcd, crowdsec, установщик</span><em>Фаза 1</em></li>
+              </ul>
+            </div>
+            <div class="mesh-link" aria-hidden="true"><i class="flow"></i><i class="flow two"></i><span>Mesh-сеть<br>WireGuard</span></div>
+            <div>
+              <p class="services-title" id="services-label">Службы данных, рядом</p>
+              <ul class="services" aria-labelledby="services-label">
+                <li class="layer service"><strong>Keel PostgreSQL, Keel MariaDB</strong><span>Core, база данных, vip, syncthing</span></li>
+                <li class="layer service"><strong>Keel Redis</strong><span>Core, redis</span></li>
+                <li class="layer service"><strong>Поиск</strong><span>Elasticsearch или OpenSearch, ещё не выбрано</span></li>
+                <li class="layer service"><strong>Объектное хранилище</strong><span>Garage, как оверлей <code>s3</code></span></li>
+              </ul>
+            </div>
+          </div>
+          <p class="compose-note">Встроено в простую установку; в расширенной установке обнаруживается в mesh-сети. Поисковый индекс представляет собой производные данные: он перестраивается, когда узел присоединяется, и никогда не реплицируется файлами. Решения <a href="https://github.com/Keel-Linux/tracker/issues/28">0023</a>, <a href="https://github.com/Keel-Linux/tracker/issues/38">0033</a> и <a href="https://github.com/Keel-Linux/tracker/issues/41">0036</a>.</p>
+        </section>
+
+        <section id="overlays" aria-labelledby="overlays-title">
+          <h2 id="overlays-title">Оверлеи</h2>
+          <p>Оверлей представляет собой один компонент: его пакеты, его конфигурацию и его сценарии первой загрузки. Согласно решению 0039 каждый оверлей является отдельным исходным пакетом Debian, <code>keel-overlay-&lt;name&gt;</code>, который выпускается отдельно и имеет собственный журнал изменений.</p>
+          <div class="table-wrap" role="region" aria-label="Прокручиваемая таблица" tabindex="0">
+            <table>
+              <thead><tr><th scope="col">Группа</th><th scope="col">Оверлеи</th><th scope="col">По умолчанию</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Mesh-сеть</th><td>wireguard, etcd, vip, syncthing</td><td>etcd остановлен</td></tr>
+                <tr><th scope="row">Защита</th><td>crowdsec, coraza, anubis</td><td>отключено</td></tr>
+                <tr><th scope="row">Веб</th><td>nginx</td><td></td></tr>
+                <tr><th scope="row">Среды выполнения</th><td>php-fpm, python, ruby, nodejs, go</td><td></td></tr>
+                <tr><th scope="row">Данные</th><td>postgresql, mariadb, redis, поисковый движок</td><td></td></tr>
+                <tr><th scope="row">Установщик</th><td>простая и расширенная установка, cloud simple и cloud advanced, обнаружение, вывод и чтение YAML</td><td></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Apache не является оверлеем: он больше не веб-сервер по умолчанию, и устройства переводятся с него одно за другим. Тестовые образы WordPress, которые собираются сегодня, ещё используют его, пока нет Keel PHP.</p>
+        </section>
+
+        <section id="appliances" aria-labelledby="appliances-title">
+          <h2 id="appliances-title">Устройства</h2>
+          <div class="table-wrap" role="region" aria-label="Прокручиваемая таблица" tabindex="0">
+            <table>
+              <thead><tr><th scope="col">Устройство</th><th scope="col">Композиция</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Keel Core</th><td>Debian, wireguard, etcd, crowdsec, установщик</td></tr>
+                <tr><th scope="row">Keel Web</th><td>Core, nginx, coraza, anubis</td></tr>
+                <tr><th scope="row">Keel PostgreSQL, Keel MariaDB</th><td>Core, база данных, vip, syncthing</td></tr>
+                <tr><th scope="row">Keel Redis</th><td>Core, redis</td></tr>
+                <tr><th scope="row">Keel search</th><td>Core, поисковый движок</td></tr>
+                <tr><th scope="row">Keel PHP</th><td>Web, php-fpm; заменяет LAMP и LAPP</td></tr>
+                <tr><th scope="row">Keel Python, Keel Ruby, Keel Node</th><td>Web и среда выполнения</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="applications" aria-labelledby="applications-title">
+          <h2 id="applications-title">Приложения</h2>
+          <p>Устройство приложения объявляет свою среду выполнения, службы данных, которые оно использует, пути своего постоянного состояния и свои обработчики. Обработчики не хранят состояние: они читают очередь и пишут в службы данных, но никогда на локальный диск. <span class="badge badge-goal">Запланировано, фазы 4 и 6</span></p>
+          <div class="table-wrap" role="region" aria-label="Прокручиваемая таблица" tabindex="0">
+            <table>
+              <thead><tr><th scope="col">Приложение</th><th scope="col">Использует</th><th scope="col">Реплицируемое состояние, обработчики</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">WordPress</th><td>PHP, MariaDB</td><td>wp-content</td></tr>
+                <tr><th scope="row">Nextcloud</th><td>PHP, MariaDB, Redis, при необходимости поиск</td><td>data</td></tr>
+                <tr><th scope="row">Odoo</th><td>Python, PostgreSQL, при необходимости Redis</td><td>filestore и addons; обработчики cron и очереди</td></tr>
+                <tr><th scope="row">Mastodon</th><td>Ruby, PostgreSQL, Redis, при необходимости поиск</td><td>media; Sidekiq</td></tr>
+                <tr><th scope="row">Ghost</th><td>Node, MariaDB</td><td></td></tr>
+                <tr><th scope="row">Discourse</th><td>Ruby, PostgreSQL, Redis</td><td>Sidekiq</td></tr>
+                <tr><th scope="row">Gitea или Forgejo</th><td>Web, go, PostgreSQL</td><td>репозитории</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Mastodon является эталонным устройством: Ruby, Node.js, PostgreSQL, Redis, Sidekiq, а обычно ещё объектное хранилище и поиск делают его самым тяжёлым в наборе, поэтому он доказывает работу модели композиции. Он собирается последним в своей фазе, после WordPress, Odoo и Nextcloud (<a href="https://github.com/Keel-Linux/tracker/issues/40">0035</a>).</p>
+        </section>
+
+        <section id="manifest" aria-labelledby="manifest-title">
+          <h2 id="manifest-title">Манифест</h2>
+          <p>Резервное копирование, мониторинг, обновления, репликация каталогов и обнаружение читают одни и те же факты: какие пути содержат данные, за какими процессами следить, что предлагает узел. Поэтому формат манифеста появился первым. Версия 1 утверждена, и её чтение является первым шагом реализации (<a href="https://github.com/Keel-Linux/tracker/issues/39">tracker#39</a>). <span class="badge badge-decided">Решено, 0041</span></p>
+          <ul>
+            <li><strong>Два вида, одна схема.</strong> Манифест оверлея поставляется в пакете каждого оверлея и говорит, что он запускает. Манифест устройства поставляется в пакете каждого устройства и говорит, на чём оно построено и какие оверлеи добавляет.</li>
+            <li><strong>Манифест содержит факты, спецификация содержит выбор.</strong> Манифест никогда не называет хост, адрес, файл секрета или количество.</li>
+            <li><strong>Своё состояние для каждого режима установки.</strong> Каждый оверлей имеет состояние <code>enabled</code>, <code>disabled</code> или <code>ask</code> в каждом из трёх режимов. Образ один и тот же; режим определяет, что работает.</li>
+            <li><strong>Наследование только добавляет.</strong> Keel Web в простой установке одинаков для каждого устройства, построенного на нём.</li>
+            <li><strong>Выводится, но никогда не объявляется.</strong> Проверки Monit, межсетевой экран, набор резервного копирования, папки Syncthing и запись в реестре создаются из манифестов.</li>
+            <li><strong>Версия задаётся целым числом</strong>, а неизвестные ключи отклоняются на каждом уровне.</li>
+          </ul>
+<pre class="code" tabindex="0" aria-label="Манифест устройства Keel Web"><span class="c"># /usr/share/keel/appliances/web.yaml, from keel-web</span>
+<span class="k">manifest_version:</span> 1
+<span class="k">kind:</span> appliance
+<span class="k">name:</span> web
+<span class="k">title:</span> Keel Web
+<span class="k">summary:</span> <span class="s">Nginx, Coraza and Anubis, the base of every web appliance</span>
+<span class="k">base:</span> core
+<span class="k">overlays:</span>
+  <span class="k">nginx:</span>  {simple: enabled,  cloud_simple: enabled, cloud_advanced: enabled}
+  <span class="k">coraza:</span> {simple: disabled, cloud_simple: enabled, cloud_advanced: enabled}
+  <span class="k">anubis:</span> {simple: disabled, cloud_simple: enabled, cloud_advanced: enabled}</pre>
+          <p class="hint">Из формата версии 1. У Keel Web нет собственного процесса; его манифест состоит из трёх строк состояний поверх состояний Core.</p>
+        </section>
+
+        <section id="spec" aria-labelledby="spec-title">
+          <h2 id="spec-title">Спецификация: один файл содержит истину</h2>
+          <p>Спецификация экземпляра, <code>/etc/keel/instance.yaml</code>, объявляет одну машину: её имена, сеть IPv6, политику сертификатов, пользователей, секреты по ссылке, роль базы данных и мониторинг. Она преобразуется в переменные, которые уже читают хуки первой загрузки TurnKey, поэтому ни одному хуку не нужно знать о ней, а команда <code>keel</code> и консоль являются клиентами одной и той же библиотеки. <span class="badge badge-live">Работает сегодня</span></p>
+          <div class="table-wrap" role="region" aria-label="Прокручиваемая таблица" tabindex="0">
+            <table>
+              <thead><tr><th scope="col">Команда</th><th scope="col">Что она делает</th></tr></thead>
+              <tbody>
+                <tr><th scope="row"><code>keel inspect</code></th><td>Записывает спецификацию с работающей машины или с автономного корня, каждое поле с его источником или с причиной, по которой его не удалось вывести. Секреты никогда не читаются.</td></tr>
+                <tr><th scope="row"><code>keel diff</code></th><td>Сообщает о расхождениях между спецификацией и машиной, поле за полем, через тот же сборщик.</td></tr>
+                <tr><th scope="row"><code>keel spec apply</code></th><td>Приводит в соответствие то, что объявляет спецификация, только там, где есть различие. Можно безопасно запускать повторно.</td></tr>
+                <tr><th scope="row"><code>keel spec validate</code></th><td>Сообщает о каждой ошибке в спецификации, а не только о первой.</td></tr>
+                <tr><th scope="row"><code>keel network confirm</code></th><td>Сохраняет изменение сети; без этого изменение откатывается само.</td></tr>
+              </tbody>
+            </table>
+          </div>
+<pre class="code" tabindex="0" aria-label="Часть спецификации экземпляра"><span class="k">version:</span> 1
+<span class="k">instance:</span>
+  <span class="k">hostname:</span> blog
+  <span class="k">fqdn:</span> blog.example.org
+<span class="k">network:</span>
+  <span class="k">interfaces:</span>
+    <span class="k">eth0:</span>
+      <span class="k">ipv6:</span>
+        <span class="k">method:</span> static
+        <span class="k">address:</span> <span class="s">2001:db8:1::10/64</span>
+        <span class="k">gateway:</span> fe80::1
+  <span class="k">nameservers:</span>
+    - <span class="s">2001:db8:1::53</span>
+<span class="k">secrets:</span>
+  <span class="k">root_password:</span>
+    <span class="k">file:</span> /etc/keel/secrets/root_password</pre>
+          <p>Решено далее (<a href="https://github.com/Keel-Linux/tracker/issues/32">0027</a>, 0041): каждая установка, простая или расширенная, вручную или автоматическая, выводит свой полный YAML со всеми значениями по умолчанию и выводит его снова после каждого обновления. Спецификация получает устройство, режим установки и состояние каждого оверлея.</p>
+        </section>
+
+        <section id="ipv6" aria-labelledby="ipv6-title">
+          <h2 id="ipv6-title">Сначала IPv6</h2>
+          <p>Каждое устройство доступно по собственному маршрутизируемому адресу, например <code>2001:db8:4b1::10</code>, с сертификатом ACME и собственными ключами хоста. Без проброса портов. IPv4 необязателен и никогда не предполагается, а примеры и значения по умолчанию проекта используют IPv6.</p>
+          <ul>
+            <li><strong>Между узлами</strong> собственный IPv6 идёт напрямую. Узел только с IPv4 входит в mesh-сеть через точку встречи, которая выполняет трансляцию (NAT64 с Tayga, в Debian 13).</li>
+            <li><strong>В mesh-сети</strong> <code>keel network wireguard suggest-address</code> выводит случайный уникальный локальный адрес IPv6 с его /64 для первого узла оверлея.</li>
+            <li><strong>В спецификации</strong> серверы имён перечислены с IPv6 первыми, а база данных слушает буквальные адреса, например <code>::1</code>, потому что в Debian <code>localhost</code> является именем только для IPv4.</li>
+          </ul>
+        </section>
+
+        <section id="layers" aria-labelledby="layers-title">
+          <h2 id="layers-title">Подписанные слои с адресацией по содержимому</h2>
+          <p>Устройство собирается из слоёв только для чтения, по одному на каждое устройство в цепочке. Каждый слой представляет собой детерминированный tar-архив с sha256, указанный в текстовом <em>манифесте слоёв</em>, который подписан ключом проекта и привязан к коммиту git. Один и тот же коммит и манифест дают одни и те же байты, а обновление скачивает только изменившийся слой.</p>
+          <ul>
+            <li><code>keel pull</code> получает слои, которых нет в кеше, из каталога или по URL https и проверяет каждую контрольную сумму.</li>
+            <li><code>keel assemble</code> распаковывает цепочку из кеша в корневую файловую систему и упаковывает её как шаблон Proxmox с его sha512.</li>
+            <li><code>keel verify</code> проверяет установленные слои по их манифестам.</li>
+            <li>Слои публикуются в двух каналах, <code>stable</code> и <code>testing</code>; для третьего канала нужно отдельное решение.</li>
+          </ul>
+          <p class="hint">Измерения сборки на сервере сборки с неизменёнными рецептами TurnKey 19.0: базовый слой 326 MB, разница стека LAMP 80 MB, разница приложения WordPress 133 MB, пересборка WordPress на слоях из кеша за 69 с вместо 451 с. <a href="index.html#how-it-is-built">На главной странице</a>.</p>
+        </section>
+
+        <section id="upgrades" aria-labelledby="upgrades-title">
+          <h2 id="upgrades-title">Обновления приходят из репозитория Keel</h2>
+          <p><span class="badge badge-decided">Решено, 0039</span></p>
+          <ul>
+            <li>Всё, что устанавливает Keel, является пакетом <code>.deb</code> в репозитории Keel, включая оверлеи, и <code>apt upgrade</code> является единственным механизмом обновления.</li>
+            <li>Пакеты приложений содержат хук миграции после установки, например обновление модулей Odoo или <code>db:migrate</code> для Mastodon.</li>
+            <li>Обновления упорядочены по всей mesh-сети: основной узел базы данных передаёт работу резервному, обновляется и забирает роль обратно, когда догонит его.</li>
+            <li>Две ветки, <code>stable</code> и <code>testing</code>, объявляются в YAML. Простая установка по умолчанию использует stable с автоматическими обновлениями только для безопасности.</li>
+            <li>Архив собирается из датированного закреплённого пула, поэтому каждый образ пересобирается из собственного архива проекта.</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
+          <p>Составные устройства со встроенной mesh-сетью на Debian 13. Сначала IPv6, декларативная настройка. Независимый форк TurnKey Linux 19.</p>
+        </div>
+        <nav aria-label="Сайт">
+          <h2>Сайт</h2>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="start.html">С чего начать</a></li>
+            <li><a href="appliances.html">Устройства</a></li>
+            <li><a href="architecture.html">Архитектура</a></li>
+            <li><a href="security.html">Безопасность</a></li>
+            <li><a href="cloud.html">Облако &amp; репликация</a></li>
+            <li><a href="packages.html">Пакеты и Debian</a></li>
+            <li><a href="community.html">Сообщество</a></li>
+            <li><a href="roadmap.html">План развития</a></li>
+            <li><a href="guidelines.html">Правила</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Исходный код">
+          <h2>Исходный код</h2>
+          <ul>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop, исходный код</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux, зеркало</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">Тема на форуме Proxmox</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel, спецификация и команда</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">Трекер</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">План развития, tracker#46</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="legal">Keel Linux совместим с устройствами TurnKey Linux. TurnKey Linux является товарным знаком его владельцев; Keel Linux является независимым проектом.</p>
+    </div>
+  </footer>
+</body>
+</html>

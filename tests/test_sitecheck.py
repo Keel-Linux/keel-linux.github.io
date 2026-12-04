@@ -15,6 +15,7 @@ from os.path import abspath, dirname, join
 ROOT = dirname(dirname(abspath(__file__)))
 sys.path.insert(0, join(ROOT, "tools"))
 
+import i18n  # noqa: E402
 import sitecheck  # noqa: E402
 
 META = (
@@ -461,6 +462,83 @@ class TestReadSite(unittest.TestCase):
     def test_a_dotted_directory_is_skipped(self):
         pages, assets = sitecheck.read_site(ROOT)
         self.assertFalse([path for path in pages if "/." in path])
+
+
+class TestLanguages(unittest.TestCase):
+    """The pages of each language, their hreflang links and the notice"""
+
+    SOURCE = (
+        '<!doctype html><html lang="en"><head><title>Keel</title>'
+        '<link rel="canonical" href="https://keellinux.org/x.html"></head><body>'
+        '<header>\n  <button class="icon-btn" id="theme-toggle"></button></header>'
+        '<main id="main"><h1>Keel</h1></main></body></html>'
+    )
+    COMPLETE = {language.po: (0, 0) for language in i18n.LANGUAGES}
+
+    def site(self, reviewed=frozenset()):
+        return i18n.build({"x.html": self.SOURCE}, {}, set(reviewed))
+
+    def test_a_complete_site_has_no_findings(self):
+        self.assertEqual(sitecheck.check_languages(self.site(), self.COMPLETE, set()), [])
+
+    def test_a_reviewed_complete_language_has_no_notice(self):
+        site = self.site({"fr"})
+        self.assertEqual(sitecheck.check_languages(site, self.COMPLETE, {"fr"}), [])
+        self.assertEqual(
+            sitecheck.check_languages(self.site(), self.COMPLETE, {"fr"}),
+            ["fr/x.html: fr is reviewed, and the page still has the notice"],
+        )
+
+    def test_a_language_with_untranslated_messages_shows_the_notice(self):
+        states = dict(self.COMPLETE, fr=(3, 1))
+        self.assertEqual(
+            sitecheck.check_languages(self.site({"fr"}), states, {"fr"}),
+            ["fr/x.html: fr is not reviewed and complete, and the page has no notice"],
+        )
+
+    def test_a_missing_page_and_a_page_with_no_english_source(self):
+        site = self.site()
+        site["es/y.html"] = site.pop("es/x.html")
+        findings = sitecheck.check_languages(site, self.COMPLETE, set())
+        self.assertIn("es/x.html: missing, the page x.html has no es page", findings)
+        self.assertIn("es/y.html: no English page y.html", findings)
+
+    def test_the_language_and_the_direction(self):
+        site = self.site()
+        site["ar/x.html"] = site["ar/x.html"].replace(' dir="rtl"', "")
+        site["ru/x.html"] = site["ru/x.html"].replace('lang="ru"', 'lang="en"', 1)
+        findings = sitecheck.check_languages(site, self.COMPLETE, set())
+        self.assertIn('ar/x.html: a right to left page without dir="rtl"', findings)
+        self.assertIn("ru/x.html: lang is 'en', expected 'ru'", findings)
+
+    def test_the_hreflang_links(self):
+        site = self.site()
+        site["fr/x.html"] = site["fr/x.html"].replace(
+            'hreflang="es" href="https://keellinux.org/es/x.html"',
+            'hreflang="es" href="https://example.org/es/x.html"',
+        ).replace('<link rel="alternate" hreflang="ar" href="https://keellinux.org/ar/x.html">', "")
+        site["es/x.html"] = site["es/x.html"].replace(
+            'hreflang="es" href="https://keellinux.org/es/x.html"',
+            'hreflang="es" href="https://keellinux.org/fr/x.html"',
+        )
+        site["pt-br/x.html"] = site["pt-br/x.html"].replace(
+            'hreflang="ru" href="https://keellinux.org/ru/x.html"',
+            'hreflang="ru" href="https://keellinux.org/ru/z.html"',
+        ).replace(
+            'hreflang="x-default" href="https://keellinux.org/x.html"',
+            'hreflang="x-default" href="https://keellinux.org/zh-cn/x.html"',
+        )
+        findings = sitecheck.check_languages(site, self.COMPLETE, set())
+        self.assertIn("fr/x.html: no hreflang link for ar", findings)
+        self.assertIn("ar/x.html: fr/x.html has no hreflang link back to it", findings)
+        self.assertIn("fr/x.html: the hreflang link for es is not on https://keellinux.org", findings)
+        self.assertIn("es/x.html: the hreflang link for its own language names fr/x.html", findings)
+        self.assertIn("es/x.html: the hreflang link for es names a page in another language", findings)
+        self.assertIn("pt-br/x.html: the hreflang link for ru names another page, ru/z.html", findings)
+        self.assertIn(
+            "pt-br/x.html: the hreflang link for x-default names a page in another language",
+            findings,
+        )
 
 
 class TestCommandLine(unittest.TestCase):

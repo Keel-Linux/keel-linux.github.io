@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roteiro, Keel Linux</title>
+  <meta name="description" content="O roteiro do Keel Linux, situação em 2026-12-04: o trabalho feito desde setembro de 2026, o trabalho em andamento, o próximo trabalho e as ideias estacionadas.">
+  <link rel="canonical" href="https://keellinux.org/pt-br/roadmap.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://keellinux.org/roadmap.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://keellinux.org/pt-br/roadmap.html">
+  <link rel="alternate" hreflang="es" href="https://keellinux.org/es/roadmap.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://keellinux.org/zh-cn/roadmap.html">
+  <link rel="alternate" hreflang="fr" href="https://keellinux.org/fr/roadmap.html">
+  <link rel="alternate" hreflang="ru" href="https://keellinux.org/ru/roadmap.html">
+  <link rel="alternate" hreflang="ar" href="https://keellinux.org/ar/roadmap.html">
+  <link rel="alternate" hreflang="x-default" href="https://keellinux.org/roadmap.html">
+  <!-- /i18n:alternates -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F9FC">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07182B">
+  <link rel="icon" type="image/svg+xml" href="../assets/keel-mark.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../assets/keel-mark-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Keel Linux">
+  <meta property="og:url" content="https://keellinux.org/pt-br/roadmap.html">
+  <meta property="og:title" content="Roteiro do Keel Linux">
+  <meta property="og:description" content="Situação em 2026-12-04: feito desde setembro, em andamento, próximos passos e ideias estacionadas.">
+  <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
+  <meta property="og:image:alt" content="A marca Keel Linux">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Roteiro do Keel Linux">
+  <meta name="twitter:description" content="Situação em 2026-12-04: feito desde setembro, em andamento, próximos passos e ideias estacionadas.">
+  <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
+  <link rel="stylesheet" href="../style.css?v=2026120401">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.className += " js";
+      try {
+        var saved = localStorage.getItem("keel-theme");
+        if (saved === "light" || saved === "dark") { root.setAttribute("data-theme", saved); }
+      } catch (e) {}
+      if (window.matchMedia && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+        root.className += " js-motion";
+        setTimeout(function () { if (!window.keelReady) { root.className = root.className.replace(" js-motion", ""); } }, 2500);
+      }
+    })();
+  </script>
+  <script defer src="../assets/js/site.js?v=2026120401"></script>
+  <script defer data-domain="keellinux.org" src="https://analytics.pop.coop/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js"></script>
+  <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+</head>
+<body>
+  <a class="skip" href="#main">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Keel Linux, início">
+        <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
+        <span>Keel Linux</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Principal">
+        <ul>
+          <li><a href="start.html">Comece aqui</a></li>
+          <li><a href="appliances.html">Appliances</a></li>
+          <li><a href="architecture.html">Arquitetura</a></li>
+          <li><a href="security.html">Segurança</a></li>
+          <li><a href="cloud.html">Nuvem &amp; replicação</a></li>
+          <li><a href="roadmap.html" aria-current="page">Roteiro</a></li>
+          <li><a href="community.html">Comunidade</a></li>
+        </ul>
+      </nav>
+      <!-- i18n:menu -->
+      <details class="lang-menu">
+        <summary class="icon-btn" aria-label="Idioma: Português (Brasil)" title="Idioma"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>PT</span></summary>
+        <ul aria-label="Idioma">
+          <li><a href="../roadmap.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="../pt-br/roadmap.html" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português (Brasil)</a></li>
+          <li><a href="../es/roadmap.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="../zh-cn/roadmap.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+          <li><a href="../fr/roadmap.html" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="../ru/roadmap.html" hreflang="ru" lang="ru">Русский</a></li>
+          <li><a href="../ar/roadmap.html" hreflang="ar" lang="ar">العربية</a></li>
+        </ul>
+      </details>
+      <!-- /i18n:menu -->
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Trocar tema" data-label-light="Mudar para o tema claro" data-label-dark="Mudar para o tema escuro" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Abrir menu" data-label-open="Abrir menu" data-label-close="Fechar menu" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- i18n:notice -->
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>Esta tradução ainda não foi revisada por um falante nativo. <a href="../roadmap.html" hreflang="en">A página em inglês</a> é a referência.</p></div></aside>
+    <!-- /i18n:notice -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="wrap">
+        <p class="crumbs"><a href="index.html">Início</a> / Roteiro</p>
+        <span class="eyebrow">Roteiro</span>
+        <h1 id="page-title">Uma camada por vez</h1>
+        <p class="lead"><strong>Situação em 2026-12-04.</strong> O canal estável tem a release 2026-12-03 com 11 imagens. O canal de teste tem a release 2026-12-04 com Keel Nextcloud 19.0-6 e Keel NodeBB 19.0-11. A suíte APT <code>trixie</code> tem o keel 0.23.118.</p>
+        <p>Esta página mostra o trabalho feito desde setembro de 2026, o trabalho em andamento, o próximo trabalho e as ideias estacionadas. O próximo trabalho e as ideias estacionadas não têm data nem promessa. A <a href="appliances.html">página de appliances</a> lista as imagens.</p>
+        <p class="hint">Cada item aponta para a nota de decisão, a evidência ou a release dele. As notas e as evidências estão no <a href="https://git.pop.coop/Keel-Linux/handbook">handbook</a>. Se esta página e o handbook forem diferentes, o handbook está certo.</p>
+      </div>
+    </section>
+
+    <div class="wrap" style="padding-bottom:96px">
+      <div class="filters" data-filters role="group" aria-label="Mostrar tarefas" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">Todos os itens</button>
+        <button type="button" data-filter="open" aria-pressed="false">Abertas</button>
+        <button type="button" data-filter="done" aria-pressed="false">Concluídas</button>
+      </div>
+
+      <ol class="phases">
+        <li class="phase" id="done" data-reveal>
+          <span class="phase-dot" aria-hidden="true">1</span>
+          <div class="card">
+            <div class="phase-head">
+              <h2>Feito desde setembro de 2026</h2>
+            </div>
+
+            <h3 id="releases">Releases estáveis e as imagens delas</h3>
+            <ul class="tasks">
+              <li class="done">A release 2026-11-10 do canal estável tem Keel Core, Keel Web e mais 6 imagens. Cada imagem tem um template de contêiner e uma imagem ISO (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-10-release-2026-11-10.md">evidência</a>).</li>
+              <li class="done">A release 2026-11-11 acrescenta Keel MariaDB, Keel Redis e Keel ntfy (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-10-release-2026-11-11.md">evidência</a>).</li>
+              <li class="done">A release 2026-11-12 traz uma nova revisão das 7 imagens que têm o Coraza. A nova revisão corrige um defeito do Coraza com um corpo de requisição sem tipo de conteúdo (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-13-release-2026-11-12.md">evidência</a>).</li>
+              <li class="done">A release 2026-12-03 tem 11 imagens: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo e ntfy. Cada imagem passou no teste de comissionamento da decisão <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0075-commissioning-test.md">0075</a> antes da assinatura (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-12-04-release-2026-12-03.md">evidência</a>).</li>
+              <li class="done">O canal de teste tem as imagens de laboratório da decisão <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0095-laboratory-and-product-one-queue.md">0095</a>. A release 2026-12-04 tem <a href="https://git.pop.coop/Keel-Linux/keel-nextcloud/releases/tag/19.0-6">Keel Nextcloud 19.0-6</a> e <a href="https://git.pop.coop/Keel-Linux/keel-nodebb/releases/tag/19.0-11">Keel NodeBB 19.0-11</a>.</li>
+            </ul>
+
+            <h3 id="cloud">Modos de nuvem e failover em redes ruins</h3>
+            <ul class="tasks">
+              <li class="done">Todo trabalho que envolve vários nós é projetado e testado para 250 ms com jitter e perda. Os arquivos das aplicações são replicados com o Syncthing, com um único escritor para cada aplicação (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0050-the-keel-poor-networks-and-file-replication.md">0050</a>, <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-24-syncthing-0050-wordpress-odoo-cross-site.md">evidência</a>).</li>
+              <li class="done">Um nó entra na malha com um só comando: <code>keel mesh invite</code> no primeiro nó e <code>keel mesh join</code> no nó novo (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0048-joining-the-mesh-with-one-command.md">0048</a>).</li>
+              <li class="done">O par PostgreSQL promove o standby, e o antigo primário volta como réplica (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0054-the-postgresql-database-pair.md">0054</a>, <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-18-postgresql-pg-rewind.md">evidência</a>). O par MariaDB passou no teste em nós Proxmox reais (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-08-mariadb-pair-real.md">evidência</a>).</li>
+              <li class="done">Uma testemunha etcd em um terceiro site leva um par para o cloud advanced (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0057-an-etcd-witness-and-a-pair-that-moves-to-cloud-advanced.md">0057</a>, <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-15-pair-etcd-failover-real.md">evidência</a>).</li>
+              <li class="done">Para a release 2026-12-03, cada aplicação com modo de nuvem passou no cloud simple e no cloud advanced em 2 sites.</li>
+            </ul>
+
+            <h3 id="firewall">O firewall e o bloqueio de inicialização</h3>
+            <ul class="tasks">
+              <li class="done">O keel escreve o firewall em todos os modos: uma tabela nftables com política de descarte para o tráfego de entrada (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0097-keel-writes-the-firewall-in-every-mode.md">0097</a>, <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-24-keel-314-firewall-real-test-8.md">evidência</a>). O <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/advisories/2026-11-23-no-inbound-firewall.md">aviso de 2026-11-23</a> diz o que fazer em um nó mais antigo.</li>
+              <li class="done">O bloqueio de inicialização do primeiro boot escreve a própria tabela nftables e falha fechado. Se o bloqueio não conseguir iniciar, ele não abre nenhuma porta (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-26-keel-0.23.112-round-2-real-test.md">evidência</a>).</li>
+            </ul>
+
+            <h3 id="access">Acesso de administrador pelo WireGuard</h3>
+            <ul class="tasks">
+              <li class="done">O acesso de administrador passa só por uma rede WireGuard do Keel. O computador do administrador é um par de acesso restrito, não um membro da malha (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0098-administrator-access-through-wireguard.md">0098</a>, <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-25-keel-0.23.105-access-and-certificate-real-test.md">evidência</a>). O teste não incluiu o macOS.</li>
+              <li class="done">As imagens da release 2026-12-03 mostram a rede de acesso na tela de uso, e nenhum endereço do Webmin.</li>
+            </ul>
+
+            <h3 id="proxmox">O drive cloud-init do Proxmox e o agente convidado</h3>
+            <ul class="tasks">
+              <li class="done">Uma VM lê o drive cloud-init do Proxmox VE no primeiro boot, sem o pacote cloud-init (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-26-keel-0.23.112-round-2-real-test.md">evidência</a>).</li>
+              <li class="done">O agente convidado QEMU aceita só uma lista de comandos permitidos: os comandos que o Proxmox VE envia sozinho e informações somente leitura (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0099-the-qemu-guest-agent-accepts-an-allow-list.md">0099</a>).</li>
+            </ul>
+
+            <h3 id="signed">Canais assinados e o teste de atualização 0090</h3>
+            <ul class="tasks">
+              <li class="done">Cada finalidade tem a própria chave: main, security, testing e images (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0055-one-key-per-purpose-signed-on-the-build-host.md">0055</a>). Para as releases 2026-12-03 e 2026-12-04, uma verificação pública encontrou 26 de 26 assinaturas de checksum válidas.</li>
+              <li class="done">Antes de um pacote central ir para <code>trixie</code>, um teste de atualização roda em um nó de cada aplicação publicada (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0090-an-upgrade-test-before-a-package-goes-to-stable.md">0090</a>). O teste rodou para o keel <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-13-upgrade-test-keel-0.23.97-confconsole-keel25.md">0.23.97</a>, <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-24-keel-0.23.98-upgrade-test.md">0.23.98</a>, <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-24-keel-0.23.100-upgrade-test.md">0.23.100</a> e <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-26-keel-0.23.115-0090-upgrade-test.md">0.23.115</a>. Uma pessoa executa o teste. O teste automático não está pronto.</li>
+            </ul>
+
+            <h3 id="iso">Imagens ISO</h3>
+            <ul class="tasks">
+              <li class="done">Cada release entrega o template de contêiner e a imagem ISO de um mesmo build, e só os publica quando os dois passam (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0052-every-release-ships-both-formats.md">0052</a>). O teste de comissionamento instala uma VM a partir de cada imagem ISO.</li>
+            </ul>
+
+            <h3 id="site">O novo site e a nota da comunidade</h3>
+            <ul class="tasks">
+              <li class="done">O site tem páginas novas: <a href="start.html">Comece aqui</a>, <a href="packages.html">Pacotes e Debian</a> e <a href="community.html">Comunidade</a>. Cada aplicação tem uma página de documentação em <code>keellinux.org/apps/NAME/</code> (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0077-application-pages.md">0077</a>).</li>
+              <li class="done">A nota da comunidade foi aceita: listas Mailman 3 com HyperKitty e contas no git.pop.coop aprovadas por uma pessoa (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0100-community-lists-accounts-and-conduct.md">0100</a>).</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="phase is-current" id="in-progress" data-reveal>
+          <span class="phase-dot" aria-hidden="true">2</span>
+          <div class="card">
+            <div class="phase-head">
+              <h2>Em andamento</h2>
+            </div>
+            <ul class="tasks">
+              <li><strong>Failover do PowerDNS.</strong> Keel DNS sobre PowerDNS Authoritative, com failover automático de nomes (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0045-keel-dns-powerdns-authoritative.md">0045</a>, aceita em 2026-12-03). O item de trabalho 1 recebeu merge: a réplica de um par recebe o certificado web do primário (keel 0.23.119). O keel 0.23.119 não está em nenhuma suíte APT. O teste dele em nós reais ainda não tem resultado (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/50">tracker#50</a>).</li>
+              <li><strong>Aposentadoria do Webmin.</strong> O administrador usa SSH, confconsole e SFTP. Os menus do confconsole chamam o keel, que escreve o arquivo da instância (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0094-webmin-retired.md">0094</a>). O Webmin não aparece mais na tela de uso. A remoção do Webmin não está pronta.</li>
+              <li><strong>Listas da comunidade.</strong> As listas da decisão 0100 esperam uma decisão sobre e-mail de entrada e a imagem do Mailman 3. Até lá, use as issues no git.pop.coop (<a href="community.html">Comunidade</a>).</li>
+              <li><strong>Tradução do site.</strong> O site ganha mais 6 idiomas: pt-BR, es, zh-CN, fr, ru e ar. Um pull request para esse trabalho está em andamento (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/68">tracker#68</a>).</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="phase" id="next" data-reveal>
+          <span class="phase-dot" aria-hidden="true">3</span>
+          <div class="card">
+            <div class="phase-head">
+              <h2>Próximos passos</h2>
+            </div>
+            <ul class="tasks">
+              <li><strong>Migração do Nextcloud a partir do TurnKey.</strong> Um guia de migração e um caminho testado em uma cópia real antes de o Keel Nextcloud ir para o canal estável (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/64">tracker#64</a>).</li>
+              <li><strong>Guia de migração do Odoo.</strong> Um guia para mover um Odoo TurnKey para o Keel Odoo (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/65">tracker#65</a>).</li>
+              <li><strong>Pipeline de pacotes do upstream.</strong> Uma verificação diária procura uma nova versão do upstream. Um passo automático de reparo faz a atualização, e a CI a avalia (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0096-upstream-packages-update-by-themselves.md">0096</a>, não está pronto). O piloto é o Anubis 1.28.2, só para <code>trixie-testing</code>.</li>
+              <li><strong>Imagem do Loops.</strong> Loops, vídeos curtos federados, sobre o LNMP com MariaDB, só no canal de teste, porque o upstream é beta (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0086-loops-on-lnmp.md">0086</a>, proposta). O primeiro teste de par no cloud advanced passou depois de 3 defeitos (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-12-loops-pair-test.md">evidência</a>).</li>
+              <li><strong>OJS.</strong> Open Journal Systems 3.5 LTS como pacotes Keel sobre o LNMP, para que <code>apt upgrade</code> leve uma revista ao build seguinte (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0084-ojs-as-a-keel-package-upgrade-with-apt.md">0084</a>). 8 testes em máquinas reais vêm antes da release. Os testes 1 a 5 estão feitos.</li>
+              <li><strong>LNMN e LNPN.</strong> Duas bases Node.js para uma aplicação do usuário: <code>lnmn</code> sobre o Keel Web com MariaDB, <code>lnpn</code> sobre o LNPP (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0091-nodejs-bases-lnmn-and-lnpn.md">0091</a>).</li>
+              <li><strong>Host de build keellinux-dev.</strong> Uma imagem Keel para o host de build, que substitui a VM tkldev do TurnKey. Uma nota de decisão vem primeiro (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/66">tracker#66</a>).</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="phase" id="parked" data-reveal>
+          <span class="phase-dot" aria-hidden="true">4</span>
+          <div class="card">
+            <div class="phase-head">
+              <h2>Ideias estacionadas</h2>
+            </div>
+            <p class="hint">Cada ideia tem uma nota ou uma issue. Nenhum trabalho nela está em andamento.</p>
+            <ul class="tasks">
+              <li><strong>Pixelfed.</strong> Fotos federadas sobre o LNMP com MariaDB (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0088-pixelfed-on-lnmp.md">0088</a>, proposta). Um teste manual foi executado. Nenhuma imagem foi gerada.</li>
+              <li><strong>Imagem do Mailman 3.</strong> A imagem usa os pacotes do Debian 13. Ela precisa primeiro de uma decisão sobre e-mail de entrada, porque o Postfix escuta só no loopback (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0092-mail-local-mta-keel-relay.md">0092</a>, <a href="https://git.pop.coop/Keel-Linux/tracker/issues/20">tracker#20</a>).</li>
+              <li><strong>Imagens OCI.</strong> Cada template LXC também como uma imagem OCI de uma camada. Precisa primeiro de uma nota de decisão, porque o projeto tem uma regra contra o Docker (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/67">tracker#67</a>).</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
+          <p>Appliances componíveis e nativos de malha sobre Debian 13. IPv6 em primeiro lugar e declarativos. Um fork independente do TurnKey Linux 19.</p>
+        </div>
+        <nav aria-label="Site">
+          <h2>Site</h2>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="start.html">Comece aqui</a></li>
+            <li><a href="appliances.html">Appliances</a></li>
+            <li><a href="architecture.html">Arquitetura</a></li>
+            <li><a href="security.html">Segurança</a></li>
+            <li><a href="cloud.html">Nuvem &amp; replicação</a></li>
+            <li><a href="packages.html">Pacotes e Debian</a></li>
+            <li><a href="community.html">Comunidade</a></li>
+            <li><a href="roadmap.html">Roteiro</a></li>
+            <li><a href="guidelines.html">Diretrizes</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Código-fonte">
+          <h2>Código-fonte</h2>
+          <ul>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop, o código-fonte</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux, o espelho</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">Tópico do fórum Proxmox</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel, a spec e o comando</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">O tracker</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">Roteiro, tracker#46</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="legal">O Keel Linux é compatível com os appliances TurnKey Linux. TurnKey Linux é uma marca registrada de seus donos; o Keel Linux é um projeto independente.</p>
+    </div>
+  </footer>
+</body>
+</html>

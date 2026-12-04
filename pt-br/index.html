@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keel Linux: appliances componíveis e nativos de malha sobre Debian</title>
+  <meta name="description" content="Keel Linux: appliances componíveis, nativos de malha, com IPv6 em primeiro lugar e declarativos sobre Debian 13. Um fork do TurnKey Linux 19 cujos appliances rodam sozinhos ou entram em uma nuvem privada por uma malha WireGuard.">
+  <link rel="canonical" href="https://keellinux.org/pt-br/">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://keellinux.org/">
+  <link rel="alternate" hreflang="pt-BR" href="https://keellinux.org/pt-br/">
+  <link rel="alternate" hreflang="es" href="https://keellinux.org/es/">
+  <link rel="alternate" hreflang="zh-CN" href="https://keellinux.org/zh-cn/">
+  <link rel="alternate" hreflang="fr" href="https://keellinux.org/fr/">
+  <link rel="alternate" hreflang="ru" href="https://keellinux.org/ru/">
+  <link rel="alternate" hreflang="ar" href="https://keellinux.org/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://keellinux.org/">
+  <!-- /i18n:alternates -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F9FC">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07182B">
+  <link rel="icon" type="image/svg+xml" href="../assets/keel-mark.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../assets/keel-mark-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Keel Linux">
+  <meta property="og:url" content="https://keellinux.org/pt-br/">
+  <meta property="og:title" content="Keel Linux: appliances componíveis e nativos de malha sobre Debian">
+  <meta property="og:description" content="Appliances declarativos, com IPv6 em primeiro lugar, que rodam sozinhos ou entram em uma nuvem privada por uma malha WireGuard. Um fork do TurnKey Linux 19 sobre Debian 13.">
+  <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
+  <meta property="og:image:alt" content="A marca Keel Linux">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Keel Linux: appliances componíveis e nativos de malha sobre Debian">
+  <meta name="twitter:description" content="Appliances declarativos, com IPv6 em primeiro lugar, que rodam sozinhos ou entram em uma nuvem privada por uma malha WireGuard.">
+  <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
+  <link rel="stylesheet" href="../style.css?v=2026120401">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.className += " js";
+      try {
+        var saved = localStorage.getItem("keel-theme");
+        if (saved === "light" || saved === "dark") { root.setAttribute("data-theme", saved); }
+      } catch (e) {}
+      if (window.matchMedia && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+        root.className += " js-motion";
+        setTimeout(function () { if (!window.keelReady) { root.className = root.className.replace(" js-motion", ""); } }, 2500);
+      }
+    })();
+  </script>
+  <script defer src="../assets/js/site.js?v=2026120401"></script>
+  <script defer data-domain="keellinux.org" src="https://analytics.pop.coop/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js"></script>
+  <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+</head>
+<body>
+  <a class="skip" href="#main">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Keel Linux, início">
+        <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
+        <span>Keel Linux</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Principal">
+        <ul>
+          <li><a href="start.html">Comece aqui</a></li>
+          <li><a href="appliances.html">Appliances</a></li>
+          <li><a href="architecture.html">Arquitetura</a></li>
+          <li><a href="security.html">Segurança</a></li>
+          <li><a href="cloud.html">Nuvem &amp; replicação</a></li>
+          <li><a href="roadmap.html">Roteiro</a></li>
+          <li><a href="community.html">Comunidade</a></li>
+        </ul>
+      </nav>
+      <!-- i18n:menu -->
+      <details class="lang-menu">
+        <summary class="icon-btn" aria-label="Idioma: Português (Brasil)" title="Idioma"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>PT</span></summary>
+        <ul aria-label="Idioma">
+          <li><a href="../index.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="../pt-br/index.html" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português (Brasil)</a></li>
+          <li><a href="../es/index.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="../zh-cn/index.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+          <li><a href="../fr/index.html" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="../ru/index.html" hreflang="ru" lang="ru">Русский</a></li>
+          <li><a href="../ar/index.html" hreflang="ar" lang="ar">العربية</a></li>
+        </ul>
+      </details>
+      <!-- /i18n:menu -->
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Trocar tema" data-label-light="Mudar para o tema claro" data-label-dark="Mudar para o tema escuro" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Abrir menu" data-label-open="Abrir menu" data-label-close="Fechar menu" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- i18n:notice -->
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>Esta tradução ainda não foi revisada por um falante nativo. <a href="../index.html" hreflang="en">A página em inglês</a> é a referência.</p></div></aside>
+    <!-- /i18n:notice -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <a class="status-pill" href="#status"><strong>Estável</strong> O canal estável: 11 aplicações, assinadas. Leia o status</a>
+          <h1 id="hero-title">Appliances componíveis e <span class="accent">nativos de malha</span> sobre Debian.</h1>
+          <p class="sub">O Keel Linux é um conjunto de appliances Debian 13 assinados para Proxmox VE, que rodam em um nó, ou como um par ou um conjunto de três com failover.</p>
+          <ul class="checks" aria-label="Três coisas que você pode verificar">
+            <li><strong>Tudo é declarado em YAML.</strong> Um arquivo, <code>/etc/keel/instance.yaml</code>, declara o nó. <code>keel diff</code> mostra as diferenças, e <code>keel spec apply</code> as remove.</li>
+            <li><strong>Acesso de administração só pelo WireGuard.</strong> Os serviços de administração respondem na rede de acesso Keel, não nos endereços públicos. Sem túnel SSH e sem porta pública do Webmin.</li>
+            <li><strong>Modos de nuvem com failover.</strong> Um primário e uma réplica em uma malha WireGuard, com um VIP. Com uma testemunha como terceiro nó, a réplica assume sozinha.</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" href="start.html">Comece aqui
+              <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="appliances.html">Aplicações</a>
+          </div>
+        </div>
+        <figure class="mesh-panel" data-module="mesh" data-src="../assets/js/mesh.js?v=2026120401" style="margin:0">
+          <div class="panel-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>wg0 · malha · IPv6</span>
+            <span data-mesh-count data-label="túneis ativos" aria-hidden="true">17 túneis</span>
+          </div>
+          <div class="mesh-stage">
+            <canvas role="img" aria-label="Uma malha animada: oito appliances com endereços IPv6 como 2001:db8:a::10 ativam túneis WireGuard entre si, um a um, e trocam pacotes. Um nó atrás de NAT abre o túnel de dentro para fora."></canvas>
+          </div>
+          <ul class="mesh-legend">
+            <li><i aria-hidden="true"></i>Túnel WireGuard</li>
+            <li><i class="nat" aria-hidden="true"></i>aberto de dentro de um NAT</li>
+            <li><i class="dot" aria-hidden="true"></i>tráfego entre nós</li>
+          </ul>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="now" aria-labelledby="now-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Agora</span>
+          <h2 id="now-title">Appliances que mantêm um banco de dados no ar em dois sites</h2>
+          <p class="lead">O canal estável tem 11 aplicações para Proxmox VE: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, ntfy, Laravel, WordPress e Odoo. Laravel, WordPress e Odoo rodam sobre as pilhas LNMP e LNPP.</p>
+        </div>
+        <ul class="grid grid-3">
+          <li class="card" data-reveal>
+            <h3 style="margin-top:0">Só nginx</h3>
+            <p>O Apache foi aposentado. O nginx é o único servidor web. LNMP é nginx, MariaDB e PHP. LNPP é nginx, PostgreSQL e Python.</p>
+          </li>
+          <li class="card" data-reveal data-reveal-delay="1">
+            <h3 style="margin-top:0">Alta disponibilidade em redes ruins</h3>
+            <p>Um par de bancos de dados, um VIP e um etcd funcionam em 2 sites, sem Kubernetes. Os testes usaram 250 ms de atraso e 1,5 % de perda, e perderam 0 escritas confirmadas.</p>
+          </li>
+          <li class="card" data-reveal data-reveal-delay="2">
+            <h3 style="margin-top:0">Imagens assinadas</h3>
+            <p>As 22 imagens do canal estável, um template e uma ISO de cada aplicação, têm duas assinaturas: uma da chave do arquivo e uma da chave das imagens.</p>
+          </li>
+        </ul>
+        <div class="actions" style="margin-top:1.5rem">
+          <a class="btn btn-primary" href="appliances.html">Appliances, testes e downloads</a>
+          <a class="btn btn-ghost" href="https://forum.proxmox.com/threads/186841/">Tópico do fórum Proxmox</a>
+        </div>
+        <p class="compose-note">O código-fonte está no <a href="https://git.pop.coop/Keel-Linux">git.pop.coop</a>. A cópia no <a href="https://github.com/Keel-Linux">GitHub</a> é um espelho. A <a href="community.html">página da comunidade</a> explica como obter uma conta, informar um defeito e contribuir.</p>
+      </div>
+    </section>
+
+    <section class="section" id="news" aria-labelledby="news-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Notícias</span>
+          <h2 id="news-title">Mais recente</h2>
+        </div>
+        <ul class="grid grid-2">
+          <li class="card" data-reveal>
+            <p class="hint" style="margin:0"><time datetime="2026-12-03">3 de dezembro de 2026</time></p>
+            <h3>Release 2026-12-03: 11 aplicações estáveis com acesso de administração pelo WireGuard</h3>
+            <p>A release 2026-12-03 do canal estável traz uma nova revisão das 11 aplicações: Keel Core 19.0-16, Web 19.0-16, LNMP 19.0-9, LNPP 19.0-12, PostgreSQL 19.0-12, MariaDB 19.0-14, Redis 19.0-15, Laravel 19.0-10, WordPress 19.0-24, Odoo 19.0-21 e ntfy 19.0-9. Cada uma das 22 imagens é assinada. Em cada imagem, os serviços de administração respondem só na rede de acesso Keel (decisão 0098), e nenhuma porta pública serve o Webmin. Keel Nextcloud 19.0-6 e Keel NodeBB 19.0-11 estão no canal de teste. Antes da release, cada imagem passou no teste de comissionamento em 2 sites.</p>
+            <p class="refs"><a href="start.html">Comece aqui</a><a href="start.html#access">Acesso de administração</a><a href="appliances.html">As imagens</a></p>
+          </li>
+          <li class="card" data-reveal data-reveal-delay="1">
+            <p class="hint" style="margin:0"><time datetime="2026-11-13">13 de novembro de 2026</time></p>
+            <h3>Release 2026-11-12: uma correção do WAF Coraza em 7 imagens</h3>
+            <p>A release 2026-11-12 do canal estável traz uma nova revisão das 7 imagens que têm o WAF Coraza: Keel Web 19.0-14, Keel LNMP 19.0-7, Keel LNPP 19.0-10, Keel Laravel 19.0-8, Keel WordPress 19.0-22, Keel Odoo 19.0-19 e Keel ntfy 19.0-7. Cada uma tem o keel-overlay-coraza 0.1.5, que corrige a inspeção de um corpo de requisição sem Content-Type. Antes da release, cada imagem passou de novo no teste de comissionamento em 2 sites, BR1 e BR2. Um nó que roda uma imagem anterior recebe a correção com <code>apt upgrade</code>.</p>
+            <p class="refs"><a href="appliances.html#web">Keel Web</a><a href="appliances.html#lnmp">Keel LNMP</a><a href="appliances.html#odoo">Keel Odoo</a></p>
+          </li>
+          <li class="card" data-reveal data-reveal-delay="1">
+            <p class="hint" style="margin:0"><time datetime="2026-11-10">10 de novembro de 2026</time></p>
+            <h3>Release 2026-11-11: MariaDB, Redis e ntfy, estáveis e assinados</h3>
+            <p>A release 2026-11-11 do canal estável acrescenta Keel MariaDB 19.0-12, Keel Redis 19.0-13 e Keel ntfy 19.0-6. Cada um é um template LXC para Proxmox VE e uma ISO, e cada uma das 6 imagens é assinada. O canal estável agora tem 11 aplicações. Antes da release, cada imagem passou no teste de comissionamento em 2 sites, BR1 e BR2.</p>
+            <p class="refs"><a href="appliances.html#mariadb">Keel MariaDB</a><a href="appliances.html#redis">Keel Redis</a><a href="appliances.html#ntfy">Keel ntfy</a></p>
+          </li>
+          <li class="card" data-reveal data-reveal-delay="1">
+            <p class="hint" style="margin:0"><time datetime="2026-11-10">10 de novembro de 2026</time></p>
+            <h3>Release 2026-11-10: 8 aplicações, estáveis e assinadas</h3>
+            <p>A release 2026-11-10 do canal estável tem Core, Web, LNMP, LNPP, PostgreSQL, Laravel, WordPress e Odoo. Cada aplicação é um template LXC para Proxmox VE e uma ISO, e cada uma das 16 imagens é assinada. Antes da release, cada imagem passou no teste de comissionamento em 2 sites, BR1 e BR2.</p>
+            <p class="refs"><a href="appliances.html#list">As imagens</a><a href="appliances.html#how-tested">Como as imagens foram testadas</a><a href="appliances.html#get">Download</a></p>
+          </li>
+          <li class="card" data-reveal data-reveal-delay="1">
+            <p class="hint" style="margin:0"><time datetime="2026-11-04">4 de novembro de 2026</time></p>
+            <h3>keel 0.23.82 promovido para estável</h3>
+            <p>O pacote central chegou à trilha estável depois de um teste de par MariaDB em nós reais, no BR1 e no BR2, com netem de 250&thinsp;ms. Seis cenários passaram: replicação de escritas, queda do primário (a réplica continua somente leitura), failover completo do nó com assunção do VIP, retorno do primário por GTID, replicação semissíncrona com atraso e failback manual. 0 escritas confirmadas perdidas.</p>
+            <p class="refs"><a href="https://archive.keellinux.org/">Arquivo</a></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="what-changes" aria-labelledby="what-changes-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">O que muda</span>
+          <h2 id="what-changes-title">Seis coisas que um appliance já deveria fazer</h2>
+          <p class="lead">Os appliances TurnKey são excelentes no dia zero e feitos para uma só máquina. O Keel mantém os appliances e muda o modelo em volta deles. Cada item diz quanto já está pronto.</p>
+        </div>
+        <ul class="grid grid-3">
+          <li class="card lift" data-reveal>
+            <div class="card-top">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7l8-4 8 4-8 4-8-4zm0 5l8 4 8-4M4 17l8 4 8-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+              <span class="badge badge-decided">Decidido</span>
+            </div>
+            <h3>Compostos, não prontos de fábrica</h3>
+            <p>PostgreSQL, MariaDB, Redis, Nginx e os runtimes de linguagem são componentes próprios, cada um capaz de rodar sozinho ou servir outro appliance. Um appliance é um manifesto que nomeia aquilo sobre o que ele é montado. O Apache foi aposentado. O nginx é o único servidor web, e LNMP e LNPP são as duas pilhas base.</p>
+            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/28">0023</a><a href="https://github.com/Keel-Linux/tracker/issues/41">0036</a><a href="https://github.com/Keel-Linux/tracker/issues/39">0041, o manifesto</a></p>
+          </li>
+          <li class="card lift" data-reveal data-reveal-delay="1">
+            <div class="card-top">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="19" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7.2 6h9.6M6 8l5 8m7-8-5 8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>
+              <span class="badge badge-partial">Parcialmente pronto</span>
+            </div>
+            <h3>A malha vem embutida</h3>
+            <p>O WireGuard vem no Keel Core, então todo appliance pode entrar em uma malha, mesmo sozinho. Os túneis são abertos de dentro para fora, então um nó atrás de NAT só precisa de UDP de saída. O IPv6 nativo vai direto, de <code>2001:db8:a::10</code> para <code>2001:db8:b::10</code>; os nós somente IPv4 entram por um ponto de encontro que faz a tradução.</p>
+            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/29">0024</a><a href="cloud.html#mesh">Como a malha funciona</a></p>
+          </li>
+          <li class="card lift" data-reveal data-reveal-delay="2">
+            <div class="card-top">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="badge badge-partial">Parcialmente pronto</span>
+            </div>
+            <h3>Seguro por padrão</h3>
+            <p>As camadas são exportadas sem chaves de host, certificados ou machine-id, e cada máquina gera os próprios no primeiro boot. O CrowdSec vem no Core; o Keel Web acrescenta um WAF e o Anubis. Cada porta em escuta é declarada como loopback, malha ou pública, e o firewall é derivado disso.</p>
+            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/34">0029</a><a href="https://github.com/Keel-Linux/tracker/issues/35">0030</a><a href="security.html">Segurança em detalhe</a></p>
+          </li>
+          <li class="card lift" data-reveal>
+            <div class="card-top">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="13" y="4" width="8" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="8" y="14" width="8" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 10v2h10v-2m-5 2v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>
+              <span class="badge badge-partial">Parcialmente pronto</span>
+            </div>
+            <h3>Uma nuvem de verdade, não uma máquina só</h3>
+            <p>Um primário e um standby ativo, com a carga inicial do standby feita a partir do primário e mantido somente leitura. O failover é decisão do operador, e o failback automático após a recuperação completa é uma meta. Os diretórios são replicados pela malha, e um registro etcd guarda cada nó e o site dele.</p>
+            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/36">0031</a><a href="https://github.com/Keel-Linux/tracker/issues/37">0032</a><a href="https://github.com/Keel-Linux/tracker/issues/30">0025</a></p>
+          </li>
+          <li class="card lift" data-reveal data-reveal-delay="1">
+            <div class="card-top">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3v4h4M9 12h6M9 16h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+              <span class="badge badge-live">Funciona hoje</span>
+            </div>
+            <h3>Um arquivo é a verdade</h3>
+            <p>Uma spec de instância em YAML declara a máquina: o nome, a rede IPv6, os certificados, os usuários, o papel no banco de dados e o monitoramento. <code>keel inspect</code> a escreve a partir de uma máquina em execução, <code>keel diff</code> mostra as diferenças campo por campo e <code>keel spec apply</code> aplica a spec. Aplicar de novo não muda nada.</p>
+            <p class="refs"><a href="https://github.com/Keel-Linux/keel">keel</a><a href="https://github.com/Keel-Linux/tracker/issues/32">0027</a></p>
+          </li>
+          <li class="card lift" data-reveal data-reveal-delay="2">
+            <div class="card-top">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v11m-4-4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 15v4h16v-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+              <span class="badge badge-decided">Decidido</span>
+            </div>
+            <h3>Atualizados com apt, com backup fora do site</h3>
+            <p>Tudo o que o Keel instala vira um <code>.deb</code> no repositório Keel, em uma trilha estável ou de teste declarada no YAML. Um primário de banco de dados passa o papel adiante antes de atualizar. Os backups vão para um appliance Keel Backup em outro site, e as restaurações são testadas em uma agenda.</p>
+            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/44">0039</a><a href="https://github.com/Keel-Linux/tracker/issues/42">0037</a><a href="https://github.com/Keel-Linux/tracker/issues/43">0038</a></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="composition" aria-labelledby="composition-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Composição</span>
+          <h2 id="composition-title">Componentes pequenos, ligados pela malha</h2>
+          <p class="lead">Uma aplicação fica sobre um runtime, o runtime sobre o Keel Web e o Keel Web sobre o Keel Core. Os serviços de dados ficam ao lado da pilha como appliances próprios, e a malha WireGuard os liga.</p>
+        </div>
+        <div class="compose" data-reveal>
+          <div>
+            <p class="stack-title" id="stack-label">Um appliance, de cima para baixo</p>
+            <ul class="stack" aria-labelledby="stack-label">
+              <li class="layer layer-app"><strong>Aplicação</strong><span>Laravel, WordPress e Odoo na release 2026-11-10; Nextcloud e Mastodon planejados</span><em>estável</em></li>
+              <li class="layer layer-runtime"><strong>Runtime</strong><span>LNMP (PHP-FPM) e LNPP (Python) na release 2026-11-10; Ruby, Node.js e Go planejados</span><em>estável</em></li>
+              <li class="layer layer-web"><strong>Keel Web</strong><span>Nginx, o WAF Coraza e o Anubis</span><em>foco atual</em></li>
+              <li class="layer layer-core"><strong>Keel Core</strong><span>Debian 13, WireGuard, etcd, CrowdSec, o instalador</span><em>foco atual</em></li>
+            </ul>
+          </div>
+          <div class="mesh-link" aria-hidden="true"><i class="flow"></i><i class="flow two"></i><span>Malha<br>WireGuard</span></div>
+          <div>
+            <p class="services-title" id="services-label">Serviços de dados, ao lado</p>
+            <ul class="services" aria-labelledby="services-label">
+              <li class="layer service"><strong>PostgreSQL, MariaDB</strong><span>um primário e um standby ativo</span></li>
+              <li class="layer service"><strong>Redis</strong><span>sessões, filas e caches</span></li>
+              <li class="layer service"><strong>Busca</strong><span>dados derivados, reconstruídos quando um nó entra</span></li>
+              <li class="layer service"><strong>Armazenamento de objetos</strong><span>Garage, para mídia, anexos e backups</span></li>
+            </ul>
+          </div>
+        </div>
+        <p class="compose-note">Em uma instalação simples, os serviços de dados ficam embutidos na mesma máquina. Em uma avançada, eles são appliances próprios, encontrados na malha. <a href="architecture.html#composition">A composição em detalhe</a>.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="modes" aria-labelledby="modes-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Modos de instalação</span>
+          <h2 id="modes-title">Uma imagem, três formas de instalar</h2>
+          <p class="lead">A imagem é a mesma em todos os modos; o modo escolhido no primeiro boot decide o que roda. <span class="badge badge-decided">Decidido, 0028</span></p>
+        </div>
+        <ul class="grid grid-3">
+          <li class="card mode" data-reveal>
+            <p class="nodes" aria-hidden="true"><span class="node primary">LXC</span></p>
+            <h3>Simple</h3>
+            <ul>
+              <li>Tudo em um LXC</li>
+              <li>Sem malha e sem etcd</li>
+              <li>CrowdSec instalado e desativado</li>
+              <li>O Keel Web é só Nginx</li>
+            </ul>
+          </li>
+          <li class="card mode" data-reveal data-reveal-delay="1">
+            <p class="nodes" aria-hidden="true"><span class="node primary">primário</span><span class="node">standby</span></p>
+            <h3>Avançada, cloud simple</h3>
+            <ul>
+              <li>O banco de dados replicado de um primário para um standby</li>
+              <li>Os arquivos da aplicação em um único LXC</li>
+              <li>O primário passa ao standby a chave, a senha e o endpoint WireGuard</li>
+              <li>Dois nós não conseguem eleger, então o failover é manual</li>
+            </ul>
+          </li>
+          <li class="card mode" data-reveal data-reveal-delay="2">
+            <p class="nodes" aria-hidden="true"><span class="node primary">nó</span><span class="node">nó</span><span class="node voter">árbitro</span></p>
+            <h3>Avançada, cloud advanced</h3>
+            <ul>
+              <li>Pelo menos três LXC, com um quórum etcd</li>
+              <li>Replicação de diretórios pela malha</li>
+              <li>Três sites, ou dois mais um árbitro externo</li>
+              <li>Os nós seguintes são instalados por descoberta, não digitando</li>
+            </ul>
+          </li>
+        </ul>
+        <p class="compose-note"><a href="cloud.html#modes">Modos de instalação e replicação em detalhe</a>.</p>
+      </div>
+    </section>
+
+    <section class="section" id="security" aria-labelledby="security-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Segurança</span>
+          <h2 id="security-title">Três barreiras antes da aplicação</h2>
+          <p class="lead">Em uma instalação avançada, uma requisição passa primeiro pelo CrowdSec, depois pelo Nginx com o WAF em linha, depois pelo Anubis e só então chega à aplicação. <span class="badge badge-decided">Decidido, 0030</span></p>
+        </div>
+        <figure class="pipeline" data-module="pipeline" data-src="../assets/js/pipeline.js?v=2026120401" style="margin:0" data-reveal>
+          <div class="pipeline-stage"><canvas aria-hidden="true"></canvas></div>
+          <ol class="pipeline-steps">
+            <li><strong>Internet</strong>Uma requisição chega, por IPv6 em primeiro lugar.</li>
+            <li><strong>CrowdSec</strong>Bloqueia endereços maliciosos conhecidos antes de qualquer outra coisa rodar.</li>
+            <li><strong>Nginx + WAF</strong>Termina o TLS, serve arquivos estáticos e roda o Coraza com o OWASP Core Rule Set.</li>
+            <li><strong>Anubis</strong>Prova de trabalho, atrás do Nginx e nunca na borda. Os robôs de busca são isentos.</li>
+            <li><strong>Aplicação</strong>Só o que passou pelas barreiras chega a ela.</li>
+          </ol>
+          <figcaption class="pipeline-foot">
+            <span><i class="ban" aria-hidden="true"></i>bloqueado pelo CrowdSec</span>
+            <span><i class="waf" aria-hidden="true"></i>recusado pelo WAF</span>
+            <span><i class="pow" aria-hidden="true"></i>desafiado pelo Anubis</span>
+            <span><i class="ok" aria-hidden="true"></i>robô isento</span>
+            <span>Em uma instalação simples, o Keel Web é só Nginx e o CrowdSec fica desligado.</span>
+          </figcaption>
+        </figure>
+        <p class="compose-note"><a href="security.html">Chaves, o pipeline, classes de exposição e o que cada modo ativa</a>.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="declarative" aria-labelledby="declarative-title">
+      <div class="wrap split">
+        <div data-reveal>
+          <span class="eyebrow">Declarativo</span>
+          <h2 id="declarative-title">Declarado em um arquivo, aplicado por um comando</h2>
+          <p class="lead">A spec de instância, <code>/etc/keel/instance.yaml</code>, é a máquina por escrito. O Keel lê a máquina para dentro dela, compara as duas e leva a máquina ao estado da spec.</p>
+          <ul class="checks">
+            <li><strong>Inspect.</strong> Escreve uma spec a partir de uma máquina em execução, cada campo com a origem, sem nunca ler segredos.</li>
+            <li><strong>Diff.</strong> Informa as diferenças campo por campo: igual, diferente, desconhecido ou não declarado.</li>
+            <li><strong>Apply.</strong> Aplica só o que é diferente. Uma segunda execução não muda nada.</li>
+            <li><strong>Emit.</strong> Cada instalação vai escrever o YAML completo, com os padrões, para que um arquivo de respostas repita muitas instalações. <span class="badge badge-decided">Decidido, 0027</span></li>
+          </ul>
+        </div>
+        <div data-reveal data-reveal-delay="1">
+          <div class="terminal" data-module="terminal" data-src="../assets/js/terminal.js?v=2026120401">
+            <div class="panel-bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span>root@blog: ~</span>
+              <span class="terminal-tools"><button type="button" data-replay hidden>Repetir</button></span>
+            </div>
+<pre tabindex="0" aria-label="Uma sessão do keel: inspecionar a máquina, declarar um nome, encontrar a diferença, aplicá-la e obter um diff limpo"><span data-line="cmd"><span class="prompt">$ </span><span class="cmd">keel inspect --output /etc/keel/instance.yaml</span>
+</span><span data-line="out" class="same">instance.hostname: blog (from /etc/hostname)
+</span><span data-line="out" class="same">instance.fqdn: shop.example.org (from /etc/hosts)
+</span><span data-line="out" class="same">network.interfaces.eth0.ipv6: static 2001:db8:1::10/64 gateway fe80::1
+</span><span data-line="out">inspect: 20 inferred, 1 not inferred (0 required), 2 secrets to provide; spec complete
+</span><span data-line="out" class="note"># declare the name this machine should have
+</span><span data-line="cmd"><span class="prompt">$ </span><span class="cmd">sed -i 's/shop.example.org/blog.example.org/' /etc/keel/instance.yaml</span>
+</span><span data-line="cmd"><span class="prompt">$ </span><span class="cmd">keel diff</span>
+</span><span data-line="out" class="same">instance.hostname: same (blog)
+</span><span data-line="out" class="drift">instance.fqdn: drift (declared blog.example.org, observed shop.example.org)
+</span><span data-line="out" class="same">network.interfaces.eth0.ipv6.address: same (2001:db8:1::10/64)
+</span><span data-line="out" class="drift">diff: 12 same, 1 drift, 0 unknown, 1 not declared, 2 not compared; drift found
+</span><span data-line="cmd"><span class="prompt">$ </span><span class="cmd">keel spec apply --system-only</span>
+</span><span data-line="out">apply --system-only: /etc/inithooks.conf not read or written
+</span><span data-line="out" class="done">instance.fqdn: write /etc/hosts with '127.0.1.1 blog.example.org blog' (mode 0644): done
+</span><span data-line="out">apply --system-only: 1 change(s), 0 failed
+</span><span data-line="cmd"><span class="prompt">$ </span><span class="cmd">keel diff | tail -n 1</span>
+</span><span data-line="out" class="done">diff: 13 same, 0 drift, 0 unknown, 1 not declared, 2 not compared; no drift
+</span></pre>
+          </div>
+          <p class="hint">Comandos e linhas de saída como a <a href="https://github.com/Keel-Linux/keel">documentação do keel</a> os apresenta; a sessão está resumida.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-is-built" aria-labelledby="how-title">
+      <div class="wrap split">
+        <div data-reveal>
+          <span class="eyebrow">Como é feito</span>
+          <h2 id="how-title">Camadas assinadas e endereçadas por conteúdo</h2>
+          <p class="lead">Cada appliance é montado a partir de camadas somente leitura. Cada uma é um tarball determinístico com um sha256, listado em um manifesto de camadas em texto puro, assinado pela chave do projeto e ligado a um commit git.</p>
+          <ul class="checks">
+            <li><strong>Reprodutível.</strong> O mesmo commit e o mesmo manifesto dão os mesmos bytes.</li>
+            <li><strong>Incremental.</strong> Uma atualização baixa só a camada que mudou: uma nova versão do WordPress é a camada da aplicação, não a base.</li>
+            <li><strong>Verificado.</strong> <code>keel pull</code> verifica cada digest, e <code>keel verify</code> verifica as camadas instaladas contra os manifestos delas.</li>
+          </ul>
+        </div>
+        <div class="card" data-reveal data-reveal-delay="1">
+          <h3 style="margin-top:0">Medido no host de build</h3>
+          <p class="hint">Receitas TurnKey 19.0 sem modificação, geradas como camadas, antes do novo design de composição. Um host de build, uma medição de cada.</p>
+          <ul class="bars" aria-label="Tamanhos das camadas">
+            <li><p class="label"><span>Camada core</span><span>326 MB</span></p><span class="track"><span class="fill" style="--w:100%"></span></span></li>
+            <li><p class="label"><span>Delta da pilha LAMP</span><span>80 MB</span></p><span class="track"><span class="fill" style="--w:24.5%"></span></span></li>
+            <li><p class="label"><span>Delta da aplicação WordPress</span><span>133 MB</span></p><span class="track"><span class="fill" style="--w:40.8%"></span></span></li>
+          </ul>
+          <ul class="bars" aria-label="Tempo de build do WordPress">
+            <li><p class="label"><span>WordPress, reconstruído sobre camadas em cache</span><span>69 s</span></p><span class="track"><span class="fill" style="--w:15.3%"></span></span></li>
+            <li><p class="label"><span>WordPress, gerado do zero</span><span>451 s</span></p><span class="track"><span class="fill slow" style="--w:100%"></span></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="standards" aria-labelledby="standards-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Padrões</span>
+          <h2 id="standards-title">Regras que toda mudança segue</h2>
+        </div>
+        <ul class="standards" data-reveal>
+          <li>
+            <strong>Mínimo de 90 por cento de cobertura de testes, 95 para o código do projeto</strong>
+            <p>Toda mudança vem com testes. Os repositórios derivados mantêm pelo menos 90 por cento de cobertura; o código que o projeto escreve mantém 95 por cento. A verificação é obrigatória em todo pull request.</p>
+          </li>
+          <li>
+            <strong>IPv6 em cada exemplo</strong>
+            <p>Comandos, padrões e exemplos de configuração usam endereços IPv6, como <code>[2001:db8:4b1::10]:22</code>. O IPv4 é opcional e nunca é pressuposto.</p>
+          </li>
+          <li>
+            <strong>Inglês</strong>
+            <p>Commits, comentários de código, documentação e pull requests são escritos em inglês.</p>
+          </li>
+          <li>
+            <strong>O histórico nunca é reescrito</strong>
+            <p>Os forks mantêm o histórico e o remoto do upstream. Sem squash, sem force push, cherry-picks com atribuição.</p>
+          </li>
+          <li>
+            <strong>Só contêineres de sistema</strong>
+            <p>Init completo, journal, cron, SSH e backup no nível do sistema de arquivos. Os testes rodam em LXC com systemd nativo, contra bancos de dados reais. Nenhum outro modelo de contêiner é usado.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="status" aria-labelledby="status-title">
+      <div class="wrap status-grid">
+        <div data-reveal>
+          <span class="eyebrow">Status</span>
+          <h2 id="status-title">Publicado, e sem rodeios</h2>
+          <p>O canal estável tem 11 aplicações, da release 2026-12-03: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo e ntfy. Cada aplicação é um template LXC para Proxmox VE e uma ISO. As 22 imagens são assinadas. Nextcloud e NodeBB estão no canal de teste. A <a href="appliances.html">página de appliances</a> lista cada imagem e o teste por trás dela.</p>
+          <p>Cada imagem passou no teste de comissionamento em 2 sites, BR1 e BR2, em todos os modos de instalação da aplicação.</p>
+          <p>Os pacotes vêm de <a href="https://archive.keellinux.org/">archive.keellinux.org</a>, assinados, em uma trilha de teste que tudo alcança primeiro e uma trilha estável para a qual o mantenedor promove.</p>
+          <p>Testes de failover anteriores, em builds anteriores, cortaram ou pararam um nó de banco de dados de um par em 2 sites, incluindo o desligamento completo de um contêiner, e não perderam nenhuma escrita confirmada. Uma réplica desconectada fica somente leitura até o primário voltar ou o VIP passar para outro nó.</p>
+          <p>A arquitetura de composição deste site foi decidida em 30 de setembro de 2026. Onde um item diz <em>decidido</em> ou <em>meta</em>, ele está no roteiro e ainda não está no código.</p>
+          <div class="actions" style="margin-top:1.5rem">
+            <a class="btn btn-primary" href="roadmap.html">O roteiro, fase por fase</a>
+            <a class="btn btn-ghost" href="https://github.com/Keel-Linux/tracker/issues/46">tracker#46</a>
+          </div>
+        </div>
+        <div data-reveal data-reveal-delay="1">
+          <h3>O foco atual</h3>
+          <ol class="focus-list">
+            <li><span class="num">P4</span><div><strong>Laravel, WordPress e Odoo sobre nginx</strong><p>Os 3 estão no canal estável, sobre LNMP e LNPP. Cada um tem os modos simple, cloud simple e cloud advanced.</p></div></li>
+            <li><span class="num">P5</span><div><strong>A malha e o par</strong><p>Nas imagens do canal estável, o primeiro boot de um nó de nuvem cria a malha ou entra nela. O primeiro nó mostra uma linha de convite, e o nó seguinte entra com essa linha.</p></div></li>
+            <li><span class="num">P1</span><div><strong>Releases de aplicações</strong><p>A release 2026-12-03 trouxe uma nova revisão das 11 aplicações do canal estável. Nextcloud e NodeBB estão só no canal de teste.</p></div></li>
+          </ol>
+          <p class="hint" style="margin-top:1rem">Decisões: <a href="https://github.com/Keel-Linux/tracker/issues?q=is%3Aissue+ADR">0023 a 0040 no tracker</a>, e <a href="https://github.com/Keel-Linux/tracker/issues/39">o manifesto, tracker#39</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="cta-title">
+      <div class="wrap">
+        <div class="cta" data-reveal>
+          <h2 id="cta-title">Leia como tudo se encaixa</h2>
+          <p>A arquitetura, o modelo de segurança e a nuvem têm cada um a sua página, com cada afirmação ligada ao código ou a uma decisão no tracker.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="architecture.html">Arquitetura</a>
+            <a class="btn btn-ghost" href="security.html">Segurança</a>
+            <a class="btn btn-ghost" href="cloud.html">Nuvem &amp; replicação</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
+          <p>Appliances componíveis e nativos de malha sobre Debian 13. IPv6 em primeiro lugar e declarativos. Um fork independente do TurnKey Linux 19.</p>
+        </div>
+        <nav aria-label="Site">
+          <h2>Site</h2>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="start.html">Comece aqui</a></li>
+            <li><a href="appliances.html">Appliances</a></li>
+            <li><a href="architecture.html">Arquitetura</a></li>
+            <li><a href="security.html">Segurança</a></li>
+            <li><a href="cloud.html">Nuvem &amp; replicação</a></li>
+            <li><a href="packages.html">Pacotes e Debian</a></li>
+            <li><a href="community.html">Comunidade</a></li>
+            <li><a href="roadmap.html">Roteiro</a></li>
+            <li><a href="guidelines.html">Diretrizes</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Código-fonte">
+          <h2>Código-fonte</h2>
+          <ul>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop, o código-fonte</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux, o espelho</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">Tópico do fórum Proxmox</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel, a spec e o comando</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">O tracker</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">Roteiro, tracker#46</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="legal">O Keel Linux é compatível com os appliances TurnKey Linux. TurnKey Linux é uma marca registrada de seus donos; o Keel Linux é um projeto independente.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>指南，Keel Linux</title>
+  <meta name="description" content="Keel Linux 仓库如何组织，每项更改必须满足什么要求，以及如何使用标志。">
+  <link rel="canonical" href="https://keellinux.org/zh-cn/guidelines.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://keellinux.org/guidelines.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://keellinux.org/pt-br/guidelines.html">
+  <link rel="alternate" hreflang="es" href="https://keellinux.org/es/guidelines.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://keellinux.org/zh-cn/guidelines.html">
+  <link rel="alternate" hreflang="fr" href="https://keellinux.org/fr/guidelines.html">
+  <link rel="alternate" hreflang="ru" href="https://keellinux.org/ru/guidelines.html">
+  <link rel="alternate" hreflang="ar" href="https://keellinux.org/ar/guidelines.html">
+  <link rel="alternate" hreflang="x-default" href="https://keellinux.org/guidelines.html">
+  <!-- /i18n:alternates -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F9FC">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07182B">
+  <link rel="icon" type="image/svg+xml" href="../assets/keel-mark.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../assets/keel-mark-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Keel Linux">
+  <meta property="og:url" content="https://keellinux.org/zh-cn/guidelines.html">
+  <meta property="og:title" content="Keel Linux 指南">
+  <meta property="og:description" content="仓库如何组织，每项更改必须满足什么要求，以及如何使用标志。">
+  <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
+  <meta property="og:image:alt" content="Keel Linux 标志">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Keel Linux 指南">
+  <meta name="twitter:description" content="仓库如何组织，每项更改必须满足什么要求，以及如何使用标志。">
+  <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
+  <link rel="stylesheet" href="../style.css?v=2026120401">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.className += " js";
+      try {
+        var saved = localStorage.getItem("keel-theme");
+        if (saved === "light" || saved === "dark") { root.setAttribute("data-theme", saved); }
+      } catch (e) {}
+      if (window.matchMedia && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+        root.className += " js-motion";
+        setTimeout(function () { if (!window.keelReady) { root.className = root.className.replace(" js-motion", ""); } }, 2500);
+      }
+    })();
+  </script>
+  <script defer src="../assets/js/site.js?v=2026120401"></script>
+  <script defer data-domain="keellinux.org" src="https://analytics.pop.coop/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js"></script>
+  <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Keel Linux，首页">
+        <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
+        <span>Keel Linux</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="主菜单">
+        <ul>
+          <li><a href="start.html">从这里开始</a></li>
+          <li><a href="appliances.html">应用设备</a></li>
+          <li><a href="architecture.html">架构</a></li>
+          <li><a href="security.html">安全</a></li>
+          <li><a href="cloud.html">云 &amp; 复制</a></li>
+          <li><a href="roadmap.html">路线图</a></li>
+          <li><a href="community.html">社区</a></li>
+        </ul>
+      </nav>
+      <!-- i18n:menu -->
+      <details class="lang-menu">
+        <summary class="icon-btn" aria-label="语言: 简体中文" title="语言"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>中文</span></summary>
+        <ul aria-label="语言">
+          <li><a href="../guidelines.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="../pt-br/guidelines.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="../es/guidelines.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="../zh-cn/guidelines.html" hreflang="zh-CN" lang="zh-CN" aria-current="page">简体中文</a></li>
+          <li><a href="../fr/guidelines.html" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="../ru/guidelines.html" hreflang="ru" lang="ru">Русский</a></li>
+          <li><a href="../ar/guidelines.html" hreflang="ar" lang="ar">العربية</a></li>
+        </ul>
+      </details>
+      <!-- /i18n:menu -->
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换主题" data-label-light="切换到浅色主题" data-label-dark="切换到深色主题" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="打开菜单" data-label-open="打开菜单" data-label-close="关闭菜单" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- i18n:notice -->
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>本译文尚未经母语人士审校。<a href="../guidelines.html" hreflang="en">英文页面</a>为准。</p></div></aside>
+    <!-- /i18n:notice -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="wrap">
+        <p class="crumbs"><a href="index.html">首页</a> / 指南</p>
+        <span class="eyebrow">指南</span>
+        <h1 id="page-title">项目如何组织</h1>
+        <p class="lead">有意保持简短。以下规则适用于组织下的每个仓库。</p>
+      </div>
+    </section>
+
+    <div class="wrap doc">
+      <nav class="toc" aria-label="本页内容">
+        <h2>本页内容</h2>
+        <ol>
+          <li><a href="#organization">一个组织</a></li>
+          <li><a href="#issues">issue 和决策</a></li>
+          <li><a href="#tests">测试和覆盖率</a></li>
+          <li><a href="#conventions">约定</a></li>
+          <li><a href="#upstream">上游</a></li>
+          <li><a href="#the-mark">标志</a></li>
+        </ol>
+      </nav>
+
+      <div class="prose guide">
+        <section id="organization" aria-labelledby="organization-title">
+          <h2 id="organization-title">一个组织容纳一切</h2>
+          <ul>
+            <li>基础设施仓库保留其上游名称：<code>common</code>、<code>fab</code>、<code>buildtasks</code>、<code>inithooks</code>、<code>confconsole</code>、<code>tkldev</code>、<code>webmin</code>、<code>tklbam</code>，以及用于规范和命令的 <code>keel</code>。</li>
+            <li>应用设备仓库带 <code>keel-</code> 前缀：<code>keel-core</code>、<code>keel-wordpress</code>、<code>keel-odoo</code>、<code>keel-mariadb</code>、<code>keel-postgresql</code>、<code>keel-redis</code>、<code>keel-moodle</code>、<code>keel-ejabberd</code>。</li>
+            <li>在组合架构下，两个或更多镜像共享的组件是 <code>common</code> 中的叠加层，作为独立的软件包发布。<code>keel-lamp</code>、<code>keel-lapp</code> 和 <code>keel-nginx-php-fastcgi</code> 不再是应用设备，作为组织的历史保留。</li>
+          </ul>
+        </section>
+
+        <section id="issues" aria-labelledby="issues-title">
+          <h2 id="issues-title">issue 和决策</h2>
+          <ul>
+            <li>issue 放在它所涉及的仓库中。</li>
+            <li>跨仓库的工作、工作顺序和决策放在 <a href="https://github.com/Keel-Linux/tracker">tracker</a> 中。路线图是 <a href="https://github.com/Keel-Linux/tracker/issues/46">tracker#46</a>。</li>
+            <li>每个方向都是一个编号的决策，并说明它修改了哪些较早的决策。</li>
+          </ul>
+        </section>
+
+        <section id="tests" aria-labelledby="tests-title">
+          <h2 id="tests-title">测试和覆盖率</h2>
+          <ul>
+            <li>每个仓库都有测试。</li>
+            <li>在 GitHub 中，每个拉取请求都会测量覆盖率，该检查是必需的。</li>
+            <li>任何仓库至少 90%；项目自己编写的代码为 95%。</li>
+            <li>测试失败或未达到阈值的拉取请求不能合并。</li>
+            <li>只有在构建的镜像上成立，而不是在手动组装的机器上成立，路线图的一个阶段才算完成。</li>
+          </ul>
+        </section>
+
+        <section id="conventions" aria-labelledby="conventions-title">
+          <h2 id="conventions-title">约定</h2>
+          <ul>
+            <li>每个示例和默认值都使用 IPv6，例如 <code>[2001:db8:4b1::10]:443</code>。</li>
+            <li>提交、代码和文档使用英语。</li>
+            <li>从不改写历史。</li>
+            <li>只使用系统容器。</li>
+          </ul>
+        </section>
+
+        <section id="upstream" aria-labelledby="upstream-title">
+          <h2 id="upstream-title">上游</h2>
+          <ul>
+            <li>派生仓库保留 TurnKey Linux 作为上游远程仓库。</li>
+            <li>适用的更改会回馈上游。</li>
+            <li>Keel 打包而 Debian 缺少的软件会提供给 Debian，并与已在打包它的人协调。</li>
+          </ul>
+        </section>
+
+        <section id="the-mark" aria-labelledby="mark-title">
+          <h2 id="mark-title">标志</h2>
+          <p>标志是从正前方看到的龙骨：两个后掠的翼在桅杆处相交，一条水线从交汇处穿过，一个刀片向下收成一个尖。它是船上没人看见、却一切都依赖的部分。每个文件都是主图的导出；修改标志就是重新导出，从不编辑导出的文件。</p>
+          <div class="mark-row">
+            <figure><img src="../assets/keel-mark.svg" alt="浅色背景上的 Keel Linux 标志" width="96" height="96"></figure>
+            <figure class="dark"><img src="../assets/keel-mark-dark.svg" alt="用于深色背景的 Keel Linux 标志" width="96" height="96"></figure>
+            <figure><img src="../assets/keel-mark-mono.svg" alt="单色的 Keel Linux 标志" width="96" height="96"></figure>
+          </div>
+          <ul class="swatches">
+            <li><span class="chip-color" style="--c:#0B2847"></span><p><strong>海军蓝</strong><br><code>#0B2847</code>，用于符号</p></li>
+            <li><span class="chip-color" style="--c:#0072C9"></span><p><strong>水线蓝</strong><br><code>#0072C9</code>，只用于水线带</p></li>
+            <li><span class="chip-color" style="--c:#7F8D9D"></span><p><strong>灰色</strong><br><code>#7F8D9D</code>，只用于副标题</p></li>
+          </ul>
+          <ul>
+            <li><a href="../assets/keel-mark.svg">标志，矢量图</a>，用于浅色背景。</li>
+            <li><a href="../assets/keel-mark-dark.svg">标志，矢量图，用于深色背景</a>。</li>
+            <li><a href="../assets/keel-mark-mono.svg">标志，矢量图，单色</a>，水线为空隙：用于镂空模板或雕刻。</li>
+            <li><a href="../assets/keel-mark-512.png">标志，512 像素</a>，用于不支持矢量图的地方。</li>
+          </ul>
+          <p>在每一边保留与水线带高度相等的空白。不要给标志重新着色，不要添加第二种蓝色，不要拉伸。单独的符号在 16 像素下仍可辨认；宽度小于 140 像素时，使用符号而不是横向组合。</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
+          <p>基于 Debian 13 的可组合、原生网状网络的应用设备。IPv6 优先，声明式。TurnKey Linux 19 的独立分支。</p>
+        </div>
+        <nav aria-label="网站">
+          <h2>网站</h2>
+          <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="start.html">从这里开始</a></li>
+            <li><a href="appliances.html">应用设备</a></li>
+            <li><a href="architecture.html">架构</a></li>
+            <li><a href="security.html">安全</a></li>
+            <li><a href="cloud.html">云 &amp; 复制</a></li>
+            <li><a href="packages.html">软件包与 Debian</a></li>
+            <li><a href="community.html">社区</a></li>
+            <li><a href="roadmap.html">路线图</a></li>
+            <li><a href="guidelines.html">指南</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="源代码">
+          <h2>源代码</h2>
+          <ul>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop，源代码</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux，镜像</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">Proxmox 论坛帖子</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel，规范与命令</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">问题跟踪</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">路线图，tracker#46</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="legal">Keel Linux 与 TurnKey Linux 应用设备兼容。TurnKey Linux 是其所有者的商标；Keel Linux 是一个独立项目。</p>
+    </div>
+  </footer>
+</body>
+</html>

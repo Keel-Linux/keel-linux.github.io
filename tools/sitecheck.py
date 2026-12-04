@@ -26,7 +26,12 @@ What is checked, and why each one is worth a failed build:
     browser talks to one other party at most, and that one is named here;
   - the copy names no commercial offer, customer or place, and has no em
     dash: the site describes the architecture of the project and nothing
-    else, and the house style keeps to plain punctuation.
+    else, and the house style keeps to plain punctuation;
+  - when the tree has a po/ directory: every language has every English
+    page, the hreflang links of each page name every language and point
+    both ways, an Arabic page is right to left, a language that is not
+    reviewed and complete shows the notice, and the PO files and the made
+    pages are what tools/i18n.py makes (see tools/i18n.py).
 
 Pure but for `read_site`: `check` is given a mapping of path to text and
 returns the findings, so every rule is tested without a filesystem.
@@ -39,6 +44,8 @@ import re
 import sys
 from html.parser import HTMLParser
 
+import i18n
+
 # Attributes that carry a reference to something else. data-src is where a
 # page names a script it loads only when the element comes into view.
 REFERENCE_ATTRS = ("href", "src", "srcset", "poster", "data-src")
@@ -48,7 +55,7 @@ SITE_ORIGIN = "https://keellinux.org"
 # The page of an application, /apps/NAME/: the "pages" branch of the
 # repository keel-NAME, which the public VM serves (decision 0077). It is not
 # a file of this tree, so only the root of such a page is left unchecked.
-APP_PAGE = re.compile(r"/?apps/[a-z0-9][a-z0-9-]*/")
+APP_PAGE = re.compile(r"(?:/|\.\./)?apps/[a-z0-9][a-z0-9-]*/")
 # Attributes whose reference the browser loads, whatever the tag
 LOADING_ATTRS = ("src", "srcset", "poster", "data-src")
 # rel values of a link element that make the browser load the target
@@ -126,6 +133,8 @@ class Page(HTMLParser):
         self.meta: dict[str, str] = {}
         self.copy: list[str] = []
         self.language = ""
+        self.direction = ""
+        self.alternates: dict[str, str] = {}
         self._in_title = False
         self._in_h1 = False
         self._hidden = 0
@@ -134,6 +143,10 @@ class Page(HTMLParser):
         values = {name: (value or "") for name, value in attrs}
         if tag == "html":
             self.language = values.get("lang", "")
+            self.direction = values.get("dir", "")
+        if tag == "link" and "alternate" in values.get("rel", "").split():
+            if values.get("hreflang"):
+                self.alternates[values["hreflang"]] = values.get("href", "")
         if tag == "title":
             self._in_title = True
             self.titles.append("")
@@ -399,6 +412,107 @@ def _resolves(
     return resolved in assets
 
 
+# The id of the notice that a translated page carries until its language is
+# reviewed
+NOTICE_ID = "translation-notice"
+
+
+def check_languages(
+    pages: dict[str, str],
+    states: dict[str, tuple[int, int]],
+    reviewed: set[str],
+) -> list[str]:
+    """Findings for the languages of a site given as {path: text}
+
+    `states` is, for each language by its PO name, the count of untranslated
+    and of fuzzy messages in its PO file; `reviewed` the languages signed off.
+    Every English page has a page in every language, and each page names all
+    of them with hreflang links that point both ways. A language that is not
+    reviewed, or whose PO file is not complete, shows the notice; a reviewed
+    and complete one does not. An Arabic page is right to left.
+    """
+    findings: list[str] = []
+    parsed = {path: parse(text) for path, text in sorted(pages.items())}
+    english = sorted(path for path in parsed if "/" not in path)
+    tags = {language.tag: language for language in i18n.ALL_LANGUAGES}
+    for language in i18n.LANGUAGES:
+        for path in english:
+            if f"{language.path}/{path}" not in parsed:
+                findings.append(f"{language.path}/{path}: missing, the page {path} has no {language.tag} page")
+        for path in parsed:
+            if path.startswith(language.path + "/") and path.split("/", 1)[1] not in english:
+                findings.append(f"{path}: no English page {path.split('/', 1)[1]}")
+    for path, page in parsed.items():
+        language = _language_of(path)
+        if page.language != language.tag:
+            findings.append(f"{path}: lang is {page.language!r}, expected {language.tag!r}")
+        if language.rtl and page.direction != "rtl":
+            findings.append(f'{path}: a right to left page without dir="rtl"')
+        findings.extend(_check_alternates(path, page, parsed, tags))
+        if not language.path:
+            continue
+        untranslated, fuzzy = states.get(language.po, (1, 0))
+        complete = language.po in reviewed and not untranslated and not fuzzy
+        has_notice = NOTICE_ID in page.ids
+        if not complete and not has_notice:
+            findings.append(
+                f"{path}: {language.po} is not reviewed and complete, and the page has no notice"
+            )
+        if complete and has_notice:
+            findings.append(f"{path}: {language.po} is reviewed, and the page still has the notice")
+    return findings
+
+
+def _language_of(path: str) -> "i18n.Language":
+    directory = path.split("/", 1)[0] if "/" in path else ""
+    for language in i18n.ALL_LANGUAGES:
+        if language.path == directory:
+            return language
+    return i18n.ENGLISH
+
+
+def _base_name(path: str) -> str:
+    return path.split("/", 1)[1] if "/" in path else path
+
+
+def _check_alternates(
+    path: str, page: Page, parsed: dict[str, Page], tags: dict[str, "i18n.Language"]
+) -> list[str]:
+    findings = []
+    own = _language_of(path).tag
+    for tag in list(tags) + ["x-default"]:
+        if tag not in page.alternates:
+            findings.append(f"{path}: no hreflang link for {tag}")
+    for tag, href in sorted(page.alternates.items()):
+        if not on_site_origin(href):
+            findings.append(f"{path}: the hreflang link for {tag} is not on {SITE_ORIGIN}")
+            continue
+        target = from_site_origin(href).lstrip("/")
+        expected = "en" if tag == "x-default" else tag
+        if tag == own and target != path:
+            findings.append(f"{path}: the hreflang link for its own language names {target}")
+        if tag in tags and _base_name(target) != _base_name(path):
+            findings.append(f"{path}: the hreflang link for {tag} names another page, {target}")
+        if target in parsed:
+            back = parsed[target].alternates.get(own)
+            if tag in tags and target != path and (
+                back is None or from_site_origin(back).lstrip("/") != path
+            ):
+                findings.append(f"{path}: {target} has no hreflang link back to it")
+            if parsed[target].language != tags.get(expected, i18n.ENGLISH).tag:
+                findings.append(f"{path}: the hreflang link for {tag} names a page in another language")
+    return findings
+
+
+def read_languages(root: str) -> tuple[dict[str, tuple[int, int]], set[str]]:
+    """The state of each PO file of the tree, and the reviewed languages"""
+    states = {
+        name: (catalog.untranslated(), catalog.fuzzy())
+        for name, catalog in i18n.read_catalogs(root).items()
+    }
+    return states, i18n.read_reviewed(root)
+
+
 def read_site(root: str) -> tuple[dict[str, str], set[str]]:
     """The pages and the assets of the tree at `root`"""
     pages: dict[str, str] = {}
@@ -439,6 +553,10 @@ def main(argv: list[str]) -> int:
             with open(os.path.join(root, asset), encoding="utf-8") as fob:
                 styles[asset] = fob.read()
     findings = check(pages, assets, styles)
+    if os.path.isdir(os.path.join(root, i18n.PO_DIR)):
+        states, reviewed = read_languages(root)
+        findings += check_languages(pages, states, reviewed)
+        findings += i18n.check_tree(root)
     for finding in findings:
         print(finding)
     print(

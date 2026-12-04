@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Облако и репликация, Keel Linux</title>
+  <meta name="description" content="Как устройства Keel Linux образуют частное облако: три режима установки, mesh-сеть WireGuard с приоритетом IPv6, реестр etcd, основной узел и горячий резерв, репликация каталогов, резервное копирование и мониторинг.">
+  <link rel="canonical" href="https://keellinux.org/ru/cloud.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://keellinux.org/cloud.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://keellinux.org/pt-br/cloud.html">
+  <link rel="alternate" hreflang="es" href="https://keellinux.org/es/cloud.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://keellinux.org/zh-cn/cloud.html">
+  <link rel="alternate" hreflang="fr" href="https://keellinux.org/fr/cloud.html">
+  <link rel="alternate" hreflang="ru" href="https://keellinux.org/ru/cloud.html">
+  <link rel="alternate" hreflang="ar" href="https://keellinux.org/ar/cloud.html">
+  <link rel="alternate" hreflang="x-default" href="https://keellinux.org/cloud.html">
+  <!-- /i18n:alternates -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F9FC">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07182B">
+  <link rel="icon" type="image/svg+xml" href="../assets/keel-mark.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../assets/keel-mark-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Keel Linux">
+  <meta property="og:url" content="https://keellinux.org/ru/cloud.html">
+  <meta property="og:title" content="Keel Linux: облако и репликация">
+  <meta property="og:description" content="От одной машины до частного облака на одном и том же образе: mesh-сеть, реестр, переключение при отказе, репликация и резервное копирование.">
+  <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
+  <meta property="og:image:alt" content="Знак Keel Linux">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Keel Linux: облако и репликация">
+  <meta name="twitter:description" content="От одной машины до частного облака на одном и том же образе: mesh-сеть, реестр, переключение при отказе, репликация и резервное копирование.">
+  <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
+  <link rel="stylesheet" href="../style.css?v=2026120401">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.className += " js";
+      try {
+        var saved = localStorage.getItem("keel-theme");
+        if (saved === "light" || saved === "dark") { root.setAttribute("data-theme", saved); }
+      } catch (e) {}
+      if (window.matchMedia && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+        root.className += " js-motion";
+        setTimeout(function () { if (!window.keelReady) { root.className = root.className.replace(" js-motion", ""); } }, 2500);
+      }
+    })();
+  </script>
+  <script defer src="../assets/js/site.js?v=2026120401"></script>
+  <script defer data-domain="keellinux.org" src="https://analytics.pop.coop/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js"></script>
+  <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Keel Linux, главная">
+        <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
+        <span>Keel Linux</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Главное меню">
+        <ul>
+          <li><a href="start.html">С чего начать</a></li>
+          <li><a href="appliances.html">Устройства</a></li>
+          <li><a href="architecture.html">Архитектура</a></li>
+          <li><a href="security.html">Безопасность</a></li>
+          <li><a href="cloud.html" aria-current="page">Облако &amp; репликация</a></li>
+          <li><a href="roadmap.html">План развития</a></li>
+          <li><a href="community.html">Сообщество</a></li>
+        </ul>
+      </nav>
+      <!-- i18n:menu -->
+      <details class="lang-menu">
+        <summary class="icon-btn" aria-label="Язык: Русский" title="Язык"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>RU</span></summary>
+        <ul aria-label="Язык">
+          <li><a href="../cloud.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="../pt-br/cloud.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="../es/cloud.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="../zh-cn/cloud.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+          <li><a href="../fr/cloud.html" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="../ru/cloud.html" hreflang="ru" lang="ru" aria-current="page">Русский</a></li>
+          <li><a href="../ar/cloud.html" hreflang="ar" lang="ar">العربية</a></li>
+        </ul>
+      </details>
+      <!-- /i18n:menu -->
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Сменить тему" data-label-light="Включить светлую тему" data-label-dark="Включить тёмную тему" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню" data-label-open="Открыть меню" data-label-close="Закрыть меню" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- i18n:notice -->
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>Этот перевод ещё не проверен носителем языка. Основной текст: <a href="../cloud.html" hreflang="en">страница на английском</a>.</p></div></aside>
+    <!-- /i18n:notice -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="wrap">
+        <p class="crumbs"><a href="index.html">Главная</a> / Облако &amp; репликация</p>
+        <span class="eyebrow">Облако &amp; репликация</span>
+        <h1 id="page-title">От одной машины до частного облака, на одном и том же образе</h1>
+        <p class="lead">Устройство, которое работает одно, является тем же устройством, которое входит в mesh-сеть. Меняется режим, выбранный при первой загрузке, и то, что узлы пишут о себе в общий реестр. Большая часть этой страницы решена и входит в план развития; каждая часть говорит об этом.</p>
+      </div>
+    </section>
+
+    <div class="wrap doc">
+      <nav class="toc" aria-label="На этой странице">
+        <h2>На этой странице</h2>
+        <ol>
+          <li><a href="#modes">Режимы установки</a></li>
+          <li><a href="#mesh">Mesh-сеть</a></li>
+          <li><a href="#registry">Реестр</a></li>
+          <li><a href="#failover">Базы данных и переключение при отказе</a></li>
+          <li><a href="#directories">Репликация каталогов</a></li>
+          <li><a href="#backup">Резервное копирование и объектное хранилище</a></li>
+          <li><a href="#monitoring">Мониторинг</a></li>
+          <li><a href="#limits">Чего это не обещает</a></li>
+        </ol>
+      </nav>
+
+      <div class="prose">
+        <section id="modes" aria-labelledby="modes-title">
+          <h2 id="modes-title">Режимы установки</h2>
+          <p>Установщик использует два термина, простая и расширенная установка, и предлагает три режима при первой загрузке. <span class="badge badge-decided">Решено, 0028</span></p>
+          <div class="grid grid-3">
+            <div class="card mode">
+              <p class="nodes" aria-hidden="true"><span class="node primary">LXC</span></p>
+              <h3>Simple</h3>
+              <p>Всё в одном LXC. Нет mesh-сети и нет etcd. Службы данных встроены в машину.</p>
+            </div>
+            <div class="card mode">
+              <p class="nodes" aria-hidden="true"><span class="node primary">основной</span><span class="node">резервный</span></p>
+              <h3>Cloud simple</h3>
+              <p>База данных реплицируется с основного узла на резервный; файлы приложения в одном LXC. Переключение при отказе выполняется вручную.</p>
+            </div>
+            <div class="card mode">
+              <p class="nodes" aria-hidden="true"><span class="node primary">узел</span><span class="node">узел</span><span class="node voter">арбитр</span></p>
+              <h3>Cloud advanced</h3>
+              <p>Не менее трёх LXC, кворум etcd и репликация каталогов. Три площадки или две плюс внешний арбитр.</p>
+            </div>
+          </div>
+          <ul>
+            <li><strong>Основной узел создаёт то, что нужно реплике:</strong> ключ, пароль и конечную точку WireGuard. Реплика всё равно настраивается на самой реплике.</li>
+            <li><strong>Когда все три узла cloud advanced находятся на одном хосте,</strong> установщик сообщает об этом одной строкой: три копии на одном хосте отказывают вместе.</li>
+            <li><strong>Установка через обнаружение.</strong> В режиме cloud advanced новый узел запрашивает две вещи: адрес одного узла mesh-сети и секрет для входа. Он читает реестр, перечисляет то, что существует, например MariaDB, Redis и два Nginx, а оператор выбирает, что эта машина будет использовать. Реальных усилий требует только первое устройство mesh-сети. <span class="badge badge-decided">Решено, 0026</span></li>
+          </ul>
+        </section>
+
+        <section id="mesh" aria-labelledby="mesh-title">
+          <h2 id="mesh-title">Mesh-сеть является основой, а не дополнением</h2>
+          <p><span class="badge badge-live">Два узла объединяются, в выпуске 2026-11-10</span> <span class="badge badge-partial">WireGuard в Core; остальное решено, 0024</span></p>
+          <ul class="checks">
+            <li><strong>WireGuard поставляется в Keel Core,</strong> поэтому каждое устройство может войти в mesh-сеть, даже когда оно одно. <code>keel network wireguard key</code> выводит открытый ключ этого узла и никогда не выводит закрытый.</li>
+            <li><strong>Туннели открываются изнутри наружу,</strong> поэтому узлу за NAT или межсетевым экраном нужен только исходящий UDP.</li>
+            <li><strong>Сначала IPv6.</strong> Собственный IPv6 идёт напрямую между узлами, от <code>2001:db8:a::10</code> к <code>2001:db8:c::10</code>. Узлы только с IPv4 входят через точку встречи, которая выполняет трансляцию с NAT64.</li>
+            <li><strong>Точки встречи</strong> представляют собой узлы с настоящим внешним подключением и фиксированной адресацией.</li>
+            <li><strong>Адрес службы в mesh-сети,</strong> пока только для устройств баз данных. WireGuard работает на уровне 3 без ARP, поэтому адрес представляет собой маршрут <code>/128</code> в <code>AllowedIPs</code>, который контроллер переносит на активный узел. Репликация и трафик между узлами всегда используют реальные адреса узлов.</li>
+          </ul>
+          <div class="callout">
+            <strong>Состояние на 3 октября 2026 года</strong>
+            <p>Фаза 5 началась. Два узла Keel Web в разных местах объединены через оверлей WireGuard, который объявлен в спецификации экземпляра каждого узла и подтверждён через окно безопасности сети. Далее идёт присоединение одной командой: <code>keel mesh invite</code> на узле mesh-сети, затем <code>keel mesh join</code> на новом узле (решение 0048), а etcd формируется, когда присоединяется третий узел.</p>
+            <p><strong>10 ноября 2026 года.</strong> Присоединение одной командой есть в keel. Каждое приложение выпуска 2026-11-10 прошло тест cloud simple (2 узла на 2 площадках) и тест cloud advanced (2 узла и свидетель).</p>
+          </div>
+          <p class="hint">Открытый вопрос: замена HubDNS для узлов за NAT, у которых меняется префикс IPv6. Вероятный вариант: оверлей PowerDNS, который получает данные из etcd. Это ещё не решено.</p>
+        </section>
+
+        <section id="registry" aria-labelledby="registry-title">
+          <h2 id="registry-title">etcd служит реестром mesh-сети</h2>
+          <p><span class="badge badge-decided">Решено, 0025; фаза 5</span></p>
+          <ul>
+            <li>Каждое устройство объявляет себя в etcd: что оно предлагает, где оно находится и его площадку, которая служит меткой зоны доступности.</li>
+            <li>etcd служит только уровнем управления. Он хранит состояние кластера и никогда не хранит данные приложений; несколько записей в минуту выдерживают задержку 30 мс туда и обратно.</li>
+            <li>Для кворума нужно нечётное число голосующих. Два узла не могут провести выборы, поэтому для автоматического переключения при отказе нужен третий голос.</li>
+            <li>Метки площадок обязательны: две реплики одних и тех же данных никогда не размещаются на одной площадке.</li>
+            <li>etcd поставляется остановленным, поэтому простая установка никогда его не запускает, и cloud simple тоже.</li>
+          </ul>
+        </section>
+
+        <section id="failover" aria-labelledby="failover-title">
+          <h2 id="failover-title">Базы данных: основной узел и горячий резерв</h2>
+          <p>PostgreSQL, MariaDB и Redis являются отдельными устройствами, которые работают парами из основного и резервного узла. Пара MariaDB, с начальным заполнением реплики и репликой только для чтения, в основном готова в keel 0.11, а <code>keel database promote</code> вручную делает реплику основным узлом. <span class="badge badge-partial">Частично готово; фаза 2</span></p>
+          <ul>
+            <li><strong>Резервный узел горячий и не обслуживает трафик,</strong> пока его не повысят.</li>
+            <li><strong>Репликация синхронная:</strong> фиксация подтверждается только после того, как резервный узел её получил. PostgreSQL использует <code>synchronous_commit</code>; MariaDB использует полусинхронную репликацию и ждёт, пока резервный узел получит транзакцию, но не применит её.</li>
+            <li><strong>Переключение при отказе решает оператор</strong> в режиме cloud simple, где два узла не могут провести выборы. В режиме cloud advanced выборы проводят сами узлы.</li>
+          </ul>
+          <h3>Выбирает оператор, когда создаётся набор</h3>
+          <div class="table-wrap" role="region" aria-label="Прокручиваемая таблица" tabindex="0">
+            <table>
+              <thead><tr><th scope="col">Выбор</th><th scope="col">Варианты</th><th scope="col">По умолчанию</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Переключение при отказе: реплика берёт работу на себя, когда основной узел потерян</th><td>автоматически, вручную</td><td>автоматически, работает только при наличии трёх голосующих</td></tr>
+                <tr><th scope="row">Возврат: старый основной узел возвращается как реплика</th><td>автоматически, вручную</td><td>вручную; автоматический вариант сначала сохраняет копию того, что было на узле</td></tr>
+                <tr><th scope="row">Обратное переключение: роль основного узла возвращается на исходный узел</th><td>автоматически, вручную, никогда</td><td>вручную</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Автоматическое обратное переключение является целью: Keel реализует его так, чтобы этот выбор работал, с одним жёстким условием: роль возвращается только после того, как исходный основной узел полностью догнал то, что записал резервный узел, пока был основным. <span class="badge badge-goal">Цель, фазы 2 и 5</span></p>
+        </section>
+
+        <section id="directories" aria-labelledby="directories-title">
+          <h2 id="directories-title">Репликация каталогов</h2>
+          <p><span class="badge badge-decided">Решено, 0032; фаза 5</span></p>
+          <ul>
+            <li>Общая служба mesh-сети, которую предоставляет оверлей Syncthing, в режиме cloud advanced.</li>
+            <li>Каждое устройство объявляет пути своего постоянного состояния, <code>replicate:</code>, и то, что надо исключить, <code>exclude:</code>: сессии, кеши, временные файлы, блокировки, журналы и индексы, которые можно перестроить.</li>
+            <li>При одном пишущем узле папки работают только на отправку на основном узле и только на приём на резервном, и меняются местами при повышении на том же шаге, на котором повышается база данных.</li>
+            <li>Сессии хранятся в базе данных или в Redis, но никогда в реплицируемом каталоге, а данные с собственной репликацией, например база данных или поисковый индекс, никогда не реплицируются файлами.</li>
+          </ul>
+        </section>
+
+        <section id="backup" aria-labelledby="backup-title">
+          <h2 id="backup-title">Резервное копирование и объектное хранилище</h2>
+          <p><span class="badge badge-decided">Решено, 0037 и 0038; фаза 7</span></p>
+          <ul>
+            <li><strong>Keel Backup</strong> является устройством: хранилище и служба ключей, которые можно установить как LXC или VM. TKLBAM остаётся клиентом, с абстракцией хранилища, чтобы он работал с Keel Backup. Образы выпуска 2026-11-10 не содержат ни TKLBAM, ни агента TurnKey Hub; Keel Backup и Keel Cloud заменят их позже.</li>
+            <li><strong>Вне площадки по правилу.</strong> Место назначения резервной копии никогда не находится на той же площадке, что и её данные: установщик отказывает, а в простой установке громко предупреждает.</li>
+            <li><strong>Копия снимается с резервного узла,</strong> поэтому основной узел не платит за неё ресурсами.</li>
+            <li><strong>Восстановления периодически проверяются</strong> в одноразовом контейнере, а результат сообщается в etcd.</li>
+            <li><strong>Объектное хранилище на Garage,</strong> которое рассчитано на узлы с неравными каналами, с зонами, сопоставленными меткам площадок, и коэффициентом репликации 3 по трём зонам. Это рекомендуемое место для медиафайлов, вложений и резервных копий.</li>
+          </ul>
+        </section>
+
+        <section id="monitoring" aria-labelledby="monitoring-title">
+          <h2 id="monitoring-title">Мониторинг</h2>
+          <p><span class="badge badge-decided">Решено, 0040</span></p>
+          <ul>
+            <li>Monit следит за каждой машиной и перезапускает то, что может, с ограничением на каждый процесс, чтобы о цикле перезапусков сообщалось, а не скрывалось. Его проверки создаются из манифеста.</li>
+            <li>Агент записывает краткую сводку состояния Monit в ключ узла в реестре; представление площадки строится поверх etcd, а узел, который перестал записывать свою сводку, и есть узел, который не может сообщить о себе сам.</li>
+            <li>Prometheus необязателен; тот же агент может его предоставить.</li>
+          </ul>
+        </section>
+
+        <section id="limits" aria-labelledby="limits-title">
+          <h2 id="limits-title">Чего это не обещает</h2>
+          <ul>
+            <li>Каждая фиксация платит задержкой до резервного узла и обратно. MariaDB переходит на асинхронную репликацию, когда подтверждение не приходит вовремя, а основной узел PostgreSQL с одним синхронным резервным узлом прекращает фиксации, пока резервный узел недоступен. Политика тайм-аутов для обоих ещё не написана.</li>
+            <li>Внешние клиенты находят службу через DNS с проверкой работоспособности, а DNS следует за переключением при отказе несколько минут; некоторые резолверы игнорируют малые TTL.</li>
+            <li>В контейнере LXC нет сторожевого таймера, поэтому изоляция зависит от того, что процесс сам вовремя понизит себя. У VM он может быть.</li>
+            <li>Keel настраивает роль каждого узла. Он не проектирует структуру базы данных или схему разделов.</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
+          <p>Составные устройства со встроенной mesh-сетью на Debian 13. Сначала IPv6, декларативная настройка. Независимый форк TurnKey Linux 19.</p>
+        </div>
+        <nav aria-label="Сайт">
+          <h2>Сайт</h2>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="start.html">С чего начать</a></li>
+            <li><a href="appliances.html">Устройства</a></li>
+            <li><a href="architecture.html">Архитектура</a></li>
+            <li><a href="security.html">Безопасность</a></li>
+            <li><a href="cloud.html">Облако &amp; репликация</a></li>
+            <li><a href="packages.html">Пакеты и Debian</a></li>
+            <li><a href="community.html">Сообщество</a></li>
+            <li><a href="roadmap.html">План развития</a></li>
+            <li><a href="guidelines.html">Правила</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Исходный код">
+          <h2>Исходный код</h2>
+          <ul>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop, исходный код</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux, зеркало</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">Тема на форуме Proxmox</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel, спецификация и команда</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">Трекер</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">План развития, tracker#46</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="legal">Keel Linux совместим с устройствами TurnKey Linux. TurnKey Linux является товарным знаком его владельцев; Keel Linux является независимым проектом.</p>
+    </div>
+  </footer>
+</body>
+</html>

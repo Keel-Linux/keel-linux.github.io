@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sécurité, Keel Linux</title>
+  <meta name="description" content="Comment les appliances Keel Linux sont sécurisées par défaut : des images sans clés partagées, CrowdSec, un WAF et Anubis devant chaque application web, et chaque port déclaré loopback, mesh ou public.">
+  <link rel="canonical" href="https://keellinux.org/fr/security.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://keellinux.org/security.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://keellinux.org/pt-br/security.html">
+  <link rel="alternate" hreflang="es" href="https://keellinux.org/es/security.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://keellinux.org/zh-cn/security.html">
+  <link rel="alternate" hreflang="fr" href="https://keellinux.org/fr/security.html">
+  <link rel="alternate" hreflang="ru" href="https://keellinux.org/ru/security.html">
+  <link rel="alternate" hreflang="ar" href="https://keellinux.org/ar/security.html">
+  <link rel="alternate" hreflang="x-default" href="https://keellinux.org/security.html">
+  <!-- /i18n:alternates -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F9FC">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07182B">
+  <link rel="icon" type="image/svg+xml" href="../assets/keel-mark.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../assets/keel-mark-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Keel Linux">
+  <meta property="og:url" content="https://keellinux.org/fr/security.html">
+  <meta property="og:title" content="Sécurité de Keel Linux : sécurisé par défaut">
+  <meta property="og:description" content="Pas de clés partagées dans les images, CrowdSec, un WAF et Anubis, et chaque port déclaré loopback, mesh ou public.">
+  <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
+  <meta property="og:image:alt" content="Le logo de Keel Linux">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sécurité de Keel Linux : sécurisé par défaut">
+  <meta name="twitter:description" content="Pas de clés partagées dans les images, CrowdSec, un WAF et Anubis, et chaque port déclaré loopback, mesh ou public.">
+  <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
+  <link rel="stylesheet" href="../style.css?v=2026120401">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.className += " js";
+      try {
+        var saved = localStorage.getItem("keel-theme");
+        if (saved === "light" || saved === "dark") { root.setAttribute("data-theme", saved); }
+      } catch (e) {}
+      if (window.matchMedia && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+        root.className += " js-motion";
+        setTimeout(function () { if (!window.keelReady) { root.className = root.className.replace(" js-motion", ""); } }, 2500);
+      }
+    })();
+  </script>
+  <script defer src="../assets/js/site.js?v=2026120401"></script>
+  <script defer data-domain="keellinux.org" src="https://analytics.pop.coop/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js"></script>
+  <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Keel Linux, accueil">
+        <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
+        <span>Keel Linux</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Menu principal">
+        <ul>
+          <li><a href="start.html">Commencer ici</a></li>
+          <li><a href="appliances.html">Appliances</a></li>
+          <li><a href="architecture.html">Architecture</a></li>
+          <li><a href="security.html" aria-current="page">Sécurité</a></li>
+          <li><a href="cloud.html">Cloud &amp; réplication</a></li>
+          <li><a href="roadmap.html">Feuille de route</a></li>
+          <li><a href="community.html">Communauté</a></li>
+        </ul>
+      </nav>
+      <!-- i18n:menu -->
+      <details class="lang-menu">
+        <summary class="icon-btn" aria-label="Langue: Français" title="Langue"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>FR</span></summary>
+        <ul aria-label="Langue">
+          <li><a href="../security.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="../pt-br/security.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="../es/security.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="../zh-cn/security.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+          <li><a href="../fr/security.html" hreflang="fr" lang="fr" aria-current="page">Français</a></li>
+          <li><a href="../ru/security.html" hreflang="ru" lang="ru">Русский</a></li>
+          <li><a href="../ar/security.html" hreflang="ar" lang="ar">العربية</a></li>
+        </ul>
+      </details>
+      <!-- /i18n:menu -->
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Changer de thème" data-label-light="Passer au thème clair" data-label-dark="Passer au thème sombre" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Ouvrir le menu" data-label-open="Ouvrir le menu" data-label-close="Fermer le menu" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- i18n:notice -->
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>Cette traduction n'a pas encore été relue par une personne de langue maternelle française. <a href="../security.html" hreflang="en">La page en anglais</a> fait référence.</p></div></aside>
+    <!-- /i18n:notice -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="wrap">
+        <p class="crumbs"><a href="index.html">Accueil</a> / Sécurité</p>
+        <span class="eyebrow">Sécurité</span>
+        <h1 id="page-title">Sécurisé par défaut, et clair sur ce qui est construit</h1>
+        <p class="lead">Dans Keel, la sécurité est un ensemble de réglages par défaut dont l'opérateur n'a pas à se souvenir : aucun secret partagé dans une image, un filtre devant chaque application web, et aucun port ouvert que personne n'a déclaré. Chaque partie ci-dessous indique si elle est dans le code, ou décidée et inscrite dans la feuille de route.</p>
+      </div>
+    </section>
+
+    <div class="wrap doc">
+      <nav class="toc" aria-label="Sur cette page">
+        <h2>Sur cette page</h2>
+        <ol>
+          <li><a href="#identity">Clés et identité</a></li>
+          <li><a href="#pipeline">Le chemin des requêtes</a></li>
+          <li><a href="#modes">Ce que chaque mode active</a></li>
+          <li><a href="#exposure">Classes d'exposition</a></li>
+          <li><a href="#network">Changements réseau</a></li>
+          <li><a href="#secrets">Secrets</a></li>
+          <li><a href="#supply">D'où viennent les paquets</a></li>
+        </ol>
+      </nav>
+
+      <div class="prose">
+        <section id="identity" aria-labelledby="identity-title">
+          <h2 id="identity-title">Clés et identité : aucune dans l'image</h2>
+          <p>Une image qui porte une clé privée donne cette clé à toute personne qui la télécharge. Keel les retire à trois endroits, pour qu'aucun ne dépende d'un autre qu'on aurait oublié. <span class="badge badge-live">Dans la publication 2026-11-10</span></p>
+          <ul class="checks">
+            <li><strong>Le build les retire.</strong> Les clés d'hôte SSH, la clé et le certificat TLS, la clé de Webmin et la paire snakeoil sont retirés avant l'export d'une couche, et chaque couche est exportée avec un machine-id vide.</li>
+            <li><strong>L'export les refuse.</strong> L'export de couche audite l'arborescence et refuse celle qui contient encore une clé privée.</li>
+            <li><strong>Une analyse vérifie chaque couche et chaque image.</strong> Elle vérifie qu'aucune ne porte de clés d'hôte SSH, de clés privées TLS, de certificat Webmin ni de clés snakeoil, à chaque build.</li>
+            <li><strong>Chaque démarrage les remplace.</strong> Une unité qui s'exécute avant SSH, Webmin, les serveurs web et PostgreSQL génère ce qui manque et remplace toute clé figurant dans la liste des clés publiées.</li>
+          </ul>
+          <div class="callout">
+            <strong>Corrigé</strong>
+            <p>Les images et couches de test publiées avant la correction portaient des clés créées au moment du build. Elles ont été retirées le 2 octobre 2026 et remplacées par des reconstructions signées qui passent l'analyse ; l'<a href="https://mirror.keellinux.org/WITHDRAWN.txt">avis sur le miroir</a> explique comment donner ses propres clés à une machine créée à partir d'une ancienne image. Le build de l'ISO laisse maintenant aussi le machine-id vide (<a href="https://github.com/Keel-Linux/tracker/issues/24">tracker#24</a>).</p>
+          </div>
+        </section>
+
+        <section id="pipeline" aria-labelledby="pipeline-title">
+          <h2 id="pipeline-title">Le chemin des requêtes</h2>
+          <p>Keel Web est une appliance indépendante et la base de chaque appliance web : Nginx, le WAF Coraza et Anubis. Dans une installation avancée, une requête les traverse dans un ordre fixe. <span class="badge badge-decided">Décidé, 0029 et 0030 ; phases 1 et 3</span></p>
+          <figure class="pipeline" data-module="pipeline" data-src="../assets/js/pipeline.js?v=2026120401" style="margin:1.5rem 0">
+            <div class="pipeline-stage"><canvas aria-hidden="true"></canvas></div>
+            <ol class="pipeline-steps">
+              <li><strong>Internet</strong>Une requête arrive, en IPv6 d'abord.</li>
+              <li><strong>CrowdSec</strong>Bannit d'abord les adresses malveillantes connues, avec son bouncer de pare-feu.</li>
+              <li><strong>Nginx + WAF</strong>Termine TLS, sert les fichiers statiques et exécute Coraza en ligne avec l'OWASP Core Rule Set.</li>
+              <li><strong>Anubis</strong>Preuve de travail, derrière Nginx et jamais en bordure. Googlebot et Bingbot en sont exemptés.</li>
+              <li><strong>Application</strong>Seul ce qui a passé les barrières l'atteint.</li>
+            </ol>
+            <figcaption class="pipeline-foot">
+              <span><i class="ban" aria-hidden="true"></i>banni par CrowdSec</span>
+              <span><i class="waf" aria-hidden="true"></i>refusé par le WAF</span>
+              <span><i class="pow" aria-hidden="true"></i>mis à l'épreuve par Anubis</span>
+              <span><i class="ok" aria-hidden="true"></i>robot exempté</span>
+              <span>Une illustration, pas une mesure.</span>
+            </figcaption>
+          </figure>
+          <h3>Pourquoi cet ordre</h3>
+          <ul>
+            <li><strong>CrowdSec bannit en premier,</strong> donc une adresse déjà connue comme hostile ne coûte rien de plus. Il est livré dans Keel Core, installé dans chaque mode et désactivé dans une installation simple.</li>
+            <li><strong>Le WAF s'exécute dans Nginx.</strong> Sa vérification de santé ne regarde pas s'il est chargé mais s'il bloque : une charge de test du Core Rule Set doit recevoir un 403. Si le connecteur Nginx de Coraza se révèle inutilisable, les solutions de repli connues sont ModSecurity v3 avec le même Rule Set, ou Coraza en proxy ; en choisir une serait une nouvelle décision.</li>
+            <li><strong>Anubis se place derrière Nginx.</strong> Il écoute uniquement sur la loopback, et une seule clé de signature est partagée par tous les nœuds d'un ensemble, donc une bascule n'oblige pas chaque visiteur à résoudre de nouveau le défi.</li>
+          </ul>
+        </section>
+
+        <section id="modes" aria-labelledby="modes-title">
+          <h2 id="modes-title">Ce que chaque mode d'installation active</h2>
+          <p>L'image est la même dans chaque mode ; le mode décide de ce qui s'exécute. Voici les états par défaut des manifestes version 1 de Keel Core et de Keel Web. <span class="badge badge-decided">Décidé, 0041</span></p>
+          <div class="table-wrap" role="region" aria-label="Tableau défilant" tabindex="0">
+            <table>
+              <thead><tr><th scope="col">Overlay</th><th scope="col">Appliance</th><th scope="col">Simple</th><th scope="col">Cloud simple</th><th scope="col">Cloud advanced</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">installer</th><td>Core</td><td><span class="state state-on">activé</span></td><td><span class="state state-on">activé</span></td><td><span class="state state-on">activé</span></td></tr>
+                <tr><th scope="row">wireguard</th><td>Core</td><td><span class="state state-off">désactivé</span></td><td><span class="state state-on">activé</span></td><td><span class="state state-on">activé</span></td></tr>
+                <tr><th scope="row">etcd</th><td>Core</td><td><span class="state state-off">désactivé</span></td><td><span class="state state-off">désactivé</span></td><td><span class="state state-on">activé</span></td></tr>
+                <tr><th scope="row">crowdsec</th><td>Core</td><td><span class="state state-off">désactivé</span></td><td><span class="state state-on">activé</span></td><td><span class="state state-on">activé</span></td></tr>
+                <tr><th scope="row">nginx</th><td>Web</td><td><span class="state state-on">activé</span></td><td><span class="state state-on">activé</span></td><td><span class="state state-on">activé</span></td></tr>
+                <tr><th scope="row">coraza</th><td>Web</td><td><span class="state state-off">désactivé</span></td><td><span class="state state-on">activé</span></td><td><span class="state state-on">activé</span></td></tr>
+                <tr><th scope="row">anubis</th><td>Web</td><td><span class="state state-off">désactivé</span></td><td><span class="state state-on">activé</span></td><td><span class="state state-on">activé</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Un opérateur peut s'écarter d'une valeur par défaut sur une machine, dans la spec. Un overlay désactivé reste installé, donc l'activer est une modification de la spec, pas une nouvelle image.</p>
+          <p>Dans la publication 2026-11-10, Keel Web en mode simple sert HTTPS dès l'installation avec le propre certificat de la machine, une page d'attente Keel et des pages d'erreur Keel. Let's Encrypt se configure depuis la console, prérempli à partir de la spec d'instance. <span class="badge badge-live">Dans la publication 2026-11-10</span></p>
+        </section>
+
+        <section id="exposure" aria-labelledby="exposure-title">
+          <h2 id="exposure-title">Chaque port a une classe d'exposition</h2>
+          <p>Chaque port en écoute d'un manifeste porte l'une des trois classes, et le pare-feu en est dérivé au lieu d'être écrit à la main. Un port est réservé dans toute la chaîne d'appliances, quel que soit son état, car un opérateur peut activer un overlay désactivé. <span class="badge badge-decided">Décidé, 0041</span></p>
+          <div class="callout warn">
+            <strong>Avis 2026-11-23 : aucune règle de pare-feu entrant</strong>
+            <p>Un nœud créé à partir d'une image publiée ne charge aucun filtre de paquets entrants au démarrage, dans chaque mode d'installation. Un service qui écoute sur une adresse publique est joignable depuis le réseau, et dans les modes cloud, un hôte sur le même lien peut joindre le port de base de données d'une paire sur son adresse interne. L'<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/advisories/2026-11-23-no-inbound-firewall.md">avis</a> liste les versions concernées et donne une solution provisoire testée avec le pare-feu de Proxmox VE. La correction dans <code>keel</code> est en cours, sans date.</p>
+          </div>
+          <div class="grid grid-3">
+            <div class="card"><span class="state state-off">loopback</span><h3>Loopback</h3><p>Uniquement la machine elle-même : postfix sur le port 25, Anubis derrière Nginx.</p></div>
+            <div class="card"><span class="state state-on">mesh</span><h3>Maillage</h3><p>Uniquement les autres nœuds, par WireGuard : etcd sur 2379 et 2380.</p></div>
+            <div class="card"><span class="state" style="background:var(--accent-soft);color:var(--accent-text)">public</span><h3>Public</h3><p>Tout le monde : SSH sur 22, le shell web sur 12320, Webmin sur 12321, Nginx sur 80 et 443.</p></div>
+          </div>
+<pre class="code" tabindex="0" aria-label="Le manifeste de l'overlay nginx"><span class="c"># /usr/share/keel/overlays/nginx.yaml, from keel-overlay-nginx</span>
+<span class="k">manifest_version:</span> 1
+<span class="k">kind:</span> overlay
+<span class="k">name:</span> nginx
+<span class="k">processes:</span>
+  - <span class="k">name:</span> nginx
+    <span class="k">unit:</span> nginx.service
+    <span class="k">listen:</span>
+      - {port: 80, protocol: tcp, <span class="k">expose:</span> <span class="s">public</span>}
+      - {port: 443, protocol: tcp, <span class="k">expose:</span> <span class="s">public</span>}
+<span class="k">checks:</span>
+  - {name: nginx, process: nginx, type: http, address: loopback, port: 80,
+     path: /keel-health, expect: 204, on_failure: restart}</pre>
+        </section>
+
+        <section id="network" aria-labelledby="network-title">
+          <h2 id="network-title">Des changements réseau qui s'annulent d'eux-mêmes</h2>
+          <p>Une machine joignable uniquement par SSH n'est qu'à un mauvais changement réseau de devenir injoignable. <span class="badge badge-live">Dans keel</span></p>
+          <ul>
+            <li>Sur une VM, un changement réseau fait par <code>keel spec apply --system</code> est annulé de lui-même, sauf si <code>keel network confirm</code> arrive depuis une nouvelle session sur la nouvelle configuration. Dans un conteneur LXC, l'hôte gère le réseau ; Keel le compare et ne le modifie pas.</li>
+            <li>L'overlay WireGuard est appliqué avec la même fenêtre de confirmation. La seule exception, décidée dans 0029, est le déplacement de l'adresse de service d'une appliance de base de données sur le maillage, qui ne change ni la liaison montante du nœud ni sa propre adresse d'overlay.</li>
+            <li>Le réseau se modifie dans la console ou en ligne de commande, jamais par Webmin, qui l'affiche en lecture seule.</li>
+          </ul>
+        </section>
+
+        <section id="secrets" aria-labelledby="secrets-title">
+          <h2 id="secrets-title">Les secrets sont des références, jamais des valeurs</h2>
+          <ul>
+            <li>La spec nomme un secret par le fichier qui le contient, et <code>keel spec validate</code> vérifie que le fichier existe avec le bon propriétaire et le bon mode.</li>
+            <li><code>keel inspect</code> et <code>keel diff</code> ne lisent jamais un secret, d'un côté comme de l'autre, et une clé WireGuard privée n'est jamais affichée.</li>
+            <li>Un manifeste déclare chaque secret par son nom avec une politique : s'il peut, doit ou ne doit jamais être généré, et si tous les nœuds d'un ensemble le partagent. Le primaire génère ce dont la réplique a besoin. <span class="badge badge-decided">Décidé, 0028 et 0041</span></li>
+          </ul>
+        </section>
+
+        <section id="supply" aria-labelledby="supply-title">
+          <h2 id="supply-title">D'où viennent les paquets</h2>
+          <p>Chaque image se reconstruit depuis l'archive propre du projet : un pool daté et figé, vérifié par le build avant d'être lu. Ce que Debian 13 ne fournit pas, Keel le construit depuis les sources et le signe dans le même dépôt : le connecteur Nginx de Coraza, Anubis et Garage. Anubis et Garage sont en cours d'empaquetage dans Debian, et Keel se coordonne avec ces travaux au lieu d'empaqueter en parallèle. <span class="badge badge-decided">Décidé, 0039</span></p>
+          <p>Les images de la publication 2026-11-10 sont construites uniquement à partir de Debian et de l'archive Keel, sans archive TurnKey. Un seul paquet fait exception : Keel Odoo prend wkhtmltox dans sa publication amont et vérifie son sha256. Les outils TurnKey que Keel utilise encore, turnkey-ssl, netinfo, conffile, sysinfo, version, tkl-installer et la colle dhcpcd, sont des forks Keel publiés dans cette archive, et turnkey-ssl ne livre plus de clé. <span class="badge badge-live">Dans la publication 2026-11-10</span></p>
+          <p>L'archive, <a href="https://archive.keellinux.org/">archive.keellinux.org</a>, a deux voies : <code>trixie-testing</code>, où tout arrive d'abord, et <code>trixie</code>, la voie stable. La promotion en stable est un acte du mainteneur. Les images et l'archive sont signées, et le trousseau est sur <a href="https://archive.keellinux.org/keel-archive-keyring.asc">archive.keellinux.org/keel-archive-keyring.asc</a>.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
+          <p>Des appliances composables et nativement en maillage sur Debian 13. IPv6 d'abord et déclaratives. Un fork indépendant de TurnKey Linux 19.</p>
+        </div>
+        <nav aria-label="Site">
+          <h2>Site</h2>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="start.html">Commencer ici</a></li>
+            <li><a href="appliances.html">Appliances</a></li>
+            <li><a href="architecture.html">Architecture</a></li>
+            <li><a href="security.html">Sécurité</a></li>
+            <li><a href="cloud.html">Cloud &amp; réplication</a></li>
+            <li><a href="packages.html">Paquets et Debian</a></li>
+            <li><a href="community.html">Communauté</a></li>
+            <li><a href="roadmap.html">Feuille de route</a></li>
+            <li><a href="guidelines.html">Règles</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Source">
+          <h2>Source</h2>
+          <ul>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop, la source</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux, le miroir</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">Fil du forum Proxmox</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel, la spec et la commande</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">Le tracker</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">Feuille de route, tracker#46</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="legal">Keel Linux est compatible avec les appliances TurnKey Linux. TurnKey Linux est une marque de ses propriétaires ; Keel Linux est un projet indépendant.</p>
+    </div>
+  </footer>
+</body>
+</html>

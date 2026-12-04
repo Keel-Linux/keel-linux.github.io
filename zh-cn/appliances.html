@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>应用设备，Keel Linux</title>
+  <meta name="description" content="面向 Proxmox VE 的 Keel Linux 应用设备：签名稳定通道中有 11 个应用，测试通道中有 2 个，另有 33 个正在开发。原生网状网络，跨站点复制，用 apt 升级。">
+  <link rel="canonical" href="https://keellinux.org/zh-cn/appliances.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://keellinux.org/appliances.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://keellinux.org/pt-br/appliances.html">
+  <link rel="alternate" hreflang="es" href="https://keellinux.org/es/appliances.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://keellinux.org/zh-cn/appliances.html">
+  <link rel="alternate" hreflang="fr" href="https://keellinux.org/fr/appliances.html">
+  <link rel="alternate" hreflang="ru" href="https://keellinux.org/ru/appliances.html">
+  <link rel="alternate" hreflang="ar" href="https://keellinux.org/ar/appliances.html">
+  <link rel="alternate" hreflang="x-default" href="https://keellinux.org/appliances.html">
+  <!-- /i18n:alternates -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F9FC">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07182B">
+  <link rel="icon" type="image/svg+xml" href="../assets/keel-mark.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../assets/keel-mark-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Keel Linux">
+  <meta property="og:url" content="https://keellinux.org/zh-cn/appliances.html">
+  <meta property="og:title" content="Keel Linux：面向 Proxmox VE 的 46 个应用设备">
+  <meta property="og:description" content="签名稳定通道中有 11 个应用，测试通道中有 2 个，另有 33 个正在开发。原生网状网络，跨站点复制，用 apt 升级。">
+  <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
+  <meta property="og:image:alt" content="Keel Linux 标志">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Keel Linux：面向 Proxmox VE 的 46 个应用设备">
+  <meta name="twitter:description" content="签名稳定通道中有 11 个应用，测试通道中有 2 个，另有 33 个正在开发。原生网状网络，跨站点复制，用 apt 升级。">
+  <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
+  <link rel="stylesheet" href="../style.css?v=2026120401">
+  <style>
+    .app-logo { width: 28px; height: 28px; display: inline-block; vertical-align: middle; margin-right: .5rem; opacity: .85; }
+    .card h3 .app-logo { margin-bottom: 2px; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .app-logo { filter: brightness(1.2); } }
+    :root[data-theme="dark"] .app-logo { filter: brightness(1.2); }
+
+    .roadmap-category { margin-top: 2rem; margin-bottom: .75rem; font-size: 1.05rem; font-weight: 600; letter-spacing: .02em; }
+    .roadmap-category:first-of-type { margin-top: 0; }
+
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; list-style: none; padding: 0; margin: 0 0 1.5rem; }
+
+    .card-compact { padding: 1rem 1.15rem; display: flex; align-items: flex-start; gap: .75rem; }
+    .card-compact .cc-icon { flex-shrink: 0; width: 36px; height: 36px; opacity: .8; margin-top: 2px; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .card-compact .cc-icon { filter: brightness(1.3); } }
+    :root[data-theme="dark"] .card-compact .cc-icon { filter: brightness(1.3); }
+    .card-compact .cc-text h4 { margin: 0 0 .15rem; font-size: .95rem; line-height: 1.3; }
+    .card-compact .cc-text p { margin: 0; font-size: .82rem; line-height: 1.4; opacity: .75; }
+  </style>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.className += " js";
+      try {
+        var saved = localStorage.getItem("keel-theme");
+        if (saved === "light" || saved === "dark") { root.setAttribute("data-theme", saved); }
+      } catch (e) {}
+      if (window.matchMedia && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+        root.className += " js-motion";
+        setTimeout(function () { if (!window.keelReady) { root.className = root.className.replace(" js-motion", ""); } }, 2500);
+      }
+    })();
+  </script>
+  <script defer src="../assets/js/site.js?v=2026120401"></script>
+  <script defer data-domain="keellinux.org" src="https://analytics.pop.coop/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js"></script>
+  <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Keel Linux，首页">
+        <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
+        <span>Keel Linux</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="主菜单">
+        <ul>
+          <li><a href="start.html">从这里开始</a></li>
+          <li><a href="appliances.html" aria-current="page">应用设备</a></li>
+          <li><a href="architecture.html">架构</a></li>
+          <li><a href="security.html">安全</a></li>
+          <li><a href="cloud.html">云 &amp; 复制</a></li>
+          <li><a href="roadmap.html">路线图</a></li>
+          <li><a href="community.html">社区</a></li>
+        </ul>
+      </nav>
+      <!-- i18n:menu -->
+      <details class="lang-menu">
+        <summary class="icon-btn" aria-label="语言: 简体中文" title="语言"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>中文</span></summary>
+        <ul aria-label="语言">
+          <li><a href="../appliances.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="../pt-br/appliances.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="../es/appliances.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="../zh-cn/appliances.html" hreflang="zh-CN" lang="zh-CN" aria-current="page">简体中文</a></li>
+          <li><a href="../fr/appliances.html" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="../ru/appliances.html" hreflang="ru" lang="ru">Русский</a></li>
+          <li><a href="../ar/appliances.html" hreflang="ar" lang="ar">العربية</a></li>
+        </ul>
+      </details>
+      <!-- /i18n:menu -->
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换主题" data-label-light="切换到浅色主题" data-label-dark="切换到深色主题" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="打开菜单" data-label-open="打开菜单" data-label-close="关闭菜单" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- i18n:notice -->
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>本译文尚未经母语人士审校。<a href="../appliances.html" hreflang="en">英文页面</a>为准。</p></div></aside>
+    <!-- /i18n:notice -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="wrap">
+        <p class="crumbs"><a href="index.html">首页</a> / 应用设备</p>
+        <span class="eyebrow">应用设备</span>
+        <h1 id="page-title">面向 Proxmox VE 的 46 个应用设备</h1>
+        <p class="lead">稳定通道有 11 个应用，每个应用都有一个签名的 LXC 模板和一个签名的 ISO，来自发布版 2026-12-03。测试通道另有 2 个应用：Nextcloud 和 NodeBB，来自发布版 2026-12-04。另有 33 个正在开发。每个应用设备都是原生网状网络的 Proxmox 容器，从第一天起就可以加入私有云。</p>
+      </div>
+    </section>
+
+    <section class="section" id="how-tested" aria-labelledby="how-tested-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">测试方法</span>
+          <h2 id="how-tested-title">镜像如何测试</h2>
+          <p class="lead">每个镜像在发布前都通过了验收测试（决策 0075）。该测试在 2 个站点 BR1 和 BR2 上安装镜像。</p>
+        </div>
+        <div class="grid grid-2">
+          <div class="card" data-reveal>
+            <h3 style="margin-top:0">测试做什么</h3>
+            <ul>
+              <li>它在 BR1 和 BR2 上用 2 种方式安装 LXC 模板：在控制台上回答问题，以及在启动前写好描述。</li>
+              <li>它在 BR1 和 BR2 的虚拟机中安装 ISO。</li>
+              <li>它安装 simple、cloud simple 和 cloud advanced 三种模式（决策 0076）。主节点在 BR1，副本在 BR2。</li>
+              <li>它检查每个节点的服务、网址和界面。</li>
+            </ul>
+          </div>
+          <div class="card" data-reveal data-reveal-delay="1">
+            <h3 style="margin-top:0">通过的条件</h3>
+            <ul>
+              <li>只有一轮中的每项检查都为绿色，该轮才为绿色。</li>
+              <li>镜像的每一轮都为绿色之前，不发布该镜像。</li>
+              <li>有云模式的应用有 8 轮：模板 6 轮，ISO 2 轮。其卡片给出检查项的数量。</li>
+              <li>Redis、ntfy 和 NodeBB 没有云模式，因此各有 6 轮：模板 4 轮，ISO 2 轮。</li>
+              <li>发布版 2026-12-03 包含 12 个新镜像的 90 轮，Core 19.0-16 使用 2026-11-27 的 8 轮，字节完全相同。</li>
+              <li>每个应用的页面有验收表和每一轮的界面截图。</li>
+            </ul>
+            <p class="refs"><a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0075-commissioning-test.md">决策 0075，验收测试</a><a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0076-installation-mode-screens.md">决策 0076，安装模式界面</a></p>
+          </div>
+        </div>
+        <div class="callout" data-reveal>
+          <strong>测试没有说明的内容</strong>
+          <p>在 cloud advanced 中，见证节点位于 BR1，因此 3 个 etcd 成员中有 2 个在同一站点。验收表给出检查项的数量，不给出故障切换时间，也不给出丢失写入的数量。下面的故障切换测试给出了这些数字，但它们使用的是较早的构建，不是稳定通道中的镜像。</p>
+          <p class="refs"><a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-17-lnmp-19.0-4-cross-site.md">证据：LNMP 19.0-4 和 LNPP 19.0-5</a><a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-08-mariadb-pair-real.md">证据：MariaDB 主备对</a><a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-14-postgresql-pair-real.md">证据：PostgreSQL 主备对</a><a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-19-odoo-19.0-11-keel-0.23.49.md">证据：Odoo 19.0-11</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="list" aria-labelledby="list-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">镜像</span>
+          <h2 id="list-title">每个应用设备一张卡片</h2>
+          <p class="lead">11 张卡片，稳定通道的每个应用一张，另有 2 张属于测试通道。每个版本和链接都是通道当前持有的镜像：稳定通道的发布版 2026-12-03，以及测试通道的发布版 2026-12-04。</p>
+        </div>
+        <div class="callout warn">
+            <strong>公告 2026-11-23：较早的镜像没有入站防火墙规则</strong>
+            <p>发布版 2026-12-03 之前的镜像在启动时不加载入站数据包过滤器。该<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/advisories/2026-11-23-no-inbound-firewall.md">公告</a>列出了受影响的版本，并给出一个用 Proxmox VE 防火墙的已测试临时措施。发布版 2026-12-03 的镜像在首次启动完成后加载 <code>keel</code> 的防火墙（决策 0097）：入站流量被丢弃，声明的端口除外。在此之前，首次启动防护覆盖 Web 端口和 Webmin。</p>
+        </div>
+        <ul class="grid grid-3">
+          <li class="card" id="core" data-reveal>
+            <div class="card-top">
+              <span><span class="badge badge-live">稳定</span> <span class="badge badge-live">已签名</span></span>
+              <span class="hint" style="margin:0">19.0-16</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/keel-mark.svg" alt="">Keel Core</h3>
+            <p>每个 Keel 应用设备的基础。</p>
+            <p><strong>组件。</strong>Debian 13、WireGuard、etcd、CrowdSec 和首次启动工具。</p>
+            <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。</p>
+            <p><strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试于 2026-11-27 和 2026-11-28 在 BR1 和 BR2 上运行了 8 轮，字节完全相同：397 项检查，全部通过。</p>
+            <p class="refs"><a href="https://keellinux.org/apps/core/">Keel Core 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-core/releases/tag/19.0-16">发布版 19.0-16</a><a href="https://mirror.keellinux.org/images/debian-13-keel-core_19.0-16_amd64.tar.zst">模板 19.0-16</a><a href="https://mirror.keellinux.org/images/debian-13-keel-core_19.0-16_amd64.iso">ISO 19.0-16</a></p>
+          </li>
+          <li class="card" id="web" data-reveal data-reveal-delay="1">
+            <div class="card-top">
+              <span><span class="badge badge-live">稳定</span> <span class="badge badge-live">已签名</span></span>
+              <span class="hint" style="margin:0">19.0-16</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/nginx.svg" alt="">Keel Web</h3>
+            <p>Web 应用设备下面的 Web 层。</p>
+            <p><strong>组件。</strong>nginx、Coraza WAF 和 Anubis，基于 Core。</p>
+            <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。</p>
+            <p><strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮：480 项检查，全部通过。</p>
+            <p class="refs"><a href="https://keellinux.org/apps/web/">Keel Web 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-web/releases/tag/19.0-16">发布版 19.0-16</a><a href="https://mirror.keellinux.org/images/debian-13-keel-web_19.0-16_amd64.tar.zst">模板 19.0-16</a><a href="https://mirror.keellinux.org/images/debian-13-keel-web_19.0-16_amd64.iso">ISO 19.0-16</a></p>
+          </li>
+          <li class="card" id="lnmp" data-reveal data-reveal-delay="2">
+            <div class="card-top">
+              <span><span class="badge badge-live">稳定</span> <span class="badge badge-live">已签名</span></span>
+              <span class="hint" style="margin:0">19.0-9</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/mariadb.svg" alt="">Keel LNMP</h3>
+            <p>PHP 应用的基础栈。</p>
+            <p><strong>组件。</strong>nginx、MariaDB 11.8 和 PHP-FPM 8.4，基于 Web。</p>
+            <p><strong>高可用。</strong>一个 MariaDB 主备对，使用半同步复制和一个 VIP。cloud advanced 另加一个 3 成员的 etcd。</p>
+            <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。</p>
+            <p><strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮：588 项检查，全部通过。</p>
+            <p class="refs"><a href="https://keellinux.org/apps/lnmp/">Keel LNMP 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-lnmp/releases/tag/19.0-9">发布版 19.0-9</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnmp_19.0-9_amd64.tar.zst">模板 19.0-9</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnmp_19.0-9_amd64.iso">ISO 19.0-9</a></p>
+          </li>
+          <li class="card" id="lnpp" data-reveal>
+            <div class="card-top">
+              <span><span class="badge badge-live">稳定</span> <span class="badge badge-live">已签名</span></span>
+              <span class="hint" style="margin:0">19.0-12</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/postgresql.svg" alt="">Keel LNPP</h3>
+            <p>Python 应用的基础栈。</p>
+            <p><strong>组件。</strong>nginx、PostgreSQL 17 和带 gunicorn 的 Python 3，基于 Web。</p>
+            <p><strong>高可用。</strong>一个 PostgreSQL 主备对，带一个只读备用节点和一个 VIP。cloud advanced 另加一个 3 成员的 etcd。</p>
+            <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。</p>
+            <p><strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮：508 项检查，全部通过。</p>
+            <p class="refs"><a href="https://keellinux.org/apps/lnpp/">Keel LNPP 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-lnpp/releases/tag/19.0-12">发布版 19.0-12</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnpp_19.0-12_amd64.tar.zst">模板 19.0-12</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnpp_19.0-12_amd64.iso">ISO 19.0-12</a></p>
+          </li>
+          <li class="card" id="postgresql" data-reveal data-reveal-delay="1">
+            <div class="card-top">
+              <span><span class="badge badge-live">稳定</span> <span class="badge badge-live">已签名</span></span>
+              <span class="hint" style="margin:0">19.0-12</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/postgresql.svg" alt="">Keel PostgreSQL</h3>
+            <p>作为独立应用设备的 PostgreSQL。</p>
+            <p><strong>组件。</strong>PostgreSQL 17，基于 Core。</p>
+            <p><strong>高可用。</strong>一个主节点和一个只读备用节点，同步提交和一个 VIP。cloud advanced 另加一个 3 成员的 etcd。</p>
+            <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。</p>
+            <p><strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮：421 项检查，全部通过。</p>
+            <p class="refs"><a href="https://keellinux.org/apps/postgresql/">Keel PostgreSQL 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-postgresql/releases/tag/19.0-12">发布版 19.0-12</a><a href="https://mirror.keellinux.org/images/debian-13-keel-postgresql_19.0-12_amd64.tar.zst">模板 19.0-12</a><a href="https://mirror.keellinux.org/images/debian-13-keel-postgresql_19.0-12_amd64.iso">ISO 19.0-12</a></p>
+          </li>
+          <li class="card" id="laravel" data-reveal data-reveal-delay="2">
+            <div class="card-top">
+              <span><span class="badge badge-live">稳定</span> <span class="badge badge-live">已签名</span></span>
+              <span class="hint" style="margin:0">19.0-10</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/laravel.svg" alt="">Keel Laravel</h3>
+            <p>Laravel 应用的基础。</p>
+            <p><strong>组件。</strong>Laravel 12，基于 LNMP：nginx、MariaDB 和 PHP-FPM 8.4，带 Composer、Node.js 和 npm。</p>
+            <p><strong>高可用。</strong>LNMP 的 MariaDB 主备对和 VIP。</p>
+            <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。</p>
+            <p><strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮：632 项检查，全部通过。</p>
+            <p class="refs"><a href="https://keellinux.org/apps/laravel/">Keel Laravel 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-laravel/releases/tag/19.0-10">发布版 19.0-10</a><a href="https://mirror.keellinux.org/images/debian-13-keel-laravel_19.0-10_amd64.tar.zst">模板 19.0-10</a><a href="https://mirror.keellinux.org/images/debian-13-keel-laravel_19.0-10_amd64.iso">ISO 19.0-10</a></p>
+          </li>
+          <li class="card" id="wordpress" data-reveal>
+            <div class="card-top">
+              <span><span class="badge badge-live">稳定</span> <span class="badge badge-live">已签名</span></span>
+              <span class="hint" style="margin:0">19.0-24</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/wordpress.svg" alt="">Keel WordPress</h3>
+            <p>运行在数据库主备对上的 WordPress 站点。</p>
+            <p><strong>组件。</strong>WordPress 7.1.4，基于 LNMP：nginx、MariaDB 和 PHP-FPM 8.4。</p>
+            <p><strong>高可用。</strong>LNMP 的 MariaDB 主备对和 VIP。</p>
+            <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。</p>
+            <p><strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮：530 项检查，全部通过。</p>
+            <p class="refs"><a href="https://keellinux.org/apps/wordpress/">Keel WordPress 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-wordpress/releases/tag/19.0-24">发布版 19.0-24</a><a href="https://mirror.keellinux.org/images/debian-13-keel-wordpress_19.0-24_amd64.tar.zst">模板 19.0-24</a><a href="https://mirror.keellinux.org/images/debian-13-keel-wordpress_19.0-24_amd64.iso">ISO 19.0-24</a></p>
+          </li>
+          <li class="card" id="odoo" data-reveal data-reveal-delay="1">
+            <div class="card-top">
+              <span><span class="badge badge-live">稳定</span> <span class="badge badge-live">已签名</span></span>
+              <span class="hint" style="margin:0">19.0-21</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/odoo.svg" alt="">Keel Odoo</h3>
+            <p>运行在数据库主备对上的 Odoo。</p>
+            <p><strong>组件。</strong>Odoo 18.0 Community，基于 LNPP：nginx 和 PostgreSQL 17。</p>
+            <p><strong>高可用。</strong>LNPP 的 PostgreSQL 主备对和 VIP。</p>
+            <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。</p>
+            <p><strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮：593 项检查，全部通过。</p>
+            <p class="refs"><a href="https://keellinux.org/apps/odoo/">Keel Odoo 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-odoo/releases/tag/19.0-21">发布版 19.0-21</a><a href="https://mirror.keellinux.org/images/debian-13-keel-odoo_19.0-21_amd64.tar.zst">模板 19.0-21</a><a href="https://mirror.keellinux.org/images/debian-13-keel-odoo_19.0-21_amd64.iso">ISO 19.0-21</a></p>
+          </li>
+          <li class="card" id="mariadb" data-reveal data-reveal-delay="2">
+            <div class="card-top">
+              <span><span class="badge badge-live">稳定</span> <span class="badge badge-live">已签名</span></span>
+              <span class="hint" style="margin:0">19.0-14</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/mariadb.svg" alt="">Keel MariaDB</h3>
+            <p>作为独立应用设备的 MariaDB。</p>
+            <p><strong>组件。</strong>MariaDB 11.8，基于 Core。</p>
+            <p><strong>高可用。</strong>一个主节点和一个只读副本，半同步复制和一个 VIP。cloud advanced 另加一个 3 成员的 etcd。</p>
+            <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。</p>
+            <p><strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮：487 项检查，全部通过。</p>
+            <p class="refs"><a href="https://keellinux.org/apps/mariadb/">Keel MariaDB 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-mariadb/releases/tag/19.0-14">发布版 19.0-14</a><a href="https://mirror.keellinux.org/images/debian-13-keel-mariadb_19.0-14_amd64.tar.zst">模板 19.0-14</a><a href="https://mirror.keellinux.org/images/debian-13-keel-mariadb_19.0-14_amd64.iso">ISO 19.0-14</a></p>
+          </li>
+          <li class="card" id="redis" data-reveal>
+            <div class="card-top">
+              <span><span class="badge badge-live">稳定</span> <span class="badge badge-live">已签名</span></span>
+              <span class="hint" style="margin:0">19.0-15</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/redis.svg" alt="">Keel Redis</h3>
+            <p>用于会话、队列和缓存的 Redis。</p>
+            <p><strong>组件。</strong>Redis 8.0，基于 Core。</p>
+            <p><strong>模式。</strong>simple。此镜像没有云模式。</p>
+            <p><strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 6 轮：176 项检查，全部通过。</p>
+            <p class="refs"><a href="https://keellinux.org/apps/redis/">Keel Redis 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-redis/releases/tag/19.0-15">发布版 19.0-15</a><a href="https://mirror.keellinux.org/images/debian-13-keel-redis_19.0-15_amd64.tar.zst">模板 19.0-15</a><a href="https://mirror.keellinux.org/images/debian-13-keel-redis_19.0-15_amd64.iso">ISO 19.0-15</a></p>
+          </li>
+          <li class="card" id="ntfy" data-reveal data-reveal-delay="1">
+            <div class="card-top">
+              <span><span class="badge badge-live">稳定</span> <span class="badge badge-live">已签名</span></span>
+              <span class="hint" style="margin:0">19.0-9</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/keel-mark.svg" alt="">Keel ntfy</h3>
+            <p>站点的告警服务器：它向手机发送消息。</p>
+            <p><strong>组件。</strong>ntfy 2.11，基于 Web。</p>
+            <p><strong>模式。</strong>simple。此镜像没有云模式。</p>
+            <p><strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 6 轮：246 项检查，全部通过。</p>
+            <p class="refs"><a href="https://keellinux.org/apps/ntfy/">Keel ntfy 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-ntfy/releases/tag/19.0-9">发布版 19.0-9</a><a href="https://mirror.keellinux.org/images/debian-13-keel-ntfy_19.0-9_amd64.tar.zst">模板 19.0-9</a><a href="https://mirror.keellinux.org/images/debian-13-keel-ntfy_19.0-9_amd64.iso">ISO 19.0-9</a></p>
+          </li>
+        </ul>
+        <p class="compose-note">稳定通道的 22 个镜像都已签名：11 个应用中每个应用的模板和 ISO。</p>
+        <h3 id="testing" data-reveal>测试通道</h3>
+        <p data-reveal>测试通道不作任何承诺。其镜像通过了同样的验收测试，并且已签名。</p>
+        <ul class="grid grid-3">
+          <li class="card" id="nextcloud" data-reveal>
+            <div class="card-top">
+              <span><span class="badge badge-partial">测试</span> <span class="badge badge-live">已签名</span></span>
+              <span class="hint" style="margin:0">19.0-6</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/nextcloud.svg" alt="">Keel Nextcloud</h3>
+            <p>文件同步、日历和联系人。</p>
+            <p><strong>组件。</strong>Nextcloud，基于 LNMP：nginx、MariaDB 和 PHP-FPM 8.4，每个节点上有 Redis。</p>
+            <p><strong>高可用。</strong>LNMP 的 MariaDB 主备对和 VIP。只有负责写入的节点提供服务（决策 0087）。</p>
+            <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。</p>
+            <p><strong>状态。</strong>测试发布版 2026-12-04，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮，全部通过。</p>
+            <p class="refs"><a href="https://git.pop.coop/Keel-Linux/keel-nextcloud/releases/tag/19.0-6">发布版 19.0-6</a><a href="https://mirror.keellinux.org/images/debian-13-keel-nextcloud_19.0-6_amd64.tar.zst">模板 19.0-6</a><a href="https://mirror.keellinux.org/images/debian-13-keel-nextcloud_19.0-6_amd64.iso">ISO 19.0-6</a></p>
+          </li>
+          <li class="card" id="nodebb" data-reveal data-reveal-delay="1">
+            <div class="card-top">
+              <span><span class="badge badge-partial">测试</span> <span class="badge badge-live">已签名</span></span>
+              <span class="hint" style="margin:0">19.0-11</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/keel-mark.svg" alt="">Keel NodeBB</h3>
+            <p>一个论坛。</p>
+            <p><strong>组件。</strong>NodeBB，基于 LNPP：nginx 和 PostgreSQL 17，Node.js 24 来自 Keel 软件包（决策 0082）。</p>
+            <p><strong>模式。</strong>simple。此镜像暂无云模式。</p>
+            <p><strong>状态。</strong>测试发布版 2026-12-04，已签名。验收测试在 BR1 和 BR2 上运行了 6 轮，全部通过。</p>
+            <p class="refs"><a href="https://git.pop.coop/Keel-Linux/keel-nodebb/releases/tag/19.0-11">发布版 19.0-11</a><a href="https://mirror.keellinux.org/images/debian-13-keel-nodebb_19.0-11_amd64.tar.zst">模板 19.0-11</a><a href="https://mirror.keellinux.org/images/debian-13-keel-nodebb_19.0-11_amd64.iso">ISO 19.0-11</a></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">开发中</span>
+          <h2 id="roadmap-title">路线图上的 33 个应用设备</h2>
+          <p class="lead">它们都将是原生网状网络的 Proxmox 容器，与当前镜像一样支持主备对、VIP 和 etcd。它们按类别列出，不按发布顺序。</p>
+        </div>
+
+        <h3 class="roadmap-category" data-reveal>基础设施 &amp; 网络</h3>
+        <ul class="grid-4">
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/tayga.svg" alt="">
+            <div class="cc-text"><h4>Tayga</h4><p>用于纯 IPv6 网络的 NAT64 网关</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/powerdns.svg" alt="">
+            <div class="cc-text"><h4>PowerDNS</h4><p>使用 PostgreSQL 的权威或递归 DNS</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/minio.svg" alt="">
+            <div class="cc-text"><h4>MinIO</h4><p>兼容 S3 的对象存储</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/grafana.svg" alt="">
+            <div class="cc-text"><h4>Grafana + Prometheus</h4><p>监控、指标和仪表盘</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/observium.svg" alt="">
+            <div class="cc-text"><h4>Observium</h4><p>带自动发现的网络监控</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/ansible.svg" alt="">
+            <div class="cc-text"><h4>Ansible</h4><p>自动化和配置管理</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/coturn.svg" alt="">
+            <div class="cc-text"><h4>COTURN</h4><p>用于 NAT 穿透的 TURN/STUN 中继</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/fileserver.svg" alt="">
+            <div class="cc-text"><h4>File Server</h4><p>Samba 和 NFS 文件共享</p></div>
+          </li>
+        </ul>
+
+        <h3 class="roadmap-category" data-reveal>身份、安全 &amp; 邮件</h3>
+        <ul class="grid-4">
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/vaultwarden.svg" alt="">
+            <div class="cc-text"><h4>Vaultwarden</h4><p>兼容 Bitwarden 的密码管理器</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/zitadel.svg" alt="">
+            <div class="cc-text"><h4>Zitadel</h4><p>身份和访问管理（IAM）</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/stalwart.svg" alt="">
+            <div class="cc-text"><h4>Stalwart + Bulwark</h4><p>带垃圾邮件和威胁过滤的邮件服务器</p></div>
+          </li>
+        </ul>
+
+        <h3 class="roadmap-category" data-reveal>通信 &amp; 协作</h3>
+        <ul class="grid-4">
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/jitsi.svg" alt="">
+            <div class="cc-text"><h4>Jitsi Meet</h4><p>带屏幕共享的视频会议</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/mattermost.svg" alt="">
+            <div class="cc-text"><h4>Mattermost</h4><p>团队消息和协作</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/simplex.svg" alt="">
+            <div class="cc-text"><h4>SimpleX + Tor</h4><p>使用洋葱路由的私密消息</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/etherpad.svg" alt="">
+            <div class="cc-text"><h4>Etherpad</h4><p>实时协作文本编辑器</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/fusionpbx.svg" alt="">
+            <div class="cc-text"><h4>FusionPBX</h4><p>基于 FreeSWITCH 的 PBX 和 VoIP</p></div>
+          </li>
+        </ul>
+
+        <h3 class="roadmap-category" data-reveal>联邦宇宙（ActivityPub）</h3>
+        <ul class="grid-4">
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/mastodon.svg" alt="">
+            <div class="cc-text"><h4>Mastodon</h4><p>联邦式社交网络</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/peertube.svg" alt="">
+            <div class="cc-text"><h4>PeerTube</h4><p>联邦式视频托管</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/loops.svg" alt="">
+            <div class="cc-text"><h4>Loops</h4><p>联邦式短视频分享</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/piefed.svg" alt="">
+            <div class="cc-text"><h4>PieFed</h4><p>联邦式链接聚合器</p></div>
+          </li>
+        </ul>
+
+        <h3 class="roadmap-category" data-reveal>CMS、教育 &amp; 维基</h3>
+        <ul class="grid-4">
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/moodle.svg" alt="">
+            <div class="cc-text"><h4>Moodle</h4><p>学习管理系统</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/mediawiki.svg" alt="">
+            <div class="cc-text"><h4>MediaWiki</h4><p>Wikipedia 背后的维基引擎</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/limesurvey.svg" alt="">
+            <div class="cc-text"><h4>LimeSurvey</h4><p>在线调查和问卷平台</p></div>
+          </li>
+        </ul>
+
+        <h3 class="roadmap-category" data-reveal>分析 &amp; 商业智能</h3>
+        <ul class="grid-4">
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/apachesuperset.svg" alt="">
+            <div class="cc-text"><h4>Apache Superset</h4><p>使用 Celery 的数据探索和可视化</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/plausible.svg" alt="">
+            <div class="cc-text"><h4>Plausible</h4><p>隐私优先的网站分析</p></div>
+          </li>
+        </ul>
+
+        <h3 class="roadmap-category" data-reveal>开发 &amp; 运行时</h3>
+        <ul class="grid-4">
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/forgejo.svg" alt="">
+            <div class="cc-text"><h4>Forgejo</h4><p>自托管 Git 代码托管平台</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/nodedotjs.svg" alt="">
+            <div class="cc-text"><h4>Node.js</h4><p>JavaScript 和 TypeScript 运行时</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/rubyonrails.svg" alt="">
+            <div class="cc-text"><h4>Ruby on Rails</h4><p>使用 PostgreSQL 的 Web 框架</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/django.svg" alt="">
+            <div class="cc-text"><h4>Django</h4><p>使用 PostgreSQL 的 Python Web 框架</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/apachetomcat.svg" alt="">
+            <div class="cc-text"><h4>Tomcat</h4><p>Java Web 应用服务器</p></div>
+          </li>
+        </ul>
+
+        <h3 class="roadmap-category" data-reveal>媒体、物联网 &amp; 数据库</h3>
+        <ul class="grid-4">
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/jellyfin.svg" alt="">
+            <div class="cc-text"><h4>Media Server</h4><p>Jellyfin 流媒体</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/zigbee2mqtt.svg" alt="">
+            <div class="cc-text"><h4>Zigbee2MQTT</h4><p>从 Zigbee 到 MQTT 的物联网网桥</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/apachecouchdb.svg" alt="">
+            <div class="cc-text"><h4>CouchDB</h4><p>内置复制的文档数据库</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="get" aria-labelledby="get-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">获取镜像</span>
+          <h2 id="get-title">下载、校验、创建容器</h2>
+          <p class="lead">Proxmox Web 界面的“模板”对话框不显示 Keel 模板。请使用 <code>keel-pve</code>，或从镜像站下载文件。命令与每个应用页面上的相同。</p>
+        </div>
+        <div class="prose">
+          <h3>使用 keel-pve</h3>
+          <p><code>keel-pve</code> 获取 Keel 模板的签名索引，并用它校验模板。从 Keel 软件仓库的 <code>trixie-testing</code> 套件安装 <code>keel-pve</code>。然后在 Proxmox 节点上运行以下命令：</p>
+          <pre class="code" tabindex="0" aria-label="用 keel-pve 下载 Keel LNMP 模板的命令"><span class="c"># example: Keel LNMP. Change keel-lnmp for another application.</span>
+keel-pve update
+keel-pve download local keel-lnmp</pre>
+          <h3>使用文件</h3>
+          <ol>
+            <li>从镜像站下载模板、它的 <code>.sha512</code> 和它的 <code>.sha512.asc</code>。</li>
+            <li>校验签名。</li>
+            <li>校验摘要。</li>
+            <li>将模板复制到 Proxmox 节点上的 <code>/var/lib/vz/template/cache/</code>。</li>
+            <li>创建容器。</li>
+          </ol>
+          <pre class="code" tabindex="0" aria-label="下载并校验 Keel LNMP 模板，然后创建容器的命令"><span class="c"># example: Keel LNMP 19.0-9. Change the names for another image.</span>
+M=https://mirror.keellinux.org/images
+F=debian-13-keel-lnmp_19.0-9_amd64.tar.zst
+curl -fLO $M/$F -O $M/$F.sha512 -O $M/$F.sha512.asc
+curl -fLO https://archive.keellinux.org/keel-images-keyring.asc
+
+sqv --keyring keel-images-keyring.asc $F.sha512.asc $F.sha512
+sha512sum -c $F.sha512
+
+cp $F /var/lib/vz/template/cache/
+pct create 200 local:vztmpl/$F --hostname lnmp \
+  --unprivileged 1 --features nesting=1 \
+  --net0 name=eth0,bridge=vmbr0,ip6=auto</pre>
+          <p><code>.sha512.asc</code> 文件包含两个签名：一个由仓库密钥签名，一个由镜像密钥签名。该命令使用镜像密钥环，因此 <code>sqv</code> 对仓库密钥输出“Missing key”。这是预期的结果。如果 <code>sqv</code> 输出指纹 <code>E71DB9C3CA6AC18075395CC3ED3A709C4F3E2F3C</code>，则签名有效。</p>
+          <p>启动容器，并在其控制台上以 root 登录。首次启动会在那里提出问题。</p>
+          <p>ISO 有同样的 3 个文件：把文件名中的 <code>.tar.zst</code> 改为 <code>.iso</code>。从 ISO 启动机器并安装。已安装系统的首次启动会提出与模板相同的问题。</p>
+          <p>cloud simple 需要同一应用设备的 2 个节点。cloud advanced 需要 2 个数据节点和 1 个见证节点。每个应用的页面都有每种模式的指南，每个节点一栏。<a href="cloud.html#failover">云页面</a>介绍了这些模式。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="help-title">
+      <div class="wrap">
+        <div class="cta" data-reveal>
+          <h2 id="help-title">测试镜像并告诉我们</h2>
+          <p>在 <a href="https://git.pop.coop/Keel-Linux">git.pop.coop</a> 或 <a href="https://github.com/Keel-Linux">GitHub</a> 上提交 issue 或拉取请求。一个桥接程序会在两者之间复制 issue、评论和拉取请求。您也可以在 <a href="https://forum.proxmox.com/threads/186841/">Proxmox 论坛帖子</a>中留言。</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://forum.proxmox.com/threads/186841/">Proxmox 论坛帖子</a>
+            <a class="btn btn-ghost" href="index.html#news">新闻</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
+          <p>基于 Debian 13 的可组合、原生网状网络的应用设备。IPv6 优先，声明式。TurnKey Linux 19 的独立分支。</p>
+        </div>
+        <nav aria-label="网站">
+          <h2>网站</h2>
+          <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="start.html">从这里开始</a></li>
+            <li><a href="appliances.html">应用设备</a></li>
+            <li><a href="architecture.html">架构</a></li>
+            <li><a href="security.html">安全</a></li>
+            <li><a href="cloud.html">云 &amp; 复制</a></li>
+            <li><a href="packages.html">软件包与 Debian</a></li>
+            <li><a href="community.html">社区</a></li>
+            <li><a href="roadmap.html">路线图</a></li>
+            <li><a href="guidelines.html">指南</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="源代码">
+          <h2>源代码</h2>
+          <ul>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop，源代码</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux，镜像</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">Proxmox 论坛帖子</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel，规范与命令</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">问题跟踪</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">路线图，tracker#46</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="legal">Keel Linux 与 TurnKey Linux 应用设备兼容。TurnKey Linux 是其所有者的商标；Keel Linux 是一个独立项目。</p>
+    </div>
+  </footer>
+</body>
+</html>

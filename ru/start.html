@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>С чего начать, Keel Linux</title>
+  <meta name="description" content="Начните работу с Keel Linux: получите подписанный образ стабильного канала, ответьте на вопросы первой загрузки, подключитесь через сеть доступа WireGuard, примените файл экземпляра и создайте облачный набор.">
+  <link rel="canonical" href="https://keellinux.org/ru/start.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://keellinux.org/start.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://keellinux.org/pt-br/start.html">
+  <link rel="alternate" hreflang="es" href="https://keellinux.org/es/start.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://keellinux.org/zh-cn/start.html">
+  <link rel="alternate" hreflang="fr" href="https://keellinux.org/fr/start.html">
+  <link rel="alternate" hreflang="ru" href="https://keellinux.org/ru/start.html">
+  <link rel="alternate" hreflang="ar" href="https://keellinux.org/ar/start.html">
+  <link rel="alternate" hreflang="x-default" href="https://keellinux.org/start.html">
+  <!-- /i18n:alternates -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F9FC">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07182B">
+  <link rel="icon" type="image/svg+xml" href="../assets/keel-mark.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../assets/keel-mark-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Keel Linux">
+  <meta property="og:url" content="https://keellinux.org/ru/start.html">
+  <meta property="og:title" content="Keel Linux: с чего начать">
+  <meta property="og:description" content="От загрузки до узла под вашим управлением: образ, первая загрузка, административный доступ через WireGuard, файл экземпляра и облачные режимы.">
+  <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
+  <meta property="og:image:alt" content="Знак Keel Linux">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Keel Linux: с чего начать">
+  <meta name="twitter:description" content="От загрузки до узла под вашим управлением: образ, первая загрузка, административный доступ через WireGuard, файл экземпляра и облачные режимы.">
+  <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
+  <link rel="stylesheet" href="../style.css?v=2026120401">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.className += " js";
+      try {
+        var saved = localStorage.getItem("keel-theme");
+        if (saved === "light" || saved === "dark") { root.setAttribute("data-theme", saved); }
+      } catch (e) {}
+      if (window.matchMedia && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+        root.className += " js-motion";
+        setTimeout(function () { if (!window.keelReady) { root.className = root.className.replace(" js-motion", ""); } }, 2500);
+      }
+    })();
+  </script>
+  <script defer src="../assets/js/site.js?v=2026120401"></script>
+  <script defer data-domain="keellinux.org" src="https://analytics.pop.coop/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js"></script>
+  <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Keel Linux, главная">
+        <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
+        <span>Keel Linux</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Главное меню">
+        <ul>
+          <li><a href="start.html" aria-current="page">С чего начать</a></li>
+          <li><a href="appliances.html">Устройства</a></li>
+          <li><a href="architecture.html">Архитектура</a></li>
+          <li><a href="security.html">Безопасность</a></li>
+          <li><a href="cloud.html">Облако &amp; репликация</a></li>
+          <li><a href="roadmap.html">План развития</a></li>
+          <li><a href="community.html">Сообщество</a></li>
+        </ul>
+      </nav>
+      <!-- i18n:menu -->
+      <details class="lang-menu">
+        <summary class="icon-btn" aria-label="Язык: Русский" title="Язык"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>RU</span></summary>
+        <ul aria-label="Язык">
+          <li><a href="../start.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="../pt-br/start.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="../es/start.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="../zh-cn/start.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+          <li><a href="../fr/start.html" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="../ru/start.html" hreflang="ru" lang="ru" aria-current="page">Русский</a></li>
+          <li><a href="../ar/start.html" hreflang="ar" lang="ar">العربية</a></li>
+        </ul>
+      </details>
+      <!-- /i18n:menu -->
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Сменить тему" data-label-light="Включить светлую тему" data-label-dark="Включить тёмную тему" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню" data-label-open="Открыть меню" data-label-close="Закрыть меню" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- i18n:notice -->
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>Этот перевод ещё не проверен носителем языка. Основной текст: <a href="../start.html" hreflang="en">страница на английском</a>.</p></div></aside>
+    <!-- /i18n:notice -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="wrap">
+        <p class="crumbs"><a href="index.html">Главная</a> / С чего начать</p>
+        <span class="eyebrow">С чего начать</span>
+        <h1 id="page-title">От загрузки до узла под вашим управлением</h1>
+        <p class="lead">Эта страница ведёт вас от образа стабильного канала до работающего узла. Вы получаете образ, отвечаете на вопросы первой загрузки, подключаете свой компьютер через WireGuard и меняете узел одним файлом YAML. Затем вы можете создать пару или набор из трёх узлов.</p>
+      </div>
+    </section>
+
+    <div class="wrap doc">
+      <nav class="toc" aria-label="На этой странице">
+        <h2>На этой странице</h2>
+        <ol>
+          <li><a href="#get">Получить образ</a></li>
+          <li><a href="#first-boot">Первая загрузка</a></li>
+          <li><a href="#access">Административный доступ через WireGuard</a></li>
+          <li><a href="#instance">Файл экземпляра</a></li>
+          <li><a href="#cloud">Облачные режимы</a></li>
+          <li><a href="#turnkey">Переход с TurnKey</a></li>
+        </ol>
+      </nav>
+
+      <div class="prose">
+        <section id="get" aria-labelledby="get-title">
+          <h2 id="get-title">1. Получите образ</h2>
+          <p>Выпуск 2026-12-03 стабильного канала содержит 11 приложений. Каждое приложение представляет собой шаблон LXC для Proxmox VE и ISO для виртуальной или физической машины. Все 22 образа подписаны. Страница каждого приложения даёт точные имена файлов и контрольные суммы.</p>
+          <div class="table-wrap" role="region" aria-label="Прокручиваемая таблица" tabindex="0">
+            <table>
+              <thead><tr><th scope="col">Приложение</th><th scope="col">Версия</th><th scope="col">Имя для keel-pve</th></tr></thead>
+              <tbody>
+                <tr><th scope="row"><a href="../apps/core/">Keel Core</a></th><td>19.0-16</td><td><code>keel-core</code></td></tr>
+                <tr><th scope="row"><a href="../apps/web/">Keel Web</a></th><td>19.0-16</td><td><code>keel-web</code></td></tr>
+                <tr><th scope="row"><a href="../apps/lnmp/">Keel LNMP</a></th><td>19.0-9</td><td><code>keel-lnmp</code></td></tr>
+                <tr><th scope="row"><a href="../apps/lnpp/">Keel LNPP</a></th><td>19.0-12</td><td><code>keel-lnpp</code></td></tr>
+                <tr><th scope="row"><a href="../apps/postgresql/">Keel PostgreSQL</a></th><td>19.0-12</td><td><code>keel-postgresql</code></td></tr>
+                <tr><th scope="row"><a href="../apps/mariadb/">Keel MariaDB</a></th><td>19.0-14</td><td><code>keel-mariadb</code></td></tr>
+                <tr><th scope="row"><a href="../apps/redis/">Keel Redis</a></th><td>19.0-15</td><td><code>keel-redis</code></td></tr>
+                <tr><th scope="row"><a href="../apps/laravel/">Keel Laravel</a></th><td>19.0-10</td><td><code>keel-laravel</code></td></tr>
+                <tr><th scope="row"><a href="../apps/wordpress/">Keel WordPress</a></th><td>19.0-24</td><td><code>keel-wordpress</code></td></tr>
+                <tr><th scope="row"><a href="../apps/odoo/">Keel Odoo</a></th><td>19.0-21</td><td><code>keel-odoo</code></td></tr>
+                <tr><th scope="row"><a href="../apps/ntfy/">Keel ntfy</a></th><td>19.0-9</td><td><code>keel-ntfy</code></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Keel Nextcloud 19.0-6 и Keel NodeBB 19.0-11 находятся только в тестовом канале. Тестовый канал ничего не обещает.</p>
+
+          <h3>Шаблон LXC, с помощью keel-pve</h3>
+          <p>Диалог «Шаблоны» веб-интерфейса Proxmox не показывает шаблоны Keel. <code>keel-pve</code> получает подписанный индекс шаблонов Keel и сверяет с ним каждый шаблон. Установите <code>keel-pve</code> на узел Proxmox из архива Keel, набор <code>trixie-testing</code>, как описано в <a href="https://git.pop.coop/Keel-Linux/keel-pve">его README</a>. Затем выполните эти команды на узле Proxmox:</p>
+          <pre class="code" tabindex="0" aria-label="Команды, которые скачивают шаблон Keel WordPress с помощью keel-pve"><span class="c"># example: Keel WordPress. Change keel-wordpress for another application.</span>
+keel-pve update
+keel-pve available
+keel-pve download local keel-wordpress</pre>
+
+          <h3>Шаблон LXC, с помощью файла</h3>
+          <ol>
+            <li>Скачайте с зеркала шаблон, его <code>.sha512</code> и его <code>.sha512.asc</code>.</li>
+            <li>Проверьте подпись.</li>
+            <li>Проверьте контрольную сумму.</li>
+            <li>Скопируйте шаблон в <code>/var/lib/vz/template/cache/</code> на узле Proxmox.</li>
+            <li>Создайте контейнер.</li>
+          </ol>
+          <pre class="code" tabindex="0" aria-label="Команды, которые скачивают и проверяют шаблон Keel WordPress, а затем создают контейнер"><span class="c"># example: Keel WordPress 19.0-24. Change the names for another image.</span>
+M=https://mirror.keellinux.org/images
+F=debian-13-keel-wordpress_19.0-24_amd64.tar.zst
+curl -fLO $M/$F -O $M/$F.sha512 -O $M/$F.sha512.asc
+curl -fLO https://archive.keellinux.org/keel-images-keyring.asc
+
+sqv --keyring keel-images-keyring.asc $F.sha512.asc $F.sha512
+sha512sum -c $F.sha512
+
+cp $F /var/lib/vz/template/cache/
+pct create 200 local:vztmpl/$F --hostname wordpress \
+  --unprivileged 1 --features nesting=1 \
+  --net0 name=eth0,bridge=vmbr0,ip6=auto</pre>
+          <p>Если <code>sqv</code> выводит отпечаток <code>E71DB9C3CA6AC18075395CC3ED3A709C4F3E2F3C</code>, подпись верна. <code>sqv</code> также выводит «Missing key» для ключа архива. Это ожидаемо.</p>
+
+          <h3>ISO</h3>
+          <p>У ISO те же 3 файла: замените <code>.tar.zst</code> на <code>.iso</code> в именах. Проверьте его тем же способом. Загрузите машину с ISO и выполните установку. Затем установленная система начинает первую загрузку.</p>
+        </section>
+
+        <section id="first-boot" aria-labelledby="first-boot-title">
+          <h2 id="first-boot-title">2. Первая загрузка</h2>
+          <p>Первая загрузка задаёт короткий набор вопросов в текстовых диалогах. Узел задаёт только вопросы своего режима и своей роли.</p>
+          <ol>
+            <li>Запустите контейнер: <code>pct start 200</code>.</li>
+            <li>Откройте его консоль: <code>pct console 200</code>. Для VM откройте консоль VM.</li>
+            <li>Когда консоль покажет «press Enter within 5 s to answer first-boot questions», нажмите Enter.</li>
+            <li>Ответьте на вопросы.</li>
+          </ol>
+          <p>Вопросы в том порядке, в котором их задаёт узел:</p>
+          <ul>
+            <li><strong>Пароль root.</strong> Создайте надёжный пароль или введите свой. Созданный пароль показывается один раз. Сохраните его, прежде чем продолжить.</li>
+            <li><strong>Пароли приложения.</strong> Например, пароль MariaDB и пароль WordPress. Каждый узел создаёт свои.</li>
+            <li><strong>Доменное имя.</strong> Полное имя узла, например blog.example.org. Оставьте поле пустым, чтобы сохранить текущее имя. Без домена узел не может получить сертификат.</li>
+            <li><strong>Режим установки.</strong> Simple, cloud simple или cloud advanced. Выберите один и тот же режим на каждом узле набора.</li>
+            <li><strong>Роль этого узла.</strong> Основной узел, реплика или свидетель, только в облачных режимах.</li>
+            <li><strong>Invite a node</strong> на основном узле и <strong>Join a mesh</strong> на других узлах, только в облачных режимах.</li>
+            <li><strong>Системные уведомления.</strong> Адрес электронной почты для оповещений безопасности или Skip.</li>
+            <li><strong>Обновления безопасности.</strong> Установите их сейчас или выберите Skip. Узел устанавливает обновления безопасности каждый день.</li>
+          </ul>
+          <p>Если никто не нажмёт Enter, первая загрузка ничего не спрашивает в консоли. Тогда первый вход как root запускает <code>keel-init</code>, который задаёт вопросы в этом терминале. Вы также можете запустить <code>keel-init</code> сами. Пока первая загрузка не завершена, веб-порты узла показывают страницу, которая сообщает об этом.</p>
+          <p>На VM первая загрузка читает диск cloud-init Proxmox VE, если он есть. Она берёт с него только ключи SSH, пароль и имя. Если на диске есть ключ SSH, войдите по SSH как root, и <code>keel-init</code> задаст вопросы там.</p>
+        </section>
+
+        <section id="access" aria-labelledby="access-title">
+          <h2 id="access-title">3. Административный доступ через WireGuard</h2>
+          <p>Вы администрируете узел Keel через сеть доступа Keel. Это сеть WireGuard между узлом и компьютерами его администраторов. Службы администрирования отвечают в этой сети, а не на публичных адресах узла. Keel не использует туннели SSH: перенаправление SSH остаётся выключенным. <span class="badge badge-live">Решение 0098, в стабильных образах</span></p>
+          <div class="callout">
+            <p><strong>Webmin выведен из использования</strong>Keel отказывается от Webmin (решение 0094). Не используйте его для администрирования. Используйте SSH, <code>confconsole</code>, SFTP и файл экземпляра. Для базы данных используйте инструмент баз данных на своём компьютере через сеть доступа.</p>
+          </div>
+          <h3>Добавьте свой компьютер</h3>
+          <p>На вашем компьютере нужен Linux или macOS с <code>wireguard-tools</code>, <code>curl</code> и <code>openssl</code>. Узлу нужен постоянный глобальный адрес IPv6 и маршрут IPv6 по умолчанию.</p>
+          <p class="hint">Регистрация проверена на Linux. На macOS она ещё не проверена.</p>
+          <ol>
+            <li>Войдите в консоль узла как root.</li>
+            <li>Выполните <code>keel access invite --name laptop</code>. Вы также можете открыть <code>confconsole</code> и выбрать Instance, затем Admin access.</li>
+            <li>Скопируйте строку, которую выводит узел. Она действует один раз, в течение 15 минут.</li>
+            <li>Вставьте строку в терминал на своём компьютере. Она запросит ваш пароль <code>sudo</code>.</li>
+            <li>Прочитайте последние строки сценария. Они дают адрес узла в сети доступа.</li>
+            <li>Подключитесь: <code>ssh root@ADDRESS</code>, с адресом из шага 5.</li>
+          </ol>
+          <pre class="code" tabindex="0" aria-label="Команды регистрации на узле и на компьютере"><span class="c"># on the node, as root</span>
+keel access invite --name laptop
+
+<span class="c"># on your computer: paste the line that the node printed.</span>
+<span class="c"># The script makes the key pair on your computer. At the end it prints:</span>
+keel access: ka-4fd423d922 is up; the node is fd4f:d423:d922::1
+keel access: SSH answers on fd4f:d423:d922::1 port 22
+
+ssh root@fd4f:d423:d922::1</pre>
+          <p>Имена и адреса выше являются примером. Интерфейс на вашем компьютере называется <code>ka-</code> с частью префикса доступа узла. На узле интерфейс называется <code>keel-access</code>, и узел имеет адрес <code>::1</code> в собственной уникальной локальной сети /64.</p>
+          <p>Закрытый ключ вашего компьютера остаётся на вашем компьютере. Узел хранит только открытый ключ.</p>
+          <h3>Обслуживание сети доступа</h3>
+          <ul>
+            <li><code>keel access list</code> показывает каждый компьютер, его адрес, день его регистрации и его последнее рукопожатие.</li>
+            <li><code>keel access remove NAME</code> удаляет компьютер. После этого узел не отвечает на его пакеты.</li>
+            <li><code>keel access invites</code> показывает ожидающие регистрации, а <code>keel access cancel ID</code> отменяет одну из них.</li>
+            <li>Если у узла нет пригодного глобального адреса IPv6, укажите адрес с помощью <code>keel access invite --name laptop --endpoint ADDRESS</code>.</li>
+          </ul>
+          <p>В паре у каждого узла своя сеть доступа. Зарегистрируйте свой компьютер на каждом узле. Для записи подключайте инструмент баз данных к адресу доступа основного узла: MariaDB на порту 3306, PostgreSQL на порту 5432.</p>
+          <p>SSH также принимает вход root на глобальном адресе IPv6 узла. На узле с глобальным адресом IPv6 межсетевой экран закрывает TCP 22 по IPv4, когда первая загрузка завершена. До этого TCP 22 открыт и по IPv4. Экран консоли узла всё ещё показывает строку SSH для IPv4.</p>
+        </section>
+
+        <section id="instance" aria-labelledby="instance-title">
+          <h2 id="instance-title">4. Файл экземпляра</h2>
+          <p>Файл <code>/etc/keel/instance.yaml</code> объявляет узел: его имя, его сеть, его пользователей, его сертификат, его роль базы данных, его сеть доступа и его режим. Первая загрузка записывает его, когда вы отвечаете на вопрос о режиме установки. <code>keel</code> сравнивает узел с файлом и меняет узел так, чтобы он ему соответствовал. Второй запуск ничего не меняет.</p>
+          <p>На новом узле Keel Core в режиме simple файл содержит имя устройства, режим, оверлеи и <code>firewall.state: enforce</code>. Первая регистрация добавляет <code>network.access</code>.</p>
+          <ol>
+            <li>Покажите расхождения между файлом и узлом: <code>keel diff</code>.</li>
+            <li>Отредактируйте <code>/etc/keel/instance.yaml</code>.</li>
+            <li>Покажите план, ничего не меняя: <code>keel spec apply --system-only --dry-run</code>.</li>
+            <li>Примените файл: <code>keel spec apply --system-only</code>.</li>
+            <li>Снова выполните <code>keel diff</code>. Он не сообщает о расхождениях.</li>
+          </ol>
+          <pre class="code" tabindex="0" aria-label="Команды, которые сравнивают узел с его файлом экземпляра и применяют файл"><span class="c"># as root on the node</span>
+keel diff
+editor /etc/keel/instance.yaml
+keel spec apply --system-only --dry-run
+keel spec apply --system-only
+keel diff</pre>
+          <div class="callout warn">
+            <p><strong>Изменение сети ждёт вас</strong>Если файл меняет сеть, выполните <code>keel network confirm</code> в течение 120 с. Если вы этого не сделаете, узел вернётся к прежней сети.</p>
+          </div>
+          <p><code>--system-only</code> предназначен для узла, который завершил первую загрузку. Если файла нет, <code>keel inspect --output /etc/keel/instance.yaml</code> записывает его с узла. <a href="https://git.pop.coop/Keel-Linux/keel/src/branch/main/docs/spec.md">Справочник по спецификации</a> описывает каждое поле.</p>
+        </section>
+
+        <section id="cloud" aria-labelledby="cloud-title">
+          <h2 id="cloud-title">5. Облачные режимы</h2>
+          <p>Образ одинаков в каждом режиме. Режим, который вы выбираете при первой загрузке, определяет, что работает.</p>
+          <div class="grid grid-3">
+            <div class="card mode">
+              <p class="nodes" aria-hidden="true"><span class="node primary">узел</span></p>
+              <h3>Simple</h3>
+              <p>Один узел. Всё находится на этой машине, без mesh-сети.</p>
+            </div>
+            <div class="card mode">
+              <p class="nodes" aria-hidden="true"><span class="node primary">основной</span><span class="node">реплика</span></p>
+              <h3>Cloud simple</h3>
+              <p>Основной узел и реплика в mesh-сети WireGuard. Данные следуют за основным узлом. Когда основной узел останавливается, вы повышаете реплику вручную.</p>
+            </div>
+            <div class="card mode">
+              <p class="nodes" aria-hidden="true"><span class="node primary">основной</span><span class="node">реплика</span><span class="node voter">свидетель</span></p>
+              <h3>Cloud advanced</h3>
+              <p>Два узла данных и свидетель на трёх площадках, с etcd из трёх членов. Когда основной узел останавливается, реплика берёт работу на себя сама.</p>
+            </div>
+          </div>
+          <h3>Создайте набор из трёх узлов</h3>
+          <p>Режиму cloud advanced нужны 3 LXC или 3 VM: два узла приложения и один узел Keel Core в роли свидетеля. По возможности размещайте каждый узел на своей площадке.</p>
+          <p class="hint">Приёмочный тест проверил облачные режимы на LXC. Набор из 3 VM из ISO ещё не проверен.</p>
+          <ol>
+            <li>Создайте 3 машины: две из образа приложения, одну из Keel Core.</li>
+            <li>На узле 1 выберите Cloud advanced, затем Primary. Он покажет строку для реплики.</li>
+            <li>На узле 2 выберите Cloud advanced, затем Replica. Вставьте строку на экране Join a mesh.</li>
+            <li>На узле 1 скопируйте вторую строку, для свидетеля.</li>
+            <li>На узле 3, узле Keel Core, выберите Cloud advanced, затем Witness. Вставьте вторую строку.</li>
+          </ol>
+          <p>Каждая строка действует один раз и короткое время. Строка является секретом: она позволяет одному узлу войти в mesh-сеть. Ни один пароль не передаётся с одного узла на другой. Строка также содержит адрес службы пары, VIP.</p>
+          <p>Для cloud simple создайте 2 узла и пропустите свидетеля. Если основной узел остановится, выполните <code>keel database promote</code> на реплике. Если старый основной узел не отвечает и вы знаете, что он потерян, добавьте <code>--old-primary-gone</code>.</p>
+          <p><a href="cloud.html">Страница облака</a> описывает, как работают mesh-сеть, реестр, переключение при отказе и репликация. На странице каждого приложения есть руководство для каждого режима, с одной колонкой для каждого узла.</p>
+        </section>
+
+        <section id="turnkey" aria-labelledby="turnkey-title">
+          <h2 id="turnkey-title">Переход с TurnKey</h2>
+          <p>Keel Linux начался как форк TurnKey Linux 19. Команда TurnKey много лет развивала идею готовых устройств: образ, который загружается, задаёт несколько вопросов и затем обслуживает приложение. Keel сохраняет эту идею и инструменты, которые её реализуют: сборку с <code>fab</code>, <code>inithooks</code> для первой загрузки и <code>confconsole</code> в консоли. Мы благодарим команду TurnKey за эту работу. TurnKey Linux является товарным знаком его владельцев, а Keel Linux является независимым проектом.</p>
+          <h3>Чем они отличаются</h3>
+          <p>TurnKey Linux 19 и Keel Linux имеют общую основу, Debian 13. Эта таблица сравнивает только то, что показывают публичная документация и код TurnKey.</p>
+          <div class="table-wrap" role="region" aria-label="Прокручиваемая таблица" tabindex="0">
+            <table>
+              <thead><tr><th scope="col">Тема</th><th scope="col">TurnKey Linux</th><th scope="col">Keel Linux</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Пакеты</th><td>Debian и архив TurnKey</td><td>Только Debian и подписанный архив Keel</td></tr>
+                <tr><th scope="row">Веб-сервер</th><td>Apache или nginx, в зависимости от устройства</td><td>Только nginx, с WAF Coraza и Anubis</td></tr>
+                <tr><th scope="row">Администрирование</th><td>Webmin на TCP 12321, доступ к которому из сети разрешают его правила межсетевого экрана</td><td>SSH, <code>confconsole</code> и SFTP через сеть доступа WireGuard. Webmin выведен из использования</td></tr>
+                <tr><th scope="row">Резервное копирование</th><td>TKLBAM, с TurnKey Hub</td><td>Не входит. Keel Backup есть в плане развития</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="hint">Источники: <a href="https://github.com/turnkeylinux/common">общий код TurnKey</a> (архив в <code>conf/bootstrap_apt</code>, Webmin и его правила межсетевого экрана в <code>conf/turnkey.d/webmin-fw</code>), страницы устройств <a href="https://www.turnkeylinux.org/lamp">LAMP</a> и <a href="https://www.turnkeylinux.org/nginx-php-fastcgi">nginx PHP FastCGI</a> и страница <a href="https://www.turnkeylinux.org/tklbam">TKLBAM</a>.</p>
+          <p>Keel также добавляет то, что показывают другие разделы этой страницы: один объявленный файл экземпляра, облачные режимы с переключением при отказе, межсетевой экран, который keel пишет из объявленных портов, и две подписи с приёмочным тестом перед каждым выпуском.</p>
+          <h3>Помощь с миграцией</h3>
+          <p>Запланировано руководство по миграции с TurnKey, сначала для Odoo. Даты пока нет. Чтобы получить помощь сейчас, отправьте письмо на <a href="mailto:navigator@keellinux.org">navigator@keellinux.org</a> или спросите в списках рассылки, когда они заработают. Способы указаны на <a href="community.html">странице сообщества</a>.</p>
+          <p>Для машины на TurnKey 19.0 инструмент <a href="https://git.pop.coop/Keel-Linux/keel-transition">keel-transition</a> записывает файл экземпляра Keel и сообщает, что он нашёл. Его первая фаза не меняет источники apt и ничего не устанавливает.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
+          <p>Составные устройства со встроенной mesh-сетью на Debian 13. Сначала IPv6, декларативная настройка. Независимый форк TurnKey Linux 19.</p>
+        </div>
+        <nav aria-label="Сайт">
+          <h2>Сайт</h2>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="start.html">С чего начать</a></li>
+            <li><a href="appliances.html">Устройства</a></li>
+            <li><a href="architecture.html">Архитектура</a></li>
+            <li><a href="security.html">Безопасность</a></li>
+            <li><a href="cloud.html">Облако &amp; репликация</a></li>
+            <li><a href="packages.html">Пакеты и Debian</a></li>
+            <li><a href="community.html">Сообщество</a></li>
+            <li><a href="roadmap.html">План развития</a></li>
+            <li><a href="guidelines.html">Правила</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Исходный код">
+          <h2>Исходный код</h2>
+          <ul>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop, исходный код</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux, зеркало</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">Тема на форуме Proxmox</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel, спецификация и команда</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">Трекер</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">План развития, tracker#46</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="legal">Keel Linux совместим с устройствами TurnKey Linux. TurnKey Linux является товарным знаком его владельцев; Keel Linux является независимым проектом.</p>
+    </div>
+  </footer>
+</body>
+</html>

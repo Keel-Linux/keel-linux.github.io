@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Устройства, Keel Linux</title>
+  <meta name="description" content="Устройства Keel Linux для Proxmox VE: 11 приложений в подписанном стабильном канале, 2 в тестовом канале и ещё 33 в разработке. Встроенная mesh-сеть, репликация между площадками, обновление через apt.">
+  <link rel="canonical" href="https://keellinux.org/ru/appliances.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://keellinux.org/appliances.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://keellinux.org/pt-br/appliances.html">
+  <link rel="alternate" hreflang="es" href="https://keellinux.org/es/appliances.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://keellinux.org/zh-cn/appliances.html">
+  <link rel="alternate" hreflang="fr" href="https://keellinux.org/fr/appliances.html">
+  <link rel="alternate" hreflang="ru" href="https://keellinux.org/ru/appliances.html">
+  <link rel="alternate" hreflang="ar" href="https://keellinux.org/ar/appliances.html">
+  <link rel="alternate" hreflang="x-default" href="https://keellinux.org/appliances.html">
+  <!-- /i18n:alternates -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F9FC">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07182B">
+  <link rel="icon" type="image/svg+xml" href="../assets/keel-mark.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../assets/keel-mark-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Keel Linux">
+  <meta property="og:url" content="https://keellinux.org/ru/appliances.html">
+  <meta property="og:title" content="Keel Linux: 46 устройств для Proxmox VE">
+  <meta property="og:description" content="11 приложений в подписанном стабильном канале, 2 в тестовом канале, ещё 33 в разработке. Встроенная mesh-сеть, репликация между площадками, обновление через apt.">
+  <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
+  <meta property="og:image:alt" content="Знак Keel Linux">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Keel Linux: 46 устройств для Proxmox VE">
+  <meta name="twitter:description" content="11 приложений в подписанном стабильном канале, 2 в тестовом канале, ещё 33 в разработке. Встроенная mesh-сеть, репликация между площадками, обновление через apt.">
+  <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
+  <link rel="stylesheet" href="../style.css?v=2026120401">
+  <style>
+    .app-logo { width: 28px; height: 28px; display: inline-block; vertical-align: middle; margin-right: .5rem; opacity: .85; }
+    .card h3 .app-logo { margin-bottom: 2px; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .app-logo { filter: brightness(1.2); } }
+    :root[data-theme="dark"] .app-logo { filter: brightness(1.2); }
+
+    .roadmap-category { margin-top: 2rem; margin-bottom: .75rem; font-size: 1.05rem; font-weight: 600; letter-spacing: .02em; }
+    .roadmap-category:first-of-type { margin-top: 0; }
+
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; list-style: none; padding: 0; margin: 0 0 1.5rem; }
+
+    .card-compact { padding: 1rem 1.15rem; display: flex; align-items: flex-start; gap: .75rem; }
+    .card-compact .cc-icon { flex-shrink: 0; width: 36px; height: 36px; opacity: .8; margin-top: 2px; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .card-compact .cc-icon { filter: brightness(1.3); } }
+    :root[data-theme="dark"] .card-compact .cc-icon { filter: brightness(1.3); }
+    .card-compact .cc-text h4 { margin: 0 0 .15rem; font-size: .95rem; line-height: 1.3; }
+    .card-compact .cc-text p { margin: 0; font-size: .82rem; line-height: 1.4; opacity: .75; }
+  </style>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.className += " js";
+      try {
+        var saved = localStorage.getItem("keel-theme");
+        if (saved === "light" || saved === "dark") { root.setAttribute("data-theme", saved); }
+      } catch (e) {}
+      if (window.matchMedia && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+        root.className += " js-motion";
+        setTimeout(function () { if (!window.keelReady) { root.className = root.className.replace(" js-motion", ""); } }, 2500);
+      }
+    })();
+  </script>
+  <script defer src="../assets/js/site.js?v=2026120401"></script>
+  <script defer data-domain="keellinux.org" src="https://analytics.pop.coop/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js"></script>
+  <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Keel Linux, главная">
+        <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
+        <span>Keel Linux</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Главное меню">
+        <ul>
+          <li><a href="start.html">С чего начать</a></li>
+          <li><a href="appliances.html" aria-current="page">Устройства</a></li>
+          <li><a href="architecture.html">Архитектура</a></li>
+          <li><a href="security.html">Безопасность</a></li>
+          <li><a href="cloud.html">Облако &amp; репликация</a></li>
+          <li><a href="roadmap.html">План развития</a></li>
+          <li><a href="community.html">Сообщество</a></li>
+        </ul>
+      </nav>
+      <!-- i18n:menu -->
+      <details class="lang-menu">
+        <summary class="icon-btn" aria-label="Язык: Русский" title="Язык"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>RU</span></summary>
+        <ul aria-label="Язык">
+          <li><a href="../appliances.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="../pt-br/appliances.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="../es/appliances.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="../zh-cn/appliances.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+          <li><a href="../fr/appliances.html" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="../ru/appliances.html" hreflang="ru" lang="ru" aria-current="page">Русский</a></li>
+          <li><a href="../ar/appliances.html" hreflang="ar" lang="ar">العربية</a></li>
+        </ul>
+      </details>
+      <!-- /i18n:menu -->
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Сменить тему" data-label-light="Включить светлую тему" data-label-dark="Включить тёмную тему" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню" data-label-open="Открыть меню" data-label-close="Закрыть меню" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- i18n:notice -->
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>Этот перевод ещё не проверен носителем языка. Основной текст: <a href="../appliances.html" hreflang="en">страница на английском</a>.</p></div></aside>
+    <!-- /i18n:notice -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="wrap">
+        <p class="crumbs"><a href="index.html">Главная</a> / Устройства</p>
+        <span class="eyebrow">Устройства</span>
+        <h1 id="page-title">46 устройств для Proxmox VE</h1>
+        <p class="lead">Стабильный канал содержит 11 приложений из выпуска 2026-12-03, каждое в виде подписанного шаблона LXC и подписанного образа ISO. Тестовый канал содержит ещё 2 приложения, Nextcloud и NodeBB, из выпуска 2026-12-04. Ещё 33 в разработке. Каждое устройство представляет собой контейнер Proxmox со встроенной mesh-сетью, который может войти в частное облако с первого дня.</p>
+      </div>
+    </section>
+
+    <section class="section" id="how-tested" aria-labelledby="how-tested-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Метод проверки</span>
+          <h2 id="how-tested-title">Как проверяли образы</h2>
+          <p class="lead">Каждый образ прошёл приёмочный тест до публикации (решение 0075). Тест устанавливает образ на 2 площадки, BR1 и BR2.</p>
+        </div>
+        <div class="grid grid-2">
+          <div class="card" data-reveal>
+            <h3 style="margin-top:0">Что делает тест</h3>
+            <ul>
+              <li>Он устанавливает шаблон LXC на BR1 и на BR2 двумя способами: с ответами в консоли и с описанием до загрузки.</li>
+              <li>Он устанавливает ISO в виртуальную машину на BR1 и на BR2.</li>
+              <li>Он устанавливает режимы simple, cloud simple и cloud advanced (решение 0076). Основной узел находится на BR1, реплика на BR2.</li>
+              <li>Он проверяет службы, веб-адреса и экраны каждого узла.</li>
+            </ul>
+          </div>
+          <div class="card" data-reveal data-reveal-delay="1">
+            <h3 style="margin-top:0">Условие успешного прохода</h3>
+            <ul>
+              <li>Проход зелёный, только если зелёные все его проверки.</li>
+              <li>Образ не публикуется, пока не зелёные все его проходы.</li>
+              <li>У приложения с облачными режимами 8 проходов: 6 для шаблона и 2 для ISO. Карточка приложения показывает число проверок.</li>
+              <li>У Redis, ntfy и NodeBB нет облачного режима, поэтому у каждого 6 проходов: 4 для шаблона и 2 для ISO.</li>
+              <li>Выпуск 2026-12-03 включает 90 проходов 12 новых образов, а Core 19.0-16 имеет 8 проходов от 2026-11-27 с теми же байтами.</li>
+              <li>Страница каждого приложения содержит приёмочную таблицу и экраны каждого прохода.</li>
+            </ul>
+            <p class="refs"><a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0075-commissioning-test.md">Решение 0075, приёмочный тест</a><a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0076-installation-mode-screens.md">Решение 0076, экраны режимов установки</a></p>
+          </div>
+        </div>
+        <div class="callout" data-reveal>
+          <strong>Что тесты не показывают</strong>
+          <p>В режиме cloud advanced свидетель находился на BR1, поэтому 2 из 3 членов etcd были на одной площадке. Приёмочная таблица даёт число проверок. Она не даёт время переключения и число потерянных записей. Тесты переключения ниже дают такие числа, но они проводились на более ранних сборках, а не на образах стабильного канала.</p>
+          <p class="refs"><a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-17-lnmp-19.0-4-cross-site.md">Подтверждение: LNMP 19.0-4 и LNPP 19.0-5</a><a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-08-mariadb-pair-real.md">Подтверждение: пара MariaDB</a><a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-14-postgresql-pair-real.md">Подтверждение: пара PostgreSQL</a><a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-19-odoo-19.0-11-keel-0.23.49.md">Подтверждение: Odoo 19.0-11</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="list" aria-labelledby="list-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Образы</span>
+          <h2 id="list-title">Одна карточка для каждого устройства</h2>
+          <p class="lead">11 карточек, по одной для каждого приложения стабильного канала, и 2 для тестового канала. Каждая версия и ссылка указывают на образ, который канал содержит сейчас: выпуск 2026-12-03 стабильного канала и выпуск 2026-12-04 тестового канала.</p>
+        </div>
+        <div class="callout warn">
+            <strong>Уведомление 2026-11-23: в ранних образах нет правила для входящего трафика</strong>
+            <p>Образы до выпуска 2026-12-03 не загружают фильтр входящих пакетов при загрузке. <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/advisories/2026-11-23-no-inbound-firewall.md">Уведомление</a> перечисляет затронутые версии и даёт проверенное временное решение с межсетевым экраном Proxmox VE. Образы выпуска 2026-12-03 загружают межсетевой экран <code>keel</code> (решение 0097) после завершения первой загрузки: входящий трафик отбрасывается, кроме объявленных портов. До этого момента барьер первой загрузки закрывает веб-порты и Webmin.</p>
+        </div>
+        <ul class="grid grid-3">
+          <li class="card" id="core" data-reveal>
+            <div class="card-top">
+              <span><span class="badge badge-live">Стабильный</span> <span class="badge badge-live">Подписан</span></span>
+              <span class="hint" style="margin:0">19.0-16</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/keel-mark.svg" alt="">Keel Core</h3>
+            <p>Основа каждого устройства Keel.</p>
+            <p><strong>Состав.</strong> Debian 13, WireGuard, etcd, CrowdSec и инструменты первой загрузки.</p>
+            <p><strong>Режимы.</strong> Simple, cloud simple и cloud advanced. В режиме cloud simple вы повышаете реплику вручную. В режиме cloud advanced реплика берёт работу на себя сама.</p>
+            <p><strong>Состояние.</strong> Стабильный выпуск 2026-12-03, подписан. Приёмочный тест выполнил 8 проходов на BR1 и BR2 2026-11-27 и 2026-11-28 с теми же байтами: 397 проверок, все пройдены.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/core/">Страница Keel Core</a><a href="https://git.pop.coop/Keel-Linux/keel-core/releases/tag/19.0-16">Выпуск 19.0-16</a><a href="https://mirror.keellinux.org/images/debian-13-keel-core_19.0-16_amd64.tar.zst">Шаблон 19.0-16</a><a href="https://mirror.keellinux.org/images/debian-13-keel-core_19.0-16_amd64.iso">ISO 19.0-16</a></p>
+          </li>
+          <li class="card" id="web" data-reveal data-reveal-delay="1">
+            <div class="card-top">
+              <span><span class="badge badge-live">Стабильный</span> <span class="badge badge-live">Подписан</span></span>
+              <span class="hint" style="margin:0">19.0-16</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/nginx.svg" alt="">Keel Web</h3>
+            <p>Веб-слой под веб-устройствами.</p>
+            <p><strong>Состав.</strong> nginx, WAF Coraza и Anubis, поверх Core.</p>
+            <p><strong>Режимы.</strong> Simple, cloud simple и cloud advanced. В режиме cloud simple вы повышаете реплику вручную. В режиме cloud advanced реплика берёт работу на себя сама.</p>
+            <p><strong>Состояние.</strong> Стабильный выпуск 2026-12-03, подписан. Приёмочный тест выполнил 8 проходов на BR1 и BR2: 480 проверок, все пройдены.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/web/">Страница Keel Web</a><a href="https://git.pop.coop/Keel-Linux/keel-web/releases/tag/19.0-16">Выпуск 19.0-16</a><a href="https://mirror.keellinux.org/images/debian-13-keel-web_19.0-16_amd64.tar.zst">Шаблон 19.0-16</a><a href="https://mirror.keellinux.org/images/debian-13-keel-web_19.0-16_amd64.iso">ISO 19.0-16</a></p>
+          </li>
+          <li class="card" id="lnmp" data-reveal data-reveal-delay="2">
+            <div class="card-top">
+              <span><span class="badge badge-live">Стабильный</span> <span class="badge badge-live">Подписан</span></span>
+              <span class="hint" style="margin:0">19.0-9</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/mariadb.svg" alt="">Keel LNMP</h3>
+            <p>Базовый стек для приложений на PHP.</p>
+            <p><strong>Состав.</strong> nginx, MariaDB 11.8 и PHP-FPM 8.4, поверх Web.</p>
+            <p><strong>Высокая доступность.</strong> Пара MariaDB с полусинхронной репликацией и VIP. Режим cloud advanced добавляет etcd из 3 членов.</p>
+            <p><strong>Режимы.</strong> Simple, cloud simple и cloud advanced. В режиме cloud simple вы повышаете реплику вручную. В режиме cloud advanced реплика берёт работу на себя сама.</p>
+            <p><strong>Состояние.</strong> Стабильный выпуск 2026-12-03, подписан. Приёмочный тест выполнил 8 проходов на BR1 и BR2: 588 проверок, все пройдены.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/lnmp/">Страница Keel LNMP</a><a href="https://git.pop.coop/Keel-Linux/keel-lnmp/releases/tag/19.0-9">Выпуск 19.0-9</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnmp_19.0-9_amd64.tar.zst">Шаблон 19.0-9</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnmp_19.0-9_amd64.iso">ISO 19.0-9</a></p>
+          </li>
+          <li class="card" id="lnpp" data-reveal>
+            <div class="card-top">
+              <span><span class="badge badge-live">Стабильный</span> <span class="badge badge-live">Подписан</span></span>
+              <span class="hint" style="margin:0">19.0-12</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/postgresql.svg" alt="">Keel LNPP</h3>
+            <p>Базовый стек для приложений на Python.</p>
+            <p><strong>Состав.</strong> nginx, PostgreSQL 17 и Python 3 с gunicorn, поверх Web.</p>
+            <p><strong>Высокая доступность.</strong> Пара PostgreSQL с резервным узлом только для чтения и VIP. Режим cloud advanced добавляет etcd из 3 членов.</p>
+            <p><strong>Режимы.</strong> Simple, cloud simple и cloud advanced. В режиме cloud simple вы повышаете реплику вручную. В режиме cloud advanced реплика берёт работу на себя сама.</p>
+            <p><strong>Состояние.</strong> Стабильный выпуск 2026-12-03, подписан. Приёмочный тест выполнил 8 проходов на BR1 и BR2: 508 проверок, все пройдены.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/lnpp/">Страница Keel LNPP</a><a href="https://git.pop.coop/Keel-Linux/keel-lnpp/releases/tag/19.0-12">Выпуск 19.0-12</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnpp_19.0-12_amd64.tar.zst">Шаблон 19.0-12</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnpp_19.0-12_amd64.iso">ISO 19.0-12</a></p>
+          </li>
+          <li class="card" id="postgresql" data-reveal data-reveal-delay="1">
+            <div class="card-top">
+              <span><span class="badge badge-live">Стабильный</span> <span class="badge badge-live">Подписан</span></span>
+              <span class="hint" style="margin:0">19.0-12</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/postgresql.svg" alt="">Keel PostgreSQL</h3>
+            <p>PostgreSQL как отдельное устройство.</p>
+            <p><strong>Состав.</strong> PostgreSQL 17 поверх Core.</p>
+            <p><strong>Высокая доступность.</strong> Основной узел и резервный узел только для чтения, синхронная фиксация и VIP. Режим cloud advanced добавляет etcd из 3 членов.</p>
+            <p><strong>Режимы.</strong> Simple, cloud simple и cloud advanced. В режиме cloud simple вы повышаете реплику вручную. В режиме cloud advanced реплика берёт работу на себя сама.</p>
+            <p><strong>Состояние.</strong> Стабильный выпуск 2026-12-03, подписан. Приёмочный тест выполнил 8 проходов на BR1 и BR2: 421 проверка, все пройдены.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/postgresql/">Страница Keel PostgreSQL</a><a href="https://git.pop.coop/Keel-Linux/keel-postgresql/releases/tag/19.0-12">Выпуск 19.0-12</a><a href="https://mirror.keellinux.org/images/debian-13-keel-postgresql_19.0-12_amd64.tar.zst">Шаблон 19.0-12</a><a href="https://mirror.keellinux.org/images/debian-13-keel-postgresql_19.0-12_amd64.iso">ISO 19.0-12</a></p>
+          </li>
+          <li class="card" id="laravel" data-reveal data-reveal-delay="2">
+            <div class="card-top">
+              <span><span class="badge badge-live">Стабильный</span> <span class="badge badge-live">Подписан</span></span>
+              <span class="hint" style="margin:0">19.0-10</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/laravel.svg" alt="">Keel Laravel</h3>
+            <p>Основа для приложений Laravel.</p>
+            <p><strong>Состав.</strong> Laravel 12 поверх LNMP: nginx, MariaDB и PHP-FPM 8.4, с Composer, Node.js и npm.</p>
+            <p><strong>Высокая доступность.</strong> Пара MariaDB и VIP из LNMP.</p>
+            <p><strong>Режимы.</strong> Simple, cloud simple и cloud advanced. В режиме cloud simple вы повышаете реплику вручную. В режиме cloud advanced реплика берёт работу на себя сама.</p>
+            <p><strong>Состояние.</strong> Стабильный выпуск 2026-12-03, подписан. Приёмочный тест выполнил 8 проходов на BR1 и BR2: 632 проверки, все пройдены.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/laravel/">Страница Keel Laravel</a><a href="https://git.pop.coop/Keel-Linux/keel-laravel/releases/tag/19.0-10">Выпуск 19.0-10</a><a href="https://mirror.keellinux.org/images/debian-13-keel-laravel_19.0-10_amd64.tar.zst">Шаблон 19.0-10</a><a href="https://mirror.keellinux.org/images/debian-13-keel-laravel_19.0-10_amd64.iso">ISO 19.0-10</a></p>
+          </li>
+          <li class="card" id="wordpress" data-reveal>
+            <div class="card-top">
+              <span><span class="badge badge-live">Стабильный</span> <span class="badge badge-live">Подписан</span></span>
+              <span class="hint" style="margin:0">19.0-24</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/wordpress.svg" alt="">Keel WordPress</h3>
+            <p>Сайт WordPress на паре баз данных.</p>
+            <p><strong>Состав.</strong> WordPress 7.1.4 поверх LNMP: nginx, MariaDB и PHP-FPM 8.4.</p>
+            <p><strong>Высокая доступность.</strong> Пара MariaDB и VIP из LNMP.</p>
+            <p><strong>Режимы.</strong> Simple, cloud simple и cloud advanced. В режиме cloud simple вы повышаете реплику вручную. В режиме cloud advanced реплика берёт работу на себя сама.</p>
+            <p><strong>Состояние.</strong> Стабильный выпуск 2026-12-03, подписан. Приёмочный тест выполнил 8 проходов на BR1 и BR2: 530 проверок, все пройдены.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/wordpress/">Страница Keel WordPress</a><a href="https://git.pop.coop/Keel-Linux/keel-wordpress/releases/tag/19.0-24">Выпуск 19.0-24</a><a href="https://mirror.keellinux.org/images/debian-13-keel-wordpress_19.0-24_amd64.tar.zst">Шаблон 19.0-24</a><a href="https://mirror.keellinux.org/images/debian-13-keel-wordpress_19.0-24_amd64.iso">ISO 19.0-24</a></p>
+          </li>
+          <li class="card" id="odoo" data-reveal data-reveal-delay="1">
+            <div class="card-top">
+              <span><span class="badge badge-live">Стабильный</span> <span class="badge badge-live">Подписан</span></span>
+              <span class="hint" style="margin:0">19.0-21</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/odoo.svg" alt="">Keel Odoo</h3>
+            <p>Odoo на паре баз данных.</p>
+            <p><strong>Состав.</strong> Odoo 18.0 Community поверх LNPP: nginx и PostgreSQL 17.</p>
+            <p><strong>Высокая доступность.</strong> Пара PostgreSQL и VIP из LNPP.</p>
+            <p><strong>Режимы.</strong> Simple, cloud simple и cloud advanced. В режиме cloud simple вы повышаете реплику вручную. В режиме cloud advanced реплика берёт работу на себя сама.</p>
+            <p><strong>Состояние.</strong> Стабильный выпуск 2026-12-03, подписан. Приёмочный тест выполнил 8 проходов на BR1 и BR2: 593 проверки, все пройдены.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/odoo/">Страница Keel Odoo</a><a href="https://git.pop.coop/Keel-Linux/keel-odoo/releases/tag/19.0-21">Выпуск 19.0-21</a><a href="https://mirror.keellinux.org/images/debian-13-keel-odoo_19.0-21_amd64.tar.zst">Шаблон 19.0-21</a><a href="https://mirror.keellinux.org/images/debian-13-keel-odoo_19.0-21_amd64.iso">ISO 19.0-21</a></p>
+          </li>
+          <li class="card" id="mariadb" data-reveal data-reveal-delay="2">
+            <div class="card-top">
+              <span><span class="badge badge-live">Стабильный</span> <span class="badge badge-live">Подписан</span></span>
+              <span class="hint" style="margin:0">19.0-14</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/mariadb.svg" alt="">Keel MariaDB</h3>
+            <p>MariaDB как отдельное устройство.</p>
+            <p><strong>Состав.</strong> MariaDB 11.8 поверх Core.</p>
+            <p><strong>Высокая доступность.</strong> Основной узел и реплика только для чтения, полусинхронная репликация и VIP. Режим cloud advanced добавляет etcd из 3 членов.</p>
+            <p><strong>Режимы.</strong> Simple, cloud simple и cloud advanced. В режиме cloud simple вы повышаете реплику вручную. В режиме cloud advanced реплика берёт работу на себя сама.</p>
+            <p><strong>Состояние.</strong> Стабильный выпуск 2026-12-03, подписан. Приёмочный тест выполнил 8 проходов на BR1 и BR2: 487 проверок, все пройдены.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/mariadb/">Страница Keel MariaDB</a><a href="https://git.pop.coop/Keel-Linux/keel-mariadb/releases/tag/19.0-14">Выпуск 19.0-14</a><a href="https://mirror.keellinux.org/images/debian-13-keel-mariadb_19.0-14_amd64.tar.zst">Шаблон 19.0-14</a><a href="https://mirror.keellinux.org/images/debian-13-keel-mariadb_19.0-14_amd64.iso">ISO 19.0-14</a></p>
+          </li>
+          <li class="card" id="redis" data-reveal>
+            <div class="card-top">
+              <span><span class="badge badge-live">Стабильный</span> <span class="badge badge-live">Подписан</span></span>
+              <span class="hint" style="margin:0">19.0-15</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/redis.svg" alt="">Keel Redis</h3>
+            <p>Redis для сессий, очередей и кешей.</p>
+            <p><strong>Состав.</strong> Redis 8.0 поверх Core.</p>
+            <p><strong>Режимы.</strong> Simple. У этого образа нет облачного режима.</p>
+            <p><strong>Состояние.</strong> Стабильный выпуск 2026-12-03, подписан. Приёмочный тест выполнил 6 проходов на BR1 и BR2: 176 проверок, все пройдены.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/redis/">Страница Keel Redis</a><a href="https://git.pop.coop/Keel-Linux/keel-redis/releases/tag/19.0-15">Выпуск 19.0-15</a><a href="https://mirror.keellinux.org/images/debian-13-keel-redis_19.0-15_amd64.tar.zst">Шаблон 19.0-15</a><a href="https://mirror.keellinux.org/images/debian-13-keel-redis_19.0-15_amd64.iso">ISO 19.0-15</a></p>
+          </li>
+          <li class="card" id="ntfy" data-reveal data-reveal-delay="1">
+            <div class="card-top">
+              <span><span class="badge badge-live">Стабильный</span> <span class="badge badge-live">Подписан</span></span>
+              <span class="hint" style="margin:0">19.0-9</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/keel-mark.svg" alt="">Keel ntfy</h3>
+            <p>Сервер оповещений площадки: он отправляет сообщение на телефон.</p>
+            <p><strong>Состав.</strong> ntfy 2.11 поверх Web.</p>
+            <p><strong>Режимы.</strong> Simple. У этого образа нет облачного режима.</p>
+            <p><strong>Состояние.</strong> Стабильный выпуск 2026-12-03, подписан. Приёмочный тест выполнил 6 проходов на BR1 и BR2: 246 проверок, все пройдены.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/ntfy/">Страница Keel ntfy</a><a href="https://git.pop.coop/Keel-Linux/keel-ntfy/releases/tag/19.0-9">Выпуск 19.0-9</a><a href="https://mirror.keellinux.org/images/debian-13-keel-ntfy_19.0-9_amd64.tar.zst">Шаблон 19.0-9</a><a href="https://mirror.keellinux.org/images/debian-13-keel-ntfy_19.0-9_amd64.iso">ISO 19.0-9</a></p>
+          </li>
+        </ul>
+        <p class="compose-note">Все 22 образа стабильного канала подписаны: шаблон и ISO каждого из 11 приложений.</p>
+        <h3 id="testing" data-reveal>Тестовый канал</h3>
+        <p data-reveal>Тестовый канал ничего не обещает. Его образы прошли тот же приёмочный тест, и они подписаны.</p>
+        <ul class="grid grid-3">
+          <li class="card" id="nextcloud" data-reveal>
+            <div class="card-top">
+              <span><span class="badge badge-partial">Тестовый</span> <span class="badge badge-live">Подписан</span></span>
+              <span class="hint" style="margin:0">19.0-6</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/logos/nextcloud.svg" alt="">Keel Nextcloud</h3>
+            <p>Синхронизация файлов, календарь и контакты.</p>
+            <p><strong>Состав.</strong> Nextcloud поверх LNMP: nginx, MariaDB и PHP-FPM 8.4, с Redis на каждом узле.</p>
+            <p><strong>Высокая доступность.</strong> Пара MariaDB и VIP из LNMP. Запросы обслуживает только узел, который выполняет запись (решение 0087).</p>
+            <p><strong>Режимы.</strong> Simple, cloud simple и cloud advanced.</p>
+            <p><strong>Состояние.</strong> Тестовый выпуск 2026-12-04, подписан. Приёмочный тест выполнил 8 проходов на BR1 и BR2, все пройдены.</p>
+            <p class="refs"><a href="https://git.pop.coop/Keel-Linux/keel-nextcloud/releases/tag/19.0-6">Выпуск 19.0-6</a><a href="https://mirror.keellinux.org/images/debian-13-keel-nextcloud_19.0-6_amd64.tar.zst">Шаблон 19.0-6</a><a href="https://mirror.keellinux.org/images/debian-13-keel-nextcloud_19.0-6_amd64.iso">ISO 19.0-6</a></p>
+          </li>
+          <li class="card" id="nodebb" data-reveal data-reveal-delay="1">
+            <div class="card-top">
+              <span><span class="badge badge-partial">Тестовый</span> <span class="badge badge-live">Подписан</span></span>
+              <span class="hint" style="margin:0">19.0-11</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/keel-mark.svg" alt="">Keel NodeBB</h3>
+            <p>Форум.</p>
+            <p><strong>Состав.</strong> NodeBB поверх LNPP: nginx и PostgreSQL 17, с Node.js 24 из пакета Keel (решение 0082).</p>
+            <p><strong>Режимы.</strong> Simple. У этого образа пока нет облачного режима.</p>
+            <p><strong>Состояние.</strong> Тестовый выпуск 2026-12-04, подписан. Приёмочный тест выполнил 6 проходов на BR1 и BR2, все пройдены.</p>
+            <p class="refs"><a href="https://git.pop.coop/Keel-Linux/keel-nodebb/releases/tag/19.0-11">Выпуск 19.0-11</a><a href="https://mirror.keellinux.org/images/debian-13-keel-nodebb_19.0-11_amd64.tar.zst">Шаблон 19.0-11</a><a href="https://mirror.keellinux.org/images/debian-13-keel-nodebb_19.0-11_amd64.iso">ISO 19.0-11</a></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">В разработке</span>
+          <h2 id="roadmap-title">33 устройства в плане развития</h2>
+          <p class="lead">Каждое из них будет контейнером Proxmox со встроенной mesh-сетью, с той же поддержкой пары, VIP и etcd, что и у текущих образов. Они перечислены по категориям, а не по порядку выпуска.</p>
+        </div>
+
+        <h3 class="roadmap-category" data-reveal>Инфраструктура &amp; сеть</h3>
+        <ul class="grid-4">
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/tayga.svg" alt="">
+            <div class="cc-text"><h4>Tayga</h4><p>Шлюз NAT64 для сетей только с IPv6</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/powerdns.svg" alt="">
+            <div class="cc-text"><h4>PowerDNS</h4><p>Авторитативный или рекурсивный DNS с PostgreSQL</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/minio.svg" alt="">
+            <div class="cc-text"><h4>MinIO</h4><p>Объектное хранилище, совместимое с S3</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/grafana.svg" alt="">
+            <div class="cc-text"><h4>Grafana + Prometheus</h4><p>Мониторинг, метрики и панели</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/observium.svg" alt="">
+            <div class="cc-text"><h4>Observium</h4><p>Мониторинг сети с автообнаружением</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/ansible.svg" alt="">
+            <div class="cc-text"><h4>Ansible</h4><p>Автоматизация и управление конфигурацией</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/coturn.svg" alt="">
+            <div class="cc-text"><h4>COTURN</h4><p>Ретранслятор TURN/STUN для обхода NAT</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/fileserver.svg" alt="">
+            <div class="cc-text"><h4>Файловый сервер</h4><p>Общий доступ к файлам через Samba и NFS</p></div>
+          </li>
+        </ul>
+
+        <h3 class="roadmap-category" data-reveal>Идентификация, безопасность &amp; почта</h3>
+        <ul class="grid-4">
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/vaultwarden.svg" alt="">
+            <div class="cc-text"><h4>Vaultwarden</h4><p>Менеджер паролей, совместимый с Bitwarden</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/zitadel.svg" alt="">
+            <div class="cc-text"><h4>Zitadel</h4><p>Управление идентификацией и доступом (IAM)</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/stalwart.svg" alt="">
+            <div class="cc-text"><h4>Stalwart + Bulwark</h4><p>Почтовый сервер с фильтрацией спама и угроз</p></div>
+          </li>
+        </ul>
+
+        <h3 class="roadmap-category" data-reveal>Связь &amp; совместная работа</h3>
+        <ul class="grid-4">
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/jitsi.svg" alt="">
+            <div class="cc-text"><h4>Jitsi Meet</h4><p>Видеоконференции с демонстрацией экрана</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/mattermost.svg" alt="">
+            <div class="cc-text"><h4>Mattermost</h4><p>Командный мессенджер и совместная работа</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/simplex.svg" alt="">
+            <div class="cc-text"><h4>SimpleX + Tor</h4><p>Частная переписка с луковой маршрутизацией</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/etherpad.svg" alt="">
+            <div class="cc-text"><h4>Etherpad</h4><p>Совместный текстовый редактор в реальном времени</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/fusionpbx.svg" alt="">
+            <div class="cc-text"><h4>FusionPBX</h4><p>АТС и VoIP на FreeSWITCH</p></div>
+          </li>
+        </ul>
+
+        <h3 class="roadmap-category" data-reveal>Федивёрс (ActivityPub)</h3>
+        <ul class="grid-4">
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/mastodon.svg" alt="">
+            <div class="cc-text"><h4>Mastodon</h4><p>Федеративная социальная сеть</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/peertube.svg" alt="">
+            <div class="cc-text"><h4>PeerTube</h4><p>Федеративный видеохостинг</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/loops.svg" alt="">
+            <div class="cc-text"><h4>Loops</h4><p>Федеративный обмен короткими видео</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/piefed.svg" alt="">
+            <div class="cc-text"><h4>PieFed</h4><p>Федеративный агрегатор ссылок</p></div>
+          </li>
+        </ul>
+
+        <h3 class="roadmap-category" data-reveal>CMS, обучение &amp; вики</h3>
+        <ul class="grid-4">
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/moodle.svg" alt="">
+            <div class="cc-text"><h4>Moodle</h4><p>Система управления обучением</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/mediawiki.svg" alt="">
+            <div class="cc-text"><h4>MediaWiki</h4><p>Вики-движок, на котором работает Википедия</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/limesurvey.svg" alt="">
+            <div class="cc-text"><h4>LimeSurvey</h4><p>Платформа для онлайн-опросов и анкет</p></div>
+          </li>
+        </ul>
+
+        <h3 class="roadmap-category" data-reveal>Аналитика &amp; бизнес-аналитика</h3>
+        <ul class="grid-4">
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/apachesuperset.svg" alt="">
+            <div class="cc-text"><h4>Apache Superset</h4><p>Исследование и визуализация данных с Celery</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/plausible.svg" alt="">
+            <div class="cc-text"><h4>Plausible</h4><p>Веб-аналитика с приоритетом приватности</p></div>
+          </li>
+        </ul>
+
+        <h3 class="roadmap-category" data-reveal>Разработка &amp; среды выполнения</h3>
+        <ul class="grid-4">
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/forgejo.svg" alt="">
+            <div class="cc-text"><h4>Forgejo</h4><p>Собственный Git-сервер</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/nodedotjs.svg" alt="">
+            <div class="cc-text"><h4>Node.js</h4><p>Среда выполнения JavaScript и TypeScript</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/rubyonrails.svg" alt="">
+            <div class="cc-text"><h4>Ruby on Rails</h4><p>Веб-фреймворк с PostgreSQL</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/django.svg" alt="">
+            <div class="cc-text"><h4>Django</h4><p>Веб-фреймворк на Python с PostgreSQL</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/apachetomcat.svg" alt="">
+            <div class="cc-text"><h4>Tomcat</h4><p>Сервер веб-приложений на Java</p></div>
+          </li>
+        </ul>
+
+        <h3 class="roadmap-category" data-reveal>Медиа, IoT &amp; базы данных</h3>
+        <ul class="grid-4">
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/jellyfin.svg" alt="">
+            <div class="cc-text"><h4>Медиасервер</h4><p>Потоковое медиа на Jellyfin</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/zigbee2mqtt.svg" alt="">
+            <div class="cc-text"><h4>Zigbee2MQTT</h4><p>Мост IoT из Zigbee в MQTT</p></div>
+          </li>
+          <li class="card card-compact" data-reveal>
+            <img class="cc-icon" src="../assets/logos/apachecouchdb.svg" alt="">
+            <div class="cc-text"><h4>CouchDB</h4><p>Документная база данных со встроенной репликацией</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="get" aria-labelledby="get-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Получить образ</span>
+          <h2 id="get-title">Скачать, проверить, создать контейнер</h2>
+          <p class="lead">Диалог «Шаблоны» веб-интерфейса Proxmox не показывает шаблоны Keel. Используйте <code>keel-pve</code> или скачайте файл с зеркала. Команды те же, что на странице каждого приложения.</p>
+        </div>
+        <div class="prose">
+          <h3>С помощью keel-pve</h3>
+          <p><code>keel-pve</code> получает подписанный индекс шаблонов Keel и сверяет с ним шаблон. Установите <code>keel-pve</code> из архива Keel, набор <code>trixie-testing</code>. Затем выполните эти команды на узле Proxmox:</p>
+          <pre class="code" tabindex="0" aria-label="Команды, которые скачивают шаблон Keel LNMP с помощью keel-pve"><span class="c"># example: Keel LNMP. Change keel-lnmp for another application.</span>
+keel-pve update
+keel-pve download local keel-lnmp</pre>
+          <h3>С помощью файла</h3>
+          <ol>
+            <li>Скачайте с зеркала шаблон, его <code>.sha512</code> и его <code>.sha512.asc</code>.</li>
+            <li>Проверьте подпись.</li>
+            <li>Проверьте контрольную сумму.</li>
+            <li>Скопируйте шаблон в <code>/var/lib/vz/template/cache/</code> на узле Proxmox.</li>
+            <li>Создайте контейнер.</li>
+          </ol>
+          <pre class="code" tabindex="0" aria-label="Команды, которые скачивают и проверяют шаблон Keel LNMP, а затем создают контейнер"><span class="c"># example: Keel LNMP 19.0-9. Change the names for another image.</span>
+M=https://mirror.keellinux.org/images
+F=debian-13-keel-lnmp_19.0-9_amd64.tar.zst
+curl -fLO $M/$F -O $M/$F.sha512 -O $M/$F.sha512.asc
+curl -fLO https://archive.keellinux.org/keel-images-keyring.asc
+
+sqv --keyring keel-images-keyring.asc $F.sha512.asc $F.sha512
+sha512sum -c $F.sha512
+
+cp $F /var/lib/vz/template/cache/
+pct create 200 local:vztmpl/$F --hostname lnmp \
+  --unprivileged 1 --features nesting=1 \
+  --net0 name=eth0,bridge=vmbr0,ip6=auto</pre>
+          <p>Файл <code>.sha512.asc</code> содержит две подписи: одну ключом архива и одну ключом образов. Команда использует связку ключей образов, поэтому <code>sqv</code> выводит «Missing key» для ключа архива. Это ожидаемо. Если <code>sqv</code> выводит отпечаток <code>E71DB9C3CA6AC18075395CC3ED3A709C4F3E2F3C</code>, подпись верна.</p>
+          <p>Запустите контейнер и войдите в его консоль как root. Первая загрузка задаёт свои вопросы там.</p>
+          <p>У ISO те же 3 файла: замените <code>.tar.zst</code> на <code>.iso</code> в именах. Загрузите машину с ISO и выполните установку. Первая загрузка установленной системы задаёт те же вопросы, что и шаблон.</p>
+          <p>Режиму cloud simple нужны 2 узла одного и того же устройства. Режиму cloud advanced нужны 2 узла данных и свидетель. На странице каждого приложения есть руководство для каждого режима, с одной колонкой для каждого узла. Режимы описаны на <a href="cloud.html#failover">странице облака</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="help-title">
+      <div class="wrap">
+        <div class="cta" data-reveal>
+          <h2 id="help-title">Проверьте образ и сообщите нам</h2>
+          <p>Откройте issue или pull request на <a href="https://git.pop.coop/Keel-Linux">git.pop.coop</a> или на <a href="https://github.com/Keel-Linux">GitHub</a>. Мост копирует issue, комментарии и pull request между ними. Вы также можете написать в <a href="https://forum.proxmox.com/threads/186841/">теме на форуме Proxmox</a>.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://forum.proxmox.com/threads/186841/">Тема на форуме Proxmox</a>
+            <a class="btn btn-ghost" href="index.html#news">Новости</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
+          <p>Составные устройства со встроенной mesh-сетью на Debian 13. Сначала IPv6, декларативная настройка. Независимый форк TurnKey Linux 19.</p>
+        </div>
+        <nav aria-label="Сайт">
+          <h2>Сайт</h2>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="start.html">С чего начать</a></li>
+            <li><a href="appliances.html">Устройства</a></li>
+            <li><a href="architecture.html">Архитектура</a></li>
+            <li><a href="security.html">Безопасность</a></li>
+            <li><a href="cloud.html">Облако &amp; репликация</a></li>
+            <li><a href="packages.html">Пакеты и Debian</a></li>
+            <li><a href="community.html">Сообщество</a></li>
+            <li><a href="roadmap.html">План развития</a></li>
+            <li><a href="guidelines.html">Правила</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Исходный код">
+          <h2>Исходный код</h2>
+          <ul>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop, исходный код</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux, зеркало</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">Тема на форуме Proxmox</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel, спецификация и команда</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">Трекер</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">План развития, tracker#46</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="legal">Keel Linux совместим с устройствами TurnKey Linux. TurnKey Linux является товарным знаком его владельцев; Keel Linux является независимым проектом.</p>
+    </div>
+  </footer>
+</body>
+</html>

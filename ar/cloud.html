@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>السحابة والنسخ المتماثل، Keel Linux</title>
+  <meta name="description" content="كيف تشكّل أجهزة Keel Linux الجاهزة سحابة خاصة: ثلاثة أوضاع تثبيت، وشبكة WireGuard متداخلة تضع IPv6 أولًا، وسجل etcd، وخادم أساسي وخادم احتياطي جاهز، ونسخ المجلدات، والنسخ الاحتياطي والمراقبة.">
+  <link rel="canonical" href="https://keellinux.org/ar/cloud.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://keellinux.org/cloud.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://keellinux.org/pt-br/cloud.html">
+  <link rel="alternate" hreflang="es" href="https://keellinux.org/es/cloud.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://keellinux.org/zh-cn/cloud.html">
+  <link rel="alternate" hreflang="fr" href="https://keellinux.org/fr/cloud.html">
+  <link rel="alternate" hreflang="ru" href="https://keellinux.org/ru/cloud.html">
+  <link rel="alternate" hreflang="ar" href="https://keellinux.org/ar/cloud.html">
+  <link rel="alternate" hreflang="x-default" href="https://keellinux.org/cloud.html">
+  <!-- /i18n:alternates -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F9FC">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07182B">
+  <link rel="icon" type="image/svg+xml" href="../assets/keel-mark.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../assets/keel-mark-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Keel Linux">
+  <meta property="og:url" content="https://keellinux.org/ar/cloud.html">
+  <meta property="og:title" content="Keel Linux: السحابة والنسخ المتماثل">
+  <meta property="og:description" content="من جهاز واحد إلى سحابة خاصة بالصورة نفسها: الشبكة المتداخلة والسجل والتحويل عند العطل والنسخ المتماثل والنسخ الاحتياطي.">
+  <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
+  <meta property="og:image:alt" content="شعار Keel Linux">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Keel Linux: السحابة والنسخ المتماثل">
+  <meta name="twitter:description" content="من جهاز واحد إلى سحابة خاصة بالصورة نفسها: الشبكة المتداخلة والسجل والتحويل عند العطل والنسخ المتماثل والنسخ الاحتياطي.">
+  <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
+  <link rel="stylesheet" href="../style.css?v=2026120401">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.className += " js";
+      try {
+        var saved = localStorage.getItem("keel-theme");
+        if (saved === "light" || saved === "dark") { root.setAttribute("data-theme", saved); }
+      } catch (e) {}
+      if (window.matchMedia && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+        root.className += " js-motion";
+        setTimeout(function () { if (!window.keelReady) { root.className = root.className.replace(" js-motion", ""); } }, 2500);
+      }
+    })();
+  </script>
+  <script defer src="../assets/js/site.js?v=2026120401"></script>
+  <script defer data-domain="keellinux.org" src="https://analytics.pop.coop/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js"></script>
+  <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+</head>
+<body>
+  <a class="skip" href="#main">انتقل إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Keel Linux، الصفحة الرئيسية">
+        <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
+        <span>Keel Linux</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="الرئيسية">
+        <ul>
+          <li><a href="start.html">ابدأ من هنا</a></li>
+          <li><a href="appliances.html">الأجهزة الجاهزة</a></li>
+          <li><a href="architecture.html">البنية</a></li>
+          <li><a href="security.html">الأمان</a></li>
+          <li><a href="cloud.html" aria-current="page">السحابة والنسخ المتماثل</a></li>
+          <li><a href="roadmap.html">خارطة الطريق</a></li>
+          <li><a href="community.html">المجتمع</a></li>
+        </ul>
+      </nav>
+      <!-- i18n:menu -->
+      <details class="lang-menu">
+        <summary class="icon-btn" aria-label="اللغة: العربية" title="اللغة"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>AR</span></summary>
+        <ul aria-label="اللغة">
+          <li><a href="../cloud.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="../pt-br/cloud.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="../es/cloud.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="../zh-cn/cloud.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+          <li><a href="../fr/cloud.html" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="../ru/cloud.html" hreflang="ru" lang="ru">Русский</a></li>
+          <li><a href="../ar/cloud.html" hreflang="ar" lang="ar" aria-current="page">العربية</a></li>
+        </ul>
+      </details>
+      <!-- /i18n:menu -->
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="تبديل السمة" data-label-light="التبديل إلى السمة الفاتحة" data-label-dark="التبديل إلى السمة الداكنة" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="فتح القائمة" data-label-open="فتح القائمة" data-label-close="إغلاق القائمة" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- i18n:notice -->
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>لم يراجع متحدث أصلي هذه الترجمة بعد. <a href="../cloud.html" hreflang="en">الصفحة الإنجليزية</a> هي المرجع.</p></div></aside>
+    <!-- /i18n:notice -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="wrap">
+        <p class="crumbs"><a href="index.html">الرئيسية</a> / السحابة والنسخ المتماثل</p>
+        <span class="eyebrow">السحابة والنسخ المتماثل</span>
+        <h1 id="page-title">من جهاز واحد إلى سحابة خاصة، بالصورة نفسها</h1>
+        <p class="lead">الجهاز الجاهز الذي يعمل وحده هو نفسه الذي ينضم إلى شبكة متداخلة. ما يتغير هو الوضع المختار في الإقلاع الأول، وما تكتبه العقد عن نفسها في سجل مشترك. معظم هذه الصفحة مقرّر وموجود في خارطة الطريق؛ وكل جزء يذكر ذلك.</p>
+      </div>
+    </section>
+
+    <div class="wrap doc">
+      <nav class="toc" aria-label="في هذه الصفحة">
+        <h2>في هذه الصفحة</h2>
+        <ol>
+          <li><a href="#modes">أوضاع التثبيت</a></li>
+          <li><a href="#mesh">الشبكة المتداخلة</a></li>
+          <li><a href="#registry">السجل</a></li>
+          <li><a href="#failover">قواعد البيانات والتحويل عند العطل</a></li>
+          <li><a href="#directories">نسخ المجلدات</a></li>
+          <li><a href="#backup">النسخ الاحتياطي وتخزين الكائنات</a></li>
+          <li><a href="#monitoring">المراقبة</a></li>
+          <li><a href="#limits">ما لا يعد به</a></li>
+        </ol>
+      </nav>
+
+      <div class="prose">
+        <section id="modes" aria-labelledby="modes-title">
+          <h2 id="modes-title">أوضاع التثبيت</h2>
+          <p>يستخدم المثبِّت مصطلحين، التثبيت البسيط والتثبيت المتقدم، ويقدّم ثلاثة أوضاع في الإقلاع الأول. <span class="badge badge-decided">تقرّر، 0028</span></p>
+          <div class="grid grid-3">
+            <div class="card mode">
+              <p class="nodes" aria-hidden="true"><span class="node primary">LXC</span></p>
+              <h3>simple</h3>
+              <p>كل شيء في حاوية LXC واحدة. لا شبكة متداخلة ولا etcd. خدمات البيانات مدمجة في الجهاز.</p>
+            </div>
+            <div class="card mode">
+              <p class="nodes" aria-hidden="true"><span class="node primary">الأساسي</span><span class="node">الاحتياطي</span></p>
+              <h3>cloud simple</h3>
+              <p>قاعدة البيانات منسوخة من خادم أساسي إلى خادم احتياطي؛ وملفات التطبيق في حاوية LXC واحدة. التحويل عند العطل يدوي.</p>
+            </div>
+            <div class="card mode">
+              <p class="nodes" aria-hidden="true"><span class="node primary">عقدة</span><span class="node">عقدة</span><span class="node voter">الحَكَم</span></p>
+              <h3>cloud advanced</h3>
+              <p>ثلاث حاويات LXC على الأقل، ونصاب (quorum) etcd، ونسخ المجلدات. ثلاثة مواقع، أو موقعان مع حَكَم خارجي.</p>
+            </div>
+          </div>
+          <ul>
+            <li><strong>يولّد الخادم الأساسي ما تحتاجه النسخة المتماثلة:</strong> المفتاح وكلمة المرور ونقطة نهاية WireGuard. وتبقى إعدادات النسخة المتماثلة على النسخة المتماثلة نفسها.</li>
+            <li><strong>عندما تكون العقد الثلاث في cloud advanced على مضيف واحد،</strong> يذكر المثبِّت ذلك في سطر واحد: ثلاث نسخ على مضيف واحد تتعطل معًا.</li>
+            <li><strong>التثبيت بالاكتشاف.</strong> في cloud advanced، تطلب العقدة الجديدة شيئين: عنوان عقدة واحدة في الشبكة المتداخلة وسر الدخول. تقرأ السجل، وتسرد ما هو موجود، مثل MariaDB وRedis وخادمي Nginx، ويختار المشغّل ما يستخدمه هذا الجهاز. الجهاز الجاهز الأول فقط في الشبكة المتداخلة يحتاج إلى جهد حقيقي. <span class="badge badge-decided">تقرّر، 0026</span></li>
+          </ul>
+        </section>
+
+        <section id="mesh" aria-labelledby="mesh-title">
+          <h2 id="mesh-title">الشبكة المتداخلة هي الأساس، لا إضافة</h2>
+          <p><span class="badge badge-live">تنضم عقدتان، في الإصدار 2026-11-10</span> <span class="badge badge-partial">WireGuard في Core؛ والباقي تقرّر، 0024</span></p>
+          <ul class="checks">
+            <li><strong>يُشحن WireGuard في Keel Core،</strong> لذلك يمكن لكل جهاز جاهز الانضمام إلى شبكة متداخلة، حتى وهو وحده. يطبع <code>keel network wireguard key</code> المفتاح العام لهذه العقدة ولا يطبع المفتاح الخاص أبدًا.</li>
+            <li><strong>تبدأ الأنفاق من الداخل إلى الخارج،</strong> لذلك تحتاج العقدة خلف NAT أو جدار حماية إلى UDP صادر فقط.</li>
+            <li><strong>IPv6 أولًا.</strong> يمر IPv6 الأصلي مباشرة بين العقد، من <code>2001:db8:a::10</code> إلى <code>2001:db8:c::10</code>. وتدخل العقد التي تعمل بـ IPv4 فقط عبر نقطة التقاء تترجم العناوين، باستخدام NAT64.</li>
+            <li><strong>نقاط الالتقاء</strong> عقد لها اتصال حدّي حقيقي وعناوين ثابتة.</li>
+            <li><strong>عنوان خدمة على الشبكة المتداخلة،</strong> لأجهزة قواعد البيانات الجاهزة فقط في الوقت الحالي. يعمل WireGuard في الطبقة 3 بدون ARP، لذلك العنوان مسار <code>/128</code> في <code>AllowedIPs</code> تنقله وحدة تحكم إلى العقدة النشطة. يستخدم النسخ المتماثل والحركة بين العقد دائمًا العناوين الحقيقية للعقد.</li>
+          </ul>
+          <div class="callout">
+            <strong>أين وصلنا، 3 أكتوبر 2026</strong>
+            <p>بدأت المرحلة 5. ترتبط عقدتا Keel Web في موقعين مختلفين عبر طبقة WireGuard، معلنة في مواصفة المثيل لكل عقدة ومؤكدة عبر نافذة أمان الشبكة. الخطوة التالية هي الانضمام بأمر واحد، <code>keel mesh invite</code> على عقدة في الشبكة المتداخلة ثم <code>keel mesh join</code> على العقدة الجديدة (القرار 0048)، وتتشكل etcd عند انضمام العقدة الثالثة.</p>
+            <p><strong>10 نوفمبر 2026.</strong> الانضمام بأمر واحد موجود في keel. اجتاز كل تطبيق في الإصدار 2026-11-10 اختبار cloud simple (عقدتان في موقعين) واختبار cloud advanced (عقدتان وشاهد).</p>
+          </div>
+          <p class="hint">مسألة مفتوحة: بديل HubDNS للعقد خلف NAT التي تتغير بادئة IPv6 لديها. الشكل المرجح طبقة إضافية PowerDNS تتغذى من etcd، ولم يتقرر بعد.</p>
+        </section>
+
+        <section id="registry" aria-labelledby="registry-title">
+          <h2 id="registry-title">etcd هو سجل الشبكة المتداخلة</h2>
+          <p><span class="badge badge-decided">تقرّر، 0025؛ المرحلة 5</span></p>
+          <ul>
+            <li>يعلن كل جهاز جاهز عن نفسه في etcd: ما يقدّمه، وأين هو، وموقعه، وهو تسمية منطقة التوافر.</li>
+            <li>etcd لطبقة التحكم فقط. يحمل حالة العنقود، ولا يحمل بيانات التطبيقات أبدًا؛ وبضع عمليات كتابة في الدقيقة تتحمل زمن ذهاب وإياب قدره 30 ms.</li>
+            <li>يحتاج النصاب إلى عدد فردي من المصوّتين. لا تستطيع عقدتان الانتخاب، لذلك يلزم صوت ثالث للتحويل التلقائي عند العطل.</li>
+            <li>تُفرض تسميات المواقع: لا توضع أبدًا نسختان متماثلتان من البيانات نفسها في الموقع نفسه.</li>
+            <li>يُشحن etcd متوقفًا، لذلك لا يشغّله التثبيت البسيط أبدًا، ولا يشغّله cloud simple أيضًا.</li>
+          </ul>
+        </section>
+
+        <section id="failover" aria-labelledby="failover-title">
+          <h2 id="failover-title">قواعد البيانات: خادم أساسي وخادم احتياطي جاهز</h2>
+          <p>PostgreSQL وMariaDB وRedis أجهزة جاهزة مستقلة، تعمل كأزواج من خادم أساسي وخادم احتياطي. زوج MariaDB، مع تهيئة النسخة المتماثلة ونسخة متماثلة للقراءة فقط، منجز في معظمه في keel 0.11، ويجعل <code>keel database promote</code> النسخة المتماثلة خادمًا أساسيًا يدويًا. <span class="badge badge-partial">مبني جزئيًا؛ المرحلة 2</span></p>
+          <ul>
+            <li><strong>الخادم الاحتياطي جاهز ولا يخدم أي حركة</strong> حتى تتم ترقيته.</li>
+            <li><strong>النسخ المتماثل متزامن:</strong> لا يُؤكَّد الإيداع إلا بعد أن يستلمه الخادم الاحتياطي. يستخدم PostgreSQL الخيار <code>synchronous_commit</code>؛ ويستخدم MariaDB النسخ المتماثل شبه المتزامن، فينتظر حتى يستلم الخادم الاحتياطي المعاملة، لا حتى يطبّقها.</li>
+            <li><strong>التحويل عند العطل قرار المشغّل</strong> في cloud simple، حيث لا تستطيع عقدتان الانتخاب. وفي cloud advanced يجري الانتخاب على العقد نفسها.</li>
+          </ul>
+          <h3>يختارها المشغّل عند تشكيل المجموعة</h3>
+          <div class="table-wrap" role="region" aria-label="جدول قابل للتمرير" tabindex="0">
+            <table>
+              <thead><tr><th scope="col">الخيار</th><th scope="col">البدائل</th><th scope="col">الافتراضي</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">التحويل عند العطل: تتولى نسخة متماثلة العمل عند فقدان الخادم الأساسي</th><td>تلقائي، يدوي</td><td>تلقائي، يعمل فقط عند وجود ثلاثة مصوّتين</td></tr>
+                <tr><th scope="row">إعادة الانضمام: يعود الخادم الأساسي القديم كنسخة متماثلة</th><td>تلقائي، يدوي</td><td>يدوي؛ والتلقائي يحفظ أولًا نسخة مما كانت العقدة تحمله</td></tr>
+                <tr><th scope="row">الاسترجاع: يعود دور الخادم الأساسي إلى العقدة الأصلية</th><td>تلقائي، يدوي، أبدًا</td><td>يدوي</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>الاسترجاع التلقائي هدف: ينفّذه Keel بحيث يعمل عند اختياره، بشرط صارم واحد، وهو ألا يعود الدور إلا بعد أن يلحق الخادم الأساسي الأصلي بالكامل بما كتبه الخادم الاحتياطي أثناء عمله كخادم أساسي. <span class="badge badge-goal">هدف، المرحلتان 2 و5</span></p>
+        </section>
+
+        <section id="directories" aria-labelledby="directories-title">
+          <h2 id="directories-title">نسخ المجلدات</h2>
+          <p><span class="badge badge-decided">تقرّر، 0032؛ المرحلة 5</span></p>
+          <ul>
+            <li>خدمة عامة على الشبكة المتداخلة، تقدّمها طبقة Syncthing الإضافية، في cloud advanced.</li>
+            <li>يعلن كل جهاز جاهز عن مسارات حالته الدائمة، <code>replicate:</code>، وعمّا يُستثنى، <code>exclude:</code>: الجلسات وذاكرات التخزين المؤقت والملفات المؤقتة والأقفال والسجلات والفهارس التي يمكن إعادة بنائها.</li>
+            <li>مع كاتب واحد، تكون المجلدات للإرسال فقط على الخادم الأساسي وللاستقبال فقط على الخادم الاحتياطي، وتنقلب عند الترقية في الخطوة نفسها التي تُرقّى فيها قاعدة البيانات.</li>
+            <li>تذهب الجلسات إلى قاعدة البيانات أو إلى Redis، ولا تذهب أبدًا إلى مجلد منسوخ، والبيانات التي لها نسخ متماثل خاص بها، مثل قاعدة بيانات أو فهرس بحث، لا تُنسخ أبدًا كملفات.</li>
+          </ul>
+        </section>
+
+        <section id="backup" aria-labelledby="backup-title">
+          <h2 id="backup-title">النسخ الاحتياطي وتخزين الكائنات</h2>
+          <p><span class="badge badge-decided">تقرّر، 0037 و0038؛ المرحلة 7</span></p>
+          <ul>
+            <li><strong>Keel Backup</strong> جهاز جاهز: واجهة تخزين خلفية وخدمة مفاتيح، يمكن تثبيته كحاوية LXC أو كآلة افتراضية. يبقى TKLBAM هو العميل، مع طبقة تجريد للواجهة الخلفية حتى يستهدف Keel Backup. لا تشحن صور الإصدار 2026-11-10 TKLBAM ولا وكيل TurnKey Hub؛ وسيحل محلهما Keel Backup وKeel Cloud لاحقًا.</li>
+            <li><strong>خارج الموقع كقاعدة.</strong> لا تكون وجهة النسخ الاحتياطي أبدًا في موقع بياناتها نفسه: يرفض ذلك، أو يحذّر بوضوح في التثبيت البسيط.</li>
+            <li><strong>يؤخذ من الخادم الاحتياطي،</strong> حتى لا يتحمل الخادم الأساسي كلفته.</li>
+            <li><strong>تُختبر الاستعادات</strong> دوريًا في حاوية مؤقتة، وتُرسل النتيجة إلى etcd.</li>
+            <li><strong>تخزين الكائنات على Garage،</strong> المصمم لعقد على روابط غير متساوية، مع ربط مناطقه بتسمية الموقع وعامل نسخ متماثل قدره 3 عبر ثلاث مناطق. هو المكان الموصى به للوسائط والمرفقات والنسخ الاحتياطية.</li>
+          </ul>
+        </section>
+
+        <section id="monitoring" aria-labelledby="monitoring-title">
+          <h2 id="monitoring-title">المراقبة</h2>
+          <p><span class="badge badge-decided">تقرّر، 0040</span></p>
+          <ul>
+            <li>يراقب Monit كل جهاز ويعيد تشغيل ما يستطيع، مع حد لكل عملية حتى يُبلَّغ عن حلقة إعادة التشغيل بدلًا من إخفائها. تُولَّد فحوصه من البيان.</li>
+            <li>يكتب وكيلٌ ملخصًا مضغوطًا لحالة Monit في مفتاح العقدة في السجل؛ وعرض الموقع هو عرض فوق etcd، والعقدة التي تتوقف عن كتابة ملخصها هي العقدة التي لا تستطيع التحدث عن نفسها.</li>
+            <li>Prometheus اختياري؛ ويمكن للوكيل نفسه إتاحته.</li>
+          </ul>
+        </section>
+
+        <section id="limits" aria-labelledby="limits-title">
+          <h2 id="limits-title">ما لا يعد به</h2>
+          <ul>
+            <li>يدفع كل إيداع زمن الذهاب والإياب إلى الخادم الاحتياطي. يرجع MariaDB إلى النسخ المتماثل غير المتزامن عندما لا يصل أي إقرار في الوقت المحدد، والخادم الأساسي لـ PostgreSQL الذي له خادم احتياطي متزامن واحد يتوقف عن الإيداع أثناء غياب الخادم الاحتياطي. سياسة المهلة لكليهما لم تُكتب بعد.</li>
+            <li>يجد العملاء العامّون الخدمة عبر DNS مع فحص سلامة، ويحتاج DNS إلى دقائق ليتبع التحويل عند العطل؛ وبعض المحلِّلات تتجاهل قيم TTL المنخفضة.</li>
+            <li>لا يوجد مؤقت مراقبة (watchdog) في حاوية LXC، لذلك يعتمد العزل (fencing) على أن تخفض العملية دورها بنفسها في الوقت المناسب. ويمكن أن يكون للآلة الافتراضية مؤقت مراقبة.</li>
+            <li>يضبط Keel دور كل عقدة. ولا يصمم تخطيط قاعدة بيانات أو مخطط تقسيم.</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
+          <p>أجهزة جاهزة قابلة للتركيب ومبنية أصلًا للشبكة المتداخلة على Debian 13. تضع IPv6 أولًا، وتعتمد على الوصف التصريحي. تفرّع مستقل من TurnKey Linux 19.</p>
+        </div>
+        <nav aria-label="الموقع">
+          <h2>الموقع</h2>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="start.html">ابدأ من هنا</a></li>
+            <li><a href="appliances.html">الأجهزة الجاهزة</a></li>
+            <li><a href="architecture.html">البنية</a></li>
+            <li><a href="security.html">الأمان</a></li>
+            <li><a href="cloud.html">السحابة والنسخ المتماثل</a></li>
+            <li><a href="packages.html">الحزم وDebian</a></li>
+            <li><a href="community.html">المجتمع</a></li>
+            <li><a href="roadmap.html">خارطة الطريق</a></li>
+            <li><a href="guidelines.html">الإرشادات</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="المصدر">
+          <h2>المصدر</h2>
+          <ul>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop، المصدر</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux، المرآة</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">موضوع منتدى Proxmox</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel، المواصفة والأمر</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">متتبّع المهام</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">خارطة الطريق، tracker#46</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="legal">Keel Linux متوافق مع أجهزة TurnKey Linux الجاهزة. TurnKey Linux علامة تجارية لمالكيها؛ وKeel Linux مشروع مستقل.</p>
+    </div>
+  </footer>
+</body>
+</html>
