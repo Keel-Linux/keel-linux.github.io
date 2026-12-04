@@ -163,6 +163,7 @@
               <li><strong>PowerDNS failover.</strong> Keel DNS on PowerDNS Authoritative, with an automatic failover of names (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0045-keel-dns-powerdns-authoritative.md">0045</a>, accepted 2026-12-03). Work item 1 is merged: the replica of a pair gets the web certificate of the primary (keel 0.23.119). keel 0.23.119 is in no APT suite. Its test on real nodes has no result yet (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/50">tracker#50</a>).</li>
               <li><strong>Webmin retirement.</strong> The administrator uses SSH, confconsole and SFTP. The confconsole menus call keel, which writes the instance file (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0094-webmin-retired.md">0094</a>). Webmin is no longer on the usage screen. The removal of Webmin is not built.</li>
               <li><strong>Community lists.</strong> The lists of decision 0100 wait for a decision for inbound mail and for the Mailman 3 image. Until then, use the issues on git.pop.coop (<a href="community.html">Community</a>).</li>
+              <li><strong>Site translation.</strong> The site gets 6 more languages: pt-BR, es, zh-CN, fr, ru and ar. A pull request for this work is in progress (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/68">tracker#68</a>).</li>
             </ul>
           </div>
         </li>
@@ -174,10 +175,13 @@
               <h2>Next</h2>
             </div>
             <ul class="tasks">
+              <li><strong>Nextcloud migration from TurnKey.</strong> A migration guide, and a path tested on a real copy before Keel Nextcloud goes to the stable channel (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/64">tracker#64</a>).</li>
+              <li><strong>Odoo migration guide.</strong> A guide to move a TurnKey Odoo to Keel Odoo (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/65">tracker#65</a>).</li>
               <li><strong>Upstream package pipeline.</strong> A daily check looks for a new upstream version. An automated repair step makes the update, and the CI judges it (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0096-upstream-packages-update-by-themselves.md">0096</a>, not built). The pilot is Anubis 1.28.2, to <code>trixie-testing</code> only.</li>
               <li><strong>Loops image.</strong> Loops, federated short videos, on LNMP with MariaDB, in the testing channel only, because upstream is a beta (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0086-loops-on-lnmp.md">0086</a>, proposed). The first pair test in cloud advanced passed after 3 defects (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-12-loops-pair-test.md">evidence</a>).</li>
               <li><strong>OJS.</strong> Open Journal Systems 3.5 LTS as Keel packages on LNMP, so that <code>apt upgrade</code> moves a journal to the next build (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0084-ojs-as-a-keel-package-upgrade-with-apt.md">0084</a>). 8 tests on real machines come before the release. Tests 1 to 5 are done.</li>
               <li><strong>LNMN and LNPN.</strong> Two Node.js bases for an application of the user: <code>lnmn</code> on Keel Web with MariaDB, <code>lnpn</code> on LNPP (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0091-nodejs-bases-lnmn-and-lnpn.md">0091</a>).</li>
+              <li><strong>keellinux-dev build host.</strong> A Keel image for the build host, which replaces the TurnKey tkldev VM. A decision note comes first (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/66">tracker#66</a>).</li>
             </ul>
           </div>
         </li>
@@ -192,6 +196,7 @@
             <ul class="tasks">
               <li><strong>Pixelfed.</strong> Federated photos on LNMP with MariaDB (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0088-pixelfed-on-lnmp.md">0088</a>, proposed). One test by hand ran. No image is built.</li>
               <li><strong>Mailman 3 image.</strong> The image uses the Debian 13 packages. It needs a decision for inbound mail first, because Postfix listens on the loopback only (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0092-mail-local-mta-keel-relay.md">0092</a>, <a href="https://git.pop.coop/Keel-Linux/tracker/issues/20">tracker#20</a>).</li>
+              <li><strong>OCI images.</strong> Each LXC template also as an OCI image with one layer. It needs a decision note first, because the project has a rule against Docker (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/67">tracker#67</a>).</li>
             </ul>
           </div>
         </li>
