@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cloud and replication, Keel Linux</title>
-  <meta name="description" content="How Keel Linux appliances form a private cloud: three installation modes, a WireGuard mesh that is IPv6-first, an etcd registry, a primary and hot standby, directory replication, backup and monitoring.">
+  <title>云与复制，Keel Linux</title>
+  <meta name="description" content="Keel Linux 应用设备如何组成私有云：三种安装模式，一个 IPv6 优先的 WireGuard 网状网络，一个 etcd 注册表，一个主节点和热备节点，目录复制，备份和监控。">
   <link rel="canonical" href="https://keellinux.org/zh-cn/cloud.html">
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://keellinux.org/cloud.html">
@@ -25,13 +25,13 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Keel Linux">
   <meta property="og:url" content="https://keellinux.org/zh-cn/cloud.html">
-  <meta property="og:title" content="Keel Linux: cloud and replication">
-  <meta property="og:description" content="From one box to a private cloud on the same image: the mesh, the registry, failover, replication and backup.">
+  <meta property="og:title" content="Keel Linux：云与复制">
+  <meta property="og:description" content="在同一个镜像上，从一台机器到私有云：网状网络、注册表、故障切换、复制和备份。">
   <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
-  <meta property="og:image:alt" content="The Keel Linux mark">
+  <meta property="og:image:alt" content="Keel Linux 标志">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Keel Linux: cloud and replication">
-  <meta name="twitter:description" content="From one box to a private cloud on the same image: the mesh, the registry, failover, replication and backup.">
+  <meta name="twitter:title" content="Keel Linux：云与复制">
+  <meta name="twitter:description" content="在同一个镜像上，从一台机器到私有云：网状网络、注册表、故障切换、复制和备份。">
   <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
   <link rel="stylesheet" href="../style.css?v=2026120401">
   <script>
@@ -53,29 +53,29 @@
   <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main">跳到正文</a>
 
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html" aria-label="Keel Linux, home">
+      <a class="brand" href="index.html" aria-label="Keel Linux，首页">
         <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
         <span>Keel Linux</span>
       </a>
-      <nav class="site-nav" id="site-nav" aria-label="Main">
+      <nav class="site-nav" id="site-nav" aria-label="主菜单">
         <ul>
-          <li><a href="start.html">Start here</a></li>
-          <li><a href="appliances.html">Appliances</a></li>
-          <li><a href="architecture.html">Architecture</a></li>
-          <li><a href="security.html">Security</a></li>
-          <li><a href="cloud.html" aria-current="page">Cloud &amp; replication</a></li>
-          <li><a href="roadmap.html">Roadmap</a></li>
-          <li><a href="community.html">Community</a></li>
+          <li><a href="start.html">从这里开始</a></li>
+          <li><a href="appliances.html">应用设备</a></li>
+          <li><a href="architecture.html">架构</a></li>
+          <li><a href="security.html">安全</a></li>
+          <li><a href="cloud.html" aria-current="page">云 &amp; 复制</a></li>
+          <li><a href="roadmap.html">路线图</a></li>
+          <li><a href="community.html">社区</a></li>
         </ul>
       </nav>
       <!-- i18n:menu -->
       <details class="lang-menu">
-        <summary class="icon-btn" aria-label="Language: 简体中文" title="Language"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>中文</span></summary>
-        <ul aria-label="Language">
+        <summary class="icon-btn" aria-label="语言: 简体中文" title="语言"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>中文</span></summary>
+        <ul aria-label="语言">
           <li><a href="../cloud.html" hreflang="en" lang="en">English</a></li>
           <li><a href="../pt-br/cloud.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
           <li><a href="../es/cloud.html" hreflang="es" lang="es">Español</a></li>
@@ -86,10 +86,10 @@
         </ul>
       </details>
       <!-- /i18n:menu -->
-      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" data-label-light="Switch to light theme" data-label-dark="Switch to dark theme" hidden>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换主题" data-label-light="切换到浅色主题" data-label-dark="切换到深色主题" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
       </button>
-      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu" hidden>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="打开菜单" data-label-open="打开菜单" data-label-close="关闭菜单" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
     </div>
@@ -97,152 +97,152 @@
 
   <main id="main">
     <!-- i18n:notice -->
-    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>This translation is not yet reviewed by a native speaker. <a href="../cloud.html" hreflang="en">The English page</a> is the reference.</p></div></aside>
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>本译文尚未经母语人士审校。<a href="../cloud.html" hreflang="en">英文页面</a>为准。</p></div></aside>
     <!-- /i18n:notice -->
     <section class="page-hero" aria-labelledby="page-title">
       <div class="wrap">
-        <p class="crumbs"><a href="index.html">Home</a> / Cloud &amp; replication</p>
-        <span class="eyebrow">Cloud &amp; replication</span>
-        <h1 id="page-title">From one box to a private cloud, on the same image</h1>
-        <p class="lead">The appliance that runs alone is the one that joins a mesh. What changes is the mode chosen at first boot, and what the nodes write about themselves in a shared registry. Most of this page is decided and on the roadmap; each part says so.</p>
+        <p class="crumbs"><a href="index.html">首页</a> / 云 &amp; 复制</p>
+        <span class="eyebrow">云 &amp; 复制</span>
+        <h1 id="page-title">在同一个镜像上，从一台机器到私有云</h1>
+        <p class="lead">单独运行的应用设备就是加入网状网络的那个应用设备。改变的是首次启动时选择的模式，以及节点在共享注册表中写下的关于自己的信息。本页的大部分内容已决定并在路线图上；每个部分都会注明。</p>
       </div>
     </section>
 
     <div class="wrap doc">
-      <nav class="toc" aria-label="On this page">
-        <h2>On this page</h2>
+      <nav class="toc" aria-label="本页内容">
+        <h2>本页内容</h2>
         <ol>
-          <li><a href="#modes">Installation modes</a></li>
-          <li><a href="#mesh">The mesh</a></li>
-          <li><a href="#registry">The registry</a></li>
-          <li><a href="#failover">Databases and failover</a></li>
-          <li><a href="#directories">Directory replication</a></li>
-          <li><a href="#backup">Backup and object storage</a></li>
-          <li><a href="#monitoring">Monitoring</a></li>
-          <li><a href="#limits">What it does not promise</a></li>
+          <li><a href="#modes">安装模式</a></li>
+          <li><a href="#mesh">网状网络</a></li>
+          <li><a href="#registry">注册表</a></li>
+          <li><a href="#failover">数据库和故障切换</a></li>
+          <li><a href="#directories">目录复制</a></li>
+          <li><a href="#backup">备份和对象存储</a></li>
+          <li><a href="#monitoring">监控</a></li>
+          <li><a href="#limits">它不承诺什么</a></li>
         </ol>
       </nav>
 
       <div class="prose">
         <section id="modes" aria-labelledby="modes-title">
-          <h2 id="modes-title">Installation modes</h2>
-          <p>The installer uses two terms, simple and advanced installation, and offers three modes at first boot. <span class="badge badge-decided">Decided, 0028</span></p>
+          <h2 id="modes-title">安装模式</h2>
+          <p>安装程序使用两个术语，simple 安装和高级安装，并在首次启动时提供三种模式。<span class="badge badge-decided">已决定，0028</span></p>
           <div class="grid grid-3">
             <div class="card mode">
               <p class="nodes" aria-hidden="true"><span class="node primary">LXC</span></p>
-              <h3>Simple</h3>
-              <p>Everything in one LXC. No mesh and no etcd. The data services are embedded on the machine.</p>
+              <h3>simple</h3>
+              <p>全部在一个 LXC 中。没有网状网络，没有 etcd。数据服务内嵌在机器上。</p>
             </div>
             <div class="card mode">
-              <p class="nodes" aria-hidden="true"><span class="node primary">primary</span><span class="node">standby</span></p>
-              <h3>Cloud simple</h3>
-              <p>The database replicated from a primary to a standby; the application's files in a single LXC. Failover is by hand.</p>
+              <p class="nodes" aria-hidden="true"><span class="node primary">主节点</span><span class="node">备用节点</span></p>
+              <h3>cloud simple</h3>
+              <p>数据库从主节点复制到备用节点；应用的文件在单个 LXC 中。故障切换需手动进行。</p>
             </div>
             <div class="card mode">
-              <p class="nodes" aria-hidden="true"><span class="node primary">node</span><span class="node">node</span><span class="node voter">arbiter</span></p>
-              <h3>Cloud advanced</h3>
-              <p>Three LXC at least, an etcd quorum and directory replication. Three sites, or two plus an external arbiter.</p>
+              <p class="nodes" aria-hidden="true"><span class="node primary">节点</span><span class="node">节点</span><span class="node voter">仲裁节点</span></p>
+              <h3>cloud advanced</h3>
+              <p>至少三个 LXC，一个 etcd 法定人数和目录复制。三个站点，或两个站点加一个外部仲裁节点。</p>
             </div>
           </div>
           <ul>
-            <li><strong>The primary generates what the replica needs:</strong> the key, the password and the WireGuard endpoint. The replica is still configured on the replica.</li>
-            <li><strong>When all three nodes of cloud advanced share one host,</strong> the installer says so in one line: three copies on one host fail together.</li>
-            <li><strong>Installation by discovery.</strong> In cloud advanced, a new node asks for two things, the address of one node of the mesh and an entry secret. It reads the registry, lists what exists, such as a MariaDB, a Redis and two Nginx, and the operator selects what this machine consumes. Only the first appliance of a mesh takes real effort. <span class="badge badge-decided">Decided, 0026</span></li>
+            <li><strong>主节点生成副本所需的内容：</strong>密钥、密码和 WireGuard 端点。副本仍在副本上配置。</li>
+            <li><strong>当 cloud advanced 的三个节点都在同一台主机上时，</strong>安装程序会用一行说明：同一主机上的三份副本会一起失效。</li>
+            <li><strong>通过发现安装。</strong>在 cloud advanced 中，新节点询问两件事：网状网络中一个节点的地址和一个加入密钥。它读取注册表，列出已有的内容，例如一个 MariaDB、一个 Redis 和两个 Nginx，由操作员选择本机使用什么。只有网状网络中的第一个应用设备需要真正的工作量。<span class="badge badge-decided">已决定，0026</span></li>
           </ul>
         </section>
 
         <section id="mesh" aria-labelledby="mesh-title">
-          <h2 id="mesh-title">The mesh is the base, not an extra</h2>
-          <p><span class="badge badge-live">Two nodes join, in release 2026-11-10</span> <span class="badge badge-partial">WireGuard in Core; the rest decided, 0024</span></p>
+          <h2 id="mesh-title">网状网络是基础，不是附加功能</h2>
+          <p><span class="badge badge-live">两个节点加入，见发布版 2026-11-10</span> <span class="badge badge-partial">WireGuard 在 Core 中；其余已决定，0024</span></p>
           <ul class="checks">
-            <li><strong>WireGuard ships in Keel Core,</strong> so every appliance can join a mesh, even when it is alone. <code>keel network wireguard key</code> prints this node's public key and never the private one.</li>
-            <li><strong>Tunnels are initiated from inside to outside,</strong> so a node behind NAT or a firewall needs only outbound UDP.</li>
-            <li><strong>IPv6 first.</strong> Native IPv6 goes direct between nodes, <code>2001:db8:a::10</code> to <code>2001:db8:c::10</code>. IPv4-only nodes enter through a rendezvous point that translates, with NAT64.</li>
-            <li><strong>Rendezvous points</strong> are nodes with a real edge and fixed addressing.</li>
-            <li><strong>A service address on the mesh,</strong> for database appliances only for now. WireGuard is layer 3 with no ARP, so the address is a <code>/128</code> route in <code>AllowedIPs</code> that a controller moves to the active node. Replication and node-to-node traffic always use the nodes' real addresses.</li>
+            <li><strong>WireGuard 包含在 Keel Core 中，</strong>因此每个应用设备即使单独运行也可以加入网状网络。<code>keel network wireguard key</code> 输出本节点的公钥，从不输出私钥。</li>
+            <li><strong>隧道从内向外发起，</strong>因此位于 NAT 或防火墙后面的节点只需要出站 UDP。</li>
+            <li><strong>IPv6 优先。</strong>原生 IPv6 在节点之间直接连接，从 <code>2001:db8:a::10</code> 到 <code>2001:db8:c::10</code>。纯 IPv4 节点通过一个使用 NAT64 做地址转换的汇合点进入。</li>
+            <li><strong>汇合点</strong>是具有真实网络边缘和固定地址的节点。</li>
+            <li><strong>网状网络上的服务地址，</strong>目前仅用于数据库应用设备。WireGuard 是三层的，没有 ARP，因此该地址是 <code>AllowedIPs</code> 中的一条 <code>/128</code> 路由，由控制器移到活动节点。复制和节点之间的流量始终使用节点的真实地址。</li>
           </ul>
           <div class="callout">
-            <strong>Where it stands, 3 October 2026</strong>
-            <p>Phase 5 has started. Two Keel Web nodes in different locations are joined over a WireGuard overlay, declared in each node's instance spec and confirmed through the network safety window. Next is a one-command join, <code>keel mesh invite</code> on a node of the mesh then <code>keel mesh join</code> on the new one (decision 0048), and etcd forms when the third node joins.</p>
-            <p><strong>10 November 2026.</strong> The one-command join is in keel. Each application of release 2026-11-10 passed the test of cloud simple (2 nodes on 2 sites) and the test of cloud advanced (2 nodes and a witness).</p>
+            <strong>现状，2026 年 10 月 3 日</strong>
+            <p>阶段 5 已开始。两个位于不同地点的 Keel Web 节点通过 WireGuard 叠加网络连接，在每个节点的实例规范中声明，并经过网络安全窗口确认。下一步是一条命令加入：在网状网络的一个节点上运行 <code>keel mesh invite</code>，然后在新节点上运行 <code>keel mesh join</code>（决策 0048）；第三个节点加入时形成 etcd。</p>
+            <p><strong>2026 年 11 月 10 日。</strong>一条命令加入的功能已在 keel 中。发布版 2026-11-10 的每个应用都通过了 cloud simple 测试（2 个站点上的 2 个节点）和 cloud advanced 测试（2 个节点和 1 个见证节点）。</p>
           </div>
-          <p class="hint">Open: the successor to HubDNS for nodes behind NAT whose IPv6 prefix changes. A PowerDNS overlay fed from etcd is the likely shape, not yet decided.</p>
+          <p class="hint">待定：为位于 NAT 后面、IPv6 前缀会变化的节点找到 HubDNS 的替代方案。由 etcd 提供数据的 PowerDNS 叠加层是可能的形式，尚未决定。</p>
         </section>
 
         <section id="registry" aria-labelledby="registry-title">
-          <h2 id="registry-title">etcd is the mesh registry</h2>
-          <p><span class="badge badge-decided">Decided, 0025; Phase 5</span></p>
+          <h2 id="registry-title">etcd 是网状网络的注册表</h2>
+          <p><span class="badge badge-decided">已决定，0025；阶段 5</span></p>
           <ul>
-            <li>Every appliance announces itself in etcd: what it offers, where it is, and its site, which is the availability zone label.</li>
-            <li>etcd is control plane only. It holds cluster state, never application data; a few writes a minute tolerate a 30 ms round trip.</li>
-            <li>Quorum needs an odd number of voters. Two nodes cannot elect, so a third vote is required for automatic failover.</li>
-            <li>Site labels are enforced: two replicas of the same data are never placed in the same site.</li>
-            <li>etcd ships stopped, so a simple installation never runs it, and cloud simple does not either.</li>
+            <li>每个应用设备都在 etcd 中公布自己：它提供什么，它在哪里，以及它的站点，即可用区标签。</li>
+            <li>etcd 只是控制平面。它保存集群状态，从不保存应用数据；每分钟几次写入可以承受 30 毫秒的往返时间。</li>
+            <li>法定人数需要奇数个投票者。两个节点无法选举，因此自动故障切换需要第三票。</li>
+            <li>站点标签是强制的：同一数据的两个副本从不放在同一站点。</li>
+            <li>etcd 以停止状态发布，因此 simple 安装从不运行它，cloud simple 也不运行。</li>
           </ul>
         </section>
 
         <section id="failover" aria-labelledby="failover-title">
-          <h2 id="failover-title">Databases: a primary and a hot standby</h2>
-          <p>PostgreSQL, MariaDB and Redis are appliances of their own, paired as a primary and a standby. A MariaDB pair, with seeding of the replica and a read-only replica, is mostly done in keel 0.11, and <code>keel database promote</code> makes a replica a primary by hand. <span class="badge badge-partial">Partly built; Phase 2</span></p>
+          <h2 id="failover-title">数据库：一个主节点和一个热备节点</h2>
+          <p>PostgreSQL、MariaDB 和 Redis 是独立的应用设备，以主节点和备用节点配对。MariaDB 主备对（包括副本的初始数据填充和只读副本）在 keel 0.11 中已基本完成，<code>keel database promote</code> 可以手动把副本提升为主节点。<span class="badge badge-partial">部分已构建；阶段 2</span></p>
           <ul>
-            <li><strong>The standby is hot and serves no traffic</strong> until it is promoted.</li>
-            <li><strong>Replication is synchronous:</strong> a commit is confirmed only after the standby has received it. PostgreSQL uses <code>synchronous_commit</code>; MariaDB uses semi-synchronous replication, waiting until the standby has received the transaction, not applied it.</li>
-            <li><strong>Failover is the operator's decision</strong> in cloud simple, where two nodes cannot elect. In cloud advanced the election runs on the nodes themselves.</li>
+            <li><strong>备用节点是热备的，不处理流量，</strong>直到它被提升。</li>
+            <li><strong>复制是同步的：</strong>只有在备用节点收到提交之后，提交才被确认。PostgreSQL 使用 <code>synchronous_commit</code>；MariaDB 使用半同步复制，等待备用节点收到事务，而不是应用事务。</li>
+            <li><strong>在 cloud simple 中，故障切换由操作员决定，</strong>因为两个节点无法选举。在 cloud advanced 中，选举在节点自身上进行。</li>
           </ul>
-          <h3>Chosen by the operator when the set is formed</h3>
-          <div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0">
+          <h3>在组建集合时由操作员选择</h3>
+          <div class="table-wrap" role="region" aria-label="可滚动表格" tabindex="0">
             <table>
-              <thead><tr><th scope="col">Choice</th><th scope="col">Options</th><th scope="col">Default</th></tr></thead>
+              <thead><tr><th scope="col">选择</th><th scope="col">选项</th><th scope="col">默认</th></tr></thead>
               <tbody>
-                <tr><th scope="row">Failover: a replica takes over when the primary is lost</th><td>automatic, manual</td><td>automatic, active only once three voters are present</td></tr>
-                <tr><th scope="row">Rejoin: the old primary comes back as a replica</th><td>automatic, manual</td><td>manual; automatic first keeps a copy of what the node held</td></tr>
-                <tr><th scope="row">Failback: the primary role returns to the original node</th><td>automatic, manual, never</td><td>manual</td></tr>
+                <tr><th scope="row">故障切换：主节点丢失时，副本接管</th><td>自动、手动</td><td>自动，只在有三个投票者时生效</td></tr>
+                <tr><th scope="row">重新加入：旧主节点作为副本回来</th><td>自动、手动</td><td>手动；自动方式会先保留该节点原有数据的副本</td></tr>
+                <tr><th scope="row">回切：主节点角色回到原来的节点</th><td>自动、手动、从不</td><td>手动</td></tr>
               </tbody>
             </table>
           </div>
-          <p>Automatic failback is a goal: Keel implements it so that choosing it works, with one hard condition, that the role returns only after the original primary has fully caught up with what the standby wrote while it was primary. <span class="badge badge-goal">Goal, Phases 2 and 5</span></p>
+          <p>自动回切是一个目标：Keel 实现它，使选择它的人可以使用，但有一个硬性条件：只有在原主节点完全追上备用节点担任主节点期间写入的内容之后，角色才会回去。<span class="badge badge-goal">目标，阶段 2 和 5</span></p>
         </section>
 
         <section id="directories" aria-labelledby="directories-title">
-          <h2 id="directories-title">Directory replication</h2>
-          <p><span class="badge badge-decided">Decided, 0032; Phase 5</span></p>
+          <h2 id="directories-title">目录复制</h2>
+          <p><span class="badge badge-decided">已决定，0032；阶段 5</span></p>
           <ul>
-            <li>A generic mesh service, delivered by a Syncthing overlay, in cloud advanced.</li>
-            <li>Each appliance declares the paths of its durable state, <code>replicate:</code>, and what to leave out, <code>exclude:</code>: sessions, caches, temporary files, locks, logs and rebuildable indexes.</li>
-            <li>With one writer, folders are send-only on the primary and receive-only on the standby, and flipped on promotion in the same step that promotes the database.</li>
-            <li>Sessions go to the database or to Redis, never to a replicated directory, and data with its own replication, such as a database or a search index, is never replicated by file.</li>
+            <li>一个通用的网状网络服务，在 cloud advanced 中由 Syncthing 叠加层提供。</li>
+            <li>每个应用设备声明其持久状态的路径 <code>replicate:</code>，以及要排除的内容 <code>exclude:</code>：会话、缓存、临时文件、锁、日志和可重建的索引。</li>
+            <li>只有一个写入者时，文件夹在主节点上为只发送，在备用节点上为只接收；提升时，在提升数据库的同一步中翻转。</li>
+            <li>会话放在数据库或 Redis 中，从不放在复制的目录中；自带复制的数据（例如数据库或搜索索引）从不按文件复制。</li>
           </ul>
         </section>
 
         <section id="backup" aria-labelledby="backup-title">
-          <h2 id="backup-title">Backup and object storage</h2>
-          <p><span class="badge badge-decided">Decided, 0037 and 0038; Phase 7</span></p>
+          <h2 id="backup-title">备份和对象存储</h2>
+          <p><span class="badge badge-decided">已决定，0037 和 0038；阶段 7</span></p>
           <ul>
-            <li><strong>Keel Backup</strong> is an appliance: a storage backend and a key service, installable as an LXC or a VM. TKLBAM stays as the client, with a backend abstraction so that it targets Keel Backup. The images of release 2026-11-10 ship neither TKLBAM nor the TurnKey Hub agent; Keel Backup and Keel Cloud replace them later.</li>
-            <li><strong>Off-site by rule.</strong> A backup destination is never in the same site as its data: it refuses, or in a simple installation warns loudly.</li>
-            <li><strong>Taken from the standby,</strong> so the primary does not pay for it.</li>
-            <li><strong>Restores are tested</strong> periodically into a throwaway container, and the result is reported to etcd.</li>
-            <li><strong>Object storage on Garage,</strong> designed for nodes on unequal links, with its zones mapped to the site label and a replication factor of 3 across three zones. It is the recommended home for media, attachments and backups.</li>
+            <li><strong>Keel Backup</strong> 是一个应用设备：一个存储后端和一个密钥服务，可以作为 LXC 或虚拟机安装。TKLBAM 继续作为客户端，增加一个后端抽象层，使其以 Keel Backup 为目标。发布版 2026-11-10 的镜像既不带 TKLBAM，也不带 TurnKey Hub 代理；之后由 Keel Backup 和 Keel Cloud 替代它们。</li>
+            <li><strong>按规则异地存放。</strong>备份目标从不与其数据位于同一站点：它会拒绝，在 simple 安装中则发出明显的警告。</li>
+            <li><strong>从备用节点获取，</strong>因此主节点不承担开销。</li>
+            <li><strong>定期测试恢复，</strong>恢复到一个用完即弃的容器中，结果报告给 etcd。</li>
+            <li><strong>基于 Garage 的对象存储，</strong>专为链路不均衡的节点设计，其区域映射到站点标签，在三个区域中复制因子为 3。它是存放媒体、附件和备份的推荐位置。</li>
           </ul>
         </section>
 
         <section id="monitoring" aria-labelledby="monitoring-title">
-          <h2 id="monitoring-title">Monitoring</h2>
-          <p><span class="badge badge-decided">Decided, 0040</span></p>
+          <h2 id="monitoring-title">监控</h2>
+          <p><span class="badge badge-decided">已决定，0040</span></p>
           <ul>
-            <li>Monit watches each machine and restarts what it can, with a limit per process so that a restart loop is reported rather than hidden. Its checks are generated from the manifest.</li>
-            <li>An agent writes a compact summary of Monit's state to the node's registry key; the site view is a view over etcd, and a node that stops writing its summary is the node that cannot speak for itself.</li>
-            <li>Prometheus is optional; the same agent can expose it.</li>
+            <li>Monit 监视每台机器并重启它能重启的东西，每个进程有一个限制，使重启循环被报告出来而不是被掩盖。它的检查由清单生成。</li>
+            <li>一个代理把 Monit 状态的简要摘要写入节点的注册表键；站点视图是基于 etcd 的视图，停止写入摘要的节点就是无法为自己发声的节点。</li>
+            <li>Prometheus 是可选的；同一个代理可以提供它。</li>
           </ul>
         </section>
 
         <section id="limits" aria-labelledby="limits-title">
-          <h2 id="limits-title">What it does not promise</h2>
+          <h2 id="limits-title">它不承诺什么</h2>
           <ul>
-            <li>Every commit pays the round trip to the standby. MariaDB falls back to asynchronous replication when no acknowledgement arrives in time, and a PostgreSQL primary with one synchronous standby stops committing while the standby is away. The timeout policy for both is still to be written.</li>
-            <li>Public clients find the service by DNS with a health check, and DNS takes minutes to follow a failover; some resolvers ignore low TTLs.</li>
-            <li>In an LXC container there is no watchdog, so fencing relies on the process demoting itself in time. A VM can have one.</li>
-            <li>Keel configures the role of each node. It does not design a database layout or a partition scheme.</li>
+            <li>每次提交都要承担到备用节点的往返时间。如果没有及时收到确认，MariaDB 会退回异步复制；而只有一个同步备用节点的 PostgreSQL 主节点在备用节点不在时会停止提交。两者的超时策略尚待编写。</li>
+            <li>公共客户端通过带健康检查的 DNS 找到服务，而 DNS 需要几分钟才能跟上故障切换；一些解析器会忽略较低的 TTL。</li>
+            <li>在 LXC 容器中没有看门狗，因此隔离依赖进程及时把自己降级。虚拟机可以有看门狗。</li>
+            <li>Keel 配置每个节点的角色。它不设计数据库布局或分区方案。</li>
           </ul>
         </section>
       </div>
@@ -254,36 +254,36 @@
       <div class="footer-grid">
         <div>
           <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
-          <p>Composable, mesh-native appliances on Debian 13. IPv6-first and declarative. An independent fork of TurnKey Linux 19.</p>
+          <p>基于 Debian 13 的可组合、原生网状网络的应用设备。IPv6 优先，声明式。TurnKey Linux 19 的独立分支。</p>
         </div>
-        <nav aria-label="Site">
-          <h2>Site</h2>
+        <nav aria-label="网站">
+          <h2>网站</h2>
           <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="start.html">Start here</a></li>
-            <li><a href="appliances.html">Appliances</a></li>
-            <li><a href="architecture.html">Architecture</a></li>
-            <li><a href="security.html">Security</a></li>
-            <li><a href="cloud.html">Cloud &amp; replication</a></li>
-            <li><a href="packages.html">Packages and Debian</a></li>
-            <li><a href="community.html">Community</a></li>
-            <li><a href="roadmap.html">Roadmap</a></li>
-            <li><a href="guidelines.html">Guidelines</a></li>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="start.html">从这里开始</a></li>
+            <li><a href="appliances.html">应用设备</a></li>
+            <li><a href="architecture.html">架构</a></li>
+            <li><a href="security.html">安全</a></li>
+            <li><a href="cloud.html">云 &amp; 复制</a></li>
+            <li><a href="packages.html">软件包与 Debian</a></li>
+            <li><a href="community.html">社区</a></li>
+            <li><a href="roadmap.html">路线图</a></li>
+            <li><a href="guidelines.html">指南</a></li>
           </ul>
         </nav>
-        <nav aria-label="Source">
-          <h2>Source</h2>
+        <nav aria-label="源代码">
+          <h2>源代码</h2>
           <ul>
-            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop, the source</a></li>
-            <li><a href="https://github.com/keel-linux">github.com/keel-linux, the mirror</a></li>
-            <li><a href="https://forum.proxmox.com/threads/186841/">Proxmox forum thread</a></li>
-            <li><a href="https://github.com/Keel-Linux/keel">keel, the spec and the command</a></li>
-            <li><a href="https://github.com/Keel-Linux/tracker">The tracker</a></li>
-            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">Roadmap, tracker#46</a></li>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop，源代码</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux，镜像</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">Proxmox 论坛帖子</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel，规范与命令</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">问题跟踪</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">路线图，tracker#46</a></li>
           </ul>
         </nav>
       </div>
-      <p class="legal">Keel Linux is compatible with TurnKey Linux appliances. TurnKey Linux is a trademark of its owners; Keel Linux is an independent project.</p>
+      <p class="legal">Keel Linux 与 TurnKey Linux 应用设备兼容。TurnKey Linux 是其所有者的商标；Keel Linux 是一个独立项目。</p>
     </div>
   </footer>
 </body>

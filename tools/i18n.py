@@ -513,13 +513,17 @@ def merge(catalog: Catalog | None, entries: list[Entry]) -> list[Entry]:
 
 
 def markup(text: str) -> list[str]:
-    """The tags, the code and the entities of a message, which a translation keeps"""
+    """The tags, the code and the escaped angle brackets of a message
+
+    A translation keeps them all. An escaped ampersand is not kept: a
+    translation may say "and" in its own words.
+    """
     kept = [match.group(0) for match in OPAQUE_CONTENT.finditer(text)]
     rest = OPAQUE_CONTENT.sub(" ", text)
     kept += TAG.findall(rest)
     kept += [
         entity for entity in re.findall(r"&#?\w+;", TAG.sub(" ", rest))
-        if html.unescape(entity) in "<>&"
+        if html.unescape(entity) in "<>"
     ]
     return sorted(kept)
 

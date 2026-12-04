@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Start here, Keel Linux</title>
-  <meta name="description" content="Start with Keel Linux: get a signed image of the stable channel, answer the first boot, connect through the WireGuard access network, apply the instance file, and make a cloud set.">
+  <title>从这里开始，Keel Linux</title>
+  <meta name="description" content="开始使用 Keel Linux：获取稳定通道的签名镜像，回答首次启动的问题，通过 WireGuard 访问网络连接，应用实例文件，并创建云集合。">
   <link rel="canonical" href="https://keellinux.org/zh-cn/start.html">
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://keellinux.org/start.html">
@@ -25,13 +25,13 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Keel Linux">
   <meta property="og:url" content="https://keellinux.org/zh-cn/start.html">
-  <meta property="og:title" content="Keel Linux: start here">
-  <meta property="og:description" content="From the download to a node that you control: the image, the first boot, admin access through WireGuard, the instance file and the cloud modes.">
+  <meta property="og:title" content="Keel Linux：从这里开始">
+  <meta property="og:description" content="从下载到您可以控制的节点：镜像、首次启动、通过 WireGuard 进行管理访问、实例文件和云模式。">
   <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
-  <meta property="og:image:alt" content="The Keel Linux mark">
+  <meta property="og:image:alt" content="Keel Linux 标志">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Keel Linux: start here">
-  <meta name="twitter:description" content="From the download to a node that you control: the image, the first boot, admin access through WireGuard, the instance file and the cloud modes.">
+  <meta name="twitter:title" content="Keel Linux：从这里开始">
+  <meta name="twitter:description" content="从下载到您可以控制的节点：镜像、首次启动、通过 WireGuard 进行管理访问、实例文件和云模式。">
   <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
   <link rel="stylesheet" href="../style.css?v=2026120401">
   <script>
@@ -53,29 +53,29 @@
   <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main">跳到正文</a>
 
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html" aria-label="Keel Linux, home">
+      <a class="brand" href="index.html" aria-label="Keel Linux，首页">
         <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
         <span>Keel Linux</span>
       </a>
-      <nav class="site-nav" id="site-nav" aria-label="Main">
+      <nav class="site-nav" id="site-nav" aria-label="主菜单">
         <ul>
-          <li><a href="start.html" aria-current="page">Start here</a></li>
-          <li><a href="appliances.html">Appliances</a></li>
-          <li><a href="architecture.html">Architecture</a></li>
-          <li><a href="security.html">Security</a></li>
-          <li><a href="cloud.html">Cloud &amp; replication</a></li>
-          <li><a href="roadmap.html">Roadmap</a></li>
-          <li><a href="community.html">Community</a></li>
+          <li><a href="start.html" aria-current="page">从这里开始</a></li>
+          <li><a href="appliances.html">应用设备</a></li>
+          <li><a href="architecture.html">架构</a></li>
+          <li><a href="security.html">安全</a></li>
+          <li><a href="cloud.html">云 &amp; 复制</a></li>
+          <li><a href="roadmap.html">路线图</a></li>
+          <li><a href="community.html">社区</a></li>
         </ul>
       </nav>
       <!-- i18n:menu -->
       <details class="lang-menu">
-        <summary class="icon-btn" aria-label="Language: 简体中文" title="Language"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>中文</span></summary>
-        <ul aria-label="Language">
+        <summary class="icon-btn" aria-label="语言: 简体中文" title="语言"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>中文</span></summary>
+        <ul aria-label="语言">
           <li><a href="../start.html" hreflang="en" lang="en">English</a></li>
           <li><a href="../pt-br/start.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
           <li><a href="../es/start.html" hreflang="es" lang="es">Español</a></li>
@@ -86,10 +86,10 @@
         </ul>
       </details>
       <!-- /i18n:menu -->
-      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" data-label-light="Switch to light theme" data-label-dark="Switch to dark theme" hidden>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换主题" data-label-light="切换到浅色主题" data-label-dark="切换到深色主题" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
       </button>
-      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu" hidden>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="打开菜单" data-label-open="打开菜单" data-label-close="关闭菜单" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
     </div>
@@ -97,37 +97,37 @@
 
   <main id="main">
     <!-- i18n:notice -->
-    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>This translation is not yet reviewed by a native speaker. <a href="../start.html" hreflang="en">The English page</a> is the reference.</p></div></aside>
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>本译文尚未经母语人士审校。<a href="../start.html" hreflang="en">英文页面</a>为准。</p></div></aside>
     <!-- /i18n:notice -->
     <section class="page-hero" aria-labelledby="page-title">
       <div class="wrap">
-        <p class="crumbs"><a href="index.html">Home</a> / Start here</p>
-        <span class="eyebrow">Start here</span>
-        <h1 id="page-title">From the download to a node that you control</h1>
-        <p class="lead">This page takes you from an image of the stable channel to a running node. You get the image, answer the first boot, connect your computer through WireGuard, and change the node with one YAML file. Then you can make a pair or a set of three.</p>
+        <p class="crumbs"><a href="index.html">首页</a> / 从这里开始</p>
+        <span class="eyebrow">从这里开始</span>
+        <h1 id="page-title">从下载到您可以控制的节点</h1>
+        <p class="lead">本页带您从稳定通道的一个镜像到一个运行中的节点。您获取镜像，回答首次启动的问题，通过 WireGuard 连接您的计算机，并用一个 YAML 文件更改节点。然后您可以创建一个主备对或三节点集合。</p>
       </div>
     </section>
 
     <div class="wrap doc">
-      <nav class="toc" aria-label="On this page">
-        <h2>On this page</h2>
+      <nav class="toc" aria-label="本页内容">
+        <h2>本页内容</h2>
         <ol>
-          <li><a href="#get">Get an image</a></li>
-          <li><a href="#first-boot">The first boot</a></li>
-          <li><a href="#access">Admin access through WireGuard</a></li>
-          <li><a href="#instance">The instance file</a></li>
-          <li><a href="#cloud">The cloud modes</a></li>
-          <li><a href="#turnkey">Coming from TurnKey</a></li>
+          <li><a href="#get">获取镜像</a></li>
+          <li><a href="#first-boot">首次启动</a></li>
+          <li><a href="#access">通过 WireGuard 进行管理访问</a></li>
+          <li><a href="#instance">实例文件</a></li>
+          <li><a href="#cloud">云模式</a></li>
+          <li><a href="#turnkey">从 TurnKey 迁移</a></li>
         </ol>
       </nav>
 
       <div class="prose">
         <section id="get" aria-labelledby="get-title">
-          <h2 id="get-title">1. Get an image</h2>
-          <p>Release 2026-12-03 of the stable channel holds 11 applications. Each application is an LXC template for Proxmox VE and an ISO for a virtual or a real machine. All 22 images are signed. The page of each application gives its exact file names and digests.</p>
-          <div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0">
+          <h2 id="get-title">1. 获取镜像</h2>
+          <p>稳定通道的发布版 2026-12-03 有 11 个应用。每个应用都是一个面向 Proxmox VE 的 LXC 模板和一个用于虚拟机或物理机的 ISO。22 个镜像全部已签名。每个应用的页面给出了确切的文件名和摘要。</p>
+          <div class="table-wrap" role="region" aria-label="可滚动表格" tabindex="0">
             <table>
-              <thead><tr><th scope="col">Application</th><th scope="col">Version</th><th scope="col">Name for keel-pve</th></tr></thead>
+              <thead><tr><th scope="col">应用</th><th scope="col">版本</th><th scope="col">keel-pve 使用的名称</th></tr></thead>
               <tbody>
                 <tr><th scope="row"><a href="../apps/core/">Keel Core</a></th><td>19.0-16</td><td><code>keel-core</code></td></tr>
                 <tr><th scope="row"><a href="../apps/web/">Keel Web</a></th><td>19.0-16</td><td><code>keel-web</code></td></tr>
@@ -143,24 +143,24 @@
               </tbody>
             </table>
           </div>
-          <p>Keel Nextcloud 19.0-6 and Keel NodeBB 19.0-11 are in the testing channel only. The testing channel makes no promise.</p>
+          <p>Keel Nextcloud 19.0-6 和 Keel NodeBB 19.0-11 只在测试通道中。测试通道不作任何承诺。</p>
 
-          <h3>The LXC template, with keel-pve</h3>
-          <p>The Templates dialog of the Proxmox web interface does not show Keel templates. <code>keel-pve</code> gets the signed index of the Keel templates and checks each template against it. Install <code>keel-pve</code> on the Proxmox node from the Keel archive, suite <code>trixie-testing</code>, as <a href="https://git.pop.coop/Keel-Linux/keel-pve">its README</a> says. Then run these commands on the Proxmox node:</p>
-          <pre class="code" tabindex="0" aria-label="Commands that download the Keel WordPress template with keel-pve"><span class="c"># example: Keel WordPress. Change keel-wordpress for another application.</span>
+          <h3>LXC 模板，使用 keel-pve</h3>
+          <p>Proxmox Web 界面的“模板”对话框不显示 Keel 模板。<code>keel-pve</code> 获取 Keel 模板的签名索引，并用它校验每个模板。按照<a href="https://git.pop.coop/Keel-Linux/keel-pve">其 README</a> 的说明，从 Keel 软件仓库的 <code>trixie-testing</code> 套件在 Proxmox 节点上安装 <code>keel-pve</code>。然后在 Proxmox 节点上运行以下命令：</p>
+          <pre class="code" tabindex="0" aria-label="用 keel-pve 下载 Keel WordPress 模板的命令"><span class="c"># example: Keel WordPress. Change keel-wordpress for another application.</span>
 keel-pve update
 keel-pve available
 keel-pve download local keel-wordpress</pre>
 
-          <h3>The LXC template, with the file</h3>
+          <h3>LXC 模板，使用文件</h3>
           <ol>
-            <li>Download the template, its <code>.sha512</code> and its <code>.sha512.asc</code> from the mirror.</li>
-            <li>Check the signature.</li>
-            <li>Check the digest.</li>
-            <li>Copy the template to <code>/var/lib/vz/template/cache/</code> on the Proxmox node.</li>
-            <li>Make the container.</li>
+            <li>从镜像站下载模板、它的 <code>.sha512</code> 和它的 <code>.sha512.asc</code>。</li>
+            <li>校验签名。</li>
+            <li>校验摘要。</li>
+            <li>将模板复制到 Proxmox 节点上的 <code>/var/lib/vz/template/cache/</code>。</li>
+            <li>创建容器。</li>
           </ol>
-          <pre class="code" tabindex="0" aria-label="Commands that download and check the Keel WordPress template, then make a container"><span class="c"># example: Keel WordPress 19.0-24. Change the names for another image.</span>
+          <pre class="code" tabindex="0" aria-label="下载并校验 Keel WordPress 模板，然后创建容器的命令"><span class="c"># example: Keel WordPress 19.0-24. Change the names for another image.</span>
 M=https://mirror.keellinux.org/images
 F=debian-13-keel-wordpress_19.0-24_amd64.tar.zst
 curl -fLO $M/$F -O $M/$F.sha512 -O $M/$F.sha512.asc
@@ -173,54 +173,54 @@ cp $F /var/lib/vz/template/cache/
 pct create 200 local:vztmpl/$F --hostname wordpress \
   --unprivileged 1 --features nesting=1 \
   --net0 name=eth0,bridge=vmbr0,ip6=auto</pre>
-          <p>If <code>sqv</code> prints the fingerprint <code>E71DB9C3CA6AC18075395CC3ED3A709C4F3E2F3C</code>, the signature is good. <code>sqv</code> also prints "Missing key" for the archive key. This is expected.</p>
+          <p>如果 <code>sqv</code> 输出指纹 <code>E71DB9C3CA6AC18075395CC3ED3A709C4F3E2F3C</code>，则签名有效。<code>sqv</code> 还会对仓库密钥输出“Missing key”。这是预期的结果。</p>
 
-          <h3>The ISO</h3>
-          <p>The ISO has the same 3 files: change <code>.tar.zst</code> to <code>.iso</code> in the names. Check it in the same way. Boot the machine from the ISO and install. The installed system then starts its first boot.</p>
+          <h3>ISO</h3>
+          <p>ISO 有同样的 3 个文件：把文件名中的 <code>.tar.zst</code> 改为 <code>.iso</code>。用同样的方法校验。从 ISO 启动机器并安装。然后已安装的系统开始首次启动。</p>
         </section>
 
         <section id="first-boot" aria-labelledby="first-boot-title">
-          <h2 id="first-boot-title">2. The first boot</h2>
-          <p>The first boot asks a short set of questions in text dialogs. A node asks only the questions of its mode and its role.</p>
+          <h2 id="first-boot-title">2. 首次启动</h2>
+          <p>首次启动在文本对话框中提出一小组问题。节点只提出与其模式和角色相关的问题。</p>
           <ol>
-            <li>Start the container: <code>pct start 200</code>.</li>
-            <li>Open its console: <code>pct console 200</code>. For a VM, open the console of the VM.</li>
-            <li>When the console shows "press Enter within 5 s to answer first-boot questions", press Enter.</li>
-            <li>Answer the questions.</li>
+            <li>启动容器：<code>pct start 200</code>。</li>
+            <li>打开它的控制台：<code>pct console 200</code>。如果是虚拟机，打开虚拟机的控制台。</li>
+            <li>当控制台显示“press Enter within 5 s to answer first-boot questions”时，按 Enter。</li>
+            <li>回答问题。</li>
           </ol>
-          <p>The questions, in the order a node asks them:</p>
+          <p>问题按节点提出的顺序如下：</p>
           <ul>
-            <li><strong>Root password.</strong> Generate a strong password, or type your own. A generated password shows once. Save it before you continue.</li>
-            <li><strong>The passwords of the application.</strong> For example the MariaDB password and the WordPress password. Each node makes its own.</li>
-            <li><strong>Domain name.</strong> The full name of the node, for example blog.example.org. Leave it empty to keep the name. Without a domain, the node cannot get a certificate.</li>
-            <li><strong>Installation mode.</strong> Simple, cloud simple or cloud advanced. Choose the same mode on each node of a set.</li>
-            <li><strong>Role of this node.</strong> Primary, replica or witness, in the cloud modes only.</li>
-            <li><strong>Invite a node</strong> on the primary, and <strong>Join a mesh</strong> on the other nodes, in the cloud modes only.</li>
-            <li><strong>System notifications.</strong> An email address for security alerts, or Skip.</li>
-            <li><strong>Security updates.</strong> Install them now, or Skip. The node installs security updates every day.</li>
+            <li><strong>root 密码。</strong>生成一个强密码，或输入您自己的密码。生成的密码只显示一次。继续之前请保存它。</li>
+            <li><strong>应用的密码。</strong>例如 MariaDB 密码和 WordPress 密码。每个节点生成自己的密码。</li>
+            <li><strong>域名。</strong>节点的完整名称，例如 blog.example.org。留空则保留原名称。没有域名，节点就无法获取证书。</li>
+            <li><strong>安装模式。</strong>simple、cloud simple 或 cloud advanced。在一个集合的每个节点上选择相同的模式。</li>
+            <li><strong>本节点的角色。</strong>Primary（主节点）、Replica（副本）或 Witness（见证节点），仅在云模式中。</li>
+            <li>在主节点上选择 <strong>Invite a node</strong>（邀请节点），在其他节点上选择 <strong>Join a mesh</strong>（加入网状网络），仅在云模式中。</li>
+            <li><strong>系统通知。</strong>用于安全告警的电子邮件地址，或选择 Skip（跳过）。</li>
+            <li><strong>安全更新。</strong>现在安装，或选择 Skip（跳过）。节点每天都会安装安全更新。</li>
           </ul>
-          <p>If nobody presses Enter, the first boot asks nothing on the console. Then the first login as root starts <code>keel-init</code>, which asks the questions on that terminal. You can also run <code>keel-init</code> yourself. Until the first boot is complete, the web ports of the node show a page that says so.</p>
-          <p>On a VM, the first boot reads the cloud-init drive of Proxmox VE, if there is one. It takes only the SSH keys, the password and the name from it. With an SSH key from the drive, log in over SSH as root, and <code>keel-init</code> asks the questions there.</p>
+          <p>如果没有人按 Enter，首次启动不会在控制台上提问。此时以 root 首次登录会启动 <code>keel-init</code>，它在该终端上提出问题。您也可以自己运行 <code>keel-init</code>。首次启动完成之前，节点的 Web 端口显示一个说明此情况的页面。</p>
+          <p>在虚拟机上，如果有 Proxmox VE 的 cloud-init 驱动器，首次启动会读取它。它只从中获取 SSH 密钥、密码和名称。如果驱动器中有 SSH 密钥，请以 root 通过 SSH 登录，<code>keel-init</code> 会在那里提出问题。</p>
         </section>
 
         <section id="access" aria-labelledby="access-title">
-          <h2 id="access-title">3. Admin access through WireGuard</h2>
-          <p>You administer a Keel node through the Keel access network. This is a WireGuard network between the node and the computers of its administrators. The administration services answer on this network and not on the public addresses of the node. Keel uses no SSH tunnel: SSH forwarding stays off. <span class="badge badge-live">Decision 0098, in the stable images</span></p>
+          <h2 id="access-title">3. 通过 WireGuard 进行管理访问</h2>
+          <p>您通过 Keel 访问网络管理 Keel 节点。这是节点与其管理员的计算机之间的 WireGuard 网络。管理服务在此网络上响应，而不在节点的公共地址上响应。Keel 不使用 SSH 隧道：SSH 转发保持关闭。<span class="badge badge-live">决策 0098，已在稳定镜像中</span></p>
           <div class="callout">
-            <p><strong>Webmin is retired</strong>Keel retires Webmin (decision 0094). Do not use it as your admin path. Use SSH, <code>confconsole</code>, SFTP and the instance file. For a database, use a database tool on your computer through the access network.</p>
+            <p><strong>Webmin 已退役</strong>Keel 淘汰了 Webmin（决策 0094）。不要把它作为管理途径。请使用 SSH、<code>confconsole</code>、SFTP 和实例文件。对于数据库，请在您的计算机上通过访问网络使用数据库工具。</p>
           </div>
-          <h3>Add your computer</h3>
-          <p>Your computer needs Linux or macOS, with <code>wireguard-tools</code>, <code>curl</code> and <code>openssl</code>. The node needs a stable global IPv6 address and an IPv6 default route.</p>
-          <p class="hint">The enrolment is tested on Linux. It is not yet tested on macOS.</p>
+          <h3>添加您的计算机</h3>
+          <p>您的计算机需要 Linux 或 macOS，并安装 <code>wireguard-tools</code>、<code>curl</code> 和 <code>openssl</code>。节点需要一个稳定的全局 IPv6 地址和一条 IPv6 默认路由。</p>
+          <p class="hint">注册流程已在 Linux 上测试。尚未在 macOS 上测试。</p>
           <ol>
-            <li>Log in on the console of the node as root.</li>
-            <li>Run <code>keel access invite --name laptop</code>. You can also open <code>confconsole</code> and select Instance, then Admin access.</li>
-            <li>Copy the line that the node prints. It is valid once, for 15 minutes.</li>
-            <li>Paste the line in a terminal on your computer. It asks for your <code>sudo</code> password.</li>
-            <li>Read the last lines of the script. They give the address of the node on the access network.</li>
-            <li>Connect: <code>ssh root@ADDRESS</code>, with the address from step 5.</li>
+            <li>在节点的控制台上以 root 登录。</li>
+            <li>运行 <code>keel access invite --name laptop</code>。您也可以打开 <code>confconsole</code>，选择 Instance，然后选择 Admin access。</li>
+            <li>复制节点输出的那一行。它只能使用一次，有效期 15 分钟。</li>
+            <li>把这一行粘贴到您计算机上的终端中。它会要求输入您的 <code>sudo</code> 密码。</li>
+            <li>阅读脚本的最后几行。它们给出节点在访问网络上的地址。</li>
+            <li>连接：<code>ssh root@ADDRESS</code>，使用第 5 步中的地址。</li>
           </ol>
-          <pre class="code" tabindex="0" aria-label="The commands of the enrolment, on the node and on the computer"><span class="c"># on the node, as root</span>
+          <pre class="code" tabindex="0" aria-label="注册流程的命令，分别在节点和计算机上运行"><span class="c"># on the node, as root</span>
 keel access invite --name laptop
 
 <span class="c"># on your computer: paste the line that the node printed.</span>
@@ -229,98 +229,98 @@ keel access: ka-4fd423d922 is up; the node is fd4f:d423:d922::1
 keel access: SSH answers on fd4f:d423:d922::1 port 22
 
 ssh root@fd4f:d423:d922::1</pre>
-          <p>The names and addresses above are an example. The interface on your computer is <code>ka-</code> with a part of the access prefix of the node. On the node, the interface is <code>keel-access</code>, and the node has the address <code>::1</code> in a unique local /64 of its own.</p>
-          <p>The private key of your computer stays on your computer. The node keeps only the public key.</p>
-          <h3>Look after the access network</h3>
+          <p>上面的名称和地址只是示例。您计算机上的接口名为 <code>ka-</code> 加上节点访问前缀的一部分。在节点上，接口为 <code>keel-access</code>，节点在它自己的唯一本地 /64 中拥有地址 <code>::1</code>。</p>
+          <p>您计算机的私钥保留在您的计算机上。节点只保存公钥。</p>
+          <h3>管理访问网络</h3>
           <ul>
-            <li><code>keel access list</code> shows each computer, its address, the day of its enrolment and its last handshake.</li>
-            <li><code>keel access remove NAME</code> removes a computer. From then on, the node does not answer its packets.</li>
-            <li><code>keel access invites</code> shows the enrolments that wait, and <code>keel access cancel ID</code> cancels one.</li>
-            <li>If the node has no usable global IPv6 address, give the address with <code>keel access invite --name laptop --endpoint ADDRESS</code>.</li>
+            <li><code>keel access list</code> 显示每台计算机、它的地址、注册日期和最后一次握手。</li>
+            <li><code>keel access remove NAME</code> 删除一台计算机。从那时起，节点不再响应它的数据包。</li>
+            <li><code>keel access invites</code> 显示等待中的注册，<code>keel access cancel ID</code> 取消其中一个。</li>
+            <li>如果节点没有可用的全局 IPv6 地址，请用 <code>keel access invite --name laptop --endpoint ADDRESS</code> 给出地址。</li>
           </ul>
-          <p>In a pair, each node has its own access network. Enrol your computer on each node. Connect a database tool to the access address of the primary for a write: MariaDB on port 3306, PostgreSQL on port 5432.</p>
-          <p>SSH also accepts the root login on the global IPv6 address of the node. On a node with a global IPv6 address, the firewall closes TCP 22 on IPv4 when the first boot is complete. Before that, TCP 22 is open on IPv4 too. The console screen of the node still shows an IPv4 SSH line.</p>
+          <p>在主备对中，每个节点都有自己的访问网络。请在每个节点上注册您的计算机。写入时，把数据库工具连接到主节点的访问地址：MariaDB 在 3306 端口，PostgreSQL 在 5432 端口。</p>
+          <p>SSH 也接受在节点全局 IPv6 地址上的 root 登录。在有全局 IPv6 地址的节点上，首次启动完成后，防火墙会关闭 IPv4 上的 TCP 22。在此之前，IPv4 上的 TCP 22 也是开放的。节点的控制台界面仍会显示一行 IPv4 SSH 信息。</p>
         </section>
 
         <section id="instance" aria-labelledby="instance-title">
-          <h2 id="instance-title">4. The instance file</h2>
-          <p>The file <code>/etc/keel/instance.yaml</code> declares the node: its name, its network, its users, its certificate, its database role, its access network and its mode. The first boot writes it when you answer the installation mode. <code>keel</code> compares the node with the file and changes the node to match it. A second run changes nothing.</p>
-          <p>On a new Keel Core node in simple mode, the file holds the appliance name, the mode, the overlays and <code>firewall.state: enforce</code>. The first enrolment adds <code>network.access</code>.</p>
+          <h2 id="instance-title">4. 实例文件</h2>
+          <p>文件 <code>/etc/keel/instance.yaml</code> 声明节点：它的名称、网络、用户、证书、数据库角色、访问网络和模式。首次启动在您回答安装模式问题时写入该文件。<code>keel</code> 将节点与文件比较，并更改节点使其与文件一致。第二次运行不会改变任何东西。</p>
+          <p>在 simple 模式下的新 Keel Core 节点上，该文件包含应用设备名称、模式、叠加层和 <code>firewall.state: enforce</code>。第一次注册会添加 <code>network.access</code>。</p>
           <ol>
-            <li>Show the drift between the file and the node: <code>keel diff</code>.</li>
-            <li>Edit <code>/etc/keel/instance.yaml</code>.</li>
-            <li>Show the plan and change nothing: <code>keel spec apply --system-only --dry-run</code>.</li>
-            <li>Apply the file: <code>keel spec apply --system-only</code>.</li>
-            <li>Run <code>keel diff</code> again. It reports no drift.</li>
+            <li>显示文件与节点之间的偏差：<code>keel diff</code>。</li>
+            <li>编辑 <code>/etc/keel/instance.yaml</code>。</li>
+            <li>显示计划，不做任何更改：<code>keel spec apply --system-only --dry-run</code>。</li>
+            <li>应用该文件：<code>keel spec apply --system-only</code>。</li>
+            <li>再次运行 <code>keel diff</code>。它不报告任何偏差。</li>
           </ol>
-          <pre class="code" tabindex="0" aria-label="Commands that compare the node with its instance file and apply it"><span class="c"># as root on the node</span>
+          <pre class="code" tabindex="0" aria-label="将节点与其实例文件比较并应用该文件的命令"><span class="c"># as root on the node</span>
 keel diff
 editor /etc/keel/instance.yaml
 keel spec apply --system-only --dry-run
 keel spec apply --system-only
 keel diff</pre>
           <div class="callout warn">
-            <p><strong>A network change waits for you</strong>If the file changes the network, run <code>keel network confirm</code> within 120 s. If you do not, the node goes back to its earlier network.</p>
+            <p><strong>网络更改会等待您确认</strong>如果文件更改了网络，请在 120 秒内运行 <code>keel network confirm</code>。否则，节点会回到之前的网络配置。</p>
           </div>
-          <p><code>--system-only</code> is for a node that has completed its first boot. If the file is not there, <code>keel inspect --output /etc/keel/instance.yaml</code> writes it from the node. The <a href="https://git.pop.coop/Keel-Linux/keel/src/branch/main/docs/spec.md">spec reference</a> gives each field.</p>
+          <p><code>--system-only</code> 用于已完成首次启动的节点。如果文件不存在，<code>keel inspect --output /etc/keel/instance.yaml</code> 会从节点写出它。<a href="https://git.pop.coop/Keel-Linux/keel/src/branch/main/docs/spec.md">规范参考</a>给出了每个字段。</p>
         </section>
 
         <section id="cloud" aria-labelledby="cloud-title">
-          <h2 id="cloud-title">5. The cloud modes</h2>
-          <p>The image is the same in each mode. The mode that you choose at the first boot decides what runs.</p>
+          <h2 id="cloud-title">5. 云模式</h2>
+          <p>镜像在每种模式下都相同。您在首次启动时选择的模式决定运行什么。</p>
           <div class="grid grid-3">
             <div class="card mode">
-              <p class="nodes" aria-hidden="true"><span class="node primary">node</span></p>
-              <h3>Simple</h3>
-              <p>One node. Everything is on this machine, with no mesh.</p>
+              <p class="nodes" aria-hidden="true"><span class="node primary">节点</span></p>
+              <h3>simple</h3>
+              <p>一个节点。一切都在这台机器上，没有网状网络。</p>
             </div>
             <div class="card mode">
-              <p class="nodes" aria-hidden="true"><span class="node primary">primary</span><span class="node">replica</span></p>
-              <h3>Cloud simple</h3>
-              <p>A primary and a replica on a WireGuard mesh. The data follows the primary. When the primary stops, you promote the replica by hand.</p>
+              <p class="nodes" aria-hidden="true"><span class="node primary">主节点</span><span class="node">副本</span></p>
+              <h3>cloud simple</h3>
+              <p>WireGuard 网状网络上的一个主节点和一个副本。数据跟随主节点。主节点停止时，由您手动提升副本。</p>
             </div>
             <div class="card mode">
-              <p class="nodes" aria-hidden="true"><span class="node primary">primary</span><span class="node">replica</span><span class="node voter">witness</span></p>
-              <h3>Cloud advanced</h3>
-              <p>Two data nodes and a witness, on three sites, with an etcd of three. When the primary stops, the replica takes over by itself.</p>
+              <p class="nodes" aria-hidden="true"><span class="node primary">主节点</span><span class="node">副本</span><span class="node voter">见证节点</span></p>
+              <h3>cloud advanced</h3>
+              <p>两个数据节点和一个见证节点，位于三个站点，带一个三成员的 etcd。主节点停止时，副本自动接管。</p>
             </div>
           </div>
-          <h3>Make a set of three</h3>
-          <p>Cloud advanced needs 3 LXCs or 3 VMs: two nodes of the application and one Keel Core node as the witness. Put each node on its own site, if you can.</p>
-          <p class="hint">The commissioning test ran the cloud modes on LXC. A set of 3 VMs from the ISO is not yet tested.</p>
+          <h3>创建三节点集合</h3>
+          <p>cloud advanced 需要 3 个 LXC 或 3 台虚拟机：两个应用节点和一个作为见证节点的 Keel Core 节点。如果可以，请把每个节点放在不同的站点。</p>
+          <p class="hint">验收测试在 LXC 上运行了云模式。由 ISO 创建的 3 台虚拟机集合尚未测试。</p>
           <ol>
-            <li>Make the 3 machines: two from the image of the application, one from Keel Core.</li>
-            <li>On node 1, choose Cloud advanced, then Primary. It shows a line for the replica.</li>
-            <li>On node 2, choose Cloud advanced, then Replica. Paste the line in the Join a mesh screen.</li>
-            <li>On node 1, copy the second line, for the witness.</li>
-            <li>On node 3, the Keel Core node, choose Cloud advanced, then Witness. Paste the second line.</li>
+            <li>创建 3 台机器：两台来自应用的镜像，一台来自 Keel Core。</li>
+            <li>在节点 1 上，选择 Cloud advanced，然后选择 Primary。它会显示一行给副本使用的内容。</li>
+            <li>在节点 2 上，选择 Cloud advanced，然后选择 Replica。把这一行粘贴到 Join a mesh 界面中。</li>
+            <li>在节点 1 上，复制第二行，给见证节点使用。</li>
+            <li>在节点 3（Keel Core 节点）上，选择 Cloud advanced，然后选择 Witness。粘贴第二行。</li>
           </ol>
-          <p>Each line is valid once and for a short time. A line is a secret: it lets one node join the mesh. No password goes from one node to another. The line also carries the service address of the pair, the VIP.</p>
-          <p>For cloud simple, make 2 nodes and skip the witness. If the primary stops, run <code>keel database promote</code> on the replica. If the old primary does not answer and you know that it is gone, add <code>--old-primary-gone</code>.</p>
-          <p>The <a href="cloud.html">cloud page</a> tells how the mesh, the registry, failover and replication work. The page of each application has a guide for each mode, with one column for each node.</p>
+          <p>每一行只能使用一次，有效期很短。这一行是机密：它让一个节点加入网状网络。没有密码从一个节点传到另一个节点。这一行还带有主备对的服务地址，即 VIP。</p>
+          <p>对于 cloud simple，创建 2 个节点，不需要见证节点。如果主节点停止，在副本上运行 <code>keel database promote</code>。如果旧主节点没有响应，并且您确定它已不存在，请加上 <code>--old-primary-gone</code>。</p>
+          <p><a href="cloud.html">云页面</a>说明了网状网络、注册表、故障切换和复制如何工作。每个应用的页面都有每种模式的指南，每个节点一栏。</p>
         </section>
 
         <section id="turnkey" aria-labelledby="turnkey-title">
-          <h2 id="turnkey-title">Coming from TurnKey</h2>
-          <p>Keel Linux started as a fork of TurnKey Linux 19. The TurnKey team made the appliance idea work for many years: an image that boots and asks a few questions, then serves an application. Keel keeps that idea, and the tools that make it: the build with <code>fab</code>, <code>inithooks</code> for the first boot and <code>confconsole</code> on the console. We thank the TurnKey team for this work. TurnKey Linux is a trademark of its owners, and Keel Linux is an independent project.</p>
-          <h3>What is different</h3>
-          <p>TurnKey Linux 19 and Keel Linux share the same base, Debian 13. This table compares only what the public documentation and code of TurnKey show.</p>
-          <div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0">
+          <h2 id="turnkey-title">从 TurnKey 迁移</h2>
+          <p>Keel Linux 最初是 TurnKey Linux 19 的分支。TurnKey 团队多年来让应用设备的理念得以实现：一个镜像启动后提出几个问题，然后提供一个应用。Keel 保留了这个理念以及实现它的工具：用 <code>fab</code> 构建，用 <code>inithooks</code> 完成首次启动，在控制台上使用 <code>confconsole</code>。我们感谢 TurnKey 团队的这些工作。TurnKey Linux 是其所有者的商标，Keel Linux 是一个独立项目。</p>
+          <h3>有什么不同</h3>
+          <p>TurnKey Linux 19 和 Keel Linux 使用相同的基础 Debian 13。此表只比较 TurnKey 的公开文档和代码所显示的内容。</p>
+          <div class="table-wrap" role="region" aria-label="可滚动表格" tabindex="0">
             <table>
-              <thead><tr><th scope="col">Topic</th><th scope="col">TurnKey Linux</th><th scope="col">Keel Linux</th></tr></thead>
+              <thead><tr><th scope="col">主题</th><th scope="col">TurnKey Linux</th><th scope="col">Keel Linux</th></tr></thead>
               <tbody>
-                <tr><th scope="row">Packages</th><td>Debian and the TurnKey archive</td><td>Debian and the signed Keel archive only</td></tr>
-                <tr><th scope="row">Web server</th><td>Apache or nginx, by appliance</td><td>nginx only, with the Coraza WAF and Anubis</td></tr>
-                <tr><th scope="row">Administration</th><td>Webmin on TCP 12321, which its firewall rules allow from the network</td><td>SSH, <code>confconsole</code> and SFTP, through the WireGuard access network. Webmin is retired</td></tr>
-                <tr><th scope="row">Backup</th><td>TKLBAM, with the TurnKey Hub</td><td>Not included. Keel Backup is on the roadmap</td></tr>
+                <tr><th scope="row">软件包</th><td>Debian 和 TurnKey 软件仓库</td><td>只用 Debian 和签名的 Keel 软件仓库</td></tr>
+                <tr><th scope="row">Web 服务器</th><td>Apache 或 nginx，视应用设备而定</td><td>只用 nginx，带 Coraza WAF 和 Anubis</td></tr>
+                <tr><th scope="row">管理</th><td>TCP 12321 上的 Webmin，其防火墙规则允许从网络访问</td><td>通过 WireGuard 访问网络使用 SSH、<code>confconsole</code> 和 SFTP。Webmin 已退役</td></tr>
+                <tr><th scope="row">备份</th><td>TKLBAM，配合 TurnKey Hub</td><td>不包含。Keel Backup 在路线图上</td></tr>
               </tbody>
             </table>
           </div>
-          <p class="hint">Sources: the <a href="https://github.com/turnkeylinux/common">TurnKey common code</a> (the archive in <code>conf/bootstrap_apt</code>, Webmin and its firewall rules in <code>conf/turnkey.d/webmin-fw</code>), the <a href="https://www.turnkeylinux.org/lamp">LAMP</a> and <a href="https://www.turnkeylinux.org/nginx-php-fastcgi">nginx PHP FastCGI</a> appliance pages, and the <a href="https://www.turnkeylinux.org/tklbam">TKLBAM</a> page.</p>
-          <p>Keel also adds what the other sections of this page show: one declared instance file, the cloud modes with failover, a firewall that keel writes from the declared ports, and two signatures with a commissioning test before each release.</p>
-          <h3>Migration help</h3>
-          <p>A migration guide from TurnKey is planned, Odoo first. It has no date yet. For help now, send an email to <a href="mailto:navigator@keellinux.org">navigator@keellinux.org</a>, or ask on the lists when they run. The <a href="community.html">community page</a> gives the ways.</p>
-          <p>For a TurnKey 19.0 machine, the tool <a href="https://git.pop.coop/Keel-Linux/keel-transition">keel-transition</a> writes the Keel instance file and reports what it finds. Its first phase changes no apt source and installs nothing.</p>
+          <p class="hint">来源：<a href="https://github.com/turnkeylinux/common">TurnKey common 代码</a>（软件仓库在 <code>conf/bootstrap_apt</code> 中，Webmin 及其防火墙规则在 <code>conf/turnkey.d/webmin-fw</code> 中），<a href="https://www.turnkeylinux.org/lamp">LAMP</a> 和 <a href="https://www.turnkeylinux.org/nginx-php-fastcgi">nginx PHP FastCGI</a> 应用设备页面，以及 <a href="https://www.turnkeylinux.org/tklbam">TKLBAM</a> 页面。</p>
+          <p>Keel 还增加了本页其他部分所述的内容：一个声明式的实例文件，带故障切换的云模式，由 keel 根据声明的端口写出的防火墙，以及每次发布前的两个签名和验收测试。</p>
+          <h3>迁移帮助</h3>
+          <p>计划提供从 TurnKey 迁移的指南，首先是 Odoo。目前还没有日期。如需现在获得帮助，请发送电子邮件到 <a href="mailto:navigator@keellinux.org">navigator@keellinux.org</a>，或在邮件列表运行后在列表中提问。<a href="community.html">社区页面</a>给出了联系方式。</p>
+          <p>对于 TurnKey 19.0 机器，工具 <a href="https://git.pop.coop/Keel-Linux/keel-transition">keel-transition</a> 会写出 Keel 实例文件，并报告它发现的内容。它的第一阶段不更改任何 apt 源，也不安装任何东西。</p>
         </section>
       </div>
     </div>
@@ -331,36 +331,36 @@ keel diff</pre>
       <div class="footer-grid">
         <div>
           <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
-          <p>Composable, mesh-native appliances on Debian 13. IPv6-first and declarative. An independent fork of TurnKey Linux 19.</p>
+          <p>基于 Debian 13 的可组合、原生网状网络的应用设备。IPv6 优先，声明式。TurnKey Linux 19 的独立分支。</p>
         </div>
-        <nav aria-label="Site">
-          <h2>Site</h2>
+        <nav aria-label="网站">
+          <h2>网站</h2>
           <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="start.html">Start here</a></li>
-            <li><a href="appliances.html">Appliances</a></li>
-            <li><a href="architecture.html">Architecture</a></li>
-            <li><a href="security.html">Security</a></li>
-            <li><a href="cloud.html">Cloud &amp; replication</a></li>
-            <li><a href="packages.html">Packages and Debian</a></li>
-            <li><a href="community.html">Community</a></li>
-            <li><a href="roadmap.html">Roadmap</a></li>
-            <li><a href="guidelines.html">Guidelines</a></li>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="start.html">从这里开始</a></li>
+            <li><a href="appliances.html">应用设备</a></li>
+            <li><a href="architecture.html">架构</a></li>
+            <li><a href="security.html">安全</a></li>
+            <li><a href="cloud.html">云 &amp; 复制</a></li>
+            <li><a href="packages.html">软件包与 Debian</a></li>
+            <li><a href="community.html">社区</a></li>
+            <li><a href="roadmap.html">路线图</a></li>
+            <li><a href="guidelines.html">指南</a></li>
           </ul>
         </nav>
-        <nav aria-label="Source">
-          <h2>Source</h2>
+        <nav aria-label="源代码">
+          <h2>源代码</h2>
           <ul>
-            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop, the source</a></li>
-            <li><a href="https://github.com/keel-linux">github.com/keel-linux, the mirror</a></li>
-            <li><a href="https://forum.proxmox.com/threads/186841/">Proxmox forum thread</a></li>
-            <li><a href="https://github.com/Keel-Linux/keel">keel, the spec and the command</a></li>
-            <li><a href="https://github.com/Keel-Linux/tracker">The tracker</a></li>
-            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">Roadmap, tracker#46</a></li>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop，源代码</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux，镜像</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">Proxmox 论坛帖子</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel，规范与命令</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">问题跟踪</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">路线图，tracker#46</a></li>
           </ul>
         </nav>
       </div>
-      <p class="legal">Keel Linux is compatible with TurnKey Linux appliances. TurnKey Linux is a trademark of its owners; Keel Linux is an independent project.</p>
+      <p class="legal">Keel Linux 与 TurnKey Linux 应用设备兼容。TurnKey Linux 是其所有者的商标；Keel Linux 是一个独立项目。</p>
     </div>
   </footer>
 </body>

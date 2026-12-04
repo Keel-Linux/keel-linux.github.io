@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Security, Keel Linux</title>
-  <meta name="description" content="How Keel Linux appliances are secure by default: images without shared keys, CrowdSec, a WAF and Anubis in front of every web application, and every port declared loopback, mesh or public.">
+  <title>安全，Keel Linux</title>
+  <meta name="description" content="Keel Linux 应用设备如何做到默认安全：镜像中没有共享密钥，每个 Web 应用前面都有 CrowdSec、WAF 和 Anubis，每个端口都声明为 loopback、mesh 或 public。">
   <link rel="canonical" href="https://keellinux.org/zh-cn/security.html">
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://keellinux.org/security.html">
@@ -25,13 +25,13 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Keel Linux">
   <meta property="og:url" content="https://keellinux.org/zh-cn/security.html">
-  <meta property="og:title" content="Keel Linux security: secure by default">
-  <meta property="og:description" content="No shared keys in images, CrowdSec, a WAF and Anubis, and every port declared loopback, mesh or public.">
+  <meta property="og:title" content="Keel Linux 安全：默认安全">
+  <meta property="og:description" content="镜像中没有共享密钥，有 CrowdSec、WAF 和 Anubis，每个端口都声明为 loopback、mesh 或 public。">
   <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
-  <meta property="og:image:alt" content="The Keel Linux mark">
+  <meta property="og:image:alt" content="Keel Linux 标志">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Keel Linux security: secure by default">
-  <meta name="twitter:description" content="No shared keys in images, CrowdSec, a WAF and Anubis, and every port declared loopback, mesh or public.">
+  <meta name="twitter:title" content="Keel Linux 安全：默认安全">
+  <meta name="twitter:description" content="镜像中没有共享密钥，有 CrowdSec、WAF 和 Anubis，每个端口都声明为 loopback、mesh 或 public。">
   <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
   <link rel="stylesheet" href="../style.css?v=2026120401">
   <script>
@@ -53,29 +53,29 @@
   <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main">跳到正文</a>
 
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html" aria-label="Keel Linux, home">
+      <a class="brand" href="index.html" aria-label="Keel Linux，首页">
         <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
         <span>Keel Linux</span>
       </a>
-      <nav class="site-nav" id="site-nav" aria-label="Main">
+      <nav class="site-nav" id="site-nav" aria-label="主菜单">
         <ul>
-          <li><a href="start.html">Start here</a></li>
-          <li><a href="appliances.html">Appliances</a></li>
-          <li><a href="architecture.html">Architecture</a></li>
-          <li><a href="security.html" aria-current="page">Security</a></li>
-          <li><a href="cloud.html">Cloud &amp; replication</a></li>
-          <li><a href="roadmap.html">Roadmap</a></li>
-          <li><a href="community.html">Community</a></li>
+          <li><a href="start.html">从这里开始</a></li>
+          <li><a href="appliances.html">应用设备</a></li>
+          <li><a href="architecture.html">架构</a></li>
+          <li><a href="security.html" aria-current="page">安全</a></li>
+          <li><a href="cloud.html">云 &amp; 复制</a></li>
+          <li><a href="roadmap.html">路线图</a></li>
+          <li><a href="community.html">社区</a></li>
         </ul>
       </nav>
       <!-- i18n:menu -->
       <details class="lang-menu">
-        <summary class="icon-btn" aria-label="Language: 简体中文" title="Language"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>中文</span></summary>
-        <ul aria-label="Language">
+        <summary class="icon-btn" aria-label="语言: 简体中文" title="语言"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>中文</span></summary>
+        <ul aria-label="语言">
           <li><a href="../security.html" hreflang="en" lang="en">English</a></li>
           <li><a href="../pt-br/security.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
           <li><a href="../es/security.html" hreflang="es" lang="es">Español</a></li>
@@ -86,10 +86,10 @@
         </ul>
       </details>
       <!-- /i18n:menu -->
-      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" data-label-light="Switch to light theme" data-label-dark="Switch to dark theme" hidden>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换主题" data-label-light="切换到浅色主题" data-label-dark="切换到深色主题" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
       </button>
-      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu" hidden>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="打开菜单" data-label-open="打开菜单" data-label-close="关闭菜单" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
     </div>
@@ -97,109 +97,109 @@
 
   <main id="main">
     <!-- i18n:notice -->
-    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>This translation is not yet reviewed by a native speaker. <a href="../security.html" hreflang="en">The English page</a> is the reference.</p></div></aside>
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>本译文尚未经母语人士审校。<a href="../security.html" hreflang="en">英文页面</a>为准。</p></div></aside>
     <!-- /i18n:notice -->
     <section class="page-hero" aria-labelledby="page-title">
       <div class="wrap">
-        <p class="crumbs"><a href="index.html">Home</a> / Security</p>
-        <span class="eyebrow">Security</span>
-        <h1 id="page-title">Secure by default, and clear about what is built</h1>
-        <p class="lead">Security in Keel is a set of defaults an operator does not have to remember: no shared secrets in an image, a filter in front of every web application, and no port open that nobody declared. Each part below says whether it is in the code or decided and on the roadmap.</p>
+        <p class="crumbs"><a href="index.html">首页</a> / 安全</p>
+        <span class="eyebrow">安全</span>
+        <h1 id="page-title">默认安全，并清楚说明已构建的内容</h1>
+        <p class="lead">Keel 中的安全是一组操作员不必记住的默认设置：镜像中没有共享机密，每个 Web 应用前面都有过滤器，没有任何未经声明的开放端口。下面每个部分都说明它是已在代码中，还是已决定并在路线图上。</p>
       </div>
     </section>
 
     <div class="wrap doc">
-      <nav class="toc" aria-label="On this page">
-        <h2>On this page</h2>
+      <nav class="toc" aria-label="本页内容">
+        <h2>本页内容</h2>
         <ol>
-          <li><a href="#identity">Keys and identity</a></li>
-          <li><a href="#pipeline">The request pipeline</a></li>
-          <li><a href="#modes">What each mode enables</a></li>
-          <li><a href="#exposure">Exposure classes</a></li>
-          <li><a href="#network">Network changes</a></li>
-          <li><a href="#secrets">Secrets</a></li>
-          <li><a href="#supply">Where packages come from</a></li>
+          <li><a href="#identity">密钥和身份</a></li>
+          <li><a href="#pipeline">请求流水线</a></li>
+          <li><a href="#modes">每种模式启用什么</a></li>
+          <li><a href="#exposure">暴露类别</a></li>
+          <li><a href="#network">网络更改</a></li>
+          <li><a href="#secrets">机密</a></li>
+          <li><a href="#supply">软件包来自哪里</a></li>
         </ol>
       </nav>
 
       <div class="prose">
         <section id="identity" aria-labelledby="identity-title">
-          <h2 id="identity-title">Keys and identity: none in the image</h2>
-          <p>An image that carries a private key hands that key to everyone who downloads it. Keel removes them in three places, so that none depends on another being remembered. <span class="badge badge-live">In release 2026-11-10</span></p>
+          <h2 id="identity-title">密钥和身份：镜像中没有</h2>
+          <p>带有私钥的镜像会把该密钥交给每个下载它的人。Keel 在三个地方删除私钥，使任何一处都不依赖于另一处被记住。<span class="badge badge-live">在发布版 2026-11-10 中</span></p>
           <ul class="checks">
-            <li><strong>The build removes them.</strong> SSH host keys, the TLS key and certificate, Webmin's key and the snakeoil pair are removed before a layer is exported, and every layer is exported with an empty machine-id.</li>
-            <li><strong>The export refuses them.</strong> The layer export audits the tree and refuses one that still holds a private key.</li>
-            <li><strong>A scan checks every layer and image.</strong> It verifies that none carries SSH host keys, TLS private keys, a Webmin certificate or snakeoil keys, on every build.</li>
-            <li><strong>Every boot replaces them.</strong> A unit that runs before SSH, Webmin, the web servers and PostgreSQL generates what is missing and replaces any key on the list of published ones.</li>
+            <li><strong>构建时删除它们。</strong>在导出层之前，删除 SSH 主机密钥、TLS 密钥和证书、Webmin 的密钥以及 snakeoil 密钥对，每一层导出时 machine-id 都为空。</li>
+            <li><strong>导出时拒绝它们。</strong>层导出会审查文件树，拒绝仍包含私钥的文件树。</li>
+            <li><strong>扫描检查每一层和每个镜像。</strong>每次构建时，它都验证没有任何层或镜像带有 SSH 主机密钥、TLS 私钥、Webmin 证书或 snakeoil 密钥。</li>
+            <li><strong>每次启动都替换它们。</strong>一个在 SSH、Webmin、Web 服务器和 PostgreSQL 之前运行的单元会生成缺少的内容，并替换已公开列表中的任何密钥。</li>
           </ul>
           <div class="callout">
-            <strong>Fixed</strong>
-            <p>The test images and layers published before the fix carried keys made at build time. They were withdrawn on 2 October 2026 and replaced by signed rebuilds that pass the scan; the <a href="https://mirror.keellinux.org/WITHDRAWN.txt">notice on the mirror</a> says how to give a machine made from an old one its own keys. The ISO build now leaves the machine-id empty too (<a href="https://github.com/Keel-Linux/tracker/issues/24">tracker#24</a>).</p>
+            <strong>已修复</strong>
+            <p>修复之前发布的测试镜像和层带有在构建时生成的密钥。它们已于 2026 年 10 月 2 日撤回，并由通过扫描的签名重建版本替换；<a href="https://mirror.keellinux.org/WITHDRAWN.txt">镜像站上的通知</a>说明了如何让由旧镜像创建的机器拥有自己的密钥。现在 ISO 构建也让 machine-id 保持为空（<a href="https://github.com/Keel-Linux/tracker/issues/24">tracker#24</a>）。</p>
           </div>
         </section>
 
         <section id="pipeline" aria-labelledby="pipeline-title">
-          <h2 id="pipeline-title">The request pipeline</h2>
-          <p>Keel Web is an appliance of its own and the base of every web appliance: Nginx, the Coraza WAF and Anubis. In an advanced installation a request passes them in a fixed order. <span class="badge badge-decided">Decided, 0029 and 0030; Phases 1 and 3</span></p>
+          <h2 id="pipeline-title">请求流水线</h2>
+          <p>Keel Web 是一个独立的应用设备，也是每个 Web 应用设备的基础：Nginx、Coraza WAF 和 Anubis。在高级安装中，请求按固定顺序经过它们。<span class="badge badge-decided">已决定，0029 和 0030；阶段 1 和 3</span></p>
           <figure class="pipeline" data-module="pipeline" data-src="../assets/js/pipeline.js?v=2026120401" style="margin:1.5rem 0">
             <div class="pipeline-stage"><canvas aria-hidden="true"></canvas></div>
             <ol class="pipeline-steps">
-              <li><strong>Internet</strong>A request arrives, over IPv6 first.</li>
-              <li><strong>CrowdSec</strong>Bans known bad addresses first, with its firewall bouncer.</li>
-              <li><strong>Nginx + WAF</strong>Terminates TLS, serves static files and runs Coraza inline with the OWASP Core Rule Set.</li>
-              <li><strong>Anubis</strong>Proof of work, behind Nginx and never at the edge. Googlebot and Bingbot are exempt.</li>
-              <li><strong>Application</strong>Only what passed the gates reaches it.</li>
+              <li><strong>互联网</strong>请求到达，优先通过 IPv6。</li>
+              <li><strong>CrowdSec</strong>首先用其防火墙拦截组件封禁已知的恶意地址。</li>
+              <li><strong>Nginx + WAF</strong>终止 TLS，提供静态文件，并内联运行带 OWASP 核心规则集的 Coraza。</li>
+              <li><strong>Anubis</strong>工作量证明，位于 Nginx 后面，从不在网络边缘。Googlebot 和 Bingbot 不受限制。</li>
+              <li><strong>应用</strong>只有通过关卡的请求才能到达它。</li>
             </ol>
             <figcaption class="pipeline-foot">
-              <span><i class="ban" aria-hidden="true"></i>banned by CrowdSec</span>
-              <span><i class="waf" aria-hidden="true"></i>refused by the WAF</span>
-              <span><i class="pow" aria-hidden="true"></i>challenged by Anubis</span>
-              <span><i class="ok" aria-hidden="true"></i>exempt crawler</span>
-              <span>An illustration, not a measurement.</span>
+              <span><i class="ban" aria-hidden="true"></i>被 CrowdSec 封禁</span>
+              <span><i class="waf" aria-hidden="true"></i>被 WAF 拒绝</span>
+              <span><i class="pow" aria-hidden="true"></i>被 Anubis 质询</span>
+              <span><i class="ok" aria-hidden="true"></i>豁免的爬虫</span>
+              <span>示意图，不是测量结果。</span>
             </figcaption>
           </figure>
-          <h3>Why this order</h3>
+          <h3>为什么是这个顺序</h3>
           <ul>
-            <li><strong>CrowdSec bans first,</strong> so an address already known to be hostile costs nothing further. It ships in Keel Core, installed in every mode and disabled in a simple installation.</li>
-            <li><strong>The WAF runs inside Nginx.</strong> Its health check is not that it loaded but that it blocks: a Core Rule Set test payload must get 403. If Coraza's Nginx connector proves unusable, the known fallbacks are ModSecurity v3 with the same Rule Set, or Coraza as a proxy; choosing one would be a new decision.</li>
-            <li><strong>Anubis sits behind Nginx.</strong> It listens on the loopback only, and one signing key is shared by every node of a set, so a failover does not make every visitor solve the challenge again.</li>
+            <li><strong>CrowdSec 首先封禁，</strong>因此已知有敌意的地址不会再消耗任何资源。它包含在 Keel Core 中，在每种模式下都会安装，在 simple 安装中处于禁用状态。</li>
+            <li><strong>WAF 在 Nginx 内部运行。</strong>它的健康检查不是看它是否已加载，而是看它是否能拦截：一个核心规则集测试载荷必须得到 403。如果 Coraza 的 Nginx 连接器被证明无法使用，已知的备选方案是使用同一规则集的 ModSecurity v3，或作为代理的 Coraza；选择其中一个将是一项新的决策。</li>
+            <li><strong>Anubis 位于 Nginx 后面。</strong>它只监听回环地址，一个集合中的每个节点共享同一个签名密钥，因此故障切换不会让每个访问者重新完成质询。</li>
           </ul>
         </section>
 
         <section id="modes" aria-labelledby="modes-title">
-          <h2 id="modes-title">What each installation mode enables</h2>
-          <p>The image is the same in every mode; the mode decides what runs. These are the default states of the version 1 manifests of Keel Core and Keel Web. <span class="badge badge-decided">Decided, 0041</span></p>
-          <div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0">
+          <h2 id="modes-title">每种安装模式启用什么</h2>
+          <p>镜像在每种模式下都相同；模式决定运行什么。以下是 Keel Core 和 Keel Web 第 1 版清单的默认状态。<span class="badge badge-decided">已决定，0041</span></p>
+          <div class="table-wrap" role="region" aria-label="可滚动表格" tabindex="0">
             <table>
-              <thead><tr><th scope="col">Overlay</th><th scope="col">Appliance</th><th scope="col">Simple</th><th scope="col">Cloud simple</th><th scope="col">Cloud advanced</th></tr></thead>
+              <thead><tr><th scope="col">叠加层</th><th scope="col">应用设备</th><th scope="col">simple</th><th scope="col">cloud simple</th><th scope="col">cloud advanced</th></tr></thead>
               <tbody>
-                <tr><th scope="row">installer</th><td>Core</td><td><span class="state state-on">enabled</span></td><td><span class="state state-on">enabled</span></td><td><span class="state state-on">enabled</span></td></tr>
-                <tr><th scope="row">wireguard</th><td>Core</td><td><span class="state state-off">disabled</span></td><td><span class="state state-on">enabled</span></td><td><span class="state state-on">enabled</span></td></tr>
-                <tr><th scope="row">etcd</th><td>Core</td><td><span class="state state-off">disabled</span></td><td><span class="state state-off">disabled</span></td><td><span class="state state-on">enabled</span></td></tr>
-                <tr><th scope="row">crowdsec</th><td>Core</td><td><span class="state state-off">disabled</span></td><td><span class="state state-on">enabled</span></td><td><span class="state state-on">enabled</span></td></tr>
-                <tr><th scope="row">nginx</th><td>Web</td><td><span class="state state-on">enabled</span></td><td><span class="state state-on">enabled</span></td><td><span class="state state-on">enabled</span></td></tr>
-                <tr><th scope="row">coraza</th><td>Web</td><td><span class="state state-off">disabled</span></td><td><span class="state state-on">enabled</span></td><td><span class="state state-on">enabled</span></td></tr>
-                <tr><th scope="row">anubis</th><td>Web</td><td><span class="state state-off">disabled</span></td><td><span class="state state-on">enabled</span></td><td><span class="state state-on">enabled</span></td></tr>
+                <tr><th scope="row">installer</th><td>Core</td><td><span class="state state-on">已启用</span></td><td><span class="state state-on">已启用</span></td><td><span class="state state-on">已启用</span></td></tr>
+                <tr><th scope="row">wireguard</th><td>Core</td><td><span class="state state-off">已禁用</span></td><td><span class="state state-on">已启用</span></td><td><span class="state state-on">已启用</span></td></tr>
+                <tr><th scope="row">etcd</th><td>Core</td><td><span class="state state-off">已禁用</span></td><td><span class="state state-off">已禁用</span></td><td><span class="state state-on">已启用</span></td></tr>
+                <tr><th scope="row">crowdsec</th><td>Core</td><td><span class="state state-off">已禁用</span></td><td><span class="state state-on">已启用</span></td><td><span class="state state-on">已启用</span></td></tr>
+                <tr><th scope="row">nginx</th><td>Web</td><td><span class="state state-on">已启用</span></td><td><span class="state state-on">已启用</span></td><td><span class="state state-on">已启用</span></td></tr>
+                <tr><th scope="row">coraza</th><td>Web</td><td><span class="state state-off">已禁用</span></td><td><span class="state state-on">已启用</span></td><td><span class="state state-on">已启用</span></td></tr>
+                <tr><th scope="row">anubis</th><td>Web</td><td><span class="state state-off">已禁用</span></td><td><span class="state state-on">已启用</span></td><td><span class="state state-on">已启用</span></td></tr>
               </tbody>
             </table>
           </div>
-          <p>An operator can depart from a default on one machine, in the spec. A disabled overlay is still installed, so turning it on is a change to the spec, not a new image.</p>
-          <p>In release 2026-11-10, Keel Web in simple mode serves HTTPS out of the box with the machine's own certificate, a Keel placeholder page and Keel error pages. Let's Encrypt is set up from the console, prefilled from the instance spec. <span class="badge badge-live">In release 2026-11-10</span></p>
+          <p>操作员可以在规范中让一台机器偏离默认值。禁用的叠加层仍然已安装，因此启用它只需修改规范，不需要新镜像。</p>
+          <p>在发布版 2026-11-10 中，simple 模式下的 Keel Web 开箱即用地以机器自己的证书提供 HTTPS，带有 Keel 占位页面和 Keel 错误页面。Let's Encrypt 在控制台中设置，并预先填入实例规范中的值。<span class="badge badge-live">在发布版 2026-11-10 中</span></p>
         </section>
 
         <section id="exposure" aria-labelledby="exposure-title">
-          <h2 id="exposure-title">Every port has an exposure class</h2>
-          <p>Every listening port in a manifest carries one of three classes, and the firewall is derived from them rather than written by hand. A port is reserved across the whole chain of appliances, whatever its state, since an operator can turn a disabled overlay on. <span class="badge badge-decided">Decided, 0041</span></p>
+          <h2 id="exposure-title">每个端口都有一个暴露类别</h2>
+          <p>清单中的每个监听端口都带有三种类别之一，防火墙由这些类别生成，而不是手写。无论其状态如何，端口在整个应用设备链中都被保留，因为操作员可以启用一个已禁用的叠加层。<span class="badge badge-decided">已决定，0041</span></p>
           <div class="callout warn">
-            <strong>Advisory 2026-11-23: no inbound firewall rule</strong>
-            <p>A node made from a published image loads no inbound packet filter at boot, in each installation mode. A service that listens on a public address is reachable from the network, and in the cloud modes a host on the same link can reach the database port of a pair on its inner address. The <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/advisories/2026-11-23-no-inbound-firewall.md">advisory</a> lists the affected versions and gives a tested stopgap with the Proxmox VE firewall. The fix in <code>keel</code> is in work, with no date.</p>
+            <strong>公告 2026-11-23：没有入站防火墙规则</strong>
+            <p>由已发布镜像创建的节点，在每种安装模式下启动时都不加载入站数据包过滤器。监听公共地址的服务可以从网络访问；在云模式中，同一链路上的主机可以通过内部地址访问主备对的数据库端口。该<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/advisories/2026-11-23-no-inbound-firewall.md">公告</a>列出了受影响的版本，并给出一个用 Proxmox VE 防火墙的已测试临时措施。<code>keel</code> 中的修复正在进行，暂无日期。</p>
           </div>
           <div class="grid grid-3">
-            <div class="card"><span class="state state-off">loopback</span><h3>Loopback</h3><p>Only the machine itself: postfix on 25, Anubis behind Nginx.</p></div>
-            <div class="card"><span class="state state-on">mesh</span><h3>Mesh</h3><p>Only other nodes, over WireGuard: etcd on 2379 and 2380.</p></div>
-            <div class="card"><span class="state" style="background:var(--accent-soft);color:var(--accent-text)">public</span><h3>Public</h3><p>Anyone: SSH on 22, the web shell on 12320, Webmin on 12321, Nginx on 80 and 443.</p></div>
+            <div class="card"><span class="state state-off">loopback</span><h3>回环</h3><p>只有本机：25 端口上的 postfix，Nginx 后面的 Anubis。</p></div>
+            <div class="card"><span class="state state-on">mesh</span><h3>网状网络</h3><p>只有其他节点，通过 WireGuard：2379 和 2380 端口上的 etcd。</p></div>
+            <div class="card"><span class="state" style="background:var(--accent-soft);color:var(--accent-text)">public</span><h3>公共</h3><p>任何人：22 端口上的 SSH，12320 端口上的 Web shell，12321 端口上的 Webmin，80 和 443 端口上的 Nginx。</p></div>
           </div>
-<pre class="code" tabindex="0" aria-label="The nginx overlay manifest"><span class="c"># /usr/share/keel/overlays/nginx.yaml, from keel-overlay-nginx</span>
+<pre class="code" tabindex="0" aria-label="nginx 叠加层清单"><span class="c"># /usr/share/keel/overlays/nginx.yaml, from keel-overlay-nginx</span>
 <span class="k">manifest_version:</span> 1
 <span class="k">kind:</span> overlay
 <span class="k">name:</span> nginx
@@ -215,29 +215,29 @@
         </section>
 
         <section id="network" aria-labelledby="network-title">
-          <h2 id="network-title">Network changes that undo themselves</h2>
-          <p>A machine reached only over SSH is one bad network change away from being unreachable. <span class="badge badge-live">In keel</span></p>
+          <h2 id="network-title">会自动撤销的网络更改</h2>
+          <p>只能通过 SSH 访问的机器，一次错误的网络更改就可能导致无法访问。<span class="badge badge-live">在 keel 中</span></p>
           <ul>
-            <li>On a VM, a network change made by <code>keel spec apply --system</code> reverts by itself unless <code>keel network confirm</code> arrives from a new session over the new configuration. In an LXC container the host owns the network; Keel compares it and does not change it.</li>
-            <li>The WireGuard overlay is converged under the same confirmation window. The one exception, decided in 0029, is a move of a database appliance's service address on the mesh, which changes neither the node's uplink nor its own overlay address.</li>
-            <li>The network is changed in the console or at the command line, never through Webmin, which shows it read-only.</li>
+            <li>在虚拟机上，由 <code>keel spec apply --system</code> 进行的网络更改会自动回退，除非通过新配置从新会话发出 <code>keel network confirm</code>。在 LXC 容器中，网络由宿主机管理；Keel 只比较它，不更改它。</li>
+            <li>WireGuard 叠加网络在同一确认窗口下收敛。唯一的例外（在 0029 中决定）是在网状网络上移动数据库应用设备的服务地址，这既不改变节点的上行链路，也不改变它自己的叠加网络地址。</li>
+            <li>网络在控制台或命令行中更改，从不通过 Webmin，Webmin 只以只读方式显示网络。</li>
           </ul>
         </section>
 
         <section id="secrets" aria-labelledby="secrets-title">
-          <h2 id="secrets-title">Secrets are references, never values</h2>
+          <h2 id="secrets-title">机密是引用，从不是值</h2>
           <ul>
-            <li>The spec names a secret by the file that holds it, and <code>keel spec validate</code> checks that the file exists with the right owner and mode.</li>
-            <li><code>keel inspect</code> and <code>keel diff</code> never read a secret, on either side, and a private WireGuard key is never printed.</li>
-            <li>A manifest declares each secret by name with a policy: whether it may, must or must never be generated, and whether every node of a set shares it. The primary generates what the replica needs. <span class="badge badge-decided">Decided, 0028 and 0041</span></li>
+            <li>规范用存放机密的文件来指明机密，<code>keel spec validate</code> 检查该文件存在，且所有者和权限正确。</li>
+            <li><code>keel inspect</code> 和 <code>keel diff</code> 在任何一方都从不读取机密，也从不输出 WireGuard 私钥。</li>
+            <li>清单按名称声明每个机密并附带策略：它可以生成、必须生成还是绝不能生成，以及集合中的每个节点是否共享它。主节点生成副本所需的内容。<span class="badge badge-decided">已决定，0028 和 0041</span></li>
           </ul>
         </section>
 
         <section id="supply" aria-labelledby="supply-title">
-          <h2 id="supply-title">Where packages come from</h2>
-          <p>Every image rebuilds from the project's own archive: a dated, pinned pool, verified by the build before it is read. What Debian 13 does not carry, Keel builds from source and signs in the same repository: Coraza's Nginx connector, Anubis and Garage. Anubis and Garage have packaging in progress in Debian, and Keel coordinates with those efforts rather than packaging in parallel. <span class="badge badge-decided">Decided, 0039</span></p>
-          <p>The images of release 2026-11-10 are built from Debian and the Keel archive only, with no TurnKey archive. One package is the exception: Keel Odoo takes wkhtmltox from its upstream release and checks its sha256. The TurnKey tools Keel still uses, turnkey-ssl, netinfo, conffile, sysinfo, version, tkl-installer and the dhcpcd glue, are Keel forks published there, and turnkey-ssl no longer ships a key. <span class="badge badge-live">In release 2026-11-10</span></p>
-          <p>The archive, <a href="https://archive.keellinux.org/">archive.keellinux.org</a>, has two tracks: <code>trixie-testing</code>, where everything lands first, and <code>trixie</code>, the stable track. Promotion to stable is a maintainer's act. Images and the archive are signed, and the keyring is at <a href="https://archive.keellinux.org/keel-archive-keyring.asc">archive.keellinux.org/keel-archive-keyring.asc</a>.</p>
+          <h2 id="supply-title">软件包来自哪里</h2>
+          <p>每个镜像都从项目自己的软件仓库重建：一个注明日期、版本固定的池，构建在读取它之前先进行校验。Debian 13 没有的软件，Keel 从源代码构建，并在同一仓库中签名：Coraza 的 Nginx 连接器、Anubis 和 Garage。Anubis 和 Garage 在 Debian 中的打包正在进行，Keel 与这些工作协调，而不是并行打包。<span class="badge badge-decided">已决定，0039</span></p>
+          <p>发布版 2026-11-10 的镜像只用 Debian 和 Keel 软件仓库构建，不使用 TurnKey 软件仓库。只有一个软件包例外：Keel Odoo 从上游发布获取 wkhtmltox，并校验其 sha256。Keel 仍在使用的 TurnKey 工具（turnkey-ssl、netinfo、conffile、sysinfo、version、tkl-installer 和 dhcpcd 衔接脚本）都是在那里发布的 Keel 分支，turnkey-ssl 不再附带密钥。<span class="badge badge-live">在发布版 2026-11-10 中</span></p>
+          <p>软件仓库 <a href="https://archive.keellinux.org/">archive.keellinux.org</a> 有两个轨道：<code>trixie-testing</code>，所有内容先到达这里；<code>trixie</code>，即稳定轨道。提升到稳定轨道由维护者操作。镜像和软件仓库都已签名，密钥环位于 <a href="https://archive.keellinux.org/keel-archive-keyring.asc">archive.keellinux.org/keel-archive-keyring.asc</a>。</p>
         </section>
       </div>
     </div>
@@ -248,36 +248,36 @@
       <div class="footer-grid">
         <div>
           <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
-          <p>Composable, mesh-native appliances on Debian 13. IPv6-first and declarative. An independent fork of TurnKey Linux 19.</p>
+          <p>基于 Debian 13 的可组合、原生网状网络的应用设备。IPv6 优先，声明式。TurnKey Linux 19 的独立分支。</p>
         </div>
-        <nav aria-label="Site">
-          <h2>Site</h2>
+        <nav aria-label="网站">
+          <h2>网站</h2>
           <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="start.html">Start here</a></li>
-            <li><a href="appliances.html">Appliances</a></li>
-            <li><a href="architecture.html">Architecture</a></li>
-            <li><a href="security.html">Security</a></li>
-            <li><a href="cloud.html">Cloud &amp; replication</a></li>
-            <li><a href="packages.html">Packages and Debian</a></li>
-            <li><a href="community.html">Community</a></li>
-            <li><a href="roadmap.html">Roadmap</a></li>
-            <li><a href="guidelines.html">Guidelines</a></li>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="start.html">从这里开始</a></li>
+            <li><a href="appliances.html">应用设备</a></li>
+            <li><a href="architecture.html">架构</a></li>
+            <li><a href="security.html">安全</a></li>
+            <li><a href="cloud.html">云 &amp; 复制</a></li>
+            <li><a href="packages.html">软件包与 Debian</a></li>
+            <li><a href="community.html">社区</a></li>
+            <li><a href="roadmap.html">路线图</a></li>
+            <li><a href="guidelines.html">指南</a></li>
           </ul>
         </nav>
-        <nav aria-label="Source">
-          <h2>Source</h2>
+        <nav aria-label="源代码">
+          <h2>源代码</h2>
           <ul>
-            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop, the source</a></li>
-            <li><a href="https://github.com/keel-linux">github.com/keel-linux, the mirror</a></li>
-            <li><a href="https://forum.proxmox.com/threads/186841/">Proxmox forum thread</a></li>
-            <li><a href="https://github.com/Keel-Linux/keel">keel, the spec and the command</a></li>
-            <li><a href="https://github.com/Keel-Linux/tracker">The tracker</a></li>
-            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">Roadmap, tracker#46</a></li>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop，源代码</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux，镜像</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">Proxmox 论坛帖子</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel，规范与命令</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">问题跟踪</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">路线图，tracker#46</a></li>
           </ul>
         </nav>
       </div>
-      <p class="legal">Keel Linux is compatible with TurnKey Linux appliances. TurnKey Linux is a trademark of its owners; Keel Linux is an independent project.</p>
+      <p class="legal">Keel Linux 与 TurnKey Linux 应用设备兼容。TurnKey Linux 是其所有者的商标；Keel Linux 是一个独立项目。</p>
     </div>
   </footer>
 </body>

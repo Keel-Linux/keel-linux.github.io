@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Packages and Debian, Keel Linux</title>
-  <meta name="description" content="Keel Linux is Debian 13 stable with its security updates. Runtimes and applications come through the signed Keel channel. The package names, and how Keel works with Debian.">
+  <title>Пакеты и Debian, Keel Linux</title>
+  <meta name="description" content="Keel Linux построен на Debian 13 stable с его обновлениями безопасности. Среды выполнения и приложения приходят через подписанный канал Keel. Имена пакетов и то, как Keel работает с Debian.">
   <link rel="canonical" href="https://keellinux.org/ru/packages.html">
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://keellinux.org/packages.html">
@@ -25,13 +25,13 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Keel Linux">
   <meta property="og:url" content="https://keellinux.org/ru/packages.html">
-  <meta property="og:title" content="Keel Linux: packages and Debian">
-  <meta property="og:description" content="A Debian stable base, a Keel channel for what moves faster, the package names, and work with Debian.">
+  <meta property="og:title" content="Keel Linux: пакеты и Debian">
+  <meta property="og:description" content="Основа Debian stable, канал Keel для того, что меняется быстрее, имена пакетов и работа с Debian.">
   <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
-  <meta property="og:image:alt" content="The Keel Linux mark">
+  <meta property="og:image:alt" content="Знак Keel Linux">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Keel Linux: packages and Debian">
-  <meta name="twitter:description" content="A Debian stable base, a Keel channel for what moves faster, the package names, and work with Debian.">
+  <meta name="twitter:title" content="Keel Linux: пакеты и Debian">
+  <meta name="twitter:description" content="Основа Debian stable, канал Keel для того, что меняется быстрее, имена пакетов и работа с Debian.">
   <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
   <link rel="stylesheet" href="../style.css?v=2026120401">
   <script>
@@ -53,29 +53,29 @@
   <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main">Перейти к содержимому</a>
 
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html" aria-label="Keel Linux, home">
+      <a class="brand" href="index.html" aria-label="Keel Linux, главная">
         <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
         <span>Keel Linux</span>
       </a>
-      <nav class="site-nav" id="site-nav" aria-label="Main">
+      <nav class="site-nav" id="site-nav" aria-label="Главное меню">
         <ul>
-          <li><a href="start.html">Start here</a></li>
-          <li><a href="appliances.html">Appliances</a></li>
-          <li><a href="architecture.html">Architecture</a></li>
-          <li><a href="security.html">Security</a></li>
-          <li><a href="cloud.html">Cloud &amp; replication</a></li>
-          <li><a href="roadmap.html">Roadmap</a></li>
-          <li><a href="community.html">Community</a></li>
+          <li><a href="start.html">С чего начать</a></li>
+          <li><a href="appliances.html">Устройства</a></li>
+          <li><a href="architecture.html">Архитектура</a></li>
+          <li><a href="security.html">Безопасность</a></li>
+          <li><a href="cloud.html">Облако &amp; репликация</a></li>
+          <li><a href="roadmap.html">План развития</a></li>
+          <li><a href="community.html">Сообщество</a></li>
         </ul>
       </nav>
       <!-- i18n:menu -->
       <details class="lang-menu">
-        <summary class="icon-btn" aria-label="Language: Русский" title="Language"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>RU</span></summary>
-        <ul aria-label="Language">
+        <summary class="icon-btn" aria-label="Язык: Русский" title="Язык"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>RU</span></summary>
+        <ul aria-label="Язык">
           <li><a href="../packages.html" hreflang="en" lang="en">English</a></li>
           <li><a href="../pt-br/packages.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
           <li><a href="../es/packages.html" hreflang="es" lang="es">Español</a></li>
@@ -86,10 +86,10 @@
         </ul>
       </details>
       <!-- /i18n:menu -->
-      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" data-label-light="Switch to light theme" data-label-dark="Switch to dark theme" hidden>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Сменить тему" data-label-light="Включить светлую тему" data-label-dark="Включить тёмную тему" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
       </button>
-      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu" hidden>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню" data-label-open="Открыть меню" data-label-close="Закрыть меню" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
     </div>
@@ -97,75 +97,75 @@
 
   <main id="main">
     <!-- i18n:notice -->
-    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>This translation is not yet reviewed by a native speaker. <a href="../packages.html" hreflang="en">The English page</a> is the reference.</p></div></aside>
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>Этот перевод ещё не проверен носителем языка. Основной текст: <a href="../packages.html" hreflang="en">страница на английском</a>.</p></div></aside>
     <!-- /i18n:notice -->
     <section class="page-hero" aria-labelledby="page-title">
       <div class="wrap">
-        <p class="crumbs"><a href="index.html">Home</a> / Packages and Debian</p>
-        <span class="eyebrow">Packages and Debian</span>
-        <h1 id="page-title">A Debian stable base, and a Keel channel for what moves faster</h1>
-        <p class="lead">Keel is Debian 13 with its security updates. Runtimes and applications that move faster than Debian stable come as Keel packages through a signed channel. We want our packages to be useful to Debian too.</p>
+        <p class="crumbs"><a href="index.html">Главная</a> / Пакеты и Debian</p>
+        <span class="eyebrow">Пакеты и Debian</span>
+        <h1 id="page-title">Основа Debian stable и канал Keel для того, что меняется быстрее</h1>
+        <p class="lead">Keel построен на Debian 13 с его обновлениями безопасности. Среды выполнения и приложения, которые меняются быстрее, чем Debian stable, приходят как пакеты Keel через подписанный канал. Мы хотим, чтобы наши пакеты были полезны и для Debian.</p>
       </div>
     </section>
 
     <div class="wrap doc">
-      <nav class="toc" aria-label="On this page">
-        <h2>On this page</h2>
+      <nav class="toc" aria-label="На этой странице">
+        <h2>На этой странице</h2>
         <ol>
-          <li><a href="#base">The base: Debian stable</a></li>
-          <li><a href="#channel">The Keel channel</a></li>
-          <li><a href="#names">Package names</a></li>
-          <li><a href="#debian">Work with Debian</a></li>
+          <li><a href="#base">Основа: Debian stable</a></li>
+          <li><a href="#channel">Канал Keel</a></li>
+          <li><a href="#names">Имена пакетов</a></li>
+          <li><a href="#debian">Работа с Debian</a></li>
         </ol>
       </nav>
 
       <div class="prose">
         <section id="base" aria-labelledby="base-title">
-          <h2 id="base-title">The base: Debian stable</h2>
-          <p>Each Keel image is Debian 13, trixie, with its security updates. Keel does not use Debian testing or another rolling base. <span class="badge badge-live">Decision 0083</span></p>
+          <h2 id="base-title">Основа: Debian stable</h2>
+          <p>Каждый образ Keel построен на Debian 13, trixie, с его обновлениями безопасности. Keel не использует Debian testing или другую непрерывно обновляемую основу. <span class="badge badge-live">Решение 0083</span></p>
           <ul>
-            <li>The Debian security team supports stable in full. Testing does not get the same support.</li>
-            <li>A package in stable does not change its major version. Thus a test of an image stays true for the next day.</li>
-            <li>Each node gets the Debian security updates every day, from the Debian security archive.</li>
+            <li>Команда безопасности Debian полностью поддерживает stable. Testing не получает такой же поддержки.</li>
+            <li>Пакет в stable не меняет свою основную версию. Поэтому тест образа остаётся верным и на следующий день.</li>
+            <li>Каждый узел каждый день получает обновления безопасности Debian из архива безопасности Debian.</li>
           </ul>
         </section>
 
         <section id="channel" aria-labelledby="channel-title">
-          <h2 id="channel-title">The Keel channel</h2>
-          <p>A runtime or an application whose upstream moves faster than Debian stable comes as a Keel package. Each Keel package goes through the same path:</p>
+          <h2 id="channel-title">Канал Keel</h2>
+          <p>Среда выполнения или приложение, upstream которых меняется быстрее, чем Debian stable, приходит как пакет Keel. Каждый пакет Keel проходит один и тот же путь:</p>
           <ol>
-            <li>The Keel pool, where the package is built.</li>
-            <li>The suite <code>trixie-testing</code> of <a href="https://archive.keellinux.org/">archive.keellinux.org</a>.</li>
-            <li>The commissioning test of each image that holds it, on two sites.</li>
-            <li>An upgrade test on a node of each published application, for a core package.</li>
-            <li>The stable suite <code>trixie</code>, and the stable channel of the images.</li>
+            <li>Пул Keel, где собирается пакет.</li>
+            <li>Набор <code>trixie-testing</code> на <a href="https://archive.keellinux.org/">archive.keellinux.org</a>.</li>
+            <li>Приёмочный тест каждого образа, который его содержит, на двух площадках.</li>
+            <li>Для основного пакета: тест обновления на узле каждого опубликованного приложения.</li>
+            <li>Стабильный набор <code>trixie</code> и стабильный канал образов.</li>
           </ol>
-          <p>Node.js is the first runtime on this path: one Keel package of the official LTS binary from nodejs.org, with its signature and its digest checked at build time. The archive is signed, and the images carry two signatures. A node gets each update with <code>apt upgrade</code>.</p>
-          <p>The testing channel makes no promise. The stable channel holds only what passed each test. <a href="security.html">The security page</a> tells where packages come from and which key signs what.</p>
+          <p>Node.js является первой средой выполнения на этом пути: один пакет Keel с официальным двоичным файлом LTS с nodejs.org, подпись и контрольная сумма которого проверяются при сборке. Архив подписан, а образы имеют две подписи. Узел получает каждое обновление через <code>apt upgrade</code>.</p>
+          <p>Тестовый канал ничего не обещает. Стабильный канал содержит только то, что прошло каждый тест. <a href="security.html">Страница безопасности</a> описывает, откуда приходят пакеты и какой ключ что подписывает.</p>
         </section>
 
         <section id="names" aria-labelledby="names-title">
-          <h2 id="names-title">Package names</h2>
-          <p>The project uses one rule for names:</p>
+          <h2 id="names-title">Имена пакетов</h2>
+          <p>Проект использует одно правило для имён:</p>
           <ul>
-            <li><strong>A new package that Keel makes is <code>keel-NAME</code>.</strong> For example <code>keel-web</code>, <code>keel-mariadb</code> and <code>keel-overlay-coraza</code>.</li>
-            <li><strong>Software of another project keeps its upstream name</strong>, in the Keel archive and in Debian. For example <code>ojs</code>, <code>anubis</code>, <code>libcoraza</code> and <code>syncthing</code>.</li>
-            <li><strong>A package that has a name keeps it.</strong> Keel does not rename <code>confconsole</code>, <code>inithooks</code> or the other packages that came from TurnKey.</li>
+            <li><strong>Новый пакет, который создаёт Keel, называется <code>keel-NAME</code>.</strong> Например, <code>keel-web</code>, <code>keel-mariadb</code> и <code>keel-overlay-coraza</code>.</li>
+            <li><strong>Программы другого проекта сохраняют своё исходное имя</strong> в архиве Keel и в Debian. Например, <code>ojs</code>, <code>anubis</code>, <code>libcoraza</code> и <code>syncthing</code>.</li>
+            <li><strong>Пакет, у которого есть имя, сохраняет его.</strong> Keel не переименовывает <code>confconsole</code>, <code>inithooks</code> и другие пакеты, которые пришли из TurnKey.</li>
           </ul>
-          <p>The name of the project goes in the Maintainer field of the package, not in the name of upstream software. Debian names packages in the same way.</p>
+          <p>Название проекта указывается в поле Maintainer пакета, а не в имени программы upstream. Debian называет пакеты так же.</p>
         </section>
 
         <section id="debian" aria-labelledby="debian-title">
-          <h2 id="debian-title">Work with Debian</h2>
-          <p>Each Keel package stays in a form that a Debian team can take. Nothing goes to Debian before the maintainer of the project agrees. <span class="badge badge-decided">Decision 0096</span></p>
+          <h2 id="debian-title">Работа с Debian</h2>
+          <p>Каждый пакет Keel остаётся в форме, которую может принять команда Debian. Ничего не уходит в Debian, пока с этим не согласится сопровождающий проекта. <span class="badge badge-decided">Решение 0096</span></p>
           <ul>
-            <li><strong>OJS.</strong> Keel packages Open Journal Systems 3.5 LTS, so that <code>apt upgrade</code> moves a journal to the next build (decision 0084).</li>
-            <li><strong>Upstream first.</strong> Keel works with Debian maintainers, and offers its packages to Debian where it fits.</li>
-            <li><strong>Syncthing.</strong> Keel carries Syncthing v2 only until Debian ships it. Keel offers its work to the Debian Go team, and then uses the Debian package (decision 0050).</li>
-            <li><strong>Packages that Debian has.</strong> CrowdSec, etcd and the OWASP Core Rule Set are in Debian. We help those packages, and we do not make a second copy.</li>
+            <li><strong>OJS.</strong> Keel упаковывает Open Journal Systems 3.5 LTS, чтобы <code>apt upgrade</code> переводил журнал на следующую сборку (решение 0084).</li>
+            <li><strong>Сначала upstream.</strong> Keel работает с сопровождающими Debian и предлагает свои пакеты в Debian, где это уместно.</li>
+            <li><strong>Syncthing.</strong> Keel поставляет Syncthing v2 только до тех пор, пока его не поставляет Debian. Keel предлагает свою работу команде Debian Go, а затем использует пакет Debian (решение 0050).</li>
+            <li><strong>Пакеты, которые есть в Debian.</strong> CrowdSec, etcd и OWASP Core Rule Set есть в Debian. Мы помогаем этим пакетам и не делаем вторую копию.</li>
           </ul>
           <div class="callout">
-            <p><strong>An open invitation to Debian maintainers</strong>If you maintain a Debian package that a Keel image uses, or one that a Keel image could use, we want to work with you. For example, the maintainers of the Debian <code>wordpress</code> package: Keel WordPress is in the stable channel, and we can test your package on it. Write to us: the <a href="community.html">community page</a> gives the ways.</p>
+            <p><strong>Открытое приглашение сопровождающим Debian</strong>Если вы сопровождаете пакет Debian, который использует образ Keel или мог бы использовать, мы хотим работать с вами. Например, сопровождающие пакета Debian <code>wordpress</code>: Keel WordPress находится в стабильном канале, и мы можем проверить на нём ваш пакет. Напишите нам: способы указаны на <a href="community.html">странице сообщества</a>.</p>
           </div>
         </section>
       </div>
@@ -177,36 +177,36 @@
       <div class="footer-grid">
         <div>
           <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
-          <p>Composable, mesh-native appliances on Debian 13. IPv6-first and declarative. An independent fork of TurnKey Linux 19.</p>
+          <p>Составные устройства со встроенной mesh-сетью на Debian 13. Сначала IPv6, декларативная настройка. Независимый форк TurnKey Linux 19.</p>
         </div>
-        <nav aria-label="Site">
-          <h2>Site</h2>
+        <nav aria-label="Сайт">
+          <h2>Сайт</h2>
           <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="start.html">Start here</a></li>
-            <li><a href="appliances.html">Appliances</a></li>
-            <li><a href="architecture.html">Architecture</a></li>
-            <li><a href="security.html">Security</a></li>
-            <li><a href="cloud.html">Cloud &amp; replication</a></li>
-            <li><a href="packages.html">Packages and Debian</a></li>
-            <li><a href="community.html">Community</a></li>
-            <li><a href="roadmap.html">Roadmap</a></li>
-            <li><a href="guidelines.html">Guidelines</a></li>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="start.html">С чего начать</a></li>
+            <li><a href="appliances.html">Устройства</a></li>
+            <li><a href="architecture.html">Архитектура</a></li>
+            <li><a href="security.html">Безопасность</a></li>
+            <li><a href="cloud.html">Облако &amp; репликация</a></li>
+            <li><a href="packages.html">Пакеты и Debian</a></li>
+            <li><a href="community.html">Сообщество</a></li>
+            <li><a href="roadmap.html">План развития</a></li>
+            <li><a href="guidelines.html">Правила</a></li>
           </ul>
         </nav>
-        <nav aria-label="Source">
-          <h2>Source</h2>
+        <nav aria-label="Исходный код">
+          <h2>Исходный код</h2>
           <ul>
-            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop, the source</a></li>
-            <li><a href="https://github.com/keel-linux">github.com/keel-linux, the mirror</a></li>
-            <li><a href="https://forum.proxmox.com/threads/186841/">Proxmox forum thread</a></li>
-            <li><a href="https://github.com/Keel-Linux/keel">keel, the spec and the command</a></li>
-            <li><a href="https://github.com/Keel-Linux/tracker">The tracker</a></li>
-            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">Roadmap, tracker#46</a></li>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop, исходный код</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux, зеркало</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">Тема на форуме Proxmox</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel, спецификация и команда</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">Трекер</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">План развития, tracker#46</a></li>
           </ul>
         </nav>
       </div>
-      <p class="legal">Keel Linux is compatible with TurnKey Linux appliances. TurnKey Linux is a trademark of its owners; Keel Linux is an independent project.</p>
+      <p class="legal">Keel Linux совместим с устройствами TurnKey Linux. TurnKey Linux является товарным знаком его владельцев; Keel Linux является независимым проектом.</p>
     </div>
   </footer>
 </body>

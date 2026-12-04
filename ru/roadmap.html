@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Roadmap, Keel Linux</title>
-  <meta name="description" content="The Keel Linux roadmap, phase by phase: Keel Core, data appliances, Keel Web, runtimes, the mesh control plane, applications by manifest, object storage and backup. Mirrored from tracker#46.">
+  <title>План развития, Keel Linux</title>
+  <meta name="description" content="План развития Keel Linux, фаза за фазой: Keel Core, устройства данных, Keel Web, среды выполнения, уровень управления mesh-сетью, приложения по манифесту, объектное хранилище и резервное копирование. Копия tracker#46.">
   <link rel="canonical" href="https://keellinux.org/ru/roadmap.html">
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://keellinux.org/roadmap.html">
@@ -25,13 +25,13 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Keel Linux">
   <meta property="og:url" content="https://keellinux.org/ru/roadmap.html">
-  <meta property="og:title" content="Keel Linux roadmap">
-  <meta property="og:description" content="Eight phases, one layer at a time, each done only when it holds on a built image.">
+  <meta property="og:title" content="План развития Keel Linux">
+  <meta property="og:description" content="Восемь фаз, по одному слою за раз, и каждая выполнена, только когда работает на собранном образе.">
   <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
-  <meta property="og:image:alt" content="The Keel Linux mark">
+  <meta property="og:image:alt" content="Знак Keel Linux">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Keel Linux roadmap">
-  <meta name="twitter:description" content="Eight phases, one layer at a time, each done only when it holds on a built image.">
+  <meta name="twitter:title" content="План развития Keel Linux">
+  <meta name="twitter:description" content="Восемь фаз, по одному слою за раз, и каждая выполнена, только когда работает на собранном образе.">
   <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
   <link rel="stylesheet" href="../style.css?v=2026120401">
   <script>
@@ -53,29 +53,29 @@
   <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main">Перейти к содержимому</a>
 
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html" aria-label="Keel Linux, home">
+      <a class="brand" href="index.html" aria-label="Keel Linux, главная">
         <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
         <span>Keel Linux</span>
       </a>
-      <nav class="site-nav" id="site-nav" aria-label="Main">
+      <nav class="site-nav" id="site-nav" aria-label="Главное меню">
         <ul>
-          <li><a href="start.html">Start here</a></li>
-          <li><a href="appliances.html">Appliances</a></li>
-          <li><a href="architecture.html">Architecture</a></li>
-          <li><a href="security.html">Security</a></li>
-          <li><a href="cloud.html">Cloud &amp; replication</a></li>
-          <li><a href="roadmap.html" aria-current="page">Roadmap</a></li>
-          <li><a href="community.html">Community</a></li>
+          <li><a href="start.html">С чего начать</a></li>
+          <li><a href="appliances.html">Устройства</a></li>
+          <li><a href="architecture.html">Архитектура</a></li>
+          <li><a href="security.html">Безопасность</a></li>
+          <li><a href="cloud.html">Облако &amp; репликация</a></li>
+          <li><a href="roadmap.html" aria-current="page">План развития</a></li>
+          <li><a href="community.html">Сообщество</a></li>
         </ul>
       </nav>
       <!-- i18n:menu -->
       <details class="lang-menu">
-        <summary class="icon-btn" aria-label="Language: Русский" title="Language"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>RU</span></summary>
-        <ul aria-label="Language">
+        <summary class="icon-btn" aria-label="Язык: Русский" title="Язык"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>RU</span></summary>
+        <ul aria-label="Язык">
           <li><a href="../roadmap.html" hreflang="en" lang="en">English</a></li>
           <li><a href="../pt-br/roadmap.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
           <li><a href="../es/roadmap.html" hreflang="es" lang="es">Español</a></li>
@@ -86,10 +86,10 @@
         </ul>
       </details>
       <!-- /i18n:menu -->
-      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" data-label-light="Switch to light theme" data-label-dark="Switch to dark theme" hidden>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Сменить тему" data-label-light="Включить светлую тему" data-label-dark="Включить тёмную тему" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
       </button>
-      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu" hidden>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню" data-label-open="Открыть меню" data-label-close="Закрыть меню" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
     </div>
@@ -97,23 +97,23 @@
 
   <main id="main">
     <!-- i18n:notice -->
-    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>This translation is not yet reviewed by a native speaker. <a href="../roadmap.html" hreflang="en">The English page</a> is the reference.</p></div></aside>
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>Этот перевод ещё не проверен носителем языка. Основной текст: <a href="../roadmap.html" hreflang="en">страница на английском</a>.</p></div></aside>
     <!-- /i18n:notice -->
     <section class="page-hero" aria-labelledby="page-title">
       <div class="wrap">
-        <p class="crumbs"><a href="index.html">Home</a> / Roadmap</p>
-        <span class="eyebrow">Roadmap</span>
-        <h1 id="page-title">One layer at a time</h1>
-        <p class="lead">Every phase ships something testable, and a phase is done only when its criterion holds on a built image, not on a machine assembled by hand. Release 2026-11-10 of the stable channel has Keel Core, Keel Web and 6 more images. Release 2026-11-11 added Keel MariaDB, Keel Redis and Keel ntfy. Release 2026-11-12 gave a new revision to 7 of the images. The <a href="appliances.html">appliances page</a> lists them.</p>
-        <p class="hint">A copy of <a href="https://github.com/Keel-Linux/tracker/issues/46">tracker#46</a> as of 2026-09-30, with progress notes from 2026-10-03 and from 2026-11-10. The tracker is the source; where the two differ, the tracker is right. Decision numbers link to their issue on the tracker.</p>
+        <p class="crumbs"><a href="index.html">Главная</a> / План развития</p>
+        <span class="eyebrow">План развития</span>
+        <h1 id="page-title">По одному слою за раз</h1>
+        <p class="lead">Каждая фаза даёт что-то, что можно проверить, и фаза выполнена, только когда её критерий выполняется на собранном образе, а не на машине, собранной вручную. Выпуск 2026-11-10 стабильного канала содержит Keel Core, Keel Web и ещё 6 образов. Выпуск 2026-11-11 добавил Keel MariaDB, Keel Redis и Keel ntfy. Выпуск 2026-11-12 дал новую ревизию 7 образам. Их перечисляет <a href="appliances.html">страница устройств</a>.</p>
+        <p class="hint">Копия <a href="https://github.com/Keel-Linux/tracker/issues/46">tracker#46</a> на 2026-09-30, с заметками о ходе работ от 2026-10-03 и от 2026-11-10. Источником является трекер; если они расходятся, прав трекер. Номера решений ведут на их issue в трекере.</p>
       </div>
     </section>
 
     <div class="wrap" style="padding-bottom:96px">
-      <div class="filters" data-filters role="group" aria-label="Show tasks" hidden>
-        <button type="button" data-filter="all" aria-pressed="true">All tasks</button>
-        <button type="button" data-filter="open" aria-pressed="false">Open</button>
-        <button type="button" data-filter="done" aria-pressed="false">Done</button>
+      <div class="filters" data-filters role="group" aria-label="Показать задачи" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">Все задачи</button>
+        <button type="button" data-filter="open" aria-pressed="false">Открытые</button>
+        <button type="button" data-filter="done" aria-pressed="false">Выполненные</button>
       </div>
 
       <ol class="phases">
@@ -121,18 +121,18 @@
           <span class="phase-dot" aria-hidden="true">0</span>
           <div class="card">
             <div class="phase-head">
-              <h2>Phase 0: sharpen the axe</h2>
-              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>0 of 5 done</p>
+              <h2>Фаза 0: наточить топор</h2>
+              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>Выполнено 0 из 5</p>
             </div>
             <ul class="tasks">
-              <li>Record the decisions, 0023 to 0040</li>
-              <li>Map them against 0000 to 0022; the maintainer confirms the review notes</li>
-              <li>Specify the manifest format, the pivot of backup, monitoring, upgrade, replication and discovery (<a href="https://github.com/Keel-Linux/tracker/issues/39">tracker#39</a>; version 1 decided in 0041)</li>
-              <li>The maintainer validates the WordPress test image for simple and cloud simple</li>
-              <li>An attended release replaces the published layers that still carry private keys</li>
+              <li>Записать решения с 0023 по 0040</li>
+              <li>Сопоставить их с решениями с 0000 по 0022; сопровождающий подтверждает заметки обзора</li>
+              <li>Описать формат манифеста, основу резервного копирования, мониторинга, обновления, репликации и обнаружения (<a href="https://github.com/Keel-Linux/tracker/issues/39">tracker#39</a>; версия 1 утверждена в 0041)</li>
+              <li>Сопровождающий проверяет тестовый образ WordPress для simple и cloud simple</li>
+              <li>Выпуск под присмотром заменяет опубликованные слои, которые ещё содержат закрытые ключи</li>
             </ul>
-            <p class="hint"><strong>Progress.</strong> The layers and images that carried shared keys were withdrawn on 2 October, and signed rebuilds replaced them on the testing channel: <a href="https://github.com/Keel-Linux/keel-core/releases/tag/testing-19.0-8-step10-20261003">Keel Core 19.0-8</a> and <a href="https://github.com/Keel-Linux/keel-web/releases/tag/testing-19.0-3-step10-20261003">Keel Web 19.0-3</a>. On 10 November, release 2026-11-10 of the stable channel replaced them with Keel Core 19.0-13 and Keel Web 19.0-13.</p>
-            <p class="done-when"><strong>Done when</strong> the manifest schema is reviewed with WordPress, Odoo and Mastodon examples, the WordPress test image passes the maintainer's test, and no published layer carries a shared key.</p>
+            <p class="hint"><strong>Ход работ.</strong> Слои и образы с общими ключами были отозваны 2 октября, а подписанные пересборки заменили их в тестовом канале: <a href="https://github.com/Keel-Linux/keel-core/releases/tag/testing-19.0-8-step10-20261003">Keel Core 19.0-8</a> и <a href="https://github.com/Keel-Linux/keel-web/releases/tag/testing-19.0-3-step10-20261003">Keel Web 19.0-3</a>. 10 ноября выпуск 2026-11-10 стабильного канала заменил их на Keel Core 19.0-13 и Keel Web 19.0-13.</p>
+            <p class="done-when"><strong>Выполнено, когда</strong> схема манифеста проверена на примерах WordPress, Odoo и Mastodon, тестовый образ WordPress проходит тест сопровождающего и ни один опубликованный слой не содержит общий ключ.</p>
           </div>
         </li>
 
@@ -140,20 +140,20 @@
           <span class="phase-dot" aria-hidden="true">1</span>
           <div class="card">
             <div class="phase-head">
-              <h2>Phase 1: Keel Core</h2>
-              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:14.3%"></span></span>1 of 7 done</p>
+              <h2>Фаза 1: Keel Core</h2>
+              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:14.3%"></span></span>Выполнено 1 из 7</p>
             </div>
             <ul class="tasks">
-              <li class="done">WireGuard in Core (<a href="https://github.com/Keel-Linux/tracker/issues/29">0024</a>)</li>
-              <li>CrowdSec in Core, installed and disabled (<a href="https://github.com/Keel-Linux/tracker/issues/34">0029</a>)</li>
-              <li>etcd overlay present and stopped (<a href="https://github.com/Keel-Linux/tracker/issues/30">0025</a>, <a href="https://github.com/Keel-Linux/tracker/issues/41">0036</a>)</li>
-              <li>YAML always emitted, complete with defaults (<a href="https://github.com/Keel-Linux/tracker/issues/32">0027</a>)</li>
-              <li>stable and testing tracks declared in the YAML (<a href="https://github.com/Keel-Linux/tracker/issues/44">0039</a>)</li>
-              <li>Overlays shipped as <code>.deb</code> from the Keel repository (<a href="https://github.com/Keel-Linux/tracker/issues/41">0036</a>, <a href="https://github.com/Keel-Linux/tracker/issues/44">0039</a>)</li>
-              <li>Simple and advanced mode screen (<a href="https://github.com/Keel-Linux/tracker/issues/33">0028</a>)</li>
+              <li class="done">WireGuard в Core (<a href="https://github.com/Keel-Linux/tracker/issues/29">0024</a>)</li>
+              <li>CrowdSec в Core, установлен и отключён (<a href="https://github.com/Keel-Linux/tracker/issues/34">0029</a>)</li>
+              <li>Оверлей etcd присутствует и остановлен (<a href="https://github.com/Keel-Linux/tracker/issues/30">0025</a>, <a href="https://github.com/Keel-Linux/tracker/issues/41">0036</a>)</li>
+              <li>YAML всегда выводится, полностью, со значениями по умолчанию (<a href="https://github.com/Keel-Linux/tracker/issues/32">0027</a>)</li>
+              <li>Ветки stable и testing объявляются в YAML (<a href="https://github.com/Keel-Linux/tracker/issues/44">0039</a>)</li>
+              <li>Оверлеи поставляются как <code>.deb</code> из репозитория Keel (<a href="https://github.com/Keel-Linux/tracker/issues/41">0036</a>, <a href="https://github.com/Keel-Linux/tracker/issues/44">0039</a>)</li>
+              <li>Экран выбора простого и расширенного режима (<a href="https://github.com/Keel-Linux/tracker/issues/33">0028</a>)</li>
             </ul>
-            <p class="hint"><strong>Progress.</strong> Keel Core 19.0-13 is in release 2026-11-10 of the stable channel, signed, built from Debian and the Keel archive only. First boot asks for the FQDN, runs unattended without hanging, and installs security updates without blocking the boot.</p>
-            <p class="done-when"><strong>Done when</strong> a Core image boots in simple installation, emits a YAML that re-applies as a no-op, runs no etcd and no active CrowdSec, and upgrades one overlay with <code>apt upgrade</code> on the testing track.</p>
+            <p class="hint"><strong>Ход работ.</strong> Keel Core 19.0-13 входит в выпуск 2026-11-10 стабильного канала, подписан и собран только из Debian и архива Keel. Первая загрузка запрашивает FQDN, работает автоматически без зависаний и устанавливает обновления безопасности, не блокируя загрузку.</p>
+            <p class="done-when"><strong>Выполнено, когда</strong> образ Core загружается в простой установке, выводит YAML, повторное применение которого ничего не меняет, не запускает etcd и активный CrowdSec и обновляет один оверлей через <code>apt upgrade</code> в тестовой ветке.</p>
           </div>
         </li>
 
@@ -161,18 +161,18 @@
           <span class="phase-dot" aria-hidden="true">2</span>
           <div class="card">
             <div class="phase-head">
-              <h2>Phase 2: data appliances, standalone and paired</h2>
-              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>0 of 5 done</p>
+              <h2>Фаза 2: устройства данных, отдельные и в паре</h2>
+              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>Выполнено 0 из 5</p>
             </div>
             <ul class="tasks">
-              <li>MariaDB standalone and paired; the pair, seeding and read-only replica are mostly done in keel 0.11</li>
-              <li>PostgreSQL standalone and paired</li>
-              <li>Redis standalone and paired</li>
-              <li>The semi-synchronous setup for MariaDB and the timeout policy for both engines (<a href="https://github.com/Keel-Linux/tracker/issues/36">0031</a>)</li>
-              <li>Automatic failback after full catch-up, for the pair; the default stays the operator's, manual (<a href="https://github.com/Keel-Linux/tracker/issues/36">0031</a>)</li>
+              <li>MariaDB отдельно и в паре; пара, начальное заполнение и реплика только для чтения в основном готовы в keel 0.11</li>
+              <li>PostgreSQL отдельно и в паре</li>
+              <li>Redis отдельно и в паре</li>
+              <li>Полусинхронная настройка для MariaDB и политика тайм-аутов для обоих движков (<a href="https://github.com/Keel-Linux/tracker/issues/36">0031</a>)</li>
+              <li>Автоматическое обратное переключение после полного догоняния, для пары; по умолчанию остаётся выбор оператора, вручную (<a href="https://github.com/Keel-Linux/tracker/issues/36">0031</a>)</li>
             </ul>
-            <p class="hint"><strong>Progress.</strong> Keel PostgreSQL 19.0-9 is in release 2026-11-10 of the stable channel. Keel MariaDB 19.0-12 and Keel Redis 19.0-13 are in release 2026-11-11. PostgreSQL and MariaDB passed the commissioning test in simple, cloud simple and cloud advanced mode. The Redis image has no pair.</p>
-            <p class="done-when"><strong>Done when</strong> each engine passes a two-container gate in cloud simple: write on the primary, read on the standby, commit latency and the synchronous or semi-synchronous fallback measured, promotion by hand.</p>
+            <p class="hint"><strong>Ход работ.</strong> Keel PostgreSQL 19.0-9 входит в выпуск 2026-11-10 стабильного канала. Keel MariaDB 19.0-12 и Keel Redis 19.0-13 входят в выпуск 2026-11-11. PostgreSQL и MariaDB прошли приёмочный тест в режимах simple, cloud simple и cloud advanced. У образа Redis нет пары.</p>
+            <p class="done-when"><strong>Выполнено, когда</strong> каждый движок проходит проверку на двух контейнерах в режиме cloud simple: запись на основном узле, чтение на резервном, измерены задержка фиксации и переход с синхронного или полусинхронного режима, повышение вручную.</p>
           </div>
         </li>
 
@@ -180,16 +180,16 @@
           <span class="phase-dot" aria-hidden="true">3</span>
           <div class="card">
             <div class="phase-head">
-              <h2>Phase 3: Keel Web</h2>
-              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>0 of 3 done</p>
+              <h2>Фаза 3: Keel Web</h2>
+              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>Выполнено 0 из 3</p>
             </div>
             <ul class="tasks">
-              <li>WAF: the Coraza connector, ModSecurity v3, or Coraza as a proxy (<a href="https://github.com/Keel-Linux/tracker/issues/35">0030</a>)</li>
-              <li>Anubis packaged in the Keel repository</li>
-              <li>nginx overlay and the Keel Web recipe; Coraza and Anubis disabled in simple</li>
+              <li>WAF: коннектор Coraza, ModSecurity v3 или Coraza как прокси (<a href="https://github.com/Keel-Linux/tracker/issues/35">0030</a>)</li>
+              <li>Anubis упакован в репозитории Keel</li>
+              <li>Оверлей nginx и рецепт Keel Web; Coraza и Anubis отключены в режиме simple</li>
             </ul>
-            <p class="hint"><strong>Progress.</strong> Keel Web 19.0-14 is in release 2026-11-12 of the stable channel, signed. In simple mode it serves HTTPS with the machine's own certificate; cloud mode adds Coraza and Anubis.</p>
-            <p class="done-when"><strong>Done when</strong> Keel Web in advanced mode blocks a Core Rule Set test payload, challenges a browser through Anubis, lets exempt crawlers through, and in simple mode is plain Nginx.</p>
+            <p class="hint"><strong>Ход работ.</strong> Keel Web 19.0-14 входит в выпуск 2026-11-12 стабильного канала, подписан. В режиме simple он обслуживает HTTPS с собственным сертификатом машины; облачный режим добавляет Coraza и Anubis.</p>
+            <p class="done-when"><strong>Выполнено, когда</strong> Keel Web в расширенном режиме блокирует тестовые данные Core Rule Set, проверяет браузер через Anubis, пропускает освобождённых роботов, а в простом режиме является обычным Nginx.</p>
           </div>
         </li>
 
@@ -197,15 +197,15 @@
           <span class="phase-dot" aria-hidden="true">4</span>
           <div class="card">
             <div class="phase-head">
-              <h2>Phase 4: runtimes, and WordPress on Keel PHP</h2>
-              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>0 of 3 done</p>
+              <h2>Фаза 4: среды выполнения и WordPress на Keel PHP</h2>
+              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>Выполнено 0 из 3</p>
             </div>
             <ul class="tasks">
-              <li>php-fpm overlay; Keel PHP is Keel Web plus php-fpm (<a href="https://github.com/Keel-Linux/tracker/issues/28">0023</a>)</li>
-              <li>WordPress as the first application built from a manifest, which retires Apache for WordPress (<a href="https://github.com/Keel-Linux/tracker/issues/39">0034</a>)</li>
-              <li>python, ruby, nodejs and go overlays (<a href="https://github.com/Keel-Linux/tracker/issues/41">0036</a>)</li>
+              <li>Оверлей php-fpm; Keel PHP состоит из Keel Web и php-fpm (<a href="https://github.com/Keel-Linux/tracker/issues/28">0023</a>)</li>
+              <li>WordPress как первое приложение, собранное из манифеста, что выводит Apache из использования для WordPress (<a href="https://github.com/Keel-Linux/tracker/issues/39">0034</a>)</li>
+              <li>Оверлеи python, ruby, nodejs и go (<a href="https://github.com/Keel-Linux/tracker/issues/41">0036</a>)</li>
             </ul>
-            <p class="done-when"><strong>Done when</strong> WordPress on Keel PHP passes the appliance gate in simple and cloud simple, built from its manifest, with no Apache in the image.</p>
+            <p class="done-when"><strong>Выполнено, когда</strong> WordPress на Keel PHP проходит проверку устройства в режимах simple и cloud simple, собран из своего манифеста и в образе нет Apache.</p>
           </div>
         </li>
 
@@ -213,20 +213,20 @@
           <span class="phase-dot" aria-hidden="true">5</span>
           <div class="card">
             <div class="phase-head">
-              <h2>Phase 5: mesh control plane</h2>
-              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>0 of 7 done</p>
+              <h2>Фаза 5: уровень управления mesh-сетью</h2>
+              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>Выполнено 0 из 7</p>
             </div>
             <ul class="tasks">
-              <li>etcd registry: key layout and node announcement (<a href="https://github.com/Keel-Linux/tracker/issues/30">0025</a>)</li>
-              <li>Installation by discovery (<a href="https://github.com/Keel-Linux/tracker/issues/31">0026</a>)</li>
-              <li>Cloud advanced on three nodes, election and fencing (<a href="https://github.com/Keel-Linux/tracker/issues/33">0028</a>)</li>
-              <li>Automatic failback after full catch-up on three nodes; the operator still chooses, default manual (<a href="https://github.com/Keel-Linux/tracker/issues/36">0031</a>)</li>
-              <li>Service address controller rewriting <code>AllowedIPs</code> from etcd (<a href="https://github.com/Keel-Linux/tracker/issues/34">0029</a>)</li>
-              <li>Syncthing overlay, send-only and receive-only flipped on promotion (<a href="https://github.com/Keel-Linux/tracker/issues/37">0032</a>)</li>
-              <li>Monit summary to etcd, mesh alerting by watch (<a href="https://github.com/Keel-Linux/tracker/issues/45">0040</a>)</li>
+              <li>Реестр etcd: структура ключей и объявление узлов (<a href="https://github.com/Keel-Linux/tracker/issues/30">0025</a>)</li>
+              <li>Установка через обнаружение (<a href="https://github.com/Keel-Linux/tracker/issues/31">0026</a>)</li>
+              <li>Cloud advanced на трёх узлах, выборы и изоляция (<a href="https://github.com/Keel-Linux/tracker/issues/33">0028</a>)</li>
+              <li>Автоматическое обратное переключение после полного догоняния на трёх узлах; оператор по-прежнему выбирает, по умолчанию вручную (<a href="https://github.com/Keel-Linux/tracker/issues/36">0031</a>)</li>
+              <li>Контроллер адреса службы, который переписывает <code>AllowedIPs</code> из etcd (<a href="https://github.com/Keel-Linux/tracker/issues/34">0029</a>)</li>
+              <li>Оверлей Syncthing, режимы только отправки и только приёма меняются местами при повышении (<a href="https://github.com/Keel-Linux/tracker/issues/37">0032</a>)</li>
+              <li>Сводка Monit в etcd, оповещения в mesh-сети через watch (<a href="https://github.com/Keel-Linux/tracker/issues/45">0040</a>)</li>
             </ul>
-            <p class="hint"><strong>Progress.</strong> Under way. Two Keel Web nodes in different locations are joined over a WireGuard overlay, declared in each node's instance spec. A node now joins with one command: <code>keel mesh invite</code> on the first node and <code>keel mesh join</code> on the new node (decision 0048). Each application of release 2026-11-10 passed the test of cloud simple (2 nodes on 2 sites) and the test of cloud advanced (2 nodes and a witness).</p>
-            <p class="done-when"><strong>Done when</strong> a three-container gate installs the second and third node by discovery, fails over automatically, moves the service address, flips the Syncthing folders, fails back after catch-up, and reports each node's Monit summary through etcd.</p>
+            <p class="hint"><strong>Ход работ.</strong> Работа идёт. Два узла Keel Web в разных местах объединены через оверлей WireGuard, объявленный в спецификации экземпляра каждого узла. Теперь узел присоединяется одной командой: <code>keel mesh invite</code> на первом узле и <code>keel mesh join</code> на новом узле (решение 0048). Каждое приложение выпуска 2026-11-10 прошло тест cloud simple (2 узла на 2 площадках) и тест cloud advanced (2 узла и свидетель).</p>
+            <p class="done-when"><strong>Выполнено, когда</strong> проверка на трёх контейнерах устанавливает второй и третий узел через обнаружение, автоматически переключается при отказе, переносит адрес службы, меняет местами папки Syncthing, выполняет обратное переключение после догоняния и сообщает сводку Monit каждого узла через etcd.</p>
           </div>
         </li>
 
@@ -234,15 +234,15 @@
           <span class="phase-dot" aria-hidden="true">6</span>
           <div class="card">
             <div class="phase-head">
-              <h2>Phase 6: applications by manifest</h2>
-              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>0 of 3 done</p>
+              <h2>Фаза 6: приложения по манифесту</h2>
+              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>Выполнено 0 из 3</p>
             </div>
             <ul class="tasks">
-              <li>Odoo by manifest, updated with apt (<a href="https://github.com/Keel-Linux/tracker/issues/44">0039</a>)</li>
-              <li>Nextcloud by manifest</li>
-              <li>Mastodon as the reference proof (<a href="https://github.com/Keel-Linux/tracker/issues/40">0035</a>)</li>
+              <li>Odoo по манифесту, обновляется через apt (<a href="https://github.com/Keel-Linux/tracker/issues/44">0039</a>)</li>
+              <li>Nextcloud по манифесту</li>
+              <li>Mastodon как эталонное доказательство (<a href="https://github.com/Keel-Linux/tracker/issues/40">0035</a>)</li>
             </ul>
-            <p class="done-when"><strong>Done when</strong> each passes the gate in simple and cloud advanced from its manifest alone plus its inithook, Mastodon last.</p>
+            <p class="done-when"><strong>Выполнено, когда</strong> каждое проходит проверку в режимах simple и cloud advanced только по своему манифесту и своему inithook, Mastodon последним.</p>
           </div>
         </li>
 
@@ -250,16 +250,16 @@
           <span class="phase-dot" aria-hidden="true">7</span>
           <div class="card">
             <div class="phase-head">
-              <h2>Phase 7: object storage and backup</h2>
-              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>0 of 4 done</p>
+              <h2>Фаза 7: объектное хранилище и резервное копирование</h2>
+              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>Выполнено 0 из 4</p>
             </div>
             <ul class="tasks">
-              <li>Garage packaged; <code>s3</code> overlay with zones from the site label (<a href="https://github.com/Keel-Linux/tracker/issues/43">0038</a>)</li>
-              <li>Keel Backup appliance (<a href="https://github.com/Keel-Linux/tracker/issues/42">0037</a>)</li>
-              <li>TKLBAM backend abstraction targeting Keel Backup</li>
-              <li>Periodic restore test into a throwaway container, reported to etcd</li>
+              <li>Garage упакован; оверлей <code>s3</code> с зонами из метки площадки (<a href="https://github.com/Keel-Linux/tracker/issues/43">0038</a>)</li>
+              <li>Устройство Keel Backup (<a href="https://github.com/Keel-Linux/tracker/issues/42">0037</a>)</li>
+              <li>Абстракция хранилища TKLBAM для работы с Keel Backup</li>
+              <li>Периодический тест восстановления в одноразовом контейнере, с отчётом в etcd</li>
             </ul>
-            <p class="done-when"><strong>Done when</strong> an application is backed up from its standby to Keel Backup in another site, and a scheduled restore test succeeds and is visible in etcd.</p>
+            <p class="done-when"><strong>Выполнено, когда</strong> резервная копия приложения снимается с его резервного узла в Keel Backup на другой площадке, а тест восстановления по расписанию проходит успешно и виден в etcd.</p>
           </div>
         </li>
 
@@ -267,12 +267,12 @@
           <span class="phase-dot" aria-hidden="true">?</span>
           <div class="card">
             <div class="phase-head">
-              <h2>Open architecture items</h2>
+              <h2>Открытые вопросы архитектуры</h2>
             </div>
             <ul class="tasks">
-              <li>DNS successor for nodes behind NAT with changing IPv6 prefixes; PowerDNS fed from etcd is likely, not decided (<a href="https://github.com/Keel-Linux/tracker/issues/29">0024</a>)</li>
-              <li>Elasticsearch or OpenSearch (<a href="https://github.com/Keel-Linux/tracker/issues/38">0033</a>)</li>
-              <li>MongoDB and CouchDB: deferred</li>
+              <li>Замена DNS для узлов за NAT с меняющимися префиксами IPv6; вероятен PowerDNS, который получает данные из etcd, но это не решено (<a href="https://github.com/Keel-Linux/tracker/issues/29">0024</a>)</li>
+              <li>Elasticsearch или OpenSearch (<a href="https://github.com/Keel-Linux/tracker/issues/38">0033</a>)</li>
+              <li>MongoDB и CouchDB: отложены</li>
             </ul>
           </div>
         </li>
@@ -285,36 +285,36 @@
       <div class="footer-grid">
         <div>
           <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
-          <p>Composable, mesh-native appliances on Debian 13. IPv6-first and declarative. An independent fork of TurnKey Linux 19.</p>
+          <p>Составные устройства со встроенной mesh-сетью на Debian 13. Сначала IPv6, декларативная настройка. Независимый форк TurnKey Linux 19.</p>
         </div>
-        <nav aria-label="Site">
-          <h2>Site</h2>
+        <nav aria-label="Сайт">
+          <h2>Сайт</h2>
           <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="start.html">Start here</a></li>
-            <li><a href="appliances.html">Appliances</a></li>
-            <li><a href="architecture.html">Architecture</a></li>
-            <li><a href="security.html">Security</a></li>
-            <li><a href="cloud.html">Cloud &amp; replication</a></li>
-            <li><a href="packages.html">Packages and Debian</a></li>
-            <li><a href="community.html">Community</a></li>
-            <li><a href="roadmap.html">Roadmap</a></li>
-            <li><a href="guidelines.html">Guidelines</a></li>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="start.html">С чего начать</a></li>
+            <li><a href="appliances.html">Устройства</a></li>
+            <li><a href="architecture.html">Архитектура</a></li>
+            <li><a href="security.html">Безопасность</a></li>
+            <li><a href="cloud.html">Облако &amp; репликация</a></li>
+            <li><a href="packages.html">Пакеты и Debian</a></li>
+            <li><a href="community.html">Сообщество</a></li>
+            <li><a href="roadmap.html">План развития</a></li>
+            <li><a href="guidelines.html">Правила</a></li>
           </ul>
         </nav>
-        <nav aria-label="Source">
-          <h2>Source</h2>
+        <nav aria-label="Исходный код">
+          <h2>Исходный код</h2>
           <ul>
-            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop, the source</a></li>
-            <li><a href="https://github.com/keel-linux">github.com/keel-linux, the mirror</a></li>
-            <li><a href="https://forum.proxmox.com/threads/186841/">Proxmox forum thread</a></li>
-            <li><a href="https://github.com/Keel-Linux/keel">keel, the spec and the command</a></li>
-            <li><a href="https://github.com/Keel-Linux/tracker">The tracker</a></li>
-            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">Roadmap, tracker#46</a></li>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop, исходный код</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux, зеркало</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">Тема на форуме Proxmox</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel, спецификация и команда</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">Трекер</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">План развития, tracker#46</a></li>
           </ul>
         </nav>
       </div>
-      <p class="legal">Keel Linux is compatible with TurnKey Linux appliances. TurnKey Linux is a trademark of its owners; Keel Linux is an independent project.</p>
+      <p class="legal">Keel Linux совместим с устройствами TurnKey Linux. TurnKey Linux является товарным знаком его владельцев; Keel Linux является независимым проектом.</p>
     </div>
   </footer>
 </body>

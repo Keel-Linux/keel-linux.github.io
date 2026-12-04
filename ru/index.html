@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Keel Linux: composable, mesh-native appliances on Debian</title>
-  <meta name="description" content="Keel Linux: composable, mesh-native, IPv6-first and declarative appliances on Debian 13. A fork of TurnKey Linux 19 whose appliances run alone or join a private cloud over a WireGuard mesh.">
+  <title>Keel Linux: составные устройства со встроенной mesh-сетью на Debian</title>
+  <meta name="description" content="Keel Linux: составные, декларативные устройства на Debian 13 со встроенной mesh-сетью и приоритетом IPv6. Форк TurnKey Linux 19, устройства которого работают отдельно или входят в частное облако через mesh-сеть WireGuard.">
   <link rel="canonical" href="https://keellinux.org/ru/">
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://keellinux.org/">
@@ -25,13 +25,13 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Keel Linux">
   <meta property="og:url" content="https://keellinux.org/ru/">
-  <meta property="og:title" content="Keel Linux: composable, mesh-native appliances on Debian">
-  <meta property="og:description" content="IPv6-first, declarative appliances that run alone or join a private cloud over a WireGuard mesh. A fork of TurnKey Linux 19 on Debian 13.">
+  <meta property="og:title" content="Keel Linux: составные устройства со встроенной mesh-сетью на Debian">
+  <meta property="og:description" content="Декларативные устройства с приоритетом IPv6, которые работают отдельно или входят в частное облако через mesh-сеть WireGuard. Форк TurnKey Linux 19 на Debian 13.">
   <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
-  <meta property="og:image:alt" content="The Keel Linux mark">
+  <meta property="og:image:alt" content="Знак Keel Linux">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Keel Linux: composable, mesh-native appliances on Debian">
-  <meta name="twitter:description" content="IPv6-first, declarative appliances that run alone or join a private cloud over a WireGuard mesh.">
+  <meta name="twitter:title" content="Keel Linux: составные устройства со встроенной mesh-сетью на Debian">
+  <meta name="twitter:description" content="Декларативные устройства с приоритетом IPv6, которые работают отдельно или входят в частное облако через mesh-сеть WireGuard.">
   <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
   <link rel="stylesheet" href="../style.css?v=2026120401">
   <script>
@@ -53,29 +53,29 @@
   <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main">Перейти к содержимому</a>
 
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html" aria-label="Keel Linux, home">
+      <a class="brand" href="index.html" aria-label="Keel Linux, главная">
         <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
         <span>Keel Linux</span>
       </a>
-      <nav class="site-nav" id="site-nav" aria-label="Main">
+      <nav class="site-nav" id="site-nav" aria-label="Главное меню">
         <ul>
-          <li><a href="start.html">Start here</a></li>
-          <li><a href="appliances.html">Appliances</a></li>
-          <li><a href="architecture.html">Architecture</a></li>
-          <li><a href="security.html">Security</a></li>
-          <li><a href="cloud.html">Cloud &amp; replication</a></li>
-          <li><a href="roadmap.html">Roadmap</a></li>
-          <li><a href="community.html">Community</a></li>
+          <li><a href="start.html">С чего начать</a></li>
+          <li><a href="appliances.html">Устройства</a></li>
+          <li><a href="architecture.html">Архитектура</a></li>
+          <li><a href="security.html">Безопасность</a></li>
+          <li><a href="cloud.html">Облако &amp; репликация</a></li>
+          <li><a href="roadmap.html">План развития</a></li>
+          <li><a href="community.html">Сообщество</a></li>
         </ul>
       </nav>
       <!-- i18n:menu -->
       <details class="lang-menu">
-        <summary class="icon-btn" aria-label="Language: Русский" title="Language"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>RU</span></summary>
-        <ul aria-label="Language">
+        <summary class="icon-btn" aria-label="Язык: Русский" title="Язык"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>RU</span></summary>
+        <ul aria-label="Язык">
           <li><a href="../index.html" hreflang="en" lang="en">English</a></li>
           <li><a href="../pt-br/index.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
           <li><a href="../es/index.html" hreflang="es" lang="es">Español</a></li>
@@ -86,10 +86,10 @@
         </ul>
       </details>
       <!-- /i18n:menu -->
-      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" data-label-light="Switch to light theme" data-label-dark="Switch to dark theme" hidden>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Сменить тему" data-label-light="Включить светлую тему" data-label-dark="Включить тёмную тему" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
       </button>
-      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu" hidden>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню" data-label-open="Открыть меню" data-label-close="Закрыть меню" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
     </div>
@@ -97,39 +97,39 @@
 
   <main id="main">
     <!-- i18n:notice -->
-    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>This translation is not yet reviewed by a native speaker. <a href="../index.html" hreflang="en">The English page</a> is the reference.</p></div></aside>
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>Этот перевод ещё не проверен носителем языка. Основной текст: <a href="../index.html" hreflang="en">страница на английском</a>.</p></div></aside>
     <!-- /i18n:notice -->
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div>
-          <a class="status-pill" href="#status"><strong>Stable</strong> The stable channel: 11 applications, signed. Read the status</a>
-          <h1 id="hero-title">Composable, <span class="accent">mesh-native</span> appliances on Debian.</h1>
-          <p class="sub">Keel Linux is a set of signed Debian 13 appliances for Proxmox VE that run on one node, or as a pair or a set of three that fails over.</p>
-          <ul class="checks" aria-label="Three things you can check">
-            <li><strong>Everything is declared in YAML.</strong> One file, <code>/etc/keel/instance.yaml</code>, declares the node. <code>keel diff</code> shows the drift, and <code>keel spec apply</code> removes it.</li>
-            <li><strong>Admin access only through WireGuard.</strong> The administration services answer on the Keel access network, not on the public addresses. No SSH tunnel and no public Webmin port.</li>
-            <li><strong>Cloud modes with failover.</strong> A primary and a replica on a WireGuard mesh, with a VIP. With a witness as the third node, the replica takes over by itself.</li>
+          <a class="status-pill" href="#status"><strong>Стабильный</strong> Стабильный канал: 11 приложений, подписаны. Узнать состояние</a>
+          <h1 id="hero-title">Составные устройства <span class="accent">со встроенной mesh-сетью</span> на Debian.</h1>
+          <p class="sub">Keel Linux представляет собой набор подписанных устройств на Debian 13 для Proxmox VE, которые работают на одном узле или как пара либо набор из трёх узлов с переключением при отказе.</p>
+          <ul class="checks" aria-label="Три вещи, которые вы можете проверить">
+            <li><strong>Всё объявлено в YAML.</strong> Один файл, <code>/etc/keel/instance.yaml</code>, объявляет узел. <code>keel diff</code> показывает расхождения, а <code>keel spec apply</code> устраняет их.</li>
+            <li><strong>Административный доступ только через WireGuard.</strong> Службы администрирования отвечают в сети доступа Keel, а не на публичных адресах. Нет туннеля SSH и нет публичного порта Webmin.</li>
+            <li><strong>Облачные режимы с переключением при отказе.</strong> Основной узел и реплика в mesh-сети WireGuard, с VIP. Со свидетелем в роли третьего узла реплика берёт работу на себя сама.</li>
           </ul>
           <div class="actions">
-            <a class="btn btn-primary" href="start.html">Start here
+            <a class="btn btn-primary" href="start.html">С чего начать
               <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
-            <a class="btn btn-ghost" href="appliances.html">Apps</a>
+            <a class="btn btn-ghost" href="appliances.html">Приложения</a>
           </div>
         </div>
         <figure class="mesh-panel" data-module="mesh" data-src="../assets/js/mesh.js?v=2026120401" style="margin:0">
           <div class="panel-bar">
             <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
             <span>wg0 · mesh · IPv6</span>
-            <span data-mesh-count data-label="tunnels up" aria-hidden="true">17 tunnels</span>
+            <span data-mesh-count data-label="туннели подняты" aria-hidden="true">17 туннелей</span>
           </div>
           <div class="mesh-stage">
-            <canvas role="img" aria-label="An animated mesh: eight appliances with IPv6 addresses such as 2001:db8:a::10 bring up WireGuard tunnels to each other one by one and exchange packets. A node behind NAT opens its tunnel from the inside."></canvas>
+            <canvas role="img" aria-label="Анимированная mesh-сеть: восемь устройств с адресами IPv6, например 2001:db8:a::10, поднимают туннели WireGuard друг к другу один за другим и обмениваются пакетами. Узел за NAT открывает свой туннель изнутри."></canvas>
           </div>
           <ul class="mesh-legend">
-            <li><i aria-hidden="true"></i>WireGuard tunnel</li>
-            <li><i class="nat" aria-hidden="true"></i>opened from inside a NAT</li>
-            <li><i class="dot" aria-hidden="true"></i>traffic between nodes</li>
+            <li><i aria-hidden="true"></i>Туннель WireGuard</li>
+            <li><i class="nat" aria-hidden="true"></i>открыт изнутри NAT</li>
+            <li><i class="dot" aria-hidden="true"></i>трафик между узлами</li>
           </ul>
         </figure>
       </div>
@@ -138,68 +138,68 @@
     <section class="section section-alt" id="now" aria-labelledby="now-title">
       <div class="wrap">
         <div class="section-head" data-reveal>
-          <span class="eyebrow">Now</span>
-          <h2 id="now-title">Appliances that keep a database up across two sites</h2>
-          <p class="lead">The stable channel holds 11 applications for Proxmox VE: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, ntfy, Laravel, WordPress and Odoo. Laravel, WordPress and Odoo run on the LNMP and LNPP stacks.</p>
+          <span class="eyebrow">Сейчас</span>
+          <h2 id="now-title">Устройства, которые поддерживают базу данных в работе на двух площадках</h2>
+          <p class="lead">Стабильный канал содержит 11 приложений для Proxmox VE: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, ntfy, Laravel, WordPress и Odoo. Laravel, WordPress и Odoo работают на стеках LNMP и LNPP.</p>
         </div>
         <ul class="grid grid-3">
           <li class="card" data-reveal>
-            <h3 style="margin-top:0">nginx only</h3>
-            <p>Apache is retired. nginx is the only web server. LNMP is nginx, MariaDB and PHP. LNPP is nginx, PostgreSQL and Python.</p>
+            <h3 style="margin-top:0">Только nginx</h3>
+            <p>Apache выведен из использования. nginx является единственным веб-сервером. LNMP состоит из nginx, MariaDB и PHP. LNPP состоит из nginx, PostgreSQL и Python.</p>
           </li>
           <li class="card" data-reveal data-reveal-delay="1">
-            <h3 style="margin-top:0">High availability on poor networks</h3>
-            <p>A database pair, a VIP and an etcd work across 2 sites, with no Kubernetes. The tests used 250 ms delay and 1.5 % loss, and lost 0 acknowledged writes.</p>
+            <h3 style="margin-top:0">Высокая доступность в плохих сетях</h3>
+            <p>Пара баз данных, VIP и etcd работают на 2 площадках без Kubernetes. Тесты использовали задержку 250 мс и потери 1,5 %, и ни одна подтверждённая запись не была потеряна.</p>
           </li>
           <li class="card" data-reveal data-reveal-delay="2">
-            <h3 style="margin-top:0">Signed images</h3>
-            <p>The 22 images of the stable channel, a template and an ISO of each application, carry two signatures: one by the archive key and one by the images key.</p>
+            <h3 style="margin-top:0">Подписанные образы</h3>
+            <p>22 образа стабильного канала, шаблон и ISO каждого приложения, имеют две подписи: одну ключом архива и одну ключом образов.</p>
           </li>
         </ul>
         <div class="actions" style="margin-top:1.5rem">
-          <a class="btn btn-primary" href="appliances.html">Appliances, tests and downloads</a>
-          <a class="btn btn-ghost" href="https://forum.proxmox.com/threads/186841/">Proxmox forum thread</a>
+          <a class="btn btn-primary" href="appliances.html">Устройства, тесты и загрузки</a>
+          <a class="btn btn-ghost" href="https://forum.proxmox.com/threads/186841/">Тема на форуме Proxmox</a>
         </div>
-        <p class="compose-note">The source is on <a href="https://git.pop.coop/Keel-Linux">git.pop.coop</a>. The copy on <a href="https://github.com/Keel-Linux">GitHub</a> is a mirror. The <a href="community.html">community page</a> tells how to get an account, report a defect and contribute.</p>
+        <p class="compose-note">Исходный код находится на <a href="https://git.pop.coop/Keel-Linux">git.pop.coop</a>. Копия на <a href="https://github.com/Keel-Linux">GitHub</a> является зеркалом. <a href="community.html">Страница сообщества</a> описывает, как получить учётную запись, сообщить о дефекте и внести вклад.</p>
       </div>
     </section>
 
     <section class="section" id="news" aria-labelledby="news-title">
       <div class="wrap">
         <div class="section-head" data-reveal>
-          <span class="eyebrow">News</span>
-          <h2 id="news-title">Latest</h2>
+          <span class="eyebrow">Новости</span>
+          <h2 id="news-title">Последнее</h2>
         </div>
         <ul class="grid grid-2">
           <li class="card" data-reveal>
-            <p class="hint" style="margin:0"><time datetime="2026-12-03">3 December 2026</time></p>
-            <h3>Release 2026-12-03: 11 stable applications with admin access through WireGuard</h3>
-            <p>Release 2026-12-03 of the stable channel gives a new revision to the 11 applications: Keel Core 19.0-16, Web 19.0-16, LNMP 19.0-9, LNPP 19.0-12, PostgreSQL 19.0-12, MariaDB 19.0-14, Redis 19.0-15, Laravel 19.0-10, WordPress 19.0-24, Odoo 19.0-21 and ntfy 19.0-9. Each of the 22 images is signed. In each image, the administration services answer only on the Keel access network (decision 0098), and no public port serves Webmin. Keel Nextcloud 19.0-6 and Keel NodeBB 19.0-11 are in the testing channel. Before the release, each image passed the commissioning test on 2 sites.</p>
-            <p class="refs"><a href="start.html">Start here</a><a href="start.html#access">Admin access</a><a href="appliances.html">The images</a></p>
+            <p class="hint" style="margin:0"><time datetime="2026-12-03">3 декабря 2026 года</time></p>
+            <h3>Выпуск 2026-12-03: 11 стабильных приложений с административным доступом через WireGuard</h3>
+            <p>Выпуск 2026-12-03 стабильного канала даёт новую ревизию 11 приложениям: Keel Core 19.0-16, Web 19.0-16, LNMP 19.0-9, LNPP 19.0-12, PostgreSQL 19.0-12, MariaDB 19.0-14, Redis 19.0-15, Laravel 19.0-10, WordPress 19.0-24, Odoo 19.0-21 и ntfy 19.0-9. Каждый из 22 образов подписан. В каждом образе службы администрирования отвечают только в сети доступа Keel (решение 0098), и ни один публичный порт не обслуживает Webmin. Keel Nextcloud 19.0-6 и Keel NodeBB 19.0-11 находятся в тестовом канале. Перед выпуском каждый образ прошёл приёмочный тест на 2 площадках.</p>
+            <p class="refs"><a href="start.html">С чего начать</a><a href="start.html#access">Административный доступ</a><a href="appliances.html">Образы</a></p>
           </li>
           <li class="card" data-reveal data-reveal-delay="1">
-            <p class="hint" style="margin:0"><time datetime="2026-11-13">13 November 2026</time></p>
-            <h3>Release 2026-11-12: a correction of the Coraza WAF in 7 images</h3>
-            <p>Release 2026-11-12 of the stable channel gives a new revision to the 7 images that hold the Coraza WAF: Keel Web 19.0-14, Keel LNMP 19.0-7, Keel LNPP 19.0-10, Keel Laravel 19.0-8, Keel WordPress 19.0-22, Keel Odoo 19.0-19 and Keel ntfy 19.0-7. Each one holds keel-overlay-coraza 0.1.5, which corrects the inspection of a request body that has no Content-Type. Before the release, each image passed the commissioning test again on 2 sites, BR1 and BR2. A node that runs an earlier image gets the correction with <code>apt upgrade</code>.</p>
+            <p class="hint" style="margin:0"><time datetime="2026-11-13">13 ноября 2026 года</time></p>
+            <h3>Выпуск 2026-11-12: исправление WAF Coraza в 7 образах</h3>
+            <p>Выпуск 2026-11-12 стабильного канала даёт новую ревизию 7 образам, которые содержат WAF Coraza: Keel Web 19.0-14, Keel LNMP 19.0-7, Keel LNPP 19.0-10, Keel Laravel 19.0-8, Keel WordPress 19.0-22, Keel Odoo 19.0-19 и Keel ntfy 19.0-7. Каждый из них содержит keel-overlay-coraza 0.1.5, который исправляет проверку тела запроса без Content-Type. Перед выпуском каждый образ снова прошёл приёмочный тест на 2 площадках, BR1 и BR2. Узел, на котором работает более ранний образ, получает исправление через <code>apt upgrade</code>.</p>
             <p class="refs"><a href="appliances.html#web">Keel Web</a><a href="appliances.html#lnmp">Keel LNMP</a><a href="appliances.html#odoo">Keel Odoo</a></p>
           </li>
           <li class="card" data-reveal data-reveal-delay="1">
-            <p class="hint" style="margin:0"><time datetime="2026-11-10">10 November 2026</time></p>
-            <h3>Release 2026-11-11: MariaDB, Redis and ntfy, stable and signed</h3>
-            <p>Release 2026-11-11 of the stable channel adds Keel MariaDB 19.0-12, Keel Redis 19.0-13 and Keel ntfy 19.0-6. Each one is an LXC template for Proxmox VE and an ISO, and each of the 6 images is signed. The stable channel now holds 11 applications. Before the release, each image passed the commissioning test on 2 sites, BR1 and BR2.</p>
+            <p class="hint" style="margin:0"><time datetime="2026-11-10">10 ноября 2026 года</time></p>
+            <h3>Выпуск 2026-11-11: MariaDB, Redis и ntfy, стабильные и подписанные</h3>
+            <p>Выпуск 2026-11-11 стабильного канала добавляет Keel MariaDB 19.0-12, Keel Redis 19.0-13 и Keel ntfy 19.0-6. Каждое из них представляет собой шаблон LXC для Proxmox VE и ISO, и каждый из 6 образов подписан. Теперь стабильный канал содержит 11 приложений. Перед выпуском каждый образ прошёл приёмочный тест на 2 площадках, BR1 и BR2.</p>
             <p class="refs"><a href="appliances.html#mariadb">Keel MariaDB</a><a href="appliances.html#redis">Keel Redis</a><a href="appliances.html#ntfy">Keel ntfy</a></p>
           </li>
           <li class="card" data-reveal data-reveal-delay="1">
-            <p class="hint" style="margin:0"><time datetime="2026-11-10">10 November 2026</time></p>
-            <h3>Release 2026-11-10: 8 applications, stable and signed</h3>
-            <p>Release 2026-11-10 of the stable channel holds Core, Web, LNMP, LNPP, PostgreSQL, Laravel, WordPress and Odoo. Each application is an LXC template for Proxmox VE and an ISO, and each of the 16 images is signed. Before the release, each image passed the commissioning test on 2 sites, BR1 and BR2.</p>
-            <p class="refs"><a href="appliances.html#list">The images</a><a href="appliances.html#how-tested">How the images were tested</a><a href="appliances.html#get">Download</a></p>
+            <p class="hint" style="margin:0"><time datetime="2026-11-10">10 ноября 2026 года</time></p>
+            <h3>Выпуск 2026-11-10: 8 приложений, стабильные и подписанные</h3>
+            <p>Выпуск 2026-11-10 стабильного канала содержит Core, Web, LNMP, LNPP, PostgreSQL, Laravel, WordPress и Odoo. Каждое приложение представляет собой шаблон LXC для Proxmox VE и ISO, и каждый из 16 образов подписан. Перед выпуском каждый образ прошёл приёмочный тест на 2 площадках, BR1 и BR2.</p>
+            <p class="refs"><a href="appliances.html#list">Образы</a><a href="appliances.html#how-tested">Как проверяли образы</a><a href="appliances.html#get">Скачать</a></p>
           </li>
           <li class="card" data-reveal data-reveal-delay="1">
-            <p class="hint" style="margin:0"><time datetime="2026-11-04">4 November 2026</time></p>
-            <h3>keel 0.23.82 promoted to stable</h3>
-            <p>The core package reached the stable track after a real-node MariaDB pair test across BR1 and BR2 under 250&thinsp;ms netem. Six scenarios passed: write replication, primary crash (the replica stays read-only), full node failover with VIP takeover, primary return by GTID, semi-synchronous replication under delay, and manual failback. 0 acknowledged writes lost.</p>
-            <p class="refs"><a href="https://archive.keellinux.org/">Archive</a></p>
+            <p class="hint" style="margin:0"><time datetime="2026-11-04">4 ноября 2026 года</time></p>
+            <h3>keel 0.23.82 переведён в стабильный канал</h3>
+            <p>Основной пакет попал в стабильную ветку после теста пары MariaDB на реальных узлах на BR1 и BR2 под netem с задержкой 250&thinsp;мс. Шесть сценариев прошли: репликация записи, сбой основного узла (реплика остаётся только для чтения), полное переключение узла при отказе с переносом VIP, возврат основного узла по GTID, полусинхронная репликация при задержке и ручное обратное переключение. Потеряно 0 подтверждённых записей.</p>
+            <p class="refs"><a href="https://archive.keellinux.org/">Архив</a></p>
           </li>
         </ul>
       </div>
@@ -208,63 +208,63 @@
     <section class="section section-alt" id="what-changes" aria-labelledby="what-changes-title">
       <div class="wrap">
         <div class="section-head" data-reveal>
-          <span class="eyebrow">What changes</span>
-          <h2 id="what-changes-title">Six things an appliance should already do</h2>
-          <p class="lead">TurnKey appliances are excellent on day zero and built for one machine. Keel keeps the appliances and changes the model around them. Each point says how far it is built.</p>
+          <span class="eyebrow">Что меняется</span>
+          <h2 id="what-changes-title">Шесть вещей, которые устройство уже должно делать</h2>
+          <p class="lead">Устройства TurnKey отлично работают в день ноль и рассчитаны на одну машину. Keel сохраняет устройства и меняет модель вокруг них. Каждый пункт говорит, насколько он уже готов.</p>
         </div>
         <ul class="grid grid-3">
           <li class="card lift" data-reveal>
             <div class="card-top">
               <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7l8-4 8 4-8 4-8-4zm0 5l8 4 8-4M4 17l8 4 8-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
-              <span class="badge badge-decided">Decided</span>
+              <span class="badge badge-decided">Решено</span>
             </div>
-            <h3>Composed, not pre-cooked</h3>
-            <p>PostgreSQL, MariaDB, Redis, Nginx and the language runtimes are components of their own, each able to run alone or serve another appliance. An appliance is a manifest that names what it is built on. Apache is retired. nginx is the only web server, and LNMP and LNPP are the two base stacks.</p>
-            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/28">0023</a><a href="https://github.com/Keel-Linux/tracker/issues/41">0036</a><a href="https://github.com/Keel-Linux/tracker/issues/39">0041, the manifest</a></p>
+            <h3>Собрано из компонентов, а не готово заранее</h3>
+            <p>PostgreSQL, MariaDB, Redis, Nginx и среды выполнения языков являются отдельными компонентами, каждый из которых может работать сам или обслуживать другое устройство. Устройство представляет собой манифест, который называет то, на чём оно построено. Apache выведен из использования. nginx является единственным веб-сервером, а LNMP и LNPP являются двумя базовыми стеками.</p>
+            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/28">0023</a><a href="https://github.com/Keel-Linux/tracker/issues/41">0036</a><a href="https://github.com/Keel-Linux/tracker/issues/39">0041, манифест</a></p>
           </li>
           <li class="card lift" data-reveal data-reveal-delay="1">
             <div class="card-top">
               <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="19" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7.2 6h9.6M6 8l5 8m7-8-5 8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>
-              <span class="badge badge-partial">Partly built</span>
+              <span class="badge badge-partial">Частично готово</span>
             </div>
-            <h3>The mesh is built in</h3>
-            <p>WireGuard ships in Keel Core, so every appliance can join a mesh, even alone. Tunnels are opened from the inside out, so a node behind NAT needs only outbound UDP. Native IPv6 goes direct, <code>2001:db8:a::10</code> to <code>2001:db8:b::10</code>; IPv4-only nodes enter through a rendezvous point that translates.</p>
-            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/29">0024</a><a href="cloud.html#mesh">How the mesh works</a></p>
+            <h3>Mesh-сеть встроена</h3>
+            <p>WireGuard поставляется в Keel Core, поэтому каждое устройство может войти в mesh-сеть, даже одно. Туннели открываются изнутри наружу, поэтому узлу за NAT нужен только исходящий UDP. Собственный IPv6 идёт напрямую, от <code>2001:db8:a::10</code> к <code>2001:db8:b::10</code>; узлы только с IPv4 входят через точку встречи, которая выполняет трансляцию.</p>
+            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/29">0024</a><a href="cloud.html#mesh">Как работает mesh-сеть</a></p>
           </li>
           <li class="card lift" data-reveal data-reveal-delay="2">
             <div class="card-top">
               <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-              <span class="badge badge-partial">Partly built</span>
+              <span class="badge badge-partial">Частично готово</span>
             </div>
-            <h3>Secure by default</h3>
-            <p>Layers are exported with no host keys, certificates or machine-id, and each machine makes its own at first boot. CrowdSec ships in Core; Keel Web adds a WAF and Anubis. Every listening port is declared loopback, mesh or public, and the firewall is derived from that.</p>
-            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/34">0029</a><a href="https://github.com/Keel-Linux/tracker/issues/35">0030</a><a href="security.html">Security in detail</a></p>
+            <h3>Безопасно по умолчанию</h3>
+            <p>Слои экспортируются без ключей хоста, сертификатов и machine-id, и каждая машина создаёт свои при первой загрузке. CrowdSec поставляется в Core; Keel Web добавляет WAF и Anubis. Каждый слушающий порт объявлен как loopback, mesh или public, и межсетевой экран выводится из этого.</p>
+            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/34">0029</a><a href="https://github.com/Keel-Linux/tracker/issues/35">0030</a><a href="security.html">Безопасность подробно</a></p>
           </li>
           <li class="card lift" data-reveal>
             <div class="card-top">
               <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="13" y="4" width="8" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="8" y="14" width="8" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 10v2h10v-2m-5 2v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>
-              <span class="badge badge-partial">Partly built</span>
+              <span class="badge badge-partial">Частично готово</span>
             </div>
-            <h3>A real cloud, not a single box</h3>
-            <p>A primary and a hot standby, the standby seeded from the primary and kept read-only. Failover is the operator's call, and automatic failback after full catch-up is a goal. Directories replicate over the mesh, and an etcd registry records every node and its site.</p>
+            <h3>Настоящее облако, а не одна машина</h3>
+            <p>Основной узел и горячий резерв; резервный узел заполняется с основного и остаётся только для чтения. Переключение при отказе решает оператор, а автоматическое обратное переключение после полного догоняния является целью. Каталоги реплицируются через mesh-сеть, а реестр etcd записывает каждый узел и его площадку.</p>
             <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/36">0031</a><a href="https://github.com/Keel-Linux/tracker/issues/37">0032</a><a href="https://github.com/Keel-Linux/tracker/issues/30">0025</a></p>
           </li>
           <li class="card lift" data-reveal data-reveal-delay="1">
             <div class="card-top">
               <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3v4h4M9 12h6M9 16h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-              <span class="badge badge-live">Working today</span>
+              <span class="badge badge-live">Работает сегодня</span>
             </div>
-            <h3>One file is the truth</h3>
-            <p>A YAML instance spec declares the machine: its name, IPv6 network, certificates, users, database role and monitoring. <code>keel inspect</code> writes it from a running machine, <code>keel diff</code> shows drift field by field, and <code>keel spec apply</code> converges. Re-applying changes nothing.</p>
+            <h3>Один файл содержит истину</h3>
+            <p>Спецификация экземпляра YAML объявляет машину: её имя, сеть IPv6, сертификаты, пользователей, роль базы данных и мониторинг. <code>keel inspect</code> записывает её с работающей машины, <code>keel diff</code> показывает расхождения поле за полем, а <code>keel spec apply</code> приводит машину в соответствие. Повторное применение ничего не меняет.</p>
             <p class="refs"><a href="https://github.com/Keel-Linux/keel">keel</a><a href="https://github.com/Keel-Linux/tracker/issues/32">0027</a></p>
           </li>
           <li class="card lift" data-reveal data-reveal-delay="2">
             <div class="card-top">
               <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v11m-4-4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 15v4h16v-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
-              <span class="badge badge-decided">Decided</span>
+              <span class="badge badge-decided">Решено</span>
             </div>
-            <h3>Upgraded with apt, backed up off-site</h3>
-            <p>Everything Keel installs becomes a <code>.deb</code> in the Keel repository, on a stable or a testing track declared in the YAML. A database primary hands over before it upgrades. Backups go to a Keel Backup appliance in another site, and restores are tested on a schedule.</p>
+            <h3>Обновляется через apt, резервные копии вне площадки</h3>
+            <p>Всё, что устанавливает Keel, становится пакетом <code>.deb</code> в репозитории Keel, в стабильной или тестовой ветке, объявленной в YAML. Основной узел базы данных передаёт работу, прежде чем обновиться. Резервные копии идут на устройство Keel Backup на другой площадке, а восстановления проверяются по расписанию.</p>
             <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/44">0039</a><a href="https://github.com/Keel-Linux/tracker/issues/42">0037</a><a href="https://github.com/Keel-Linux/tracker/issues/43">0038</a></p>
           </li>
         </ul>
@@ -274,117 +274,117 @@
     <section class="section" id="composition" aria-labelledby="composition-title">
       <div class="wrap">
         <div class="section-head" data-reveal>
-          <span class="eyebrow">Composition</span>
-          <h2 id="composition-title">Small components, joined by the mesh</h2>
-          <p class="lead">An application sits on a runtime, the runtime on Keel Web, and Keel Web on Keel Core. The data services stand beside the stack as appliances of their own, and the WireGuard mesh joins them.</p>
+          <span class="eyebrow">Композиция</span>
+          <h2 id="composition-title">Небольшие компоненты, объединённые mesh-сетью</h2>
+          <p class="lead">Приложение работает поверх среды выполнения, среда выполнения поверх Keel Web, а Keel Web поверх Keel Core. Службы данных стоят рядом со стеком как отдельные устройства, а mesh-сеть WireGuard соединяет их.</p>
         </div>
         <div class="compose" data-reveal>
           <div>
-            <p class="stack-title" id="stack-label">An appliance, top to bottom</p>
+            <p class="stack-title" id="stack-label">Устройство сверху вниз</p>
             <ul class="stack" aria-labelledby="stack-label">
-              <li class="layer layer-app"><strong>Application</strong><span>Laravel, WordPress and Odoo in release 2026-11-10; Nextcloud and Mastodon planned</span><em>stable</em></li>
-              <li class="layer layer-runtime"><strong>Runtime</strong><span>LNMP (PHP-FPM) and LNPP (Python) in release 2026-11-10; Ruby, Node.js and Go planned</span><em>stable</em></li>
-              <li class="layer layer-web"><strong>Keel Web</strong><span>Nginx, the Coraza WAF and Anubis</span><em>focus now</em></li>
-              <li class="layer layer-core"><strong>Keel Core</strong><span>Debian 13, WireGuard, etcd, CrowdSec, the installer</span><em>focus now</em></li>
+              <li class="layer layer-app"><strong>Приложение</strong><span>Laravel, WordPress и Odoo в выпуске 2026-11-10; Nextcloud и Mastodon запланированы</span><em>стабильный</em></li>
+              <li class="layer layer-runtime"><strong>Среда выполнения</strong><span>LNMP (PHP-FPM) и LNPP (Python) в выпуске 2026-11-10; Ruby, Node.js и Go запланированы</span><em>стабильный</em></li>
+              <li class="layer layer-web"><strong>Keel Web</strong><span>Nginx, WAF Coraza и Anubis</span><em>в работе сейчас</em></li>
+              <li class="layer layer-core"><strong>Keel Core</strong><span>Debian 13, WireGuard, etcd, CrowdSec, установщик</span><em>в работе сейчас</em></li>
             </ul>
           </div>
-          <div class="mesh-link" aria-hidden="true"><i class="flow"></i><i class="flow two"></i><span>WireGuard<br>mesh</span></div>
+          <div class="mesh-link" aria-hidden="true"><i class="flow"></i><i class="flow two"></i><span>Mesh-сеть<br>WireGuard</span></div>
           <div>
-            <p class="services-title" id="services-label">Data services, beside it</p>
+            <p class="services-title" id="services-label">Службы данных, рядом</p>
             <ul class="services" aria-labelledby="services-label">
-              <li class="layer service"><strong>PostgreSQL, MariaDB</strong><span>a primary and a hot standby</span></li>
-              <li class="layer service"><strong>Redis</strong><span>sessions, queues and caches</span></li>
-              <li class="layer service"><strong>Search</strong><span>derived data, rebuilt when a node joins</span></li>
-              <li class="layer service"><strong>Object storage</strong><span>Garage, for media, attachments and backups</span></li>
+              <li class="layer service"><strong>PostgreSQL, MariaDB</strong><span>основной узел и горячий резерв</span></li>
+              <li class="layer service"><strong>Redis</strong><span>сессии, очереди и кеши</span></li>
+              <li class="layer service"><strong>Поиск</strong><span>производные данные, перестраиваются, когда узел присоединяется</span></li>
+              <li class="layer service"><strong>Объектное хранилище</strong><span>Garage, для медиафайлов, вложений и резервных копий</span></li>
             </ul>
           </div>
         </div>
-        <p class="compose-note">In a simple installation the data services are embedded on the same machine. In an advanced one they are appliances of their own, found on the mesh. <a href="architecture.html#composition">The composition in detail</a>.</p>
+        <p class="compose-note">В простой установке службы данных встроены в ту же машину. В расширенной установке они являются отдельными устройствами, которые обнаруживаются в mesh-сети. <a href="architecture.html#composition">Композиция подробно</a>.</p>
       </div>
     </section>
 
     <section class="section section-alt" id="modes" aria-labelledby="modes-title">
       <div class="wrap">
         <div class="section-head" data-reveal>
-          <span class="eyebrow">Installation modes</span>
-          <h2 id="modes-title">One image, three ways to install it</h2>
-          <p class="lead">The image is the same in every mode; the mode chosen at first boot decides what runs. <span class="badge badge-decided">Decided, 0028</span></p>
+          <span class="eyebrow">Режимы установки</span>
+          <h2 id="modes-title">Один образ, три способа установки</h2>
+          <p class="lead">Образ одинаков в каждом режиме; режим, выбранный при первой загрузке, определяет, что работает. <span class="badge badge-decided">Решено, 0028</span></p>
         </div>
         <ul class="grid grid-3">
           <li class="card mode" data-reveal>
             <p class="nodes" aria-hidden="true"><span class="node primary">LXC</span></p>
             <h3>Simple</h3>
             <ul>
-              <li>Everything in one LXC</li>
-              <li>No mesh and no etcd</li>
-              <li>CrowdSec installed and disabled</li>
-              <li>Keel Web is Nginx only</li>
+              <li>Всё в одном LXC</li>
+              <li>Нет mesh-сети и нет etcd</li>
+              <li>CrowdSec установлен и отключён</li>
+              <li>Keel Web состоит только из Nginx</li>
             </ul>
           </li>
           <li class="card mode" data-reveal data-reveal-delay="1">
-            <p class="nodes" aria-hidden="true"><span class="node primary">primary</span><span class="node">standby</span></p>
-            <h3>Advanced, cloud simple</h3>
+            <p class="nodes" aria-hidden="true"><span class="node primary">основной</span><span class="node">резервный</span></p>
+            <h3>Расширенная, cloud simple</h3>
             <ul>
-              <li>The database replicated from a primary to a standby</li>
-              <li>The application's files in a single LXC</li>
-              <li>The primary hands the standby its key, password and WireGuard endpoint</li>
-              <li>Two nodes cannot elect, so failover is by hand</li>
+              <li>База данных реплицируется с основного узла на резервный</li>
+              <li>Файлы приложения в одном LXC</li>
+              <li>Основной узел передаёт резервному его ключ, пароль и конечную точку WireGuard</li>
+              <li>Два узла не могут провести выборы, поэтому переключение при отказе выполняется вручную</li>
             </ul>
           </li>
           <li class="card mode" data-reveal data-reveal-delay="2">
-            <p class="nodes" aria-hidden="true"><span class="node primary">node</span><span class="node">node</span><span class="node voter">arbiter</span></p>
-            <h3>Advanced, cloud advanced</h3>
+            <p class="nodes" aria-hidden="true"><span class="node primary">узел</span><span class="node">узел</span><span class="node voter">арбитр</span></p>
+            <h3>Расширенная, cloud advanced</h3>
             <ul>
-              <li>Three LXC at least, with an etcd quorum</li>
-              <li>Directory replication over the mesh</li>
-              <li>Three sites, or two plus an external arbiter</li>
-              <li>Later nodes install by discovery, not by typing</li>
+              <li>Не менее трёх LXC, с кворумом etcd</li>
+              <li>Репликация каталогов через mesh-сеть</li>
+              <li>Три площадки или две плюс внешний арбитр</li>
+              <li>Следующие узлы устанавливаются через обнаружение, а не через ввод вручную</li>
             </ul>
           </li>
         </ul>
-        <p class="compose-note"><a href="cloud.html#modes">Installation modes and replication in detail</a>.</p>
+        <p class="compose-note"><a href="cloud.html#modes">Режимы установки и репликация подробно</a>.</p>
       </div>
     </section>
 
     <section class="section" id="security" aria-labelledby="security-title">
       <div class="wrap">
         <div class="section-head" data-reveal>
-          <span class="eyebrow">Security</span>
-          <h2 id="security-title">Three gates before the application</h2>
-          <p class="lead">In an advanced installation, a request meets CrowdSec first, then Nginx with the WAF inline, then Anubis, and only then the application. <span class="badge badge-decided">Decided, 0030</span></p>
+          <span class="eyebrow">Безопасность</span>
+          <h2 id="security-title">Три барьера перед приложением</h2>
+          <p class="lead">В расширенной установке запрос сначала встречает CrowdSec, затем Nginx со встроенным WAF, затем Anubis, и только потом приложение. <span class="badge badge-decided">Решено, 0030</span></p>
         </div>
         <figure class="pipeline" data-module="pipeline" data-src="../assets/js/pipeline.js?v=2026120401" style="margin:0" data-reveal>
           <div class="pipeline-stage"><canvas aria-hidden="true"></canvas></div>
           <ol class="pipeline-steps">
-            <li><strong>Internet</strong>A request arrives, over IPv6 first.</li>
-            <li><strong>CrowdSec</strong>Bans known bad addresses before anything else runs.</li>
-            <li><strong>Nginx + WAF</strong>Terminates TLS, serves static files and runs Coraza with the OWASP Core Rule Set.</li>
-            <li><strong>Anubis</strong>Proof of work, behind Nginx and never at the edge. Search crawlers are exempt.</li>
-            <li><strong>Application</strong>Only what passed the gates reaches it.</li>
+            <li><strong>Интернет</strong>Приходит запрос, в первую очередь по IPv6.</li>
+            <li><strong>CrowdSec</strong>Блокирует известные плохие адреса до всего остального.</li>
+            <li><strong>Nginx + WAF</strong>Завершает TLS, отдаёт статические файлы и запускает Coraza с OWASP Core Rule Set.</li>
+            <li><strong>Anubis</strong>Доказательство работы, за Nginx и никогда не на границе сети. Поисковые роботы освобождены от проверки.</li>
+            <li><strong>Приложение</strong>До него доходит только то, что прошло барьеры.</li>
           </ol>
           <figcaption class="pipeline-foot">
-            <span><i class="ban" aria-hidden="true"></i>banned by CrowdSec</span>
-            <span><i class="waf" aria-hidden="true"></i>refused by the WAF</span>
-            <span><i class="pow" aria-hidden="true"></i>challenged by Anubis</span>
-            <span><i class="ok" aria-hidden="true"></i>exempt crawler</span>
-            <span>In a simple installation Keel Web is Nginx only and CrowdSec is off.</span>
+            <span><i class="ban" aria-hidden="true"></i>заблокирован CrowdSec</span>
+            <span><i class="waf" aria-hidden="true"></i>отклонён WAF</span>
+            <span><i class="pow" aria-hidden="true"></i>проверен Anubis</span>
+            <span><i class="ok" aria-hidden="true"></i>освобождённый робот</span>
+            <span>В простой установке Keel Web состоит только из Nginx, а CrowdSec отключён.</span>
           </figcaption>
         </figure>
-        <p class="compose-note"><a href="security.html">Keys, the pipeline, exposure classes and what each mode enables</a>.</p>
+        <p class="compose-note"><a href="security.html">Ключи, конвейер, классы доступности и то, что включает каждый режим</a>.</p>
       </div>
     </section>
 
     <section class="section section-alt" id="declarative" aria-labelledby="declarative-title">
       <div class="wrap split">
         <div data-reveal>
-          <span class="eyebrow">Declarative</span>
-          <h2 id="declarative-title">Declared in one file, converged by one command</h2>
-          <p class="lead">The instance spec, <code>/etc/keel/instance.yaml</code>, is the machine written down. Keel reads the machine into it, compares the two and converges the machine to it.</p>
+          <span class="eyebrow">Декларативно</span>
+          <h2 id="declarative-title">Объявлено в одном файле, применяется одной командой</h2>
+          <p class="lead">Спецификация экземпляра, <code>/etc/keel/instance.yaml</code>, представляет собой записанную машину. Keel считывает в неё машину, сравнивает их и приводит машину в соответствие с ней.</p>
           <ul class="checks">
-            <li><strong>Inspect.</strong> Write a spec from a running machine, every field with its source, secrets never read.</li>
-            <li><strong>Diff.</strong> Report drift field by field: same, drift, unknown or not declared.</li>
-            <li><strong>Apply.</strong> Converge only what differs. A second run changes nothing.</li>
-            <li><strong>Emit.</strong> Every installation will write its complete YAML, defaults included, so one answer file replays many installations. <span class="badge badge-decided">Decided, 0027</span></li>
+            <li><strong>Inspect.</strong> Записывает спецификацию с работающей машины, каждое поле с его источником, секреты никогда не читаются.</li>
+            <li><strong>Diff.</strong> Сообщает о расхождениях поле за полем: совпадает, расходится, неизвестно или не объявлено.</li>
+            <li><strong>Apply.</strong> Применяет только то, что отличается. Второй запуск ничего не меняет.</li>
+            <li><strong>Emit.</strong> Каждая установка будет записывать свой полный YAML, включая значения по умолчанию, поэтому один файл ответов повторяет много установок. <span class="badge badge-decided">Решено, 0027</span></li>
           </ul>
         </div>
         <div data-reveal data-reveal-delay="1">
@@ -392,9 +392,9 @@
             <div class="panel-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span>root@blog: ~</span>
-              <span class="terminal-tools"><button type="button" data-replay hidden>Replay</button></span>
+              <span class="terminal-tools"><button type="button" data-replay hidden>Повторить</button></span>
             </div>
-<pre tabindex="0" aria-label="A keel session: inspect the machine, declare a name, find the drift, apply it, and diff clean"><span data-line="cmd"><span class="prompt">$ </span><span class="cmd">keel inspect --output /etc/keel/instance.yaml</span>
+<pre tabindex="0" aria-label="Сеанс keel: осмотреть машину, объявить имя, найти расхождение, применить его и получить чистый diff"><span data-line="cmd"><span class="prompt">$ </span><span class="cmd">keel inspect --output /etc/keel/instance.yaml</span>
 </span><span data-line="out" class="same">instance.hostname: blog (from /etc/hostname)
 </span><span data-line="out" class="same">instance.fqdn: shop.example.org (from /etc/hosts)
 </span><span data-line="out" class="same">network.interfaces.eth0.ipv6: static 2001:db8:1::10/64 gateway fe80::1
@@ -414,7 +414,7 @@
 </span><span data-line="out" class="done">diff: 13 same, 0 drift, 0 unknown, 1 not declared, 2 not compared; no drift
 </span></pre>
           </div>
-          <p class="hint">Commands and output lines as the <a href="https://github.com/Keel-Linux/keel">keel documentation</a> gives them; the session is abridged.</p>
+          <p class="hint">Команды и строки вывода взяты из <a href="https://github.com/Keel-Linux/keel">документации keel</a>; сеанс сокращён.</p>
         </div>
       </div>
     </section>
@@ -422,26 +422,26 @@
     <section class="section" id="how-it-is-built" aria-labelledby="how-title">
       <div class="wrap split">
         <div data-reveal>
-          <span class="eyebrow">How it is built</span>
-          <h2 id="how-title">Signed, content-addressed layers</h2>
-          <p class="lead">Every appliance is assembled from read-only layers. Each is a deterministic tarball with a sha256, listed in a plain-text layer manifest that is signed by the project key and tied to a git commit.</p>
+          <span class="eyebrow">Как это собирается</span>
+          <h2 id="how-title">Подписанные слои с адресацией по содержимому</h2>
+          <p class="lead">Каждое устройство собирается из слоёв только для чтения. Каждый слой представляет собой детерминированный tar-архив с sha256, указанный в текстовом манифесте слоёв, который подписан ключом проекта и привязан к коммиту git.</p>
           <ul class="checks">
-            <li><strong>Reproducible.</strong> The same commit and the same manifest give the same bytes.</li>
-            <li><strong>Incremental.</strong> An update downloads only the layer that changed: a new WordPress release is the app layer, not the base.</li>
-            <li><strong>Verified.</strong> <code>keel pull</code> checks every digest, and <code>keel verify</code> checks installed layers against their manifests.</li>
+            <li><strong>Воспроизводимо.</strong> Один и тот же коммит и один и тот же манифест дают одни и те же байты.</li>
+            <li><strong>Инкрементально.</strong> Обновление скачивает только изменившийся слой: новый выпуск WordPress затрагивает слой приложения, а не основу.</li>
+            <li><strong>Проверено.</strong> <code>keel pull</code> проверяет каждую контрольную сумму, а <code>keel verify</code> проверяет установленные слои по их манифестам.</li>
           </ul>
         </div>
         <div class="card" data-reveal data-reveal-delay="1">
-          <h3 style="margin-top:0">Measured on the build host</h3>
-          <p class="hint">Unmodified TurnKey 19.0 recipes built as layers, before the composition redesign. One build host, one measurement each.</p>
-          <ul class="bars" aria-label="Layer sizes">
-            <li><p class="label"><span>Core layer</span><span>326 MB</span></p><span class="track"><span class="fill" style="--w:100%"></span></span></li>
-            <li><p class="label"><span>LAMP stack delta</span><span>80 MB</span></p><span class="track"><span class="fill" style="--w:24.5%"></span></span></li>
-            <li><p class="label"><span>WordPress app delta</span><span>133 MB</span></p><span class="track"><span class="fill" style="--w:40.8%"></span></span></li>
+          <h3 style="margin-top:0">Измерено на сервере сборки</h3>
+          <p class="hint">Неизменённые рецепты TurnKey 19.0, собранные как слои, до переработки композиции. Один сервер сборки, по одному измерению.</p>
+          <ul class="bars" aria-label="Размеры слоёв">
+            <li><p class="label"><span>Базовый слой</span><span>326 MB</span></p><span class="track"><span class="fill" style="--w:100%"></span></span></li>
+            <li><p class="label"><span>Разница стека LAMP</span><span>80 MB</span></p><span class="track"><span class="fill" style="--w:24.5%"></span></span></li>
+            <li><p class="label"><span>Разница приложения WordPress</span><span>133 MB</span></p><span class="track"><span class="fill" style="--w:40.8%"></span></span></li>
           </ul>
-          <ul class="bars" aria-label="WordPress build time">
-            <li><p class="label"><span>WordPress, rebuilt on cached layers</span><span>69 s</span></p><span class="track"><span class="fill" style="--w:15.3%"></span></span></li>
-            <li><p class="label"><span>WordPress, built from scratch</span><span>451 s</span></p><span class="track"><span class="fill slow" style="--w:100%"></span></span></li>
+          <ul class="bars" aria-label="Время сборки WordPress">
+            <li><p class="label"><span>WordPress, пересборка на слоях из кеша</span><span>69 с</span></p><span class="track"><span class="fill" style="--w:15.3%"></span></span></li>
+            <li><p class="label"><span>WordPress, сборка с нуля</span><span>451 с</span></p><span class="track"><span class="fill slow" style="--w:100%"></span></span></li>
           </ul>
         </div>
       </div>
@@ -450,29 +450,29 @@
     <section class="section section-alt" id="standards" aria-labelledby="standards-title">
       <div class="wrap">
         <div class="section-head" data-reveal>
-          <span class="eyebrow">Standards</span>
-          <h2 id="standards-title">Rules every change follows</h2>
+          <span class="eyebrow">Стандарты</span>
+          <h2 id="standards-title">Правила для каждого изменения</h2>
         </div>
         <ul class="standards" data-reveal>
           <li>
-            <strong>90 percent test coverage minimum, 95 for project code</strong>
-            <p>Every change ships with tests. The forked repositories keep at least 90 percent coverage; code the project writes keeps 95 percent. The check is required on every pull request.</p>
+            <strong>Покрытие тестами не менее 90 процентов, 95 для кода проекта</strong>
+            <p>Каждое изменение поставляется с тестами. Форки репозиториев сохраняют покрытие не менее 90 процентов; код, который пишет проект, сохраняет 95 процентов. Проверка обязательна для каждого pull request.</p>
           </li>
           <li>
-            <strong>IPv6 in every example</strong>
-            <p>Commands, defaults and configuration examples use IPv6 addresses, such as <code>[2001:db8:4b1::10]:22</code>. IPv4 is optional and never assumed.</p>
+            <strong>IPv6 в каждом примере</strong>
+            <p>Команды, значения по умолчанию и примеры конфигурации используют адреса IPv6, например <code>[2001:db8:4b1::10]:22</code>. IPv4 необязателен и никогда не предполагается.</p>
           </li>
           <li>
-            <strong>English</strong>
-            <p>Commits, code comments, documentation and pull requests are written in English.</p>
+            <strong>Английский язык</strong>
+            <p>Коммиты, комментарии в коде, документация и pull request пишутся на английском языке.</p>
           </li>
           <li>
-            <strong>History is never rewritten</strong>
-            <p>Forks keep the upstream history and the upstream remote. No squashing, no force pushes, cherry-picks with attribution.</p>
+            <strong>История никогда не переписывается</strong>
+            <p>Форки сохраняют историю upstream и удалённый upstream-репозиторий. Без объединения коммитов, без принудительной отправки, cherry-pick с указанием авторства.</p>
           </li>
           <li>
-            <strong>System containers only</strong>
-            <p>Full init, journal, cron, SSH and filesystem-level backup. Tests run on LXC with native systemd against real databases. No other container model is involved.</p>
+            <strong>Только системные контейнеры</strong>
+            <p>Полноценный init, журнал, cron, SSH и резервное копирование на уровне файловой системы. Тесты выполняются на LXC с собственным systemd на реальных базах данных. Другие модели контейнеров не используются.</p>
           </li>
         </ul>
       </div>
@@ -481,26 +481,26 @@
     <section class="section section-alt" id="status" aria-labelledby="status-title">
       <div class="wrap status-grid">
         <div data-reveal>
-          <span class="eyebrow">Status</span>
-          <h2 id="status-title">Published, and plain about it</h2>
-          <p>The stable channel holds 11 applications, from release 2026-12-03: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo and ntfy. Each application is an LXC template for Proxmox VE and an ISO. All 22 images are signed. Nextcloud and NodeBB are in the testing channel. The <a href="appliances.html">appliances page</a> lists every image and the test behind it.</p>
-          <p>Each image passed the commissioning test on 2 sites, BR1 and BR2, in every installation mode of the application.</p>
-          <p>Packages come from <a href="https://archive.keellinux.org/">archive.keellinux.org</a>, signed, on a testing track that everything reaches first and a stable track the maintainer promotes to.</p>
-          <p>Earlier failover tests, on earlier builds, cut or stopped one database node of a pair across 2 sites, including a full container shutdown, and lost no acknowledged write. A disconnected replica stays read-only until the primary returns or the VIP fails over.</p>
-          <p>The composition architecture on this site was decided on 30 September 2026. Where a point says <em>decided</em> or <em>goal</em>, it is on the roadmap and not yet in the code.</p>
+          <span class="eyebrow">Состояние</span>
+          <h2 id="status-title">Опубликовано, и без прикрас</h2>
+          <p>Стабильный канал содержит 11 приложений из выпуска 2026-12-03: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo и ntfy. Каждое приложение представляет собой шаблон LXC для Proxmox VE и ISO. Все 22 образа подписаны. Nextcloud и NodeBB находятся в тестовом канале. <a href="appliances.html">Страница устройств</a> перечисляет каждый образ и тест, который за ним стоит.</p>
+          <p>Каждый образ прошёл приёмочный тест на 2 площадках, BR1 и BR2, в каждом режиме установки приложения.</p>
+          <p>Пакеты приходят с <a href="https://archive.keellinux.org/">archive.keellinux.org</a>, подписанные, в тестовой ветке, куда сначала попадает всё, и в стабильной ветке, в которую их переводит сопровождающий.</p>
+          <p>Более ранние тесты переключения при отказе, на более ранних сборках, отключали или останавливали один узел базы данных пары на 2 площадках, включая полное выключение контейнера, и не потеряли ни одной подтверждённой записи. Отключённая реплика остаётся только для чтения, пока не вернётся основной узел или пока VIP не переключится.</p>
+          <p>Архитектура композиции на этом сайте была утверждена 30 сентября 2026 года. Если пункт говорит <em>решено</em> или <em>цель</em>, он входит в план развития и ещё не реализован в коде.</p>
           <div class="actions" style="margin-top:1.5rem">
-            <a class="btn btn-primary" href="roadmap.html">The roadmap, phase by phase</a>
+            <a class="btn btn-primary" href="roadmap.html">План развития, фаза за фазой</a>
             <a class="btn btn-ghost" href="https://github.com/Keel-Linux/tracker/issues/46">tracker#46</a>
           </div>
         </div>
         <div data-reveal data-reveal-delay="1">
-          <h3>The focus now</h3>
+          <h3>В работе сейчас</h3>
           <ol class="focus-list">
-            <li><span class="num">P4</span><div><strong>Laravel, WordPress and Odoo on nginx</strong><p>All 3 are in the stable channel, on LNMP and LNPP. Each one has the modes simple, cloud simple and cloud advanced.</p></div></li>
-            <li><span class="num">P5</span><div><strong>The mesh and the pair</strong><p>In the images of the stable channel, the first boot of a cloud node makes the mesh or joins it. The first node shows an invite line, and the next node joins with that line.</p></div></li>
-            <li><span class="num">P1</span><div><strong>Application releases</strong><p>Release 2026-12-03 gave a new revision to the 11 applications of the stable channel. Nextcloud and NodeBB are in the testing channel only.</p></div></li>
+            <li><span class="num">P4</span><div><strong>Laravel, WordPress и Odoo на nginx</strong><p>Все 3 находятся в стабильном канале, на LNMP и LNPP. У каждого есть режимы simple, cloud simple и cloud advanced.</p></div></li>
+            <li><span class="num">P5</span><div><strong>Mesh-сеть и пара</strong><p>В образах стабильного канала первая загрузка облачного узла создаёт mesh-сеть или присоединяется к ней. Первый узел показывает строку приглашения, а следующий узел присоединяется с этой строкой.</p></div></li>
+            <li><span class="num">P1</span><div><strong>Выпуски приложений</strong><p>Выпуск 2026-12-03 дал новую ревизию 11 приложениям стабильного канала. Nextcloud и NodeBB находятся только в тестовом канале.</p></div></li>
           </ol>
-          <p class="hint" style="margin-top:1rem">Decisions: <a href="https://github.com/Keel-Linux/tracker/issues?q=is%3Aissue+ADR">0023 to 0040 on the tracker</a>, and <a href="https://github.com/Keel-Linux/tracker/issues/39">the manifest, tracker#39</a>.</p>
+          <p class="hint" style="margin-top:1rem">Решения: <a href="https://github.com/Keel-Linux/tracker/issues?q=is%3Aissue+ADR">с 0023 по 0040 в трекере</a> и <a href="https://github.com/Keel-Linux/tracker/issues/39">манифест, tracker#39</a>.</p>
         </div>
       </div>
     </section>
@@ -508,12 +508,12 @@
     <section class="section" aria-labelledby="cta-title">
       <div class="wrap">
         <div class="cta" data-reveal>
-          <h2 id="cta-title">Read how it fits together</h2>
-          <p>The architecture, the security model and the cloud are each on a page of their own, with every claim tied to the code or to a decision on the tracker.</p>
+          <h2 id="cta-title">Узнайте, как всё связано</h2>
+          <p>Архитектура, модель безопасности и облако описаны каждое на своей странице, и каждое утверждение привязано к коду или к решению в трекере.</p>
           <div class="actions">
-            <a class="btn btn-primary" href="architecture.html">Architecture</a>
-            <a class="btn btn-ghost" href="security.html">Security</a>
-            <a class="btn btn-ghost" href="cloud.html">Cloud &amp; replication</a>
+            <a class="btn btn-primary" href="architecture.html">Архитектура</a>
+            <a class="btn btn-ghost" href="security.html">Безопасность</a>
+            <a class="btn btn-ghost" href="cloud.html">Облако &amp; репликация</a>
           </div>
         </div>
       </div>
@@ -525,36 +525,36 @@
       <div class="footer-grid">
         <div>
           <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
-          <p>Composable, mesh-native appliances on Debian 13. IPv6-first and declarative. An independent fork of TurnKey Linux 19.</p>
+          <p>Составные устройства со встроенной mesh-сетью на Debian 13. Сначала IPv6, декларативная настройка. Независимый форк TurnKey Linux 19.</p>
         </div>
-        <nav aria-label="Site">
-          <h2>Site</h2>
+        <nav aria-label="Сайт">
+          <h2>Сайт</h2>
           <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="start.html">Start here</a></li>
-            <li><a href="appliances.html">Appliances</a></li>
-            <li><a href="architecture.html">Architecture</a></li>
-            <li><a href="security.html">Security</a></li>
-            <li><a href="cloud.html">Cloud &amp; replication</a></li>
-            <li><a href="packages.html">Packages and Debian</a></li>
-            <li><a href="community.html">Community</a></li>
-            <li><a href="roadmap.html">Roadmap</a></li>
-            <li><a href="guidelines.html">Guidelines</a></li>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="start.html">С чего начать</a></li>
+            <li><a href="appliances.html">Устройства</a></li>
+            <li><a href="architecture.html">Архитектура</a></li>
+            <li><a href="security.html">Безопасность</a></li>
+            <li><a href="cloud.html">Облако &amp; репликация</a></li>
+            <li><a href="packages.html">Пакеты и Debian</a></li>
+            <li><a href="community.html">Сообщество</a></li>
+            <li><a href="roadmap.html">План развития</a></li>
+            <li><a href="guidelines.html">Правила</a></li>
           </ul>
         </nav>
-        <nav aria-label="Source">
-          <h2>Source</h2>
+        <nav aria-label="Исходный код">
+          <h2>Исходный код</h2>
           <ul>
-            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop, the source</a></li>
-            <li><a href="https://github.com/keel-linux">github.com/keel-linux, the mirror</a></li>
-            <li><a href="https://forum.proxmox.com/threads/186841/">Proxmox forum thread</a></li>
-            <li><a href="https://github.com/Keel-Linux/keel">keel, the spec and the command</a></li>
-            <li><a href="https://github.com/Keel-Linux/tracker">The tracker</a></li>
-            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">Roadmap, tracker#46</a></li>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop, исходный код</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux, зеркало</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">Тема на форуме Proxmox</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel, спецификация и команда</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">Трекер</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">План развития, tracker#46</a></li>
           </ul>
         </nav>
       </div>
-      <p class="legal">Keel Linux is compatible with TurnKey Linux appliances. TurnKey Linux is a trademark of its owners; Keel Linux is an independent project.</p>
+      <p class="legal">Keel Linux совместим с устройствами TurnKey Linux. TurnKey Linux является товарным знаком его владельцев; Keel Linux является независимым проектом.</p>
     </div>
   </footer>
 </body>

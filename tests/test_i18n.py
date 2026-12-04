@@ -167,11 +167,15 @@ class TestPo(unittest.TestCase):
         self.assertEqual(entries[-1].references, ["a.html:1", "a.html:2", "b.html:1"])
 
     def test_a_translation_keeps_the_markup(self):
-        good = catalog({'<a href="x">a</a> <code>ls</code> &amp;': 'x &amp; <code>ls</code> <a href="x">b</a>'})
+        msgid = '<a href="x">a</a> <code>ls</code> &lt;name&gt; &amp;'
+        good = catalog({msgid: 'x e &lt;name&gt; <code>ls</code> <a href="x">b</a>'})
         self.assertEqual(i18n.check_catalog("pt", good), [])
-        for bad in ('<a href="y">b</a> <code>ls</code> &amp;', '<a href="x">b</a> <code>dir</code> &amp;',
-                    '<a href="x">b</a> <code>ls</code> e'):
-            broken = catalog({'<a href="x">a</a> <code>ls</code> &amp;': bad})
+        for bad in (
+            '<a href="y">b</a> <code>ls</code> &lt;name&gt;',
+            '<a href="x">b</a> <code>dir</code> &lt;name&gt;',
+            '<a href="x">b</a> <code>ls</code> nome',
+        ):
+            broken = catalog({msgid: bad})
             self.assertEqual(len(i18n.check_catalog("pt", broken)), 1, bad)
 
     def test_the_reviewed_languages(self):

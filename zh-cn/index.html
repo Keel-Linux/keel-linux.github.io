@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Keel Linux: composable, mesh-native appliances on Debian</title>
-  <meta name="description" content="Keel Linux: composable, mesh-native, IPv6-first and declarative appliances on Debian 13. A fork of TurnKey Linux 19 whose appliances run alone or join a private cloud over a WireGuard mesh.">
+  <title>Keel Linux：基于 Debian 的可组合、原生网状网络的应用设备</title>
+  <meta name="description" content="Keel Linux：基于 Debian 13 的可组合、原生网状网络、IPv6 优先和声明式的应用设备。它是 TurnKey Linux 19 的分支，其应用设备可以单独运行，也可以通过 WireGuard 网状网络加入私有云。">
   <link rel="canonical" href="https://keellinux.org/zh-cn/">
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://keellinux.org/">
@@ -25,13 +25,13 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Keel Linux">
   <meta property="og:url" content="https://keellinux.org/zh-cn/">
-  <meta property="og:title" content="Keel Linux: composable, mesh-native appliances on Debian">
-  <meta property="og:description" content="IPv6-first, declarative appliances that run alone or join a private cloud over a WireGuard mesh. A fork of TurnKey Linux 19 on Debian 13.">
+  <meta property="og:title" content="Keel Linux：基于 Debian 的可组合、原生网状网络的应用设备">
+  <meta property="og:description" content="IPv6 优先、声明式的应用设备，可以单独运行，也可以通过 WireGuard 网状网络加入私有云。基于 Debian 13 的 TurnKey Linux 19 分支。">
   <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
-  <meta property="og:image:alt" content="The Keel Linux mark">
+  <meta property="og:image:alt" content="Keel Linux 标志">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Keel Linux: composable, mesh-native appliances on Debian">
-  <meta name="twitter:description" content="IPv6-first, declarative appliances that run alone or join a private cloud over a WireGuard mesh.">
+  <meta name="twitter:title" content="Keel Linux：基于 Debian 的可组合、原生网状网络的应用设备">
+  <meta name="twitter:description" content="IPv6 优先、声明式的应用设备，可以单独运行，也可以通过 WireGuard 网状网络加入私有云。">
   <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
   <link rel="stylesheet" href="../style.css?v=2026120401">
   <script>
@@ -53,29 +53,29 @@
   <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main">跳到正文</a>
 
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html" aria-label="Keel Linux, home">
+      <a class="brand" href="index.html" aria-label="Keel Linux，首页">
         <img src="../assets/keel-mark.svg" alt="" width="32" height="32">
         <span>Keel Linux</span>
       </a>
-      <nav class="site-nav" id="site-nav" aria-label="Main">
+      <nav class="site-nav" id="site-nav" aria-label="主菜单">
         <ul>
-          <li><a href="start.html">Start here</a></li>
-          <li><a href="appliances.html">Appliances</a></li>
-          <li><a href="architecture.html">Architecture</a></li>
-          <li><a href="security.html">Security</a></li>
-          <li><a href="cloud.html">Cloud &amp; replication</a></li>
-          <li><a href="roadmap.html">Roadmap</a></li>
-          <li><a href="community.html">Community</a></li>
+          <li><a href="start.html">从这里开始</a></li>
+          <li><a href="appliances.html">应用设备</a></li>
+          <li><a href="architecture.html">架构</a></li>
+          <li><a href="security.html">安全</a></li>
+          <li><a href="cloud.html">云 &amp; 复制</a></li>
+          <li><a href="roadmap.html">路线图</a></li>
+          <li><a href="community.html">社区</a></li>
         </ul>
       </nav>
       <!-- i18n:menu -->
       <details class="lang-menu">
-        <summary class="icon-btn" aria-label="Language: 简体中文" title="Language"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>中文</span></summary>
-        <ul aria-label="Language">
+        <summary class="icon-btn" aria-label="语言: 简体中文" title="语言"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>中文</span></summary>
+        <ul aria-label="语言">
           <li><a href="../index.html" hreflang="en" lang="en">English</a></li>
           <li><a href="../pt-br/index.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
           <li><a href="../es/index.html" hreflang="es" lang="es">Español</a></li>
@@ -86,10 +86,10 @@
         </ul>
       </details>
       <!-- /i18n:menu -->
-      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" data-label-light="Switch to light theme" data-label-dark="Switch to dark theme" hidden>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换主题" data-label-light="切换到浅色主题" data-label-dark="切换到深色主题" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
       </button>
-      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu" hidden>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="打开菜单" data-label-open="打开菜单" data-label-close="关闭菜单" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
     </div>
@@ -97,39 +97,39 @@
 
   <main id="main">
     <!-- i18n:notice -->
-    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>This translation is not yet reviewed by a native speaker. <a href="../index.html" hreflang="en">The English page</a> is the reference.</p></div></aside>
+    <aside class="i18n-notice" id="translation-notice" role="note"><div class="wrap"><p>本译文尚未经母语人士审校。<a href="../index.html" hreflang="en">英文页面</a>为准。</p></div></aside>
     <!-- /i18n:notice -->
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div>
-          <a class="status-pill" href="#status"><strong>Stable</strong> The stable channel: 11 applications, signed. Read the status</a>
-          <h1 id="hero-title">Composable, <span class="accent">mesh-native</span> appliances on Debian.</h1>
-          <p class="sub">Keel Linux is a set of signed Debian 13 appliances for Proxmox VE that run on one node, or as a pair or a set of three that fails over.</p>
-          <ul class="checks" aria-label="Three things you can check">
-            <li><strong>Everything is declared in YAML.</strong> One file, <code>/etc/keel/instance.yaml</code>, declares the node. <code>keel diff</code> shows the drift, and <code>keel spec apply</code> removes it.</li>
-            <li><strong>Admin access only through WireGuard.</strong> The administration services answer on the Keel access network, not on the public addresses. No SSH tunnel and no public Webmin port.</li>
-            <li><strong>Cloud modes with failover.</strong> A primary and a replica on a WireGuard mesh, with a VIP. With a witness as the third node, the replica takes over by itself.</li>
+          <a class="status-pill" href="#status"><strong>稳定</strong> 稳定通道：11 个应用，已签名。查看状态</a>
+          <h1 id="hero-title">基于 Debian 的可组合、<span class="accent">原生网状网络</span>的应用设备。</h1>
+          <p class="sub">Keel Linux 是一组签名的 Debian 13 应用设备，面向 Proxmox VE，可在单个节点上运行，也可以作为能够故障切换的主备对或三节点集合运行。</p>
+          <ul class="checks" aria-label="您可以验证的三件事">
+            <li><strong>一切都在 YAML 中声明。</strong>一个文件 <code>/etc/keel/instance.yaml</code> 声明节点。<code>keel diff</code> 显示偏差，<code>keel spec apply</code> 消除偏差。</li>
+            <li><strong>管理访问只通过 WireGuard。</strong>管理服务只在 Keel 访问网络上响应，不在公共地址上响应。没有 SSH 隧道，也没有公开的 Webmin 端口。</li>
+            <li><strong>带故障切换的云模式。</strong>WireGuard 网状网络上的一个主节点和一个副本，带一个 VIP。有见证节点作为第三个节点时，副本会自动接管。</li>
           </ul>
           <div class="actions">
-            <a class="btn btn-primary" href="start.html">Start here
+            <a class="btn btn-primary" href="start.html">从这里开始
               <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
-            <a class="btn btn-ghost" href="appliances.html">Apps</a>
+            <a class="btn btn-ghost" href="appliances.html">应用</a>
           </div>
         </div>
         <figure class="mesh-panel" data-module="mesh" data-src="../assets/js/mesh.js?v=2026120401" style="margin:0">
           <div class="panel-bar">
             <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-            <span>wg0 · mesh · IPv6</span>
-            <span data-mesh-count data-label="tunnels up" aria-hidden="true">17 tunnels</span>
+            <span>wg0 · 网状网络 · IPv6</span>
+            <span data-mesh-count data-label="隧道已建立" aria-hidden="true">17 条隧道</span>
           </div>
           <div class="mesh-stage">
-            <canvas role="img" aria-label="An animated mesh: eight appliances with IPv6 addresses such as 2001:db8:a::10 bring up WireGuard tunnels to each other one by one and exchange packets. A node behind NAT opens its tunnel from the inside."></canvas>
+            <canvas role="img" aria-label="一个动画网状网络：八个使用 IPv6 地址（例如 2001:db8:a::10）的应用设备逐一建立彼此之间的 WireGuard 隧道并交换数据包。NAT 后面的一个节点从内部打开它的隧道。"></canvas>
           </div>
           <ul class="mesh-legend">
-            <li><i aria-hidden="true"></i>WireGuard tunnel</li>
-            <li><i class="nat" aria-hidden="true"></i>opened from inside a NAT</li>
-            <li><i class="dot" aria-hidden="true"></i>traffic between nodes</li>
+            <li><i aria-hidden="true"></i>WireGuard 隧道</li>
+            <li><i class="nat" aria-hidden="true"></i>从 NAT 内部打开</li>
+            <li><i class="dot" aria-hidden="true"></i>节点之间的流量</li>
           </ul>
         </figure>
       </div>
@@ -138,68 +138,68 @@
     <section class="section section-alt" id="now" aria-labelledby="now-title">
       <div class="wrap">
         <div class="section-head" data-reveal>
-          <span class="eyebrow">Now</span>
-          <h2 id="now-title">Appliances that keep a database up across two sites</h2>
-          <p class="lead">The stable channel holds 11 applications for Proxmox VE: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, ntfy, Laravel, WordPress and Odoo. Laravel, WordPress and Odoo run on the LNMP and LNPP stacks.</p>
+          <span class="eyebrow">当前</span>
+          <h2 id="now-title">在两个站点间保持数据库可用的应用设备</h2>
+          <p class="lead">稳定通道有 11 个面向 Proxmox VE 的应用：Core、Web、LNMP、LNPP、PostgreSQL、MariaDB、Redis、ntfy、Laravel、WordPress 和 Odoo。Laravel、WordPress 和 Odoo 运行在 LNMP 和 LNPP 栈上。</p>
         </div>
         <ul class="grid grid-3">
           <li class="card" data-reveal>
-            <h3 style="margin-top:0">nginx only</h3>
-            <p>Apache is retired. nginx is the only web server. LNMP is nginx, MariaDB and PHP. LNPP is nginx, PostgreSQL and Python.</p>
+            <h3 style="margin-top:0">只用 nginx</h3>
+            <p>Apache 已退役。nginx 是唯一的 Web 服务器。LNMP 是 nginx、MariaDB 和 PHP。LNPP 是 nginx、PostgreSQL 和 Python。</p>
           </li>
           <li class="card" data-reveal data-reveal-delay="1">
-            <h3 style="margin-top:0">High availability on poor networks</h3>
-            <p>A database pair, a VIP and an etcd work across 2 sites, with no Kubernetes. The tests used 250 ms delay and 1.5 % loss, and lost 0 acknowledged writes.</p>
+            <h3 style="margin-top:0">在较差网络上的高可用</h3>
+            <p>一个数据库主备对、一个 VIP 和一个 etcd 跨 2 个站点工作，不需要 Kubernetes。测试使用 250 ms 延迟和 1.5% 丢包，丢失的已确认写入为 0。</p>
           </li>
           <li class="card" data-reveal data-reveal-delay="2">
-            <h3 style="margin-top:0">Signed images</h3>
-            <p>The 22 images of the stable channel, a template and an ISO of each application, carry two signatures: one by the archive key and one by the images key.</p>
+            <h3 style="margin-top:0">签名的镜像</h3>
+            <p>稳定通道的 22 个镜像（每个应用一个模板和一个 ISO）都带有两个签名：一个由仓库密钥签名，一个由镜像密钥签名。</p>
           </li>
         </ul>
         <div class="actions" style="margin-top:1.5rem">
-          <a class="btn btn-primary" href="appliances.html">Appliances, tests and downloads</a>
-          <a class="btn btn-ghost" href="https://forum.proxmox.com/threads/186841/">Proxmox forum thread</a>
+          <a class="btn btn-primary" href="appliances.html">应用设备、测试和下载</a>
+          <a class="btn btn-ghost" href="https://forum.proxmox.com/threads/186841/">Proxmox 论坛帖子</a>
         </div>
-        <p class="compose-note">The source is on <a href="https://git.pop.coop/Keel-Linux">git.pop.coop</a>. The copy on <a href="https://github.com/Keel-Linux">GitHub</a> is a mirror. The <a href="community.html">community page</a> tells how to get an account, report a defect and contribute.</p>
+        <p class="compose-note">源代码在 <a href="https://git.pop.coop/Keel-Linux">git.pop.coop</a> 上。<a href="https://github.com/Keel-Linux">GitHub</a> 上的副本是镜像。<a href="community.html">社区页面</a>说明如何获取账户、报告缺陷和参与贡献。</p>
       </div>
     </section>
 
     <section class="section" id="news" aria-labelledby="news-title">
       <div class="wrap">
         <div class="section-head" data-reveal>
-          <span class="eyebrow">News</span>
-          <h2 id="news-title">Latest</h2>
+          <span class="eyebrow">新闻</span>
+          <h2 id="news-title">最新</h2>
         </div>
         <ul class="grid grid-2">
           <li class="card" data-reveal>
-            <p class="hint" style="margin:0"><time datetime="2026-12-03">3 December 2026</time></p>
-            <h3>Release 2026-12-03: 11 stable applications with admin access through WireGuard</h3>
-            <p>Release 2026-12-03 of the stable channel gives a new revision to the 11 applications: Keel Core 19.0-16, Web 19.0-16, LNMP 19.0-9, LNPP 19.0-12, PostgreSQL 19.0-12, MariaDB 19.0-14, Redis 19.0-15, Laravel 19.0-10, WordPress 19.0-24, Odoo 19.0-21 and ntfy 19.0-9. Each of the 22 images is signed. In each image, the administration services answer only on the Keel access network (decision 0098), and no public port serves Webmin. Keel Nextcloud 19.0-6 and Keel NodeBB 19.0-11 are in the testing channel. Before the release, each image passed the commissioning test on 2 sites.</p>
-            <p class="refs"><a href="start.html">Start here</a><a href="start.html#access">Admin access</a><a href="appliances.html">The images</a></p>
+            <p class="hint" style="margin:0"><time datetime="2026-12-03">2026 年 12 月 3 日</time></p>
+            <h3>发布版 2026-12-03：11 个稳定应用，通过 WireGuard 进行管理访问</h3>
+            <p>稳定通道的发布版 2026-12-03 为 11 个应用提供了新修订版：Keel Core 19.0-16、Web 19.0-16、LNMP 19.0-9、LNPP 19.0-12、PostgreSQL 19.0-12、MariaDB 19.0-14、Redis 19.0-15、Laravel 19.0-10、WordPress 19.0-24、Odoo 19.0-21 和 ntfy 19.0-9。22 个镜像都已签名。在每个镜像中，管理服务只在 Keel 访问网络上响应（决策 0098），没有公开端口提供 Webmin。Keel Nextcloud 19.0-6 和 Keel NodeBB 19.0-11 在测试通道中。发布之前，每个镜像都在 2 个站点上通过了验收测试。</p>
+            <p class="refs"><a href="start.html">从这里开始</a><a href="start.html#access">管理访问</a><a href="appliances.html">镜像</a></p>
           </li>
           <li class="card" data-reveal data-reveal-delay="1">
-            <p class="hint" style="margin:0"><time datetime="2026-11-13">13 November 2026</time></p>
-            <h3>Release 2026-11-12: a correction of the Coraza WAF in 7 images</h3>
-            <p>Release 2026-11-12 of the stable channel gives a new revision to the 7 images that hold the Coraza WAF: Keel Web 19.0-14, Keel LNMP 19.0-7, Keel LNPP 19.0-10, Keel Laravel 19.0-8, Keel WordPress 19.0-22, Keel Odoo 19.0-19 and Keel ntfy 19.0-7. Each one holds keel-overlay-coraza 0.1.5, which corrects the inspection of a request body that has no Content-Type. Before the release, each image passed the commissioning test again on 2 sites, BR1 and BR2. A node that runs an earlier image gets the correction with <code>apt upgrade</code>.</p>
+            <p class="hint" style="margin:0"><time datetime="2026-11-13">2026 年 11 月 13 日</time></p>
+            <h3>发布版 2026-11-12：7 个镜像中 Coraza WAF 的修正</h3>
+            <p>稳定通道的发布版 2026-11-12 为包含 Coraza WAF 的 7 个镜像提供了新修订版：Keel Web 19.0-14、Keel LNMP 19.0-7、Keel LNPP 19.0-10、Keel Laravel 19.0-8、Keel WordPress 19.0-22、Keel Odoo 19.0-19 和 Keel ntfy 19.0-7。每个镜像都包含 keel-overlay-coraza 0.1.5，它修正了对没有 Content-Type 的请求体的检查。发布之前，每个镜像都在 2 个站点 BR1 和 BR2 上再次通过了验收测试。运行较早镜像的节点用 <code>apt upgrade</code> 获得该修正。</p>
             <p class="refs"><a href="appliances.html#web">Keel Web</a><a href="appliances.html#lnmp">Keel LNMP</a><a href="appliances.html#odoo">Keel Odoo</a></p>
           </li>
           <li class="card" data-reveal data-reveal-delay="1">
-            <p class="hint" style="margin:0"><time datetime="2026-11-10">10 November 2026</time></p>
-            <h3>Release 2026-11-11: MariaDB, Redis and ntfy, stable and signed</h3>
-            <p>Release 2026-11-11 of the stable channel adds Keel MariaDB 19.0-12, Keel Redis 19.0-13 and Keel ntfy 19.0-6. Each one is an LXC template for Proxmox VE and an ISO, and each of the 6 images is signed. The stable channel now holds 11 applications. Before the release, each image passed the commissioning test on 2 sites, BR1 and BR2.</p>
+            <p class="hint" style="margin:0"><time datetime="2026-11-10">2026 年 11 月 10 日</time></p>
+            <h3>发布版 2026-11-11：MariaDB、Redis 和 ntfy，稳定并已签名</h3>
+            <p>稳定通道的发布版 2026-11-11 新增 Keel MariaDB 19.0-12、Keel Redis 19.0-13 和 Keel ntfy 19.0-6。每个都是一个面向 Proxmox VE 的 LXC 模板和一个 ISO，6 个镜像都已签名。稳定通道现在有 11 个应用。发布之前，每个镜像都在 2 个站点 BR1 和 BR2 上通过了验收测试。</p>
             <p class="refs"><a href="appliances.html#mariadb">Keel MariaDB</a><a href="appliances.html#redis">Keel Redis</a><a href="appliances.html#ntfy">Keel ntfy</a></p>
           </li>
           <li class="card" data-reveal data-reveal-delay="1">
-            <p class="hint" style="margin:0"><time datetime="2026-11-10">10 November 2026</time></p>
-            <h3>Release 2026-11-10: 8 applications, stable and signed</h3>
-            <p>Release 2026-11-10 of the stable channel holds Core, Web, LNMP, LNPP, PostgreSQL, Laravel, WordPress and Odoo. Each application is an LXC template for Proxmox VE and an ISO, and each of the 16 images is signed. Before the release, each image passed the commissioning test on 2 sites, BR1 and BR2.</p>
-            <p class="refs"><a href="appliances.html#list">The images</a><a href="appliances.html#how-tested">How the images were tested</a><a href="appliances.html#get">Download</a></p>
+            <p class="hint" style="margin:0"><time datetime="2026-11-10">2026 年 11 月 10 日</time></p>
+            <h3>发布版 2026-11-10：8 个应用，稳定并已签名</h3>
+            <p>稳定通道的发布版 2026-11-10 包含 Core、Web、LNMP、LNPP、PostgreSQL、Laravel、WordPress 和 Odoo。每个应用都是一个面向 Proxmox VE 的 LXC 模板和一个 ISO，16 个镜像都已签名。发布之前，每个镜像都在 2 个站点 BR1 和 BR2 上通过了验收测试。</p>
+            <p class="refs"><a href="appliances.html#list">镜像</a><a href="appliances.html#how-tested">镜像如何测试</a><a href="appliances.html#get">下载</a></p>
           </li>
           <li class="card" data-reveal data-reveal-delay="1">
-            <p class="hint" style="margin:0"><time datetime="2026-11-04">4 November 2026</time></p>
-            <h3>keel 0.23.82 promoted to stable</h3>
-            <p>The core package reached the stable track after a real-node MariaDB pair test across BR1 and BR2 under 250&thinsp;ms netem. Six scenarios passed: write replication, primary crash (the replica stays read-only), full node failover with VIP takeover, primary return by GTID, semi-synchronous replication under delay, and manual failback. 0 acknowledged writes lost.</p>
-            <p class="refs"><a href="https://archive.keellinux.org/">Archive</a></p>
+            <p class="hint" style="margin:0"><time datetime="2026-11-04">2026 年 11 月 4 日</time></p>
+            <h3>keel 0.23.82 提升到稳定版</h3>
+            <p>该核心软件包在 BR1 和 BR2 之间、250&thinsp;ms netem 延迟下完成真实节点 MariaDB 主备对测试后，进入稳定轨道。六个场景全部通过：写入复制、主节点崩溃（副本保持只读）、带 VIP 接管的整节点故障切换、按 GTID 恢复主节点、延迟下的半同步复制，以及手动回切。丢失的已确认写入为 0。</p>
+            <p class="refs"><a href="https://archive.keellinux.org/">存档</a></p>
           </li>
         </ul>
       </div>
@@ -208,63 +208,63 @@
     <section class="section section-alt" id="what-changes" aria-labelledby="what-changes-title">
       <div class="wrap">
         <div class="section-head" data-reveal>
-          <span class="eyebrow">What changes</span>
-          <h2 id="what-changes-title">Six things an appliance should already do</h2>
-          <p class="lead">TurnKey appliances are excellent on day zero and built for one machine. Keel keeps the appliances and changes the model around them. Each point says how far it is built.</p>
+          <span class="eyebrow">有哪些变化</span>
+          <h2 id="what-changes-title">应用设备本应已经做到的六件事</h2>
+          <p class="lead">TurnKey 应用设备在第零天表现出色，且为单台机器而构建。Keel 保留这些应用设备，改变它们周围的模型。每一点都说明了构建到什么程度。</p>
         </div>
         <ul class="grid grid-3">
           <li class="card lift" data-reveal>
             <div class="card-top">
               <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7l8-4 8 4-8 4-8-4zm0 5l8 4 8-4M4 17l8 4 8-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
-              <span class="badge badge-decided">Decided</span>
+              <span class="badge badge-decided">已决定</span>
             </div>
-            <h3>Composed, not pre-cooked</h3>
-            <p>PostgreSQL, MariaDB, Redis, Nginx and the language runtimes are components of their own, each able to run alone or serve another appliance. An appliance is a manifest that names what it is built on. Apache is retired. nginx is the only web server, and LNMP and LNPP are the two base stacks.</p>
-            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/28">0023</a><a href="https://github.com/Keel-Linux/tracker/issues/41">0036</a><a href="https://github.com/Keel-Linux/tracker/issues/39">0041, the manifest</a></p>
+            <h3>组合而成，而不是预先做好</h3>
+            <p>PostgreSQL、MariaDB、Redis、Nginx 和各语言运行时都是独立的组件，每个都可以单独运行或为另一个应用设备服务。应用设备是一个清单，写明它基于什么构建。Apache 已退役。nginx 是唯一的 Web 服务器，LNMP 和 LNPP 是两个基础栈。</p>
+            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/28">0023</a><a href="https://github.com/Keel-Linux/tracker/issues/41">0036</a><a href="https://github.com/Keel-Linux/tracker/issues/39">0041，清单</a></p>
           </li>
           <li class="card lift" data-reveal data-reveal-delay="1">
             <div class="card-top">
               <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="19" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7.2 6h9.6M6 8l5 8m7-8-5 8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>
-              <span class="badge badge-partial">Partly built</span>
+              <span class="badge badge-partial">部分已构建</span>
             </div>
-            <h3>The mesh is built in</h3>
-            <p>WireGuard ships in Keel Core, so every appliance can join a mesh, even alone. Tunnels are opened from the inside out, so a node behind NAT needs only outbound UDP. Native IPv6 goes direct, <code>2001:db8:a::10</code> to <code>2001:db8:b::10</code>; IPv4-only nodes enter through a rendezvous point that translates.</p>
-            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/29">0024</a><a href="cloud.html#mesh">How the mesh works</a></p>
+            <h3>网状网络是内置的</h3>
+            <p>WireGuard 包含在 Keel Core 中，因此每个应用设备即使单独运行也可以加入网状网络。隧道从内向外打开，因此 NAT 后面的节点只需要出站 UDP。原生 IPv6 直接连接，从 <code>2001:db8:a::10</code> 到 <code>2001:db8:b::10</code>；纯 IPv4 节点通过一个做地址转换的汇合点进入。</p>
+            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/29">0024</a><a href="cloud.html#mesh">网状网络如何工作</a></p>
           </li>
           <li class="card lift" data-reveal data-reveal-delay="2">
             <div class="card-top">
               <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-              <span class="badge badge-partial">Partly built</span>
+              <span class="badge badge-partial">部分已构建</span>
             </div>
-            <h3>Secure by default</h3>
-            <p>Layers are exported with no host keys, certificates or machine-id, and each machine makes its own at first boot. CrowdSec ships in Core; Keel Web adds a WAF and Anubis. Every listening port is declared loopback, mesh or public, and the firewall is derived from that.</p>
-            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/34">0029</a><a href="https://github.com/Keel-Linux/tracker/issues/35">0030</a><a href="security.html">Security in detail</a></p>
+            <h3>默认安全</h3>
+            <p>导出的层不带主机密钥、证书或 machine-id，每台机器在首次启动时生成自己的。CrowdSec 包含在 Core 中；Keel Web 增加了 WAF 和 Anubis。每个监听端口都声明为 loopback、mesh 或 public，防火墙由此生成。</p>
+            <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/34">0029</a><a href="https://github.com/Keel-Linux/tracker/issues/35">0030</a><a href="security.html">安全详情</a></p>
           </li>
           <li class="card lift" data-reveal>
             <div class="card-top">
               <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="13" y="4" width="8" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="8" y="14" width="8" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 10v2h10v-2m-5 2v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>
-              <span class="badge badge-partial">Partly built</span>
+              <span class="badge badge-partial">部分已构建</span>
             </div>
-            <h3>A real cloud, not a single box</h3>
-            <p>A primary and a hot standby, the standby seeded from the primary and kept read-only. Failover is the operator's call, and automatic failback after full catch-up is a goal. Directories replicate over the mesh, and an etcd registry records every node and its site.</p>
+            <h3>真正的云，而不是一台单独的机器</h3>
+            <p>一个主节点和一个热备节点，备用节点从主节点获取初始数据并保持只读。故障切换由操作员决定，完全追上后的自动回切是一个目标。目录通过网状网络复制，etcd 注册表记录每个节点及其站点。</p>
             <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/36">0031</a><a href="https://github.com/Keel-Linux/tracker/issues/37">0032</a><a href="https://github.com/Keel-Linux/tracker/issues/30">0025</a></p>
           </li>
           <li class="card lift" data-reveal data-reveal-delay="1">
             <div class="card-top">
               <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3v4h4M9 12h6M9 16h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-              <span class="badge badge-live">Working today</span>
+              <span class="badge badge-live">现已可用</span>
             </div>
-            <h3>One file is the truth</h3>
-            <p>A YAML instance spec declares the machine: its name, IPv6 network, certificates, users, database role and monitoring. <code>keel inspect</code> writes it from a running machine, <code>keel diff</code> shows drift field by field, and <code>keel spec apply</code> converges. Re-applying changes nothing.</p>
+            <h3>一个文件就是事实</h3>
+            <p>一个 YAML 实例规范声明机器：它的名称、IPv6 网络、证书、用户、数据库角色和监控。<code>keel inspect</code> 从运行中的机器写出它，<code>keel diff</code> 逐字段显示偏差，<code>keel spec apply</code> 使机器收敛。再次应用不会改变任何东西。</p>
             <p class="refs"><a href="https://github.com/Keel-Linux/keel">keel</a><a href="https://github.com/Keel-Linux/tracker/issues/32">0027</a></p>
           </li>
           <li class="card lift" data-reveal data-reveal-delay="2">
             <div class="card-top">
               <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v11m-4-4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 15v4h16v-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
-              <span class="badge badge-decided">Decided</span>
+              <span class="badge badge-decided">已决定</span>
             </div>
-            <h3>Upgraded with apt, backed up off-site</h3>
-            <p>Everything Keel installs becomes a <code>.deb</code> in the Keel repository, on a stable or a testing track declared in the YAML. A database primary hands over before it upgrades. Backups go to a Keel Backup appliance in another site, and restores are tested on a schedule.</p>
+            <h3>用 apt 升级，异地备份</h3>
+            <p>Keel 安装的一切都成为 Keel 软件仓库中的 <code>.deb</code>，位于 YAML 中声明的 stable 或 testing 轨道上。数据库主节点在升级前先交出角色。备份发送到另一站点的 Keel Backup 应用设备，并按计划测试恢复。</p>
             <p class="refs"><a href="https://github.com/Keel-Linux/tracker/issues/44">0039</a><a href="https://github.com/Keel-Linux/tracker/issues/42">0037</a><a href="https://github.com/Keel-Linux/tracker/issues/43">0038</a></p>
           </li>
         </ul>
@@ -274,117 +274,117 @@
     <section class="section" id="composition" aria-labelledby="composition-title">
       <div class="wrap">
         <div class="section-head" data-reveal>
-          <span class="eyebrow">Composition</span>
-          <h2 id="composition-title">Small components, joined by the mesh</h2>
-          <p class="lead">An application sits on a runtime, the runtime on Keel Web, and Keel Web on Keel Core. The data services stand beside the stack as appliances of their own, and the WireGuard mesh joins them.</p>
+          <span class="eyebrow">组合</span>
+          <h2 id="composition-title">小组件，由网状网络连接</h2>
+          <p class="lead">应用位于运行时之上，运行时位于 Keel Web 之上，Keel Web 位于 Keel Core 之上。数据服务作为独立的应用设备位于栈的旁边，由 WireGuard 网状网络把它们连接起来。</p>
         </div>
         <div class="compose" data-reveal>
           <div>
-            <p class="stack-title" id="stack-label">An appliance, top to bottom</p>
+            <p class="stack-title" id="stack-label">一个应用设备，从上到下</p>
             <ul class="stack" aria-labelledby="stack-label">
-              <li class="layer layer-app"><strong>Application</strong><span>Laravel, WordPress and Odoo in release 2026-11-10; Nextcloud and Mastodon planned</span><em>stable</em></li>
-              <li class="layer layer-runtime"><strong>Runtime</strong><span>LNMP (PHP-FPM) and LNPP (Python) in release 2026-11-10; Ruby, Node.js and Go planned</span><em>stable</em></li>
-              <li class="layer layer-web"><strong>Keel Web</strong><span>Nginx, the Coraza WAF and Anubis</span><em>focus now</em></li>
-              <li class="layer layer-core"><strong>Keel Core</strong><span>Debian 13, WireGuard, etcd, CrowdSec, the installer</span><em>focus now</em></li>
+              <li class="layer layer-app"><strong>应用</strong><span>Laravel、WordPress 和 Odoo 在发布版 2026-11-10 中；Nextcloud 和 Mastodon 在计划中</span><em>稳定</em></li>
+              <li class="layer layer-runtime"><strong>运行时</strong><span>LNMP（PHP-FPM）和 LNPP（Python）在发布版 2026-11-10 中；Ruby、Node.js 和 Go 在计划中</span><em>稳定</em></li>
+              <li class="layer layer-web"><strong>Keel Web</strong><span>Nginx、Coraza WAF 和 Anubis</span><em>当前重点</em></li>
+              <li class="layer layer-core"><strong>Keel Core</strong><span>Debian 13、WireGuard、etcd、CrowdSec、安装程序</span><em>当前重点</em></li>
             </ul>
           </div>
-          <div class="mesh-link" aria-hidden="true"><i class="flow"></i><i class="flow two"></i><span>WireGuard<br>mesh</span></div>
+          <div class="mesh-link" aria-hidden="true"><i class="flow"></i><i class="flow two"></i><span>WireGuard<br>网状网络</span></div>
           <div>
-            <p class="services-title" id="services-label">Data services, beside it</p>
+            <p class="services-title" id="services-label">数据服务，位于旁边</p>
             <ul class="services" aria-labelledby="services-label">
-              <li class="layer service"><strong>PostgreSQL, MariaDB</strong><span>a primary and a hot standby</span></li>
-              <li class="layer service"><strong>Redis</strong><span>sessions, queues and caches</span></li>
-              <li class="layer service"><strong>Search</strong><span>derived data, rebuilt when a node joins</span></li>
-              <li class="layer service"><strong>Object storage</strong><span>Garage, for media, attachments and backups</span></li>
+              <li class="layer service"><strong>PostgreSQL、MariaDB</strong><span>一个主节点和一个热备节点</span></li>
+              <li class="layer service"><strong>Redis</strong><span>会话、队列和缓存</span></li>
+              <li class="layer service"><strong>搜索</strong><span>派生数据，节点加入时重建</span></li>
+              <li class="layer service"><strong>对象存储</strong><span>Garage，用于媒体、附件和备份</span></li>
             </ul>
           </div>
         </div>
-        <p class="compose-note">In a simple installation the data services are embedded on the same machine. In an advanced one they are appliances of their own, found on the mesh. <a href="architecture.html#composition">The composition in detail</a>.</p>
+        <p class="compose-note">在 simple 安装中，数据服务内嵌在同一台机器上。在高级安装中，它们是独立的应用设备，在网状网络上被发现。<a href="architecture.html#composition">组合详情</a>。</p>
       </div>
     </section>
 
     <section class="section section-alt" id="modes" aria-labelledby="modes-title">
       <div class="wrap">
         <div class="section-head" data-reveal>
-          <span class="eyebrow">Installation modes</span>
-          <h2 id="modes-title">One image, three ways to install it</h2>
-          <p class="lead">The image is the same in every mode; the mode chosen at first boot decides what runs. <span class="badge badge-decided">Decided, 0028</span></p>
+          <span class="eyebrow">安装模式</span>
+          <h2 id="modes-title">一个镜像，三种安装方式</h2>
+          <p class="lead">镜像在每种模式下都相同；首次启动时选择的模式决定运行什么。<span class="badge badge-decided">已决定，0028</span></p>
         </div>
         <ul class="grid grid-3">
           <li class="card mode" data-reveal>
             <p class="nodes" aria-hidden="true"><span class="node primary">LXC</span></p>
-            <h3>Simple</h3>
+            <h3>simple</h3>
             <ul>
-              <li>Everything in one LXC</li>
-              <li>No mesh and no etcd</li>
-              <li>CrowdSec installed and disabled</li>
-              <li>Keel Web is Nginx only</li>
+              <li>全部在一个 LXC 中</li>
+              <li>没有网状网络，没有 etcd</li>
+              <li>CrowdSec 已安装但禁用</li>
+              <li>Keel Web 只有 Nginx</li>
             </ul>
           </li>
           <li class="card mode" data-reveal data-reveal-delay="1">
-            <p class="nodes" aria-hidden="true"><span class="node primary">primary</span><span class="node">standby</span></p>
-            <h3>Advanced, cloud simple</h3>
+            <p class="nodes" aria-hidden="true"><span class="node primary">主节点</span><span class="node">备用节点</span></p>
+            <h3>高级安装，cloud simple</h3>
             <ul>
-              <li>The database replicated from a primary to a standby</li>
-              <li>The application's files in a single LXC</li>
-              <li>The primary hands the standby its key, password and WireGuard endpoint</li>
-              <li>Two nodes cannot elect, so failover is by hand</li>
+              <li>数据库从主节点复制到备用节点</li>
+              <li>应用的文件在单个 LXC 中</li>
+              <li>主节点把它的密钥、密码和 WireGuard 端点交给备用节点</li>
+              <li>两个节点无法选举，因此故障切换需手动进行</li>
             </ul>
           </li>
           <li class="card mode" data-reveal data-reveal-delay="2">
-            <p class="nodes" aria-hidden="true"><span class="node primary">node</span><span class="node">node</span><span class="node voter">arbiter</span></p>
-            <h3>Advanced, cloud advanced</h3>
+            <p class="nodes" aria-hidden="true"><span class="node primary">节点</span><span class="node">节点</span><span class="node voter">仲裁节点</span></p>
+            <h3>高级安装，cloud advanced</h3>
             <ul>
-              <li>Three LXC at least, with an etcd quorum</li>
-              <li>Directory replication over the mesh</li>
-              <li>Three sites, or two plus an external arbiter</li>
-              <li>Later nodes install by discovery, not by typing</li>
+              <li>至少三个 LXC，带 etcd 法定人数</li>
+              <li>通过网状网络复制目录</li>
+              <li>三个站点，或两个站点加一个外部仲裁节点</li>
+              <li>后续节点通过发现安装，不需要手动输入</li>
             </ul>
           </li>
         </ul>
-        <p class="compose-note"><a href="cloud.html#modes">Installation modes and replication in detail</a>.</p>
+        <p class="compose-note"><a href="cloud.html#modes">安装模式和复制详情</a>。</p>
       </div>
     </section>
 
     <section class="section" id="security" aria-labelledby="security-title">
       <div class="wrap">
         <div class="section-head" data-reveal>
-          <span class="eyebrow">Security</span>
-          <h2 id="security-title">Three gates before the application</h2>
-          <p class="lead">In an advanced installation, a request meets CrowdSec first, then Nginx with the WAF inline, then Anubis, and only then the application. <span class="badge badge-decided">Decided, 0030</span></p>
+          <span class="eyebrow">安全</span>
+          <h2 id="security-title">到达应用之前的三道关卡</h2>
+          <p class="lead">在高级安装中，请求先经过 CrowdSec，然后是内联 WAF 的 Nginx，再是 Anubis，最后才到达应用。<span class="badge badge-decided">已决定，0030</span></p>
         </div>
         <figure class="pipeline" data-module="pipeline" data-src="../assets/js/pipeline.js?v=2026120401" style="margin:0" data-reveal>
           <div class="pipeline-stage"><canvas aria-hidden="true"></canvas></div>
           <ol class="pipeline-steps">
-            <li><strong>Internet</strong>A request arrives, over IPv6 first.</li>
-            <li><strong>CrowdSec</strong>Bans known bad addresses before anything else runs.</li>
-            <li><strong>Nginx + WAF</strong>Terminates TLS, serves static files and runs Coraza with the OWASP Core Rule Set.</li>
-            <li><strong>Anubis</strong>Proof of work, behind Nginx and never at the edge. Search crawlers are exempt.</li>
-            <li><strong>Application</strong>Only what passed the gates reaches it.</li>
+            <li><strong>互联网</strong>请求到达，优先通过 IPv6。</li>
+            <li><strong>CrowdSec</strong>在其他任何东西运行之前，封禁已知的恶意地址。</li>
+            <li><strong>Nginx + WAF</strong>终止 TLS，提供静态文件，并运行带 OWASP 核心规则集的 Coraza。</li>
+            <li><strong>Anubis</strong>工作量证明，位于 Nginx 后面，从不在网络边缘。搜索引擎爬虫不受限制。</li>
+            <li><strong>应用</strong>只有通过关卡的请求才能到达它。</li>
           </ol>
           <figcaption class="pipeline-foot">
-            <span><i class="ban" aria-hidden="true"></i>banned by CrowdSec</span>
-            <span><i class="waf" aria-hidden="true"></i>refused by the WAF</span>
-            <span><i class="pow" aria-hidden="true"></i>challenged by Anubis</span>
-            <span><i class="ok" aria-hidden="true"></i>exempt crawler</span>
-            <span>In a simple installation Keel Web is Nginx only and CrowdSec is off.</span>
+            <span><i class="ban" aria-hidden="true"></i>被 CrowdSec 封禁</span>
+            <span><i class="waf" aria-hidden="true"></i>被 WAF 拒绝</span>
+            <span><i class="pow" aria-hidden="true"></i>被 Anubis 质询</span>
+            <span><i class="ok" aria-hidden="true"></i>豁免的爬虫</span>
+            <span>在 simple 安装中，Keel Web 只有 Nginx，CrowdSec 处于关闭状态。</span>
           </figcaption>
         </figure>
-        <p class="compose-note"><a href="security.html">Keys, the pipeline, exposure classes and what each mode enables</a>.</p>
+        <p class="compose-note"><a href="security.html">密钥、流水线、暴露类别以及每种模式启用的内容</a>。</p>
       </div>
     </section>
 
     <section class="section section-alt" id="declarative" aria-labelledby="declarative-title">
       <div class="wrap split">
         <div data-reveal>
-          <span class="eyebrow">Declarative</span>
-          <h2 id="declarative-title">Declared in one file, converged by one command</h2>
-          <p class="lead">The instance spec, <code>/etc/keel/instance.yaml</code>, is the machine written down. Keel reads the machine into it, compares the two and converges the machine to it.</p>
+          <span class="eyebrow">声明式</span>
+          <h2 id="declarative-title">在一个文件中声明，由一条命令收敛</h2>
+          <p class="lead">实例规范 <code>/etc/keel/instance.yaml</code> 是写下来的机器。Keel 把机器读入其中，比较两者，并使机器收敛到它。</p>
           <ul class="checks">
-            <li><strong>Inspect.</strong> Write a spec from a running machine, every field with its source, secrets never read.</li>
-            <li><strong>Diff.</strong> Report drift field by field: same, drift, unknown or not declared.</li>
-            <li><strong>Apply.</strong> Converge only what differs. A second run changes nothing.</li>
-            <li><strong>Emit.</strong> Every installation will write its complete YAML, defaults included, so one answer file replays many installations. <span class="badge badge-decided">Decided, 0027</span></li>
+            <li><strong>Inspect。</strong>从运行中的机器写出规范，每个字段都附有来源，从不读取密钥。</li>
+            <li><strong>Diff。</strong>逐字段报告偏差：相同、偏差、未知或未声明。</li>
+            <li><strong>Apply。</strong>只收敛有差异的部分。第二次运行不会改变任何东西。</li>
+            <li><strong>Emit。</strong>每次安装都将写出完整的 YAML，包括默认值，因此一个应答文件可以重放多次安装。<span class="badge badge-decided">已决定，0027</span></li>
           </ul>
         </div>
         <div data-reveal data-reveal-delay="1">
@@ -392,9 +392,9 @@
             <div class="panel-bar">
               <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span>root@blog: ~</span>
-              <span class="terminal-tools"><button type="button" data-replay hidden>Replay</button></span>
+              <span class="terminal-tools"><button type="button" data-replay hidden>重放</button></span>
             </div>
-<pre tabindex="0" aria-label="A keel session: inspect the machine, declare a name, find the drift, apply it, and diff clean"><span data-line="cmd"><span class="prompt">$ </span><span class="cmd">keel inspect --output /etc/keel/instance.yaml</span>
+<pre tabindex="0" aria-label="一个 keel 会话：检查机器，声明名称，发现偏差，应用，然后 diff 结果干净"><span data-line="cmd"><span class="prompt">$ </span><span class="cmd">keel inspect --output /etc/keel/instance.yaml</span>
 </span><span data-line="out" class="same">instance.hostname: blog (from /etc/hostname)
 </span><span data-line="out" class="same">instance.fqdn: shop.example.org (from /etc/hosts)
 </span><span data-line="out" class="same">network.interfaces.eth0.ipv6: static 2001:db8:1::10/64 gateway fe80::1
@@ -414,7 +414,7 @@
 </span><span data-line="out" class="done">diff: 13 same, 0 drift, 0 unknown, 1 not declared, 2 not compared; no drift
 </span></pre>
           </div>
-          <p class="hint">Commands and output lines as the <a href="https://github.com/Keel-Linux/keel">keel documentation</a> gives them; the session is abridged.</p>
+          <p class="hint">命令和输出行取自 <a href="https://github.com/Keel-Linux/keel">keel 文档</a>；会话有删节。</p>
         </div>
       </div>
     </section>
@@ -422,26 +422,26 @@
     <section class="section" id="how-it-is-built" aria-labelledby="how-title">
       <div class="wrap split">
         <div data-reveal>
-          <span class="eyebrow">How it is built</span>
-          <h2 id="how-title">Signed, content-addressed layers</h2>
-          <p class="lead">Every appliance is assembled from read-only layers. Each is a deterministic tarball with a sha256, listed in a plain-text layer manifest that is signed by the project key and tied to a git commit.</p>
+          <span class="eyebrow">如何构建</span>
+          <h2 id="how-title">签名的、按内容寻址的层</h2>
+          <p class="lead">每个应用设备都由只读层组装而成。每层是一个带 sha256 的确定性 tar 包，列在一个纯文本的层清单中，该清单由项目密钥签名，并与一个 git 提交绑定。</p>
           <ul class="checks">
-            <li><strong>Reproducible.</strong> The same commit and the same manifest give the same bytes.</li>
-            <li><strong>Incremental.</strong> An update downloads only the layer that changed: a new WordPress release is the app layer, not the base.</li>
-            <li><strong>Verified.</strong> <code>keel pull</code> checks every digest, and <code>keel verify</code> checks installed layers against their manifests.</li>
+            <li><strong>可重现。</strong>同一提交和同一清单产生相同的字节。</li>
+            <li><strong>增量。</strong>更新只下载发生变化的层：新的 WordPress 版本只是应用层，不是基础层。</li>
+            <li><strong>经过校验。</strong><code>keel pull</code> 校验每个摘要，<code>keel verify</code> 根据清单校验已安装的层。</li>
           </ul>
         </div>
         <div class="card" data-reveal data-reveal-delay="1">
-          <h3 style="margin-top:0">Measured on the build host</h3>
-          <p class="hint">Unmodified TurnKey 19.0 recipes built as layers, before the composition redesign. One build host, one measurement each.</p>
-          <ul class="bars" aria-label="Layer sizes">
-            <li><p class="label"><span>Core layer</span><span>326 MB</span></p><span class="track"><span class="fill" style="--w:100%"></span></span></li>
-            <li><p class="label"><span>LAMP stack delta</span><span>80 MB</span></p><span class="track"><span class="fill" style="--w:24.5%"></span></span></li>
-            <li><p class="label"><span>WordPress app delta</span><span>133 MB</span></p><span class="track"><span class="fill" style="--w:40.8%"></span></span></li>
+          <h3 style="margin-top:0">在构建主机上测量</h3>
+          <p class="hint">在组合架构重新设计之前，把未修改的 TurnKey 19.0 配方构建为层。一台构建主机，每项测量一次。</p>
+          <ul class="bars" aria-label="层大小">
+            <li><p class="label"><span>Core 层</span><span>326 MB</span></p><span class="track"><span class="fill" style="--w:100%"></span></span></li>
+            <li><p class="label"><span>LAMP 栈增量</span><span>80 MB</span></p><span class="track"><span class="fill" style="--w:24.5%"></span></span></li>
+            <li><p class="label"><span>WordPress 应用增量</span><span>133 MB</span></p><span class="track"><span class="fill" style="--w:40.8%"></span></span></li>
           </ul>
-          <ul class="bars" aria-label="WordPress build time">
-            <li><p class="label"><span>WordPress, rebuilt on cached layers</span><span>69 s</span></p><span class="track"><span class="fill" style="--w:15.3%"></span></span></li>
-            <li><p class="label"><span>WordPress, built from scratch</span><span>451 s</span></p><span class="track"><span class="fill slow" style="--w:100%"></span></span></li>
+          <ul class="bars" aria-label="WordPress 构建时间">
+            <li><p class="label"><span>WordPress，在缓存的层上重建</span><span>69 秒</span></p><span class="track"><span class="fill" style="--w:15.3%"></span></span></li>
+            <li><p class="label"><span>WordPress，从头构建</span><span>451 秒</span></p><span class="track"><span class="fill slow" style="--w:100%"></span></span></li>
           </ul>
         </div>
       </div>
@@ -450,29 +450,29 @@
     <section class="section section-alt" id="standards" aria-labelledby="standards-title">
       <div class="wrap">
         <div class="section-head" data-reveal>
-          <span class="eyebrow">Standards</span>
-          <h2 id="standards-title">Rules every change follows</h2>
+          <span class="eyebrow">标准</span>
+          <h2 id="standards-title">每项更改都遵守的规则</h2>
         </div>
         <ul class="standards" data-reveal>
           <li>
-            <strong>90 percent test coverage minimum, 95 for project code</strong>
-            <p>Every change ships with tests. The forked repositories keep at least 90 percent coverage; code the project writes keeps 95 percent. The check is required on every pull request.</p>
+            <strong>测试覆盖率最低 90%，项目代码 95%</strong>
+            <p>每项更改都附带测试。派生的仓库至少保持 90% 的覆盖率；项目自己编写的代码保持 95%。每个拉取请求都必须通过该检查。</p>
           </li>
           <li>
-            <strong>IPv6 in every example</strong>
-            <p>Commands, defaults and configuration examples use IPv6 addresses, such as <code>[2001:db8:4b1::10]:22</code>. IPv4 is optional and never assumed.</p>
+            <strong>每个示例都使用 IPv6</strong>
+            <p>命令、默认值和配置示例都使用 IPv6 地址，例如 <code>[2001:db8:4b1::10]:22</code>。IPv4 是可选的，从不默认存在。</p>
           </li>
           <li>
-            <strong>English</strong>
-            <p>Commits, code comments, documentation and pull requests are written in English.</p>
+            <strong>英语</strong>
+            <p>提交、代码注释、文档和拉取请求都用英语编写。</p>
           </li>
           <li>
-            <strong>History is never rewritten</strong>
-            <p>Forks keep the upstream history and the upstream remote. No squashing, no force pushes, cherry-picks with attribution.</p>
+            <strong>从不改写历史</strong>
+            <p>派生仓库保留上游历史和上游远程仓库。不压缩提交，不强制推送，挑选提交时注明出处。</p>
           </li>
           <li>
-            <strong>System containers only</strong>
-            <p>Full init, journal, cron, SSH and filesystem-level backup. Tests run on LXC with native systemd against real databases. No other container model is involved.</p>
+            <strong>只使用系统容器</strong>
+            <p>完整的 init、日志、cron、SSH 和文件系统级备份。测试在 LXC 上用原生 systemd 针对真实数据库运行。不涉及其他容器模型。</p>
           </li>
         </ul>
       </div>
@@ -481,26 +481,26 @@
     <section class="section section-alt" id="status" aria-labelledby="status-title">
       <div class="wrap status-grid">
         <div data-reveal>
-          <span class="eyebrow">Status</span>
-          <h2 id="status-title">Published, and plain about it</h2>
-          <p>The stable channel holds 11 applications, from release 2026-12-03: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo and ntfy. Each application is an LXC template for Proxmox VE and an ISO. All 22 images are signed. Nextcloud and NodeBB are in the testing channel. The <a href="appliances.html">appliances page</a> lists every image and the test behind it.</p>
-          <p>Each image passed the commissioning test on 2 sites, BR1 and BR2, in every installation mode of the application.</p>
-          <p>Packages come from <a href="https://archive.keellinux.org/">archive.keellinux.org</a>, signed, on a testing track that everything reaches first and a stable track the maintainer promotes to.</p>
-          <p>Earlier failover tests, on earlier builds, cut or stopped one database node of a pair across 2 sites, including a full container shutdown, and lost no acknowledged write. A disconnected replica stays read-only until the primary returns or the VIP fails over.</p>
-          <p>The composition architecture on this site was decided on 30 September 2026. Where a point says <em>decided</em> or <em>goal</em>, it is on the roadmap and not yet in the code.</p>
+          <span class="eyebrow">状态</span>
+          <h2 id="status-title">已发布，并如实说明</h2>
+          <p>稳定通道有 11 个应用，来自发布版 2026-12-03：Core、Web、LNMP、LNPP、PostgreSQL、MariaDB、Redis、Laravel、WordPress、Odoo 和 ntfy。每个应用都是一个面向 Proxmox VE 的 LXC 模板和一个 ISO。22 个镜像全部已签名。Nextcloud 和 NodeBB 在测试通道中。<a href="appliances.html">应用设备页面</a>列出了每个镜像及其背后的测试。</p>
+          <p>每个镜像都在 2 个站点 BR1 和 BR2 上，以该应用的每种安装模式通过了验收测试。</p>
+          <p>软件包来自 <a href="https://archive.keellinux.org/">archive.keellinux.org</a>，已签名：所有软件包先进入 testing 轨道，再由维护者提升到 stable 轨道。</p>
+          <p>较早的故障切换测试在较早的构建上进行：在跨 2 个站点的主备对中切断或停止一个数据库节点，包括完全关闭容器，没有丢失任何已确认的写入。断开连接的副本保持只读，直到主节点恢复或 VIP 切换。</p>
+          <p>本网站上的组合架构于 2026 年 9 月 30 日决定。凡标为<em>已决定</em>或<em>目标</em>的内容，都在路线图上，尚未进入代码。</p>
           <div class="actions" style="margin-top:1.5rem">
-            <a class="btn btn-primary" href="roadmap.html">The roadmap, phase by phase</a>
+            <a class="btn btn-primary" href="roadmap.html">路线图，按阶段列出</a>
             <a class="btn btn-ghost" href="https://github.com/Keel-Linux/tracker/issues/46">tracker#46</a>
           </div>
         </div>
         <div data-reveal data-reveal-delay="1">
-          <h3>The focus now</h3>
+          <h3>当前重点</h3>
           <ol class="focus-list">
-            <li><span class="num">P4</span><div><strong>Laravel, WordPress and Odoo on nginx</strong><p>All 3 are in the stable channel, on LNMP and LNPP. Each one has the modes simple, cloud simple and cloud advanced.</p></div></li>
-            <li><span class="num">P5</span><div><strong>The mesh and the pair</strong><p>In the images of the stable channel, the first boot of a cloud node makes the mesh or joins it. The first node shows an invite line, and the next node joins with that line.</p></div></li>
-            <li><span class="num">P1</span><div><strong>Application releases</strong><p>Release 2026-12-03 gave a new revision to the 11 applications of the stable channel. Nextcloud and NodeBB are in the testing channel only.</p></div></li>
+            <li><span class="num">P4</span><div><strong>基于 nginx 的 Laravel、WordPress 和 Odoo</strong><p>这 3 个应用都在稳定通道中，基于 LNMP 和 LNPP。每个都有 simple、cloud simple 和 cloud advanced 模式。</p></div></li>
+            <li><span class="num">P5</span><div><strong>网状网络和主备对</strong><p>在稳定通道的镜像中，云节点的首次启动会创建或加入网状网络。第一个节点显示一个邀请行，下一个节点用该行加入。</p></div></li>
+            <li><span class="num">P1</span><div><strong>应用发布</strong><p>发布版 2026-12-03 为稳定通道的 11 个应用提供了新修订版。Nextcloud 和 NodeBB 只在测试通道中。</p></div></li>
           </ol>
-          <p class="hint" style="margin-top:1rem">Decisions: <a href="https://github.com/Keel-Linux/tracker/issues?q=is%3Aissue+ADR">0023 to 0040 on the tracker</a>, and <a href="https://github.com/Keel-Linux/tracker/issues/39">the manifest, tracker#39</a>.</p>
+          <p class="hint" style="margin-top:1rem">决策：<a href="https://github.com/Keel-Linux/tracker/issues?q=is%3Aissue+ADR">tracker 上的 0023 到 0040</a>，以及<a href="https://github.com/Keel-Linux/tracker/issues/39">清单，tracker#39</a>。</p>
         </div>
       </div>
     </section>
@@ -508,12 +508,12 @@
     <section class="section" aria-labelledby="cta-title">
       <div class="wrap">
         <div class="cta" data-reveal>
-          <h2 id="cta-title">Read how it fits together</h2>
-          <p>The architecture, the security model and the cloud are each on a page of their own, with every claim tied to the code or to a decision on the tracker.</p>
+          <h2 id="cta-title">了解各部分如何组合</h2>
+          <p>架构、安全模型和云各有单独的页面，每项说法都与代码或 tracker 上的决策相关联。</p>
           <div class="actions">
-            <a class="btn btn-primary" href="architecture.html">Architecture</a>
-            <a class="btn btn-ghost" href="security.html">Security</a>
-            <a class="btn btn-ghost" href="cloud.html">Cloud &amp; replication</a>
+            <a class="btn btn-primary" href="architecture.html">架构</a>
+            <a class="btn btn-ghost" href="security.html">安全</a>
+            <a class="btn btn-ghost" href="cloud.html">云 &amp; 复制</a>
           </div>
         </div>
       </div>
@@ -525,36 +525,36 @@
       <div class="footer-grid">
         <div>
           <a class="brand" href="index.html"><img src="../assets/keel-mark.svg" alt="" width="32" height="32"><span>Keel Linux</span></a>
-          <p>Composable, mesh-native appliances on Debian 13. IPv6-first and declarative. An independent fork of TurnKey Linux 19.</p>
+          <p>基于 Debian 13 的可组合、原生网状网络的应用设备。IPv6 优先，声明式。TurnKey Linux 19 的独立分支。</p>
         </div>
-        <nav aria-label="Site">
-          <h2>Site</h2>
+        <nav aria-label="网站">
+          <h2>网站</h2>
           <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="start.html">Start here</a></li>
-            <li><a href="appliances.html">Appliances</a></li>
-            <li><a href="architecture.html">Architecture</a></li>
-            <li><a href="security.html">Security</a></li>
-            <li><a href="cloud.html">Cloud &amp; replication</a></li>
-            <li><a href="packages.html">Packages and Debian</a></li>
-            <li><a href="community.html">Community</a></li>
-            <li><a href="roadmap.html">Roadmap</a></li>
-            <li><a href="guidelines.html">Guidelines</a></li>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="start.html">从这里开始</a></li>
+            <li><a href="appliances.html">应用设备</a></li>
+            <li><a href="architecture.html">架构</a></li>
+            <li><a href="security.html">安全</a></li>
+            <li><a href="cloud.html">云 &amp; 复制</a></li>
+            <li><a href="packages.html">软件包与 Debian</a></li>
+            <li><a href="community.html">社区</a></li>
+            <li><a href="roadmap.html">路线图</a></li>
+            <li><a href="guidelines.html">指南</a></li>
           </ul>
         </nav>
-        <nav aria-label="Source">
-          <h2>Source</h2>
+        <nav aria-label="源代码">
+          <h2>源代码</h2>
           <ul>
-            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop, the source</a></li>
-            <li><a href="https://github.com/keel-linux">github.com/keel-linux, the mirror</a></li>
-            <li><a href="https://forum.proxmox.com/threads/186841/">Proxmox forum thread</a></li>
-            <li><a href="https://github.com/Keel-Linux/keel">keel, the spec and the command</a></li>
-            <li><a href="https://github.com/Keel-Linux/tracker">The tracker</a></li>
-            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">Roadmap, tracker#46</a></li>
+            <li><a href="https://git.pop.coop/Keel-Linux">git.pop.coop，源代码</a></li>
+            <li><a href="https://github.com/keel-linux">github.com/keel-linux，镜像</a></li>
+            <li><a href="https://forum.proxmox.com/threads/186841/">Proxmox 论坛帖子</a></li>
+            <li><a href="https://github.com/Keel-Linux/keel">keel，规范与命令</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker">问题跟踪</a></li>
+            <li><a href="https://github.com/Keel-Linux/tracker/issues/46">路线图，tracker#46</a></li>
           </ul>
         </nav>
       </div>
-      <p class="legal">Keel Linux is compatible with TurnKey Linux appliances. TurnKey Linux is a trademark of its owners; Keel Linux is an independent project.</p>
+      <p class="legal">Keel Linux 与 TurnKey Linux 应用设备兼容。TurnKey Linux 是其所有者的商标；Keel Linux 是一个独立项目。</p>
     </div>
   </footer>
 </body>
