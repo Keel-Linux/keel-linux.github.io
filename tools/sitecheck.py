@@ -27,6 +27,10 @@ What is checked, and why each one is worth a failed build:
   - the copy names no commercial offer, customer or place, and has no em
     dash: the site describes the architecture of the project and nothing
     else, and the house style keeps to plain punctuation;
+  - no page and no PO file holds a mail address in plain text or a mailto:
+    link, because an address harvester reads the HTML: a page writes
+    "user [at] domain" in a span with class "email" and the two parts in
+    data-user and data-domain, and assets/js/site.js makes the link;
   - when the tree has a po/ directory: every language has every English
     page, the hreflang links of each page name every language and point
     both ways, an Arabic page is right to left, a language that is not
@@ -39,6 +43,7 @@ returns the findings, so every rule is tested without a filesystem.
 
 from __future__ import annotations
 
+import html
 import os
 import re
 import sys
@@ -93,6 +98,12 @@ FORBIDDEN_TERMS = (
     "brasília", "brasilia",
 )
 EM_DASH = "\u2014"
+# A mail address, as a harvester finds it in a page or a PO file after the
+# entities are decoded, and the scheme of a link that holds one
+MAIL_ADDRESS = re.compile(
+    r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}"
+)
+MAILTO = "mailto:"
 # Extensions that are pages rather than assets
 PAGE_SUFFIX = ".html"
 # meta tags whose content is a reference, not text: the social card is
@@ -280,6 +291,7 @@ def check(
                 )
             )
 
+    findings.extend(check_addresses(pages))
     if assets is not None:
         for asset in sorted(assets - referenced):
             findings.append(f"{asset}: no page references it")
@@ -320,6 +332,33 @@ def _check_copy(path: str, page: Page) -> list[str]:
     if EM_DASH in text:
         findings.append(f"{path}: the copy has an em dash")
     return findings
+
+
+def check_addresses(texts: dict[str, str]) -> list[str]:
+    """Findings for pages or PO files given as {path: text}: mail addresses
+
+    The whole text is read, markup and attributes too, because a harvester
+    reads the source and not the rendered page.
+    """
+    findings = []
+    for path, text in sorted(texts.items()):
+        plain = html.unescape(text)
+        if MAIL_ADDRESS.search(plain):
+            findings.append(f"{path}: a mail address in plain text")
+        if MAILTO in plain.lower():
+            findings.append(f"{path}: a mailto: link")
+    return findings
+
+
+def read_po_files(root: str) -> dict[str, str]:
+    """The text of each PO file and of the template in the po/ directory"""
+    directory = os.path.join(root, i18n.PO_DIR)
+    texts = {}
+    for name in sorted(os.listdir(directory)):
+        if name.endswith((".po", ".pot")):
+            with open(os.path.join(directory, name), encoding="utf-8") as fob:
+                texts[os.path.join(i18n.PO_DIR, name)] = fob.read()
+    return texts
 
 
 # url(...) and @import in a stylesheet, quoted or not
@@ -557,6 +596,7 @@ def main(argv: list[str]) -> int:
         states, reviewed = read_languages(root)
         findings += check_languages(pages, states, reviewed)
         findings += i18n.check_tree(root)
+        findings += check_addresses(read_po_files(root))
     for finding in findings:
         print(finding)
     print(

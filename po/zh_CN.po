@@ -49,7 +49,7 @@ msgstr "跳到正文"
 msgid "Keel Linux, home"
 msgstr "Keel Linux，首页"
 
-#: appliances.html:70 appliances.html:559 architecture.html:52 architecture.html:290 cloud.html:52 cloud.html:229 community.html:52 community.html:188 guidelines.html:52 guidelines.html:175 index.html:52 index.html:500 packages.html:52 packages.html:152 roadmap.html:52 roadmap.html:211 security.html:52 security.html:223 start.html:52 start.html:283 start.html:306
+#: appliances.html:70 appliances.html:559 architecture.html:52 architecture.html:290 cloud.html:52 cloud.html:229 community.html:52 community.html:188 guidelines.html:52 guidelines.html:175 index.html:52 index.html:500 packages.html:52 packages.html:152 roadmap.html:52 roadmap.html:212 security.html:52 security.html:223 start.html:52 start.html:283 start.html:306
 msgid "Keel Linux"
 msgstr "Keel Linux"
 
@@ -57,31 +57,31 @@ msgstr "Keel Linux"
 msgid "Main"
 msgstr "主菜单"
 
-#: appliances.html:74 appliances.html:566 architecture.html:56 architecture.html:297 cloud.html:56 cloud.html:236 community.html:56 community.html:195 guidelines.html:56 guidelines.html:182 index.html:56 index.html:87 index.html:151 index.html:507 packages.html:56 packages.html:159 roadmap.html:56 roadmap.html:218 security.html:56 security.html:230 start.html:56 start.html:78 start.html:313
+#: appliances.html:74 appliances.html:566 architecture.html:56 architecture.html:297 cloud.html:56 cloud.html:236 community.html:56 community.html:195 guidelines.html:56 guidelines.html:182 index.html:56 index.html:87 index.html:151 index.html:507 packages.html:56 packages.html:159 roadmap.html:56 roadmap.html:219 security.html:56 security.html:230 start.html:56 start.html:78 start.html:313
 msgid "Start here"
 msgstr "从这里开始"
 
-#: appliances.html:75 appliances.html:96 appliances.html:567 architecture.html:57 architecture.html:91 architecture.html:153 architecture.html:298 cloud.html:57 cloud.html:237 community.html:57 community.html:196 guidelines.html:57 guidelines.html:183 index.html:57 index.html:508 packages.html:57 packages.html:160 roadmap.html:57 roadmap.html:219 security.html:57 security.html:231 start.html:57 start.html:314
+#: appliances.html:75 appliances.html:96 appliances.html:567 architecture.html:57 architecture.html:91 architecture.html:153 architecture.html:298 cloud.html:57 cloud.html:237 community.html:57 community.html:196 guidelines.html:57 guidelines.html:183 index.html:57 index.html:508 packages.html:57 packages.html:160 roadmap.html:57 roadmap.html:220 security.html:57 security.html:231 start.html:57 start.html:314
 msgid "Appliances"
 msgstr "应用设备"
 
-#: appliances.html:76 appliances.html:568 architecture.html:58 architecture.html:78 architecture.html:299 cloud.html:58 cloud.html:238 community.html:58 community.html:197 guidelines.html:58 guidelines.html:184 index.html:58 index.html:487 index.html:509 packages.html:58 packages.html:161 roadmap.html:58 roadmap.html:220 security.html:58 security.html:232 start.html:58 start.html:315
+#: appliances.html:76 appliances.html:568 architecture.html:58 architecture.html:78 architecture.html:299 cloud.html:58 cloud.html:238 community.html:58 community.html:197 guidelines.html:58 guidelines.html:184 index.html:58 index.html:487 index.html:509 packages.html:58 packages.html:161 roadmap.html:58 roadmap.html:221 security.html:58 security.html:232 start.html:58 start.html:315
 msgid "Architecture"
 msgstr "架构"
 
-#: appliances.html:77 appliances.html:569 architecture.html:59 architecture.html:300 cloud.html:59 cloud.html:239 community.html:59 community.html:198 guidelines.html:59 guidelines.html:185 index.html:59 index.html:325 index.html:488 index.html:510 packages.html:59 packages.html:162 roadmap.html:59 roadmap.html:221 security.html:59 security.html:78 security.html:233 start.html:59 start.html:316
+#: appliances.html:77 appliances.html:569 architecture.html:59 architecture.html:300 cloud.html:59 cloud.html:239 community.html:59 community.html:198 guidelines.html:59 guidelines.html:185 index.html:59 index.html:325 index.html:488 index.html:510 packages.html:59 packages.html:162 roadmap.html:59 roadmap.html:222 security.html:59 security.html:78 security.html:233 start.html:59 start.html:316
 msgid "Security"
 msgstr "安全"
 
-#: appliances.html:78 appliances.html:570 architecture.html:60 architecture.html:301 cloud.html:60 cloud.html:78 cloud.html:240 community.html:60 community.html:199 guidelines.html:60 guidelines.html:186 index.html:60 index.html:489 index.html:511 packages.html:60 packages.html:163 roadmap.html:60 roadmap.html:222 security.html:60 security.html:234 start.html:60 start.html:317
+#: appliances.html:78 appliances.html:570 architecture.html:60 architecture.html:301 cloud.html:60 cloud.html:78 cloud.html:240 community.html:60 community.html:199 guidelines.html:60 guidelines.html:186 index.html:60 index.html:489 index.html:511 packages.html:60 packages.html:163 roadmap.html:60 roadmap.html:223 security.html:60 security.html:234 start.html:60 start.html:317
 msgid "Cloud &amp; replication"
 msgstr "云 &amp; 复制"
 
-#: appliances.html:79 appliances.html:573 architecture.html:61 architecture.html:304 cloud.html:61 cloud.html:243 community.html:61 community.html:202 guidelines.html:61 guidelines.html:189 index.html:61 index.html:514 packages.html:61 packages.html:166 roadmap.html:61 roadmap.html:78 roadmap.html:225 security.html:61 security.html:237 start.html:61 start.html:320
+#: appliances.html:79 appliances.html:573 architecture.html:61 architecture.html:304 cloud.html:61 cloud.html:243 community.html:61 community.html:202 guidelines.html:61 guidelines.html:189 index.html:61 index.html:514 packages.html:61 packages.html:166 roadmap.html:61 roadmap.html:78 roadmap.html:226 security.html:61 security.html:237 start.html:61 start.html:320
 msgid "Roadmap"
 msgstr "路线图"
 
-#: appliances.html:80 appliances.html:572 architecture.html:62 architecture.html:303 cloud.html:62 cloud.html:242 community.html:62 community.html:78 community.html:201 guidelines.html:62 guidelines.html:188 index.html:62 index.html:513 packages.html:62 packages.html:165 roadmap.html:62 roadmap.html:224 security.html:62 security.html:236 start.html:62 start.html:319
+#: appliances.html:80 appliances.html:572 architecture.html:62 architecture.html:303 cloud.html:62 cloud.html:242 community.html:62 community.html:78 community.html:201 guidelines.html:62 guidelines.html:188 index.html:62 index.html:513 packages.html:62 packages.html:165 roadmap.html:62 roadmap.html:225 security.html:62 security.html:236 start.html:62 start.html:319
 msgid "Community"
 msgstr "社区"
 
@@ -1053,7 +1053,7 @@ msgstr "测试镜像并告诉我们"
 msgid "Open an issue or a pull request on <a href=\"https://git.pop.coop/Keel-Linux\">git.pop.coop</a>, or on <a href=\"https://github.com/Keel-Linux\">GitHub</a>. A bridge copies issues, comments and pull requests between the two. You can also write in the <a href=\"https://forum.proxmox.com/threads/186841/\">Proxmox forum thread</a>."
 msgstr "在 <a href=\"https://git.pop.coop/Keel-Linux\">git.pop.coop</a> 或 <a href=\"https://github.com/Keel-Linux\">GitHub</a> 上提交 issue 或拉取请求。一个桥接程序会在两者之间复制 issue、评论和拉取请求。您也可以在 <a href=\"https://forum.proxmox.com/threads/186841/\">Proxmox 论坛帖子</a>中留言。"
 
-#: appliances.html:547 appliances.html:582 architecture.html:313 cloud.html:252 community.html:211 guidelines.html:198 index.html:134 index.html:523 packages.html:175 roadmap.html:234 security.html:246 start.html:329
+#: appliances.html:547 appliances.html:582 architecture.html:313 cloud.html:252 community.html:211 guidelines.html:198 index.html:134 index.html:523 packages.html:175 roadmap.html:235 security.html:246 start.html:329
 msgid "Proxmox forum thread"
 msgstr "Proxmox 论坛帖子"
 
@@ -1061,51 +1061,51 @@ msgstr "Proxmox 论坛帖子"
 msgid "News"
 msgstr "新闻"
 
-#: appliances.html:560 architecture.html:291 cloud.html:230 community.html:189 guidelines.html:176 index.html:501 packages.html:153 roadmap.html:212 security.html:224 start.html:307
+#: appliances.html:560 architecture.html:291 cloud.html:230 community.html:189 guidelines.html:176 index.html:501 packages.html:153 roadmap.html:213 security.html:224 start.html:307
 msgid "Composable, mesh-native appliances on Debian 13. IPv6-first and declarative. An independent fork of TurnKey Linux 19."
 msgstr "基于 Debian 13 的可组合、原生网状网络的应用设备。IPv6 优先，声明式。TurnKey Linux 19 的独立分支。"
 
-#: appliances.html:562 appliances.html:563 architecture.html:293 architecture.html:294 cloud.html:232 cloud.html:233 community.html:191 community.html:192 guidelines.html:178 guidelines.html:179 index.html:503 index.html:504 packages.html:155 packages.html:156 roadmap.html:214 roadmap.html:215 security.html:226 security.html:227 start.html:309 start.html:310
+#: appliances.html:562 appliances.html:563 architecture.html:293 architecture.html:294 cloud.html:232 cloud.html:233 community.html:191 community.html:192 guidelines.html:178 guidelines.html:179 index.html:503 index.html:504 packages.html:155 packages.html:156 roadmap.html:215 roadmap.html:216 security.html:226 security.html:227 start.html:309 start.html:310
 msgid "Site"
 msgstr "网站"
 
-#: appliances.html:565 architecture.html:296 cloud.html:235 community.html:194 guidelines.html:181 index.html:506 packages.html:158 roadmap.html:217 security.html:229 start.html:312
+#: appliances.html:565 architecture.html:296 cloud.html:235 community.html:194 guidelines.html:181 index.html:506 packages.html:158 roadmap.html:218 security.html:229 start.html:312
 msgid "Home"
 msgstr "首页"
 
-#: appliances.html:571 architecture.html:302 cloud.html:241 community.html:200 guidelines.html:187 index.html:512 packages.html:78 packages.html:164 roadmap.html:223 security.html:235 start.html:318
+#: appliances.html:571 architecture.html:302 cloud.html:241 community.html:200 guidelines.html:187 index.html:512 packages.html:78 packages.html:164 roadmap.html:224 security.html:235 start.html:318
 msgid "Packages and Debian"
 msgstr "软件包与 Debian"
 
-#: appliances.html:574 architecture.html:305 cloud.html:244 community.html:203 guidelines.html:78 guidelines.html:190 index.html:515 packages.html:167 roadmap.html:226 security.html:238 start.html:321
+#: appliances.html:574 architecture.html:305 cloud.html:244 community.html:203 guidelines.html:78 guidelines.html:190 index.html:515 packages.html:167 roadmap.html:227 security.html:238 start.html:321
 msgid "Guidelines"
 msgstr "指南"
 
-#: appliances.html:577 appliances.html:578 architecture.html:308 architecture.html:309 cloud.html:247 cloud.html:248 community.html:206 community.html:207 guidelines.html:193 guidelines.html:194 index.html:518 index.html:519 packages.html:170 packages.html:171 roadmap.html:229 roadmap.html:230 security.html:241 security.html:242 start.html:324 start.html:325
+#: appliances.html:577 appliances.html:578 architecture.html:308 architecture.html:309 cloud.html:247 cloud.html:248 community.html:206 community.html:207 guidelines.html:193 guidelines.html:194 index.html:518 index.html:519 packages.html:170 packages.html:171 roadmap.html:230 roadmap.html:231 security.html:241 security.html:242 start.html:324 start.html:325
 msgid "Source"
 msgstr "源代码"
 
-#: appliances.html:580 architecture.html:311 cloud.html:250 community.html:209 guidelines.html:196 index.html:521 packages.html:173 roadmap.html:232 security.html:244 start.html:327
+#: appliances.html:580 architecture.html:311 cloud.html:250 community.html:209 guidelines.html:196 index.html:521 packages.html:173 roadmap.html:233 security.html:244 start.html:327
 msgid "git.pop.coop, the source"
 msgstr "git.pop.coop，源代码"
 
-#: appliances.html:581 architecture.html:312 cloud.html:251 community.html:210 guidelines.html:197 index.html:522 packages.html:174 roadmap.html:233 security.html:245 start.html:328
+#: appliances.html:581 architecture.html:312 cloud.html:251 community.html:210 guidelines.html:197 index.html:522 packages.html:174 roadmap.html:234 security.html:245 start.html:328
 msgid "github.com/keel-linux, the mirror"
 msgstr "github.com/keel-linux，镜像"
 
-#: appliances.html:583 architecture.html:314 cloud.html:253 community.html:212 guidelines.html:199 index.html:524 packages.html:176 roadmap.html:235 security.html:247 start.html:330
+#: appliances.html:583 architecture.html:314 cloud.html:253 community.html:212 guidelines.html:199 index.html:524 packages.html:176 roadmap.html:236 security.html:247 start.html:330
 msgid "keel, the spec and the command"
 msgstr "keel，规范与命令"
 
-#: appliances.html:584 architecture.html:315 cloud.html:254 community.html:213 guidelines.html:200 index.html:525 packages.html:177 roadmap.html:236 security.html:248 start.html:331
+#: appliances.html:584 architecture.html:315 cloud.html:254 community.html:213 guidelines.html:200 index.html:525 packages.html:177 roadmap.html:237 security.html:248 start.html:331
 msgid "The tracker"
 msgstr "问题跟踪"
 
-#: appliances.html:585 architecture.html:316 cloud.html:255 community.html:214 guidelines.html:201 index.html:526 packages.html:178 roadmap.html:237 security.html:249 start.html:332
+#: appliances.html:585 architecture.html:316 cloud.html:255 community.html:214 guidelines.html:201 index.html:526 packages.html:178 roadmap.html:238 security.html:249 start.html:332
 msgid "Roadmap, tracker#46"
 msgstr "路线图，tracker#46"
 
-#: appliances.html:589 architecture.html:320 cloud.html:259 community.html:218 guidelines.html:205 index.html:530 packages.html:182 roadmap.html:241 security.html:253 start.html:336
+#: appliances.html:589 architecture.html:320 cloud.html:259 community.html:218 guidelines.html:205 index.html:530 packages.html:182 roadmap.html:242 security.html:253 start.html:336
 msgid "Keel Linux is compatible with TurnKey Linux appliances. TurnKey Linux is a trademark of its owners; Keel Linux is an independent project."
 msgstr "Keel Linux 与 TurnKey Linux 应用设备兼容。TurnKey Linux 是其所有者的商标；Keel Linux 是一个独立项目。"
 
@@ -2066,8 +2066,8 @@ msgid "The source of Keel Linux is on <a href=\"https://git.pop.coop/Keel-Linux\
 msgstr "Keel Linux 的源代码在 <a href=\"https://git.pop.coop/Keel-Linux\">git.pop.coop</a> 上。<a href=\"https://pop.coop/\">pop.coop</a> 是项目的赞助方，并托管 git.pop.coop。注册表单已关闭。每个账户都由项目成员手动创建。"
 
 #: community.html:115
-msgid "Send an email to <a href=\"mailto:navigator@keellinux.org\">navigator@keellinux.org</a>."
-msgstr "发送电子邮件到 <a href=\"mailto:navigator@keellinux.org\">navigator@keellinux.org</a>。"
+msgid "Send an email to <span class=\"email\" dir=\"ltr\" data-user=\"navigator\" data-domain=\"keellinux.org\">navigator [at] keellinux.org</span>."
+msgstr "发送电子邮件到 <span class=\"email\" dir=\"ltr\" data-user=\"navigator\" data-domain=\"keellinux.org\">navigator [at] keellinux.org</span>。"
 
 #: community.html:116
 msgid "Give the user name that you want."
@@ -2122,8 +2122,8 @@ msgid "<strong>Do not open a public issue for a security problem</strong>An issu
 msgstr "<strong>不要为安全问题提交公开的 issue</strong>git.pop.coop 上的 issue 是公开的，而 Forgejo 没有私有 issue。"
 
 #: community.html:142
-msgid "Send the report by email to <a href=\"mailto:navigator@keellinux.org\">navigator@keellinux.org</a>. Give:"
-msgstr "通过电子邮件把报告发送到 <a href=\"mailto:navigator@keellinux.org\">navigator@keellinux.org</a>。请提供："
+msgid "Send the report by email to <span class=\"email\" dir=\"ltr\" data-user=\"navigator\" data-domain=\"keellinux.org\">navigator [at] keellinux.org</span>. Give:"
+msgstr "通过电子邮件把报告发送到 <span class=\"email\" dir=\"ltr\" data-user=\"navigator\" data-domain=\"keellinux.org\">navigator [at] keellinux.org</span>。请提供："
 
 #: community.html:144
 msgid "the image or the package, and its version;"
@@ -2170,8 +2170,8 @@ msgid "Keel Linux uses the <a href=\"https://www.debian.org/code_of_conduct\">De
 msgstr "Keel Linux 采用 <a href=\"https://www.debian.org/code_of_conduct\">Debian 行为准则</a>。Keel 基于 Debian 构建，社区也像 Debian 一样在邮件列表上运作。该文本很短，由 Debian 维护。"
 
 #: community.html:166
-msgid "It applies on the lists, on git.pop.coop, and in each place where a person speaks for the project. Send a report of conduct to the maintainer at <a href=\"mailto:navigator@keellinux.org\">navigator@keellinux.org</a>."
-msgstr "它适用于邮件列表、git.pop.coop，以及任何有人代表项目发言的地方。请把行为问题报告发送给维护者：<a href=\"mailto:navigator@keellinux.org\">navigator@keellinux.org</a>。"
+msgid "It applies on the lists, on git.pop.coop, and in each place where a person speaks for the project. Send a report of conduct to the maintainer at <span class=\"email\" dir=\"ltr\" data-user=\"navigator\" data-domain=\"keellinux.org\">navigator [at] keellinux.org</span>."
+msgstr "它适用于邮件列表、git.pop.coop，以及任何有人代表项目发言的地方。请把行为问题报告发送给维护者：<span class=\"email\" dir=\"ltr\" data-user=\"navigator\" data-domain=\"keellinux.org\">navigator [at] keellinux.org</span>。"
 
 #: community.html:171
 msgid "Each image passes a commissioning test on two sites before a release. Your platform is not ours, and we want to know how Keel works on it."
@@ -3465,23 +3465,27 @@ msgstr "<strong>LNMN 和 LNPN。</strong>两个用于用户应用的 Node.js 基
 msgid "<strong>keellinux-dev build host.</strong> A Keel image for the build host, which replaces the TurnKey tkldev VM. A decision note comes first (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/66\">tracker#66</a>)."
 msgstr "<strong>keellinux-dev 构建主机。</strong>用于构建主机的 Keel 镜像，取代 TurnKey tkldev 虚拟机。先写决策记录（<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/66\">tracker#66</a>）。"
 
-#: roadmap.html:193
+#: roadmap.html:185
+msgid "<strong>Project mail addresses.</strong> Addresses of the project on keellinux.org, one for contact and one for security reports, which forward to the maintainer. Then the site and the handbook use them (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/69\">tracker#69</a>)."
+msgstr "<strong>项目邮件地址。</strong>在 keellinux.org 上建立项目地址，一个用于联系，一个用于安全报告，并转发给维护者。之后，网站和 handbook 使用这些地址（<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/69\">tracker#69</a>）。"
+
+#: roadmap.html:194
 msgid "Parked ideas"
 msgstr "搁置的想法"
 
-#: roadmap.html:195
+#: roadmap.html:196
 msgid "Each idea has a note or an issue. No work on it is in progress."
 msgstr "每个想法都有一份记录或一个 issue。目前没有进行中的工作。"
 
-#: roadmap.html:197
+#: roadmap.html:198
 msgid "<strong>Pixelfed.</strong> Federated photos on LNMP with MariaDB (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0088-pixelfed-on-lnmp.md\">0088</a>, proposed). One test by hand ran. No image is built."
 msgstr "<strong>Pixelfed。</strong>联邦式照片分享，基于 LNMP 和 MariaDB（<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0088-pixelfed-on-lnmp.md\">0088</a>，提议中）。已手动运行过一次测试。尚未构建镜像。"
 
-#: roadmap.html:198
+#: roadmap.html:199
 msgid "<strong>Mailman 3 image.</strong> The image uses the Debian 13 packages. It needs a decision for inbound mail first, because Postfix listens on the loopback only (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0092-mail-local-mta-keel-relay.md\">0092</a>, <a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/20\">tracker#20</a>)."
 msgstr "<strong>Mailman 3 镜像。</strong>该镜像使用 Debian 13 的软件包。它首先需要关于入站邮件的决策，因为 Postfix 只监听回环地址（<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0092-mail-local-mta-keel-relay.md\">0092</a>，<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/20\">tracker#20</a>）。"
 
-#: roadmap.html:199
+#: roadmap.html:200
 msgid "<strong>OCI images.</strong> Each LXC template also as an OCI image with one layer. It needs a decision note first, because the project has a rule against Docker (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/67\">tracker#67</a>)."
 msgstr "<strong>OCI 镜像。</strong>每个 LXC 模板同时提供为单层 OCI 镜像。它首先需要一份决策记录，因为项目有一条不使用 Docker 的规则（<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/67\">tracker#67</a>）。"
 
@@ -4230,8 +4234,8 @@ msgid "Migration help"
 msgstr "迁移帮助"
 
 #: start.html:295
-msgid "A migration guide from TurnKey is planned, Odoo first. It has no date yet. For help now, send an email to <a href=\"mailto:navigator@keellinux.org\">navigator@keellinux.org</a>, or ask on the lists when they run. The <a href=\"community.html\">community page</a> gives the ways."
-msgstr "计划提供从 TurnKey 迁移的指南，首先是 Odoo。目前还没有日期。如需现在获得帮助，请发送电子邮件到 <a href=\"mailto:navigator@keellinux.org\">navigator@keellinux.org</a>，或在邮件列表运行后在列表中提问。<a href=\"community.html\">社区页面</a>给出了联系方式。"
+msgid "A migration guide from TurnKey is planned, Odoo first. It has no date yet. For help now, send an email to <span class=\"email\" dir=\"ltr\" data-user=\"navigator\" data-domain=\"keellinux.org\">navigator [at] keellinux.org</span>, or ask on the lists when they run. The <a href=\"community.html\">community page</a> gives the ways."
+msgstr "计划提供从 TurnKey 迁移的指南，首先是 Odoo。目前还没有日期。如需现在获得帮助，请发送电子邮件到 <span class=\"email\" dir=\"ltr\" data-user=\"navigator\" data-domain=\"keellinux.org\">navigator [at] keellinux.org</span>，或在邮件列表运行后在列表中提问。<a href=\"community.html\">社区页面</a>给出了联系方式。"
 
 #: start.html:296
 msgid "For a TurnKey 19.0 machine, the tool <a href=\"https://git.pop.coop/Keel-Linux/keel-transition\">keel-transition</a> writes the Keel instance file and reports what it finds. Its first phase changes no apt source and installs nothing."

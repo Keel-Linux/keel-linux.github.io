@@ -220,9 +220,6 @@ class TestExternalLinks(unittest.TestCase):
             ["index.html: //example.org/x is not https"],
         )
 
-    def test_a_mailto_link_passes(self):
-        text = page('<a href="mailto:admin@example.org">x</a>')
-        self.assertEqual(sitecheck.check({"index.html": text}), [])
 
     def test_a_data_uri_is_not_a_reference(self):
         text = page('<img src="data:image/gif;base64,R0lGOD">')
@@ -462,6 +459,66 @@ class TestReadSite(unittest.TestCase):
     def test_a_dotted_directory_is_skipped(self):
         pages, assets = sitecheck.read_site(ROOT)
         self.assertFalse([path for path in pages if "/." in path])
+
+
+class TestAddresses(unittest.TestCase):
+    """No page and no PO file gives a harvester a mail address"""
+
+    def test_a_mailto_link_is_reported(self):
+        text = page('<a href="mailto:admin@example.org">x</a>')
+        self.assertEqual(
+            sitecheck.check({"index.html": text}),
+            [
+                "index.html: a mail address in plain text",
+                "index.html: a mailto: link",
+            ],
+        )
+
+    def test_an_address_in_plain_text_is_reported(self):
+        text = page("<p>Write to admin@example.org.</p>")
+        self.assertEqual(
+            sitecheck.check({"index.html": text}),
+            ["index.html: a mail address in plain text"],
+        )
+
+    def test_an_address_written_with_an_entity_is_reported(self):
+        text = page("<p>Write to admin&#64;example.org.</p>")
+        self.assertEqual(
+            sitecheck.check({"index.html": text}),
+            ["index.html: a mail address in plain text"],
+        )
+
+    def test_the_hidden_form_of_an_address_passes(self):
+        text = page(
+            '<p>Write to <span class="email" dir="ltr" data-user="admin"'
+            ' data-domain="example.org">admin [at] example.org</span>.</p>'
+        )
+        self.assertEqual(sitecheck.check({"index.html": text}), [])
+
+    def test_an_address_in_a_po_file_is_reported(self):
+        texts = {
+            "po/fr.po": 'msgid "Write to admin@example.org."\nmsgstr ""\n',
+            "po/es.po": 'msgid "x"\nmsgstr "y"\n',
+        }
+        self.assertEqual(
+            sitecheck.check_addresses(texts),
+            ["po/fr.po: a mail address in plain text"],
+        )
+
+    def test_it_reads_the_po_files_and_the_template_only(self):
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            os.makedirs(join(tmp, "po"))
+            for name in ("fr.po", "keellinux.pot", "REVIEWED"):
+                with open(join(tmp, "po", name), "w") as fob:
+                    fob.write("mailto:admin@example.org")
+            texts = sitecheck.read_po_files(tmp)
+
+        self.assertEqual(sorted(texts), ["po/fr.po", "po/keellinux.pot"])
+
+    def test_no_po_file_of_this_repository_holds_an_address(self):
+        self.assertEqual(sitecheck.check_addresses(sitecheck.read_po_files(ROOT)), [])
 
 
 class TestLanguages(unittest.TestCase):
