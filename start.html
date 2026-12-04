@@ -277,26 +277,23 @@ keel diff</pre>
           <h2 id="turnkey-title">Coming from TurnKey</h2>
           <p>Keel Linux started as a fork of TurnKey Linux 19. The TurnKey team made the appliance idea work for many years: an image that boots and asks a few questions, then serves an application. Keel keeps that idea, and the tools that make it: the build with <code>fab</code>, <code>inithooks</code> for the first boot and <code>confconsole</code> on the console. We thank the TurnKey team for this work. TurnKey Linux is a trademark of its owners, and Keel Linux is an independent project.</p>
           <h3>What is different</h3>
+          <p>TurnKey Linux 19 and Keel Linux share the same base, Debian 13. This table compares only what the public documentation and code of TurnKey show.</p>
           <div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0">
             <table>
-              <thead><tr><th scope="col">Topic</th><th scope="col">TurnKey Linux 19</th><th scope="col">Keel Linux</th></tr></thead>
+              <thead><tr><th scope="col">Topic</th><th scope="col">TurnKey Linux</th><th scope="col">Keel Linux</th></tr></thead>
               <tbody>
                 <tr><th scope="row">Packages</th><td>Debian and the TurnKey archive</td><td>Debian and the signed Keel archive only</td></tr>
                 <tr><th scope="row">Web server</th><td>Apache or nginx, by appliance</td><td>nginx only, with the Coraza WAF and Anubis</td></tr>
-                <tr><th scope="row">Administration</th><td>Webmin on a public port</td><td>SSH, <code>confconsole</code> and SFTP, through the WireGuard access network. Webmin is retired</td></tr>
-                <tr><th scope="row">Configuration</th><td>Settings on each machine</td><td>One declared file, <code>/etc/keel/instance.yaml</code>, applied by <code>keel</code></td></tr>
-                <tr><th scope="row">More than one machine</th><td>One machine per appliance</td><td>Cloud simple and cloud advanced, with a mesh, a VIP and failover</td></tr>
-                <tr><th scope="row">Firewall</th><td>Open by default</td><td>Closed for inbound traffic in each mode, from the declared ports</td></tr>
-                <tr><th scope="row">Images</th><td>One signature</td><td>Two signatures, and a commissioning test on two sites before each release</td></tr>
-                <tr><th scope="row">Backup and hub</th><td>TKLBAM and the TurnKey Hub</td><td>Not included. Keel Backup is on the roadmap</td></tr>
+                <tr><th scope="row">Administration</th><td>Webmin on TCP 12321, open to the network</td><td>SSH, <code>confconsole</code> and SFTP, through the WireGuard access network. Webmin is retired</td></tr>
+                <tr><th scope="row">Backup</th><td>TKLBAM, with the TurnKey Hub</td><td>Not included. Keel Backup is on the roadmap</td></tr>
               </tbody>
             </table>
           </div>
-          <!-- TODO maintainer: check the TurnKey column (Apache or nginx, open firewall, one signature) against TurnKey 19.0 before merge. -->
+          <p class="hint">Sources: the <a href="https://github.com/turnkeylinux/common">TurnKey common code</a> (the archive in <code>conf/bootstrap_apt</code>, Webmin in <code>conf/turnkey.d/webmin-conf-logging</code> and <code>webmin-fw</code>), the <a href="https://www.turnkeylinux.org/lamp">LAMP</a> and <a href="https://www.turnkeylinux.org/nginx-php-fastcgi">nginx PHP FastCGI</a> appliance pages, and the <a href="https://www.turnkeylinux.org/tklbam">TKLBAM</a> page.</p>
+          <p>Keel also adds what the other sections of this page show: one declared instance file, the cloud modes with failover, a firewall that keel writes from the declared ports, and two signatures with a commissioning test before each release.</p>
           <h3>Migration help</h3>
-          <p>We write migration guides, one application at a time. Odoo comes first. A guide moves the data of a TurnKey appliance to a new Keel node, and we test it on real machines before we publish it.</p>
-          <!-- TODO: no public migration guide exists yet. Link the Odoo guide here when it is published. -->
-          <p>Until the guide is out, ask for help: see the <a href="community.html#defects">community page</a>. For a TurnKey 19.0 machine, the tool <a href="https://git.pop.coop/Keel-Linux/keel-transition">keel-transition</a> writes the Keel instance file and reports what it finds. Its first phase changes no apt source and installs nothing.</p>
+          <p>A migration guide from TurnKey is planned, Odoo first. It has no date yet. For help now, send an email to <a href="mailto:navigator@keellinux.org">navigator@keellinux.org</a>, or ask on the lists when they run. The <a href="community.html">community page</a> gives the ways.</p>
+          <p>For a TurnKey 19.0 machine, the tool <a href="https://git.pop.coop/Keel-Linux/keel-transition">keel-transition</a> writes the Keel instance file and reports what it finds. Its first phase changes no apt source and installs nothing.</p>
         </section>
       </div>
     </div>
