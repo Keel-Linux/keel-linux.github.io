@@ -1,16 +1,19 @@
 # keellinux.org
 
-The project site, served by GitHub Pages from `main`: seven static pages, one
+The project site, served by GitHub Pages from `main`: ten static pages, one
 stylesheet, four small scripts and the brand assets. Nothing builds it, so
 what is in the repository is what the browser gets.
 
 | Path | What it is |
 |------|------------|
 | `index.html` | the home page, also served at `www` |
-| `appliances.html` | the images of the stable channel (releases 2026-11-10, 2026-11-11 and 2026-11-12), how they were tested, and how to download and check one |
+| `start.html` | the quick start: an image of the stable channel, the first boot, admin access through WireGuard, the instance file, the cloud modes, and coming from TurnKey |
+| `appliances.html` | the images of the stable channel (release 2026-12-03) and of the testing channel (release 2026-12-04), how they were tested, and how to download and check one |
 | `architecture.html` | composition, overlays, appliances, the manifest, the spec, IPv6-first, layers and upgrades |
 | `security.html` | keys and identity, the request pipeline, what each installation mode enables, exposure classes |
 | `cloud.html` | installation modes, the mesh, the registry, failover, replication, backup and monitoring |
+| `packages.html` | the Debian stable base, the Keel channel, the package names, and work with Debian |
+| `community.html` | the mailing lists (coming soon), an account on git.pop.coop, defect and security reports, contributions, the code of conduct, testers |
 | `roadmap.html` | a copy of the roadmap, tracker#46, phase by phase |
 | `guidelines.html` | how the organization works, and the mark |
 | `style.css` | the whole stylesheet, light and dark |
