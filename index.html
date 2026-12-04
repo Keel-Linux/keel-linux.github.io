@@ -53,13 +53,14 @@
       </a>
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <ul>
+          <li><a href="start.html">Start here</a></li>
           <li><a href="appliances.html">Appliances</a></li>
           <li><a href="architecture.html">Architecture</a></li>
           <li><a href="security.html">Security</a></li>
           <li><a href="cloud.html">Cloud &amp; replication</a></li>
           <li><a href="roadmap.html">Roadmap</a></li>
           <li><a href="guidelines.html">Guidelines</a></li>
-          <li><a href="https://github.com/keel-linux">GitHub</a></li>
+          <li><a href="community.html">Community</a></li>
         </ul>
       </nav>
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" hidden>
@@ -77,20 +78,17 @@
         <div>
           <a class="status-pill" href="#status"><strong>Stable</strong> The stable channel: 11 applications, signed. Read the status</a>
           <h1 id="hero-title">Composable, <span class="accent">mesh-native</span> appliances on Debian.</h1>
-          <p class="promise">Every appliance is secure by default and can join a private cloud on day one.</p>
-          <p class="sub">A fork of TurnKey Linux 19 (Debian 13) that turns single-machine appliances into building blocks of a real cloud: small components that run alone or together, replicate across sites, fail over, and are upgraded with apt. IPv6-first, so every node has a routable address of its own, and declarative, so every machine is described by one YAML file that Keel applies and re-applies to the same result.</p>
-          <ul class="chips" aria-label="Core identity">
-            <li class="chip">IPv6-first</li>
-            <li class="chip">Declarative</li>
-            <li class="chip">WireGuard mesh</li>
-            <li class="chip">Upgraded with apt</li>
+          <p class="sub">Keel Linux is a set of signed Debian 13 appliances for Proxmox VE that run on one node, or as a pair or a set of three that fails over.</p>
+          <ul class="checks" aria-label="Three things you can check">
+            <li><strong>Everything is declared in YAML.</strong> One file, <code>/etc/keel/instance.yaml</code>, declares the node. <code>keel diff</code> shows the drift, and <code>keel spec apply</code> removes it.</li>
+            <li><strong>Admin access only through WireGuard.</strong> The administration services answer on the Keel access network, not on the public addresses. No SSH tunnel and no public Webmin port.</li>
+            <li><strong>Cloud modes with failover.</strong> A primary and a replica on a WireGuard mesh, with a VIP. With a witness as the third node, the replica takes over by itself.</li>
           </ul>
           <div class="actions">
-            <a class="btn btn-primary" href="appliances.html">See the appliances
+            <a class="btn btn-primary" href="start.html">Start here
               <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
-            <a class="btn btn-ghost" href="architecture.html">Explore the architecture</a>
-            <a class="btn btn-ghost" href="roadmap.html">See the roadmap</a>
+            <a class="btn btn-ghost" href="appliances.html">Apps</a>
           </div>
         </div>
         <figure class="mesh-panel" data-module="mesh" data-src="assets/js/mesh.js?v=2026093001" style="margin:0">
@@ -136,7 +134,7 @@
           <a class="btn btn-primary" href="appliances.html">Appliances, tests and downloads</a>
           <a class="btn btn-ghost" href="https://forum.proxmox.com/threads/186841/">Proxmox forum thread</a>
         </div>
-        <p class="compose-note">The source is on <a href="https://git.pop.coop/Keel-Linux">git.pop.coop</a>. You can also open an issue or a pull request on <a href="https://github.com/Keel-Linux">GitHub</a>. A bridge copies both ways.</p>
+        <p class="compose-note">The source is on <a href="https://git.pop.coop/Keel-Linux">git.pop.coop</a>. The copy on <a href="https://github.com/Keel-Linux">GitHub</a> is a mirror. The <a href="community.html">community page</a> tells how to get an account, report a defect and contribute.</p>
       </div>
     </section>
 
@@ -148,6 +146,12 @@
         </div>
         <ul class="grid grid-2">
           <li class="card" data-reveal>
+            <p class="hint" style="margin:0"><time datetime="2026-12-03">3 December 2026</time></p>
+            <h3>Release 2026-12-03: 11 stable applications with admin access through WireGuard</h3>
+            <p>Release 2026-12-03 of the stable channel gives a new revision to the 11 applications: Keel Core 19.0-16, Web 19.0-16, LNMP 19.0-9, LNPP 19.0-12, PostgreSQL 19.0-12, MariaDB 19.0-14, Redis 19.0-15, Laravel 19.0-10, WordPress 19.0-24, Odoo 19.0-21 and ntfy 19.0-9. Each of the 22 images is signed. In each image, the administration services answer only on the Keel access network (decision 0098), and no public port serves Webmin. Keel Nextcloud 19.0-6 and Keel NodeBB 19.0-11 are in the testing channel. Before the release, each image passed the commissioning test on 2 sites.</p>
+            <p class="refs"><a href="start.html">Start here</a><a href="start.html#access">Admin access</a><a href="appliances.html">The images</a></p>
+          </li>
+          <li class="card" data-reveal data-reveal-delay="1">
             <p class="hint" style="margin:0"><time datetime="2026-11-13">13 November 2026</time></p>
             <h3>Release 2026-11-12: a correction of the Coraza WAF in 7 images</h3>
             <p>Release 2026-11-12 of the stable channel gives a new revision to the 7 images that hold the Coraza WAF: Keel Web 19.0-14, Keel LNMP 19.0-7, Keel LNPP 19.0-10, Keel Laravel 19.0-8, Keel WordPress 19.0-22, Keel Odoo 19.0-19 and Keel ntfy 19.0-7. Each one holds keel-overlay-coraza 0.1.5, which corrects the inspection of a request body that has no Content-Type. Before the release, each image passed the commissioning test again on 2 sites, BR1 and BR2. A node that runs an earlier image gets the correction with <code>apt upgrade</code>.</p>
@@ -448,51 +452,12 @@
       </div>
     </section>
 
-    <section class="section" id="progress" aria-labelledby="progress-title">
-      <div class="wrap">
-        <div class="section-head" data-reveal>
-          <span class="eyebrow">Progress, 2 and 3 October 2026</span>
-          <h2 id="progress-title">Signed testing images, and the first two mesh nodes</h2>
-          <p class="lead">What landed in two days of work. At that time everything here was on the testing channel. Release 2026-11-10 of the stable channel came after this work.</p>
-        </div>
-        <ul class="grid grid-3">
-          <li class="card" data-reveal>
-            <h3>Shared default keys, withdrawn and fixed</h3>
-            <p>The earlier test images and layers carried keys made at build time, so every machine made from one shared them. They were withdrawn and rebuilt. A scan on every layer and image now checks that none carries SSH host keys, TLS private keys, a Webmin certificate or snakeoil keys, and every machine generates its own at first boot.</p>
-            <p class="refs"><a href="security.html#identity">Keys and identity</a><a href="https://mirror.keellinux.org/WITHDRAWN.txt">The withdrawal notice</a></p>
-          </li>
-          <li class="card" data-reveal data-reveal-delay="1">
-            <h3>A signed archive with two tracks</h3>
-            <p><a href="https://archive.keellinux.org/">archive.keellinux.org</a> is signed and has two tracks: <code>trixie-testing</code>, where everything lands first, and <code>trixie</code>, the stable track. Promotion to stable is a maintainer's act.</p>
-            <p class="refs"><a href="https://archive.keellinux.org/keel-archive-keyring.asc">The archive keyring</a><a href="security.html#supply">Where packages come from</a></p>
-          </li>
-          <li class="card" data-reveal data-reveal-delay="2">
-            <h3>Debian and the Keel archive, nothing else</h3>
-            <p>Images are built from Debian and the Keel archive only, with no TurnKey archive. The TurnKey tools Keel still uses, turnkey-ssl, netinfo, conffile, sysinfo, version, tkl-installer and the dhcpcd glue, are now Keel forks, and turnkey-ssl no longer ships a key. TKLBAM and the TurnKey Hub agent are gone; Keel Backup and Keel Cloud replace them later.</p>
-          </li>
-          <li class="card" data-reveal>
-            <h3>Keel Web serves HTTPS from the start</h3>
-            <p>In simple mode Keel Web serves HTTPS out of the box with the machine's own certificate, a Keel placeholder page and Keel error pages. Let's Encrypt is set up from the console, prefilled from the instance spec. Cloud mode adds the Coraza WAF and the Anubis bot challenge.</p>
-          </li>
-          <li class="card" data-reveal data-reveal-delay="1">
-            <h3>A first boot that finishes</h3>
-            <p>First boot asks for the FQDN and offers to keep a root password the hypervisor already set. Unattended, it runs to the end without hanging, and it installs security updates from Debian Security without ever blocking the boot. <code>systemctl --failed</code> is clean in containers.</p>
-          </li>
-          <li class="card" data-reveal data-reveal-delay="2">
-            <h3>The mesh: two nodes so far</h3>
-            <p>Phase 5 has started. Two Keel Web nodes in different locations are joined over a WireGuard overlay, declared in each node's instance spec and confirmed through the network safety window. Next is a one-command join, <code>keel mesh invite</code> then <code>keel mesh join</code> (decision 0048, in review), and etcd forms at the third node.</p>
-            <p class="refs"><a href="cloud.html#mesh">How the mesh works</a></p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
     <section class="section section-alt" id="status" aria-labelledby="status-title">
       <div class="wrap status-grid">
         <div data-reveal>
           <span class="eyebrow">Status</span>
           <h2 id="status-title">Published, and plain about it</h2>
-          <p>The stable channel holds 11 applications. Release 2026-11-10 published Core, Web, LNMP, LNPP, PostgreSQL, Laravel, WordPress and Odoo. Release 2026-11-11 added MariaDB, Redis and ntfy. Release 2026-11-12 gave a new revision to Web, LNMP, LNPP, Laravel, WordPress, Odoo and ntfy. Each application is an LXC template for Proxmox VE and an ISO. All 22 images are signed. The <a href="appliances.html">appliances page</a> lists every image and the test behind it.</p>
+          <p>The stable channel holds 11 applications, from release 2026-12-03: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo and ntfy. Each application is an LXC template for Proxmox VE and an ISO. All 22 images are signed. Nextcloud and NodeBB are in the testing channel. The <a href="appliances.html">appliances page</a> lists every image and the test behind it.</p>
           <p>Each image passed the commissioning test on 2 sites, BR1 and BR2, in every installation mode of the application.</p>
           <p>Packages come from <a href="https://archive.keellinux.org/">archive.keellinux.org</a>, signed, on a testing track that everything reaches first and a stable track the maintainer promotes to.</p>
           <p>Earlier failover tests, on earlier builds, cut or stopped one database node of a pair across 2 sites, including a full container shutdown, and lost no acknowledged write. A disconnected replica stays read-only until the primary returns or the VIP fails over.</p>
@@ -507,7 +472,7 @@
           <ol class="focus-list">
             <li><span class="num">P4</span><div><strong>Laravel, WordPress and Odoo on nginx</strong><p>All 3 are in the stable channel, on LNMP and LNPP. Each one has the modes simple, cloud simple and cloud advanced.</p></div></li>
             <li><span class="num">P5</span><div><strong>The mesh and the pair</strong><p>In the images of the stable channel, the first boot of a cloud node makes the mesh or joins it. The first node shows an invite line, and the next node joins with that line.</p></div></li>
-            <li><span class="num">P1</span><div><strong>Application releases</strong><p>MariaDB, Redis and ntfy are in release 2026-11-11 of the stable channel. Release 2026-11-12 gave a new revision to 7 images. No other new application is published.</p></div></li>
+            <li><span class="num">P1</span><div><strong>Application releases</strong><p>Release 2026-12-03 gave a new revision to the 11 applications of the stable channel. Nextcloud and NodeBB are in the testing channel only.</p></div></li>
           </ol>
           <p class="hint" style="margin-top:1rem">Decisions: <a href="https://github.com/Keel-Linux/tracker/issues?q=is%3Aissue+ADR">0023 to 0040 on the tracker</a>, and <a href="https://github.com/Keel-Linux/tracker/issues/39">the manifest, tracker#39</a>.</p>
         </div>
@@ -540,10 +505,13 @@
           <h2>Site</h2>
           <ul>
             <li><a href="index.html">Home</a></li>
+            <li><a href="start.html">Start here</a></li>
             <li><a href="appliances.html">Appliances</a></li>
             <li><a href="architecture.html">Architecture</a></li>
             <li><a href="security.html">Security</a></li>
             <li><a href="cloud.html">Cloud &amp; replication</a></li>
+            <li><a href="packages.html">Packages and Debian</a></li>
+            <li><a href="community.html">Community</a></li>
             <li><a href="roadmap.html">Roadmap</a></li>
             <li><a href="guidelines.html">Guidelines</a></li>
           </ul>
