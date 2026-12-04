@@ -19,7 +19,7 @@ not build anything, so what is in the repository is what the browser gets.
 | `roadmap.html` | a copy of the roadmap, tracker#46, phase by phase |
 | `guidelines.html` | how the organization works, and the mark |
 | `style.css` | the whole stylesheet, light and dark |
-| `assets/js/site.js` | theme toggle, menu, scroll reveal, and the loader of the modules below |
+| `assets/js/site.js` | theme toggle, menu, scroll reveal, the mail links, and the loader of the modules below |
 | `assets/js/mesh.js`, `pipeline.js`, `terminal.js` | the hero's mesh, the request pipeline and the terminal replay; each loads only when its element comes into view |
 | `assets/` | the mark in its variants and the social card |
 | `pt-br/`, `es/`, `zh-cn/`, `fr/`, `ru/`, `ar/` | the pages in each language, made by `tools/i18n.py`; do not edit them |
@@ -45,7 +45,13 @@ external link that is not https, a page without a language, a title,
 exactly one h1, a description or the social tags, a resource loaded from
 another origin than the analytics one (in a page or in a stylesheet), and
 copy that names a commercial offer, a customer or a city, or has an em
-dash. A reference to `https://keellinux.org/` is checked as a path in the
+dash. No page and no PO file holds a mail address in plain text or a
+`mailto:` link, because an address harvester reads the source. A page
+writes the address as
+`<span class="email" dir="ltr" data-user="USER" data-domain="DOMAIN">USER [at] DOMAIN</span>`.
+With JavaScript, `assets/js/site.js` puts the address together and makes
+a mailto link. Without JavaScript, the reader sees `USER [at] DOMAIN`.
+`dir="ltr"` keeps the address left to right on the Arabic pages. A reference to `https://keellinux.org/` is checked as a path in the
 tree. A reference to the root of an application page,
 `https://keellinux.org/apps/NAME/`, is not checked: the public VM serves it
 from the `pages` branch of `keel-NAME` (decision 0077), not from this tree. The gate `python / coverage` runs the same checks on every pull

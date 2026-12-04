@@ -187,10 +187,26 @@
     group.hidden = false;
   }
 
+  /* Mail addresses: a page holds only "user [at] domain" and the two parts in
+     data attributes, so a harvester that reads the HTML finds no address.
+     Here the parts become a working mailto link. The span keeps dir="ltr",
+     so the address reads left to right on a right to left page too. */
+  function initEmail() {
+    document.querySelectorAll(".email[data-user][data-domain]").forEach(function (span) {
+      var address = span.getAttribute("data-user") + "@" + span.getAttribute("data-domain");
+      var link = document.createElement("a");
+      link.href = "mailto:" + address;
+      link.textContent = address;
+      span.textContent = "";
+      span.appendChild(link);
+    });
+  }
+
   initTheme();
   initNav();
   initReveal();
   initModules();
   initToc();
   initFilters();
+  initEmail();
 })();
