@@ -59,7 +59,6 @@
           <li><a href="security.html">Security</a></li>
           <li><a href="cloud.html">Cloud &amp; replication</a></li>
           <li><a href="roadmap.html">Roadmap</a></li>
-          <li><a href="guidelines.html">Guidelines</a></li>
           <li><a href="community.html" aria-current="page">Community</a></li>
         </ul>
       </nav>
@@ -105,7 +104,7 @@
             <li><strong>keel-users:</strong> questions, help and reports of tests.</li>
             <li><strong>keel-devel:</strong> development, design and the review of decision notes.</li>
           </ul>
-          <!-- TODO: the list names and the host of the lists wait for the answers to decision 0100 (questions 3 and 4). Add the links when the lists run. -->
+          <p>The lists will be at lists.keellinux.org.</p>
           <p>The lists come after three steps: a decision for inbound mail, a Keel image of Mailman 3, and the commissioning test of that image. Until then, use the issues on git.pop.coop.</p>
         </section>
 
@@ -113,14 +112,13 @@
           <h2 id="account-title">An account on git.pop.coop</h2>
           <p>The source of Keel Linux is on <a href="https://git.pop.coop/Keel-Linux">git.pop.coop</a>. <a href="https://pop.coop/">pop.coop</a> is the sponsor of the project and hosts git.pop.coop. The sign-up form is off. A person of the project makes each account by hand.</p>
           <ol>
-            <li>Send an email to <!-- TODO placeholder: the request address waits for decision 0100, question 1. --><a href="mailto:accounts@keellinux.org">accounts@keellinux.org</a>.</li>
+            <li>Send an email to <a href="mailto:navigator@keellinux.org">navigator@keellinux.org</a>.</li>
             <li>Give the user name that you want.</li>
             <li>Give the email address for the account.</li>
             <li>In one or two sentences, tell us what you want to do: a test, a defect, a package, a page.</li>
           </ol>
-          <p>When we make the account, set your password with "Forgot password" on the sign-in page. With an account, you can open issues, comment, fork a repository and open pull requests.</p>
-          <p>The copy of the code on <a href="https://github.com/Keel-Linux">GitHub</a> is a mirror. Send issues and pull requests to git.pop.coop.</p>
-          <!-- TODO: decision 0100, question 5: whether the issue and pull request bridge from GitHub stays. -->
+          <p>When we make the account, go to the sign-in page of git.pop.coop and select "Forgot password". git.pop.coop sends you an email, and you set your password. No password comes by email. With an account, you can open issues, comment, fork a repository and open pull requests.</p>
+          <p>The copy of the code on <a href="https://github.com/Keel-Linux">GitHub</a> is a mirror. Send issues and pull requests to git.pop.coop. Until the lists run, an issue or a pull request on GitHub also gets to git.pop.coop: a bridge copies it.</p>
         </section>
 
         <section id="defects" aria-labelledby="defects-title">
@@ -141,13 +139,13 @@
           <div class="callout warn">
             <p><strong>Do not open a public issue for a security problem</strong>An issue on git.pop.coop is public, and Forgejo has no private issue.</p>
           </div>
-          <p>Send the report by email to <!-- TODO placeholder: the security address waits for decision 0100, question 1. --><a href="mailto:security@keellinux.org">security@keellinux.org</a>. Give:</p>
+          <p>Send the report by email to <a href="mailto:navigator@keellinux.org">navigator@keellinux.org</a>. Give:</p>
           <ul>
             <li>the image or the package, and its version;</li>
             <li>what a person can do with the problem;</li>
             <li>the steps to do it again.</li>
           </ul>
-          <p>A fix goes first in the work queue. An advisory follows on the <a href="security.html">security page</a>. Tell us if you want your name in the advisory.</p>
+          <p>You get an answer within 7 days. A fix goes first in the work queue. An advisory follows on the <a href="security.html">security page</a>. Tell us if you want your name in the advisory.</p>
         </section>
 
         <section id="contribute" aria-labelledby="contribute-title">
@@ -165,7 +163,7 @@
         <section id="conduct" aria-labelledby="conduct-title">
           <h2 id="conduct-title">Code of conduct</h2>
           <p>Keel Linux uses the <a href="https://www.debian.org/code_of_conduct">Debian Code of Conduct</a>. Keel is built on Debian, and the community works as Debian does, on mailing lists. The text is short, and Debian keeps it.</p>
-          <p>It applies on the lists, on git.pop.coop, and in each place where a person speaks for the project. Send a report of conduct to the maintainer at the security address above.</p>
+          <p>It applies on the lists, on git.pop.coop, and in each place where a person speaks for the project. Send a report of conduct to the maintainer at <a href="mailto:navigator@keellinux.org">navigator@keellinux.org</a>.</p>
         </section>
 
         <section id="testers" aria-labelledby="testers-title">
@@ -177,7 +175,7 @@
             <li>Try the testing channel: Keel Nextcloud and Keel NodeBB. It makes no promise.</li>
             <li>Try the admin access from your computer, on Linux or macOS.</li>
           </ul>
-          <p>Tell us what worked and what did not, in an issue on git.pop.coop. If you have no account, <a href="#account">ask for one</a>.</p>
+          <p>Tell us what worked and what did not, in an issue on git.pop.coop. If you have no account, <a href="#account">ask for one</a>, or open the issue on the GitHub mirror until the lists run.</p>
         </section>
       </div>
     </div>

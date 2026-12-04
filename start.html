@@ -59,7 +59,6 @@
           <li><a href="security.html">Security</a></li>
           <li><a href="cloud.html">Cloud &amp; replication</a></li>
           <li><a href="roadmap.html">Roadmap</a></li>
-          <li><a href="guidelines.html">Guidelines</a></li>
           <li><a href="community.html">Community</a></li>
         </ul>
       </nav>
@@ -164,12 +163,14 @@ pct create 200 local:vztmpl/$F --hostname wordpress \
           </ol>
           <p>The questions, in the order a node asks them:</p>
           <ul>
-            <li><strong>Root password.</strong> Generate a strong password, or type your own.</li>
+            <li><strong>Root password.</strong> Generate a strong password, or type your own. A generated password shows once. Save it before you continue.</li>
             <li><strong>The passwords of the application.</strong> For example the MariaDB password and the WordPress password. Each node makes its own.</li>
+            <li><strong>Domain name.</strong> The full name of the node, for example blog.example.org. Leave it empty to keep the name. Without a domain, the node cannot get a certificate.</li>
             <li><strong>Installation mode.</strong> Simple, cloud simple or cloud advanced. Choose the same mode on each node of a set.</li>
             <li><strong>Role of this node.</strong> Primary, replica or witness, in the cloud modes only.</li>
             <li><strong>Invite a node</strong> on the primary, and <strong>Join a mesh</strong> on the other nodes, in the cloud modes only.</li>
             <li><strong>System notifications.</strong> An email address for security alerts, or Skip.</li>
+            <li><strong>Security updates.</strong> Install them now, or Skip. The node installs security updates every day.</li>
           </ul>
           <p>If nobody presses Enter, the first boot asks nothing on the console. Then the first login as root starts <code>keel-init</code>, which asks the questions on that terminal. You can also run <code>keel-init</code> yourself. Until the first boot is complete, the web ports of the node show a page that says so.</p>
           <p>On a VM, the first boot reads the cloud-init drive of Proxmox VE, if there is one. It takes only the SSH keys, the password and the name from it. With an SSH key from the drive, log in over SSH as root, and <code>keel-init</code> asks the questions there.</p>
@@ -183,7 +184,7 @@ pct create 200 local:vztmpl/$F --hostname wordpress \
           </div>
           <h3>Add your computer</h3>
           <p>Your computer needs Linux or macOS, with <code>wireguard-tools</code>, <code>curl</code> and <code>openssl</code>. The node needs a stable global IPv6 address and an IPv6 default route.</p>
-          <!-- TODO real-node check: the enrolment is not tested on macOS (decision 0098, status). -->
+          <p class="hint">The enrolment is tested on Linux. It is not yet tested on macOS.</p>
           <ol>
             <li>Log in on the console of the node as root.</li>
             <li>Run <code>keel access invite --name laptop</code>. You can also open <code>confconsole</code> and select Instance, then Admin access.</li>
@@ -197,11 +198,11 @@ keel access invite --name laptop
 
 <span class="c"># on your computer: paste the line that the node printed.</span>
 <span class="c"># The script makes the key pair on your computer. At the end it prints:</span>
-keel access: ... is up; the node is ADDRESS
-keel access: SSH answers on ADDRESS port 22
+keel access: ka-4fd423d922 is up; the node is fd4f:d423:d922::1
+keel access: SSH answers on fd4f:d423:d922::1 port 22
 
-ssh root@ADDRESS</pre>
-          <!-- TODO real-node check: the interface name that the script prints on the computer, shown here as "...". -->
+ssh root@fd4f:d423:d922::1</pre>
+          <p>The names and addresses above are an example. The interface on your computer is <code>ka-</code> with a part of the access prefix of the node. On the node, the interface is <code>keel-access</code>, and the node has the address <code>::1</code> in a unique local /64 of its own.</p>
           <p>The private key of your computer stays on your computer. The node keeps only the public key.</p>
           <h3>Look after the access network</h3>
           <ul>
@@ -211,13 +212,13 @@ ssh root@ADDRESS</pre>
             <li>If the node has no usable global IPv6 address, give the address with <code>keel access invite --name laptop --endpoint ADDRESS</code>.</li>
           </ul>
           <p>In a pair, each node has its own access network. Enrol your computer on each node. Connect a database tool to the access address of the primary for a write: MariaDB on port 3306, PostgreSQL on port 5432.</p>
-          <p>SSH also accepts the root login over IPv6. <!-- TODO real-node check: decision 0098 closes TCP 22 on IPv4 when the node has a global IPv6 address; the screens of release 2026-12-03 still show an IPv4 SSH line. --></p>
+          <p>SSH also accepts the root login on the global IPv6 address of the node. On a node with a global IPv6 address, the firewall closes TCP 22 on IPv4 when the first boot is complete. Before that, TCP 22 is open on IPv4 too. The console screen of the node still shows an IPv4 SSH line.</p>
         </section>
 
         <section id="instance" aria-labelledby="instance-title">
           <h2 id="instance-title">4. The instance file</h2>
-          <p>The file <code>/etc/keel/instance.yaml</code> declares the node: its name, its network, its users, its certificate, its database role, its access network and its mode. The first boot writes it. <code>keel</code> compares the node with the file and changes the node to match it. A second run changes nothing.</p>
-          <!-- TODO real-node check: the first boot writes the file in the cloud modes (commissioning screens of 2026-12-03); check that it also does in simple mode. -->
+          <p>The file <code>/etc/keel/instance.yaml</code> declares the node: its name, its network, its users, its certificate, its database role, its access network and its mode. The first boot writes it when you answer the installation mode. <code>keel</code> compares the node with the file and changes the node to match it. A second run changes nothing.</p>
+          <p>On a new Keel Core node in simple mode, the file holds the appliance name, the mode, the overlays and <code>firewall.state: enforce</code>. The first enrolment adds <code>network.access</code>.</p>
           <ol>
             <li>Show the drift between the file and the node: <code>keel diff</code>.</li>
             <li>Edit <code>/etc/keel/instance.yaml</code>.</li>
@@ -259,7 +260,7 @@ keel diff</pre>
           </div>
           <h3>Make a set of three</h3>
           <p>Cloud advanced needs 3 LXCs or 3 VMs: two nodes of the application and one Keel Core node as the witness. Put each node on its own site, if you can.</p>
-          <!-- TODO real-node check: the commissioning of 2026-12-03 ran the cloud modes on LXC; check a set of three VMs from the ISO. -->
+          <p class="hint">The commissioning test ran the cloud modes on LXC. A set of 3 VMs from the ISO is not yet tested.</p>
           <ol>
             <li>Make the 3 machines: two from the image of the application, one from Keel Core.</li>
             <li>On node 1, choose Cloud advanced, then Primary. It shows a line for the replica.</li>
