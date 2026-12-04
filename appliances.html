@@ -6,6 +6,16 @@
   <title>Appliances, Keel Linux</title>
   <meta name="description" content="Keel Linux appliances for Proxmox VE: 11 applications in the signed stable channel, 2 in the testing channel and 33 more in development. Mesh-native, replicated across sites, upgraded with apt.">
   <link rel="canonical" href="https://keellinux.org/appliances.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://keellinux.org/appliances.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://keellinux.org/pt-br/appliances.html">
+  <link rel="alternate" hreflang="es" href="https://keellinux.org/es/appliances.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://keellinux.org/zh-cn/appliances.html">
+  <link rel="alternate" hreflang="fr" href="https://keellinux.org/fr/appliances.html">
+  <link rel="alternate" hreflang="ru" href="https://keellinux.org/ru/appliances.html">
+  <link rel="alternate" hreflang="ar" href="https://keellinux.org/ar/appliances.html">
+  <link rel="alternate" hreflang="x-default" href="https://keellinux.org/appliances.html">
+  <!-- /i18n:alternates -->
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F9FC">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07182B">
@@ -23,7 +33,7 @@
   <meta name="twitter:title" content="Keel Linux: 46 appliances for Proxmox VE">
   <meta name="twitter:description" content="11 applications in the signed stable channel, 2 in the testing channel, 33 more in development. Mesh-native, replicated across sites, upgraded with apt.">
   <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
-  <link rel="stylesheet" href="style.css?v=2026093001">
+  <link rel="stylesheet" href="style.css?v=2026120401">
   <style>
     .app-logo { width: 28px; height: 28px; display: inline-block; vertical-align: middle; margin-right: .5rem; opacity: .85; }
     .card h3 .app-logo { margin-bottom: 2px; }
@@ -56,7 +66,7 @@
       }
     })();
   </script>
-  <script defer src="assets/js/site.js?v=2026093001"></script>
+  <script defer src="assets/js/site.js?v=2026120401"></script>
   <script defer data-domain="keellinux.org" src="https://analytics.pop.coop/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js"></script>
   <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
 </head>
@@ -80,10 +90,24 @@
           <li><a href="community.html">Community</a></li>
         </ul>
       </nav>
-      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" hidden>
+      <!-- i18n:menu -->
+      <details class="lang-menu">
+        <summary class="icon-btn" aria-label="Language: English" title="Language"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>EN</span></summary>
+        <ul aria-label="Language">
+          <li><a href="appliances.html" hreflang="en" lang="en" aria-current="page">English</a></li>
+          <li><a href="pt-br/appliances.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="es/appliances.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="zh-cn/appliances.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+          <li><a href="fr/appliances.html" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="ru/appliances.html" hreflang="ru" lang="ru">Русский</a></li>
+          <li><a href="ar/appliances.html" hreflang="ar" lang="ar">العربية</a></li>
+        </ul>
+      </details>
+      <!-- /i18n:menu -->
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" data-label-light="Switch to light theme" data-label-dark="Switch to dark theme" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
       </button>
-      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" hidden>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
     </div>

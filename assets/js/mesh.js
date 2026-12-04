@@ -201,7 +201,7 @@
       NODES.forEach(function (node, index) { drawNode(node, points[index], index, time); });
       if (counter) {
         var up = EDGES.filter(function (edge, index) { return edgeProgress(index, time) >= 1; }).length;
-        counter.textContent = up + "/" + EDGES.length + " tunnels up";
+        counter.textContent = up + "/" + EDGES.length + " " + (counter.getAttribute("data-label") || "tunnels up");
       }
     }
 

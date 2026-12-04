@@ -6,6 +6,16 @@
   <title>Community, Keel Linux</title>
   <meta name="description" content="How to talk with the Keel Linux project, get an account on git.pop.coop, report a defect or a security problem, contribute and test.">
   <link rel="canonical" href="https://keellinux.org/community.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://keellinux.org/community.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://keellinux.org/pt-br/community.html">
+  <link rel="alternate" hreflang="es" href="https://keellinux.org/es/community.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://keellinux.org/zh-cn/community.html">
+  <link rel="alternate" hreflang="fr" href="https://keellinux.org/fr/community.html">
+  <link rel="alternate" hreflang="ru" href="https://keellinux.org/ru/community.html">
+  <link rel="alternate" hreflang="ar" href="https://keellinux.org/ar/community.html">
+  <link rel="alternate" hreflang="x-default" href="https://keellinux.org/community.html">
+  <!-- /i18n:alternates -->
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F9FC">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07182B">
@@ -23,7 +33,7 @@
   <meta name="twitter:title" content="Keel Linux: community">
   <meta name="twitter:description" content="Mailing lists, an account on git.pop.coop, defect and security reports, the code of conduct, and a call for testers.">
   <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
-  <link rel="stylesheet" href="style.css?v=2026093001">
+  <link rel="stylesheet" href="style.css?v=2026120401">
   <script>
     (function () {
       var root = document.documentElement;
@@ -38,7 +48,7 @@
       }
     })();
   </script>
-  <script defer src="assets/js/site.js?v=2026093001"></script>
+  <script defer src="assets/js/site.js?v=2026120401"></script>
   <script defer data-domain="keellinux.org" src="https://analytics.pop.coop/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js"></script>
   <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
 </head>
@@ -62,10 +72,24 @@
           <li><a href="community.html" aria-current="page">Community</a></li>
         </ul>
       </nav>
-      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" hidden>
+      <!-- i18n:menu -->
+      <details class="lang-menu">
+        <summary class="icon-btn" aria-label="Language: English" title="Language"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>EN</span></summary>
+        <ul aria-label="Language">
+          <li><a href="community.html" hreflang="en" lang="en" aria-current="page">English</a></li>
+          <li><a href="pt-br/community.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="es/community.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="zh-cn/community.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+          <li><a href="fr/community.html" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="ru/community.html" hreflang="ru" lang="ru">Русский</a></li>
+          <li><a href="ar/community.html" hreflang="ar" lang="ar">العربية</a></li>
+        </ul>
+      </details>
+      <!-- /i18n:menu -->
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" data-label-light="Switch to light theme" data-label-dark="Switch to dark theme" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
       </button>
-      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" hidden>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
     </div>

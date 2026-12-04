@@ -24,8 +24,9 @@
 
     function describe() {
       var next = current() === "dark" ? "light" : "dark";
-      button.setAttribute("aria-label", "Switch to " + next + " theme");
-      button.title = "Switch to " + next + " theme";
+      var label = button.getAttribute("data-label-" + next) || "Switch to " + next + " theme";
+      button.setAttribute("aria-label", label);
+      button.title = label;
     }
 
     button.addEventListener("click", function () {
@@ -55,7 +56,8 @@
     function set(open) {
       nav.classList.toggle("is-open", open);
       button.setAttribute("aria-expanded", open ? "true" : "false");
-      button.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      var label = button.getAttribute(open ? "data-label-close" : "data-label-open");
+      button.setAttribute("aria-label", label || (open ? "Close menu" : "Open menu"));
     }
 
     button.addEventListener("click", function () {
