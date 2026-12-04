@@ -284,12 +284,12 @@ keel diff</pre>
               <tbody>
                 <tr><th scope="row">Packages</th><td>Debian and the TurnKey archive</td><td>Debian and the signed Keel archive only</td></tr>
                 <tr><th scope="row">Web server</th><td>Apache or nginx, by appliance</td><td>nginx only, with the Coraza WAF and Anubis</td></tr>
-                <tr><th scope="row">Administration</th><td>Webmin on TCP 12321, open to the network</td><td>SSH, <code>confconsole</code> and SFTP, through the WireGuard access network. Webmin is retired</td></tr>
+                <tr><th scope="row">Administration</th><td>Webmin on TCP 12321, which its firewall rules allow from the network</td><td>SSH, <code>confconsole</code> and SFTP, through the WireGuard access network. Webmin is retired</td></tr>
                 <tr><th scope="row">Backup</th><td>TKLBAM, with the TurnKey Hub</td><td>Not included. Keel Backup is on the roadmap</td></tr>
               </tbody>
             </table>
           </div>
-          <p class="hint">Sources: the <a href="https://github.com/turnkeylinux/common">TurnKey common code</a> (the archive in <code>conf/bootstrap_apt</code>, Webmin in <code>conf/turnkey.d/webmin-conf-logging</code> and <code>webmin-fw</code>), the <a href="https://www.turnkeylinux.org/lamp">LAMP</a> and <a href="https://www.turnkeylinux.org/nginx-php-fastcgi">nginx PHP FastCGI</a> appliance pages, and the <a href="https://www.turnkeylinux.org/tklbam">TKLBAM</a> page.</p>
+          <p class="hint">Sources: the <a href="https://github.com/turnkeylinux/common">TurnKey common code</a> (the archive in <code>conf/bootstrap_apt</code>, Webmin and its firewall rules in <code>conf/turnkey.d/webmin-fw</code>), the <a href="https://www.turnkeylinux.org/lamp">LAMP</a> and <a href="https://www.turnkeylinux.org/nginx-php-fastcgi">nginx PHP FastCGI</a> appliance pages, and the <a href="https://www.turnkeylinux.org/tklbam">TKLBAM</a> page.</p>
           <p>Keel also adds what the other sections of this page show: one declared instance file, the cloud modes with failover, a firewall that keel writes from the declared ports, and two signatures with a commissioning test before each release.</p>
           <h3>Migration help</h3>
           <p>A migration guide from TurnKey is planned, Odoo first. It has no date yet. For help now, send an email to <a href="mailto:navigator@keellinux.org">navigator@keellinux.org</a>, or ask on the lists when they run. The <a href="community.html">community page</a> gives the ways.</p>
