@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hoja de ruta, Keel Linux</title>
-  <meta name="description" content="La hoja de ruta de Keel Linux, fase a fase: Keel Core, appliances de datos, Keel Web, entornos de ejecución, el plano de control de la malla, aplicaciones por manifiesto, almacenamiento de objetos y copia de seguridad. Copia de tracker#46.">
+  <meta name="description" content="La hoja de ruta de Keel Linux, estado a 2026-12-04: el trabajo hecho desde septiembre de 2026, el trabajo en curso, el trabajo siguiente y las ideas aparcadas.">
   <link rel="canonical" href="https://keellinux.org/es/roadmap.html">
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://keellinux.org/roadmap.html">
@@ -26,12 +26,12 @@
   <meta property="og:site_name" content="Keel Linux">
   <meta property="og:url" content="https://keellinux.org/es/roadmap.html">
   <meta property="og:title" content="Hoja de ruta de Keel Linux">
-  <meta property="og:description" content="Ocho fases, una capa cada vez, y cada una se da por terminada solo cuando se cumple en una imagen construida.">
+  <meta property="og:description" content="Estado a 2026-12-04: lo hecho desde septiembre, lo que está en curso, lo siguiente y las ideas aparcadas.">
   <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
   <meta property="og:image:alt" content="La marca de Keel Linux">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Hoja de ruta de Keel Linux">
-  <meta name="twitter:description" content="Ocho fases, una capa cada vez, y cada una se da por terminada solo cuando se cumple en una imagen construida.">
+  <meta name="twitter:description" content="Estado a 2026-12-04: lo hecho desde septiembre, lo que está en curso, lo siguiente y las ideas aparcadas.">
   <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
   <link rel="stylesheet" href="../style.css?v=2026120401">
   <script>
@@ -104,175 +104,126 @@
         <p class="crumbs"><a href="index.html">Inicio</a> / Hoja de ruta</p>
         <span class="eyebrow">Hoja de ruta</span>
         <h1 id="page-title">Una capa cada vez</h1>
-        <p class="lead">Cada fase entrega algo que se puede probar, y una fase solo está terminada cuando su criterio se cumple en una imagen construida, no en una máquina montada a mano. La versión 2026-11-10 del canal estable tiene Keel Core, Keel Web y 6 imágenes más. La versión 2026-11-11 añadió Keel MariaDB, Keel Redis y Keel ntfy. La versión 2026-11-12 dio una nueva revisión a 7 de las imágenes. La <a href="appliances.html">página de appliances</a> las enumera.</p>
-        <p class="hint">Una copia de <a href="https://github.com/Keel-Linux/tracker/issues/46">tracker#46</a> a fecha de 2026-09-30, con notas de avance del 2026-10-03 y del 2026-11-10. El gestor de incidencias es la fuente; donde los dos difieren, tiene razón el gestor de incidencias. Los números de decisión enlazan a su incidencia en el gestor.</p>
+        <p class="lead"><strong>Estado a 2026-12-04.</strong> El canal estable contiene la versión 2026-12-03 con 11 imágenes. El canal de pruebas contiene la versión 2026-12-04 con Keel Nextcloud 19.0-6 y Keel NodeBB 19.0-11. La suite APT <code>trixie</code> contiene keel 0.23.118.</p>
+        <p>Esta página muestra el trabajo hecho desde septiembre de 2026, el trabajo en curso, el trabajo siguiente y las ideas aparcadas. El trabajo siguiente y las ideas aparcadas no tienen fecha ni garantía. La <a href="appliances.html">página de appliances</a> enumera las imágenes.</p>
+        <p class="hint">Cada elemento enlaza a su nota de decisión, su evidencia o su versión. Las notas y la evidencia están en el <a href="https://git.pop.coop/Keel-Linux/handbook">manual</a>. Si esta página y el manual difieren, tiene razón el manual.</p>
       </div>
     </section>
 
     <div class="wrap" style="padding-bottom:96px">
       <div class="filters" data-filters role="group" aria-label="Mostrar tareas" hidden>
-        <button type="button" data-filter="all" aria-pressed="true">Todas las tareas</button>
+        <button type="button" data-filter="all" aria-pressed="true">Todos los elementos</button>
         <button type="button" data-filter="open" aria-pressed="false">Abiertas</button>
         <button type="button" data-filter="done" aria-pressed="false">Hechas</button>
       </div>
 
       <ol class="phases">
-        <li class="phase" id="phase-0" data-reveal>
-          <span class="phase-dot" aria-hidden="true">0</span>
-          <div class="card">
-            <div class="phase-head">
-              <h2>Fase 0: afilar el hacha</h2>
-              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>0 de 5 hechas</p>
-            </div>
-            <ul class="tasks">
-              <li>Registrar las decisiones, 0023 a 0040</li>
-              <li>Contrastarlas con 0000 a 0022; el mantenedor confirma las notas de revisión</li>
-              <li>Especificar el formato del manifiesto, el eje de la copia de seguridad, la monitorización, la actualización, la replicación y el descubrimiento (<a href="https://github.com/Keel-Linux/tracker/issues/39">tracker#39</a>; versión 1 decidida en 0041)</li>
-              <li>El mantenedor valida la imagen de prueba de WordPress para simple y cloud simple</li>
-              <li>Una publicación supervisada sustituye las capas publicadas que aún contienen claves privadas</li>
-            </ul>
-            <p class="hint"><strong>Avance.</strong> Las capas e imágenes que contenían claves compartidas se retiraron el 2 de octubre, y compilaciones firmadas las sustituyeron en el canal de pruebas: <a href="https://github.com/Keel-Linux/keel-core/releases/tag/testing-19.0-8-step10-20261003">Keel Core 19.0-8</a> y <a href="https://github.com/Keel-Linux/keel-web/releases/tag/testing-19.0-3-step10-20261003">Keel Web 19.0-3</a>. El 10 de noviembre, la versión 2026-11-10 del canal estable las sustituyó por Keel Core 19.0-13 y Keel Web 19.0-13.</p>
-            <p class="done-when"><strong>Terminada cuando</strong> el esquema del manifiesto se revisa con ejemplos de WordPress, Odoo y Mastodon, la imagen de prueba de WordPress supera la prueba del mantenedor y ninguna capa publicada contiene una clave compartida.</p>
-          </div>
-        </li>
-
-        <li class="phase is-current" id="phase-1" data-reveal>
+        <li class="phase" id="done" data-reveal>
           <span class="phase-dot" aria-hidden="true">1</span>
           <div class="card">
             <div class="phase-head">
-              <h2>Fase 1: Keel Core</h2>
-              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:14.3%"></span></span>1 de 7 hechas</p>
+              <h2>Hecho desde septiembre de 2026</h2>
             </div>
+
+            <h3 id="releases">Versiones estables y sus imágenes</h3>
             <ul class="tasks">
-              <li class="done">WireGuard en Core (<a href="https://github.com/Keel-Linux/tracker/issues/29">0024</a>)</li>
-              <li>CrowdSec en Core, instalado y desactivado (<a href="https://github.com/Keel-Linux/tracker/issues/34">0029</a>)</li>
-              <li>Overlay de etcd presente y detenida (<a href="https://github.com/Keel-Linux/tracker/issues/30">0025</a>, <a href="https://github.com/Keel-Linux/tracker/issues/41">0036</a>)</li>
-              <li>YAML emitido siempre, completo con los valores predeterminados (<a href="https://github.com/Keel-Linux/tracker/issues/32">0027</a>)</li>
-              <li>Ramas stable y testing declaradas en el YAML (<a href="https://github.com/Keel-Linux/tracker/issues/44">0039</a>)</li>
-              <li>Overlays distribuidas como <code>.deb</code> desde el repositorio de Keel (<a href="https://github.com/Keel-Linux/tracker/issues/41">0036</a>, <a href="https://github.com/Keel-Linux/tracker/issues/44">0039</a>)</li>
-              <li>Pantalla de modo simple y avanzado (<a href="https://github.com/Keel-Linux/tracker/issues/33">0028</a>)</li>
+              <li class="done">La versión 2026-11-10 del canal estable contiene Keel Core, Keel Web y 6 imágenes más. Cada imagen tiene una plantilla de contenedor y una imagen ISO (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-10-release-2026-11-10.md">evidencia</a>).</li>
+              <li class="done">La versión 2026-11-11 añade Keel MariaDB, Keel Redis y Keel ntfy (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-10-release-2026-11-11.md">evidencia</a>).</li>
+              <li class="done">La versión 2026-11-12 da una nueva revisión a las 7 imágenes que contienen Coraza. La nueva revisión corrige un defecto de Coraza con el cuerpo de una petición sin tipo de contenido (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-13-release-2026-11-12.md">evidencia</a>).</li>
+              <li class="done">La versión 2026-12-03 contiene 11 imágenes: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo y ntfy. Cada imagen superó la prueba de puesta en servicio de la decisión <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0075-commissioning-test.md">0075</a> antes de la firma (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-12-04-release-2026-12-03.md">evidencia</a>).</li>
+              <li class="done">El canal de pruebas contiene las imágenes de laboratorio de la decisión <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0095-laboratory-and-product-one-queue.md">0095</a>. La versión 2026-12-04 contiene <a href="https://git.pop.coop/Keel-Linux/keel-nextcloud/releases/tag/19.0-6">Keel Nextcloud 19.0-6</a> y <a href="https://git.pop.coop/Keel-Linux/keel-nodebb/releases/tag/19.0-11">Keel NodeBB 19.0-11</a>.</li>
             </ul>
-            <p class="hint"><strong>Avance.</strong> Keel Core 19.0-13 está en la versión 2026-11-10 del canal estable, firmada, construida solo desde Debian y el archivo de Keel. El primer arranque pide el FQDN, funciona de forma desatendida sin bloquearse e instala las actualizaciones de seguridad sin bloquear el arranque.</p>
-            <p class="done-when"><strong>Terminada cuando</strong> una imagen de Core arranca en instalación simple, emite un YAML que al volver a aplicarse no cambia nada, no ejecuta etcd ni CrowdSec activo y actualiza una overlay con <code>apt upgrade</code> en la rama de pruebas.</p>
+
+            <h3 id="cloud">Modos cloud y conmutación por error en redes deficientes</h3>
+            <ul class="tasks">
+              <li class="done">Todo el trabajo que abarca varios nodos se diseña y se prueba para 250 ms con jitter y pérdida. Los archivos de las aplicaciones se replican con Syncthing, con un solo escritor por aplicación (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0050-the-keel-poor-networks-and-file-replication.md">0050</a>, <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-24-syncthing-0050-wordpress-odoo-cross-site.md">evidencia</a>).</li>
+              <li class="done">Un nodo se une a la malla con un solo comando: <code>keel mesh invite</code> en el primer nodo y <code>keel mesh join</code> en el nodo nuevo (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0048-joining-the-mesh-with-one-command.md">0048</a>).</li>
+              <li class="done">El par de PostgreSQL promueve su standby, y el antiguo primario vuelve como réplica (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0054-the-postgresql-database-pair.md">0054</a>, <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-18-postgresql-pg-rewind.md">evidencia</a>). El par de MariaDB superó su prueba en nodos reales de Proxmox (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-08-mariadb-pair-real.md">evidencia</a>).</li>
+              <li class="done">Un testigo etcd en un tercer sitio pasa un par a cloud advanced (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0057-an-etcd-witness-and-a-pair-that-moves-to-cloud-advanced.md">0057</a>, <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-15-pair-etcd-failover-real.md">evidencia</a>).</li>
+              <li class="done">Para la versión 2026-12-03, cada aplicación con modo cloud superó cloud simple y cloud advanced en 2 sitios.</li>
+            </ul>
+
+            <h3 id="firewall">El cortafuegos y la barrera de inicio</h3>
+            <ul class="tasks">
+              <li class="done">keel escribe el cortafuegos en todos los modos: una tabla de nftables con política de descarte para el tráfico de entrada (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0097-keel-writes-the-firewall-in-every-mode.md">0097</a>, <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-24-keel-314-firewall-real-test-8.md">evidencia</a>). El <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/advisories/2026-11-23-no-inbound-firewall.md">aviso del 2026-11-23</a> indica qué hacer en un nodo anterior.</li>
+              <li class="done">La barrera de inicio del primer arranque escribe su propia tabla de nftables y falla en cerrado. Si la barrera no puede iniciarse, no abre ningún puerto (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-26-keel-0.23.112-round-2-real-test.md">evidencia</a>).</li>
+            </ul>
+
+            <h3 id="access">Acceso de administración por WireGuard</h3>
+            <ul class="tasks">
+              <li class="done">El acceso de administración pasa solo por una red WireGuard de Keel. El ordenador del administrador es un par de acceso restringido, no un miembro de la malla (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0098-administrator-access-through-wireguard.md">0098</a>, <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-25-keel-0.23.105-access-and-certificate-real-test.md">evidencia</a>). La prueba no incluyó macOS.</li>
+              <li class="done">Las imágenes de la versión 2026-12-03 muestran la red de acceso en la pantalla de uso, y ninguna dirección de Webmin.</li>
+            </ul>
+
+            <h3 id="proxmox">La unidad cloud-init de Proxmox y el agente invitado</h3>
+            <ul class="tasks">
+              <li class="done">Una VM lee la unidad cloud-init de Proxmox VE en el primer arranque, sin el paquete cloud-init (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-26-keel-0.23.112-round-2-real-test.md">evidencia</a>).</li>
+              <li class="done">El agente invitado de QEMU solo acepta una lista de comandos permitidos: los comandos que Proxmox VE envía por sí mismo y la información de solo lectura (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0099-the-qemu-guest-agent-accepts-an-allow-list.md">0099</a>).</li>
+            </ul>
+
+            <h3 id="signed">Canales firmados y la prueba de actualización 0090</h3>
+            <ul class="tasks">
+              <li class="done">Cada propósito tiene su propia clave: main, security, testing e images (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0055-one-key-per-purpose-signed-on-the-build-host.md">0055</a>). Para las versiones 2026-12-03 y 2026-12-04, una comprobación pública encontró correctas 26 de 26 firmas de sumas de comprobación.</li>
+              <li class="done">Antes de que un paquete central pase a <code>trixie</code>, se ejecuta una prueba de actualización en un nodo de cada aplicación publicada (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0090-an-upgrade-test-before-a-package-goes-to-stable.md">0090</a>). La prueba se ejecutó para keel <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-13-upgrade-test-keel-0.23.97-confconsole-keel25.md">0.23.97</a>, <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-24-keel-0.23.98-upgrade-test.md">0.23.98</a>, <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-24-keel-0.23.100-upgrade-test.md">0.23.100</a> y <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-26-keel-0.23.115-0090-upgrade-test.md">0.23.115</a>. Una persona ejecuta la prueba. La prueba automática no está construida.</li>
+            </ul>
+
+            <h3 id="iso">Imágenes ISO</h3>
+            <ul class="tasks">
+              <li class="done">Cada versión distribuye la plantilla de contenedor y la imagen ISO de una misma compilación, y solo las publica cuando ambas pasan (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0052-every-release-ships-both-formats.md">0052</a>). La prueba de puesta en servicio instala una VM a partir de cada imagen ISO.</li>
+            </ul>
+
+            <h3 id="site">El nuevo sitio y la nota de la comunidad</h3>
+            <ul class="tasks">
+              <li class="done">El sitio tiene páginas nuevas: <a href="start.html">Empezar aquí</a>, <a href="packages.html">Paquetes y Debian</a> y <a href="community.html">Comunidad</a>. Cada aplicación tiene una página de documentación en <code>keellinux.org/apps/NAME/</code> (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0077-application-pages.md">0077</a>).</li>
+              <li class="done">La nota de la comunidad está aceptada: listas de Mailman 3 con HyperKitty, y cuentas en git.pop.coop que aprueba una persona (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0100-community-lists-accounts-and-conduct.md">0100</a>).</li>
+            </ul>
           </div>
         </li>
 
-        <li class="phase" id="phase-2" data-reveal>
+        <li class="phase is-current" id="in-progress" data-reveal>
           <span class="phase-dot" aria-hidden="true">2</span>
           <div class="card">
             <div class="phase-head">
-              <h2>Fase 2: appliances de datos, solas y en par</h2>
-              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>0 de 5 hechas</p>
+              <h2>En curso</h2>
             </div>
             <ul class="tasks">
-              <li>MariaDB sola y en par; el par, la siembra y la réplica de solo lectura están casi terminados en keel 0.11</li>
-              <li>PostgreSQL sola y en par</li>
-              <li>Redis sola y en par</li>
-              <li>La configuración semisíncrona de MariaDB y la política de tiempos de espera de ambos motores (<a href="https://github.com/Keel-Linux/tracker/issues/36">0031</a>)</li>
-              <li>Retorno automático tras ponerse al día por completo, para el par; el valor predeterminado sigue siendo el del operador, manual (<a href="https://github.com/Keel-Linux/tracker/issues/36">0031</a>)</li>
+              <li><strong>Conmutación por error de PowerDNS.</strong> Keel DNS sobre PowerDNS Authoritative, con conmutación por error automática de los nombres (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0045-keel-dns-powerdns-authoritative.md">0045</a>, aceptada el 2026-12-03). La tarea 1 está fusionada: la réplica de un par recibe el certificado web del primario (keel 0.23.119). keel 0.23.119 no está en ninguna suite APT. Su prueba en nodos reales aún no tiene resultado (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/50">tracker#50</a>).</li>
+              <li><strong>Retirada de Webmin.</strong> El administrador usa SSH, confconsole y SFTP. Los menús de confconsole llaman a keel, que escribe el archivo de instancia (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0094-webmin-retired.md">0094</a>). Webmin ya no está en la pantalla de uso. La eliminación de Webmin no está construida.</li>
+              <li><strong>Listas de la comunidad.</strong> Las listas de la decisión 0100 esperan una decisión sobre el correo entrante y la imagen de Mailman 3. Hasta entonces, use las incidencias de git.pop.coop (<a href="community.html">Comunidad</a>).</li>
+              <li><strong>Traducción del sitio.</strong> El sitio recibe 6 idiomas más: pt-BR, es, zh-CN, fr, ru y ar. Una pull request para este trabajo está en curso (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/68">tracker#68</a>).</li>
             </ul>
-            <p class="hint"><strong>Avance.</strong> Keel PostgreSQL 19.0-9 está en la versión 2026-11-10 del canal estable. Keel MariaDB 19.0-12 y Keel Redis 19.0-13 están en la versión 2026-11-11. PostgreSQL y MariaDB superaron la prueba de puesta en servicio en los modos simple, cloud simple y cloud advanced. La imagen de Redis no tiene par.</p>
-            <p class="done-when"><strong>Terminada cuando</strong> cada motor supera una prueba de dos contenedores en cloud simple: escritura en el primario, lectura en el standby, latencia de commit y respaldo síncrono o semisíncrono medidos, promoción manual.</p>
           </div>
         </li>
 
-        <li class="phase is-current" id="phase-3" data-reveal>
+        <li class="phase" id="next" data-reveal>
           <span class="phase-dot" aria-hidden="true">3</span>
           <div class="card">
             <div class="phase-head">
-              <h2>Fase 3: Keel Web</h2>
-              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>0 de 3 hechas</p>
+              <h2>Siguiente</h2>
             </div>
             <ul class="tasks">
-              <li>WAF: el conector de Coraza, ModSecurity v3 o Coraza como proxy (<a href="https://github.com/Keel-Linux/tracker/issues/35">0030</a>)</li>
-              <li>Anubis empaquetado en el repositorio de Keel</li>
-              <li>Overlay de nginx y la receta de Keel Web; Coraza y Anubis desactivados en simple</li>
+              <li><strong>Migración de Nextcloud desde TurnKey.</strong> Una guía de migración y un camino probado en una copia real antes de que Keel Nextcloud pase al canal estable (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/64">tracker#64</a>).</li>
+              <li><strong>Guía de migración de Odoo.</strong> Una guía para pasar de un Odoo de TurnKey a Keel Odoo (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/65">tracker#65</a>).</li>
+              <li><strong>Cadena de paquetes upstream.</strong> Una comprobación diaria busca una nueva versión upstream. Un paso de reparación automatizado hace la actualización, y la CI la evalúa (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0096-upstream-packages-update-by-themselves.md">0096</a>, no construida). El piloto es Anubis 1.28.2, solo hacia <code>trixie-testing</code>.</li>
+              <li><strong>Imagen de Loops.</strong> Loops, vídeos cortos federados, sobre LNMP con MariaDB, solo en el canal de pruebas, porque upstream es una beta (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0086-loops-on-lnmp.md">0086</a>, propuesta). La primera prueba de par en cloud advanced se superó después de 3 defectos (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-12-loops-pair-test.md">evidencia</a>).</li>
+              <li><strong>OJS.</strong> Open Journal Systems 3.5 LTS como paquetes de Keel sobre LNMP, para que <code>apt upgrade</code> lleve una revista a la siguiente compilación (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0084-ojs-as-a-keel-package-upgrade-with-apt.md">0084</a>). Antes de la versión hay 8 pruebas en máquinas reales. Las pruebas 1 a 5 están hechas.</li>
+              <li><strong>LNMN y LNPN.</strong> Dos bases de Node.js para una aplicación del usuario: <code>lnmn</code> sobre Keel Web con MariaDB, <code>lnpn</code> sobre LNPP (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0091-nodejs-bases-lnmn-and-lnpn.md">0091</a>).</li>
+              <li><strong>Host de compilación keellinux-dev.</strong> Una imagen de Keel para el host de compilación, que sustituye a la VM tkldev de TurnKey. Primero viene una nota de decisión (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/66">tracker#66</a>).</li>
             </ul>
-            <p class="hint"><strong>Avance.</strong> Keel Web 19.0-14 está en la versión 2026-11-12 del canal estable, firmada. En modo simple sirve HTTPS con el certificado propio de la máquina; el modo cloud añade Coraza y Anubis.</p>
-            <p class="done-when"><strong>Terminada cuando</strong> Keel Web en modo avanzado bloquea una carga de prueba del Core Rule Set, desafía a un navegador mediante Anubis, deja pasar a los rastreadores exentos y en modo simple es Nginx sin más.</p>
           </div>
         </li>
 
-        <li class="phase" id="phase-4" data-reveal>
+        <li class="phase" id="parked" data-reveal>
           <span class="phase-dot" aria-hidden="true">4</span>
           <div class="card">
             <div class="phase-head">
-              <h2>Fase 4: entornos de ejecución, y WordPress sobre Keel PHP</h2>
-              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>0 de 3 hechas</p>
+              <h2>Ideas aparcadas</h2>
             </div>
+            <p class="hint">Cada idea tiene una nota o una incidencia. No hay trabajo en curso sobre ellas.</p>
             <ul class="tasks">
-              <li>Overlay de php-fpm; Keel PHP es Keel Web más php-fpm (<a href="https://github.com/Keel-Linux/tracker/issues/28">0023</a>)</li>
-              <li>WordPress como primera aplicación construida a partir de un manifiesto, lo que retira Apache para WordPress (<a href="https://github.com/Keel-Linux/tracker/issues/39">0034</a>)</li>
-              <li>Overlays de python, ruby, nodejs y go (<a href="https://github.com/Keel-Linux/tracker/issues/41">0036</a>)</li>
-            </ul>
-            <p class="done-when"><strong>Terminada cuando</strong> WordPress sobre Keel PHP supera la prueba de appliance en simple y cloud simple, construido a partir de su manifiesto, sin Apache en la imagen.</p>
-          </div>
-        </li>
-
-        <li class="phase is-current" id="phase-5" data-reveal>
-          <span class="phase-dot" aria-hidden="true">5</span>
-          <div class="card">
-            <div class="phase-head">
-              <h2>Fase 5: plano de control de la malla</h2>
-              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>0 de 7 hechas</p>
-            </div>
-            <ul class="tasks">
-              <li>Registro etcd: estructura de claves y anuncio de nodos (<a href="https://github.com/Keel-Linux/tracker/issues/30">0025</a>)</li>
-              <li>Instalación por descubrimiento (<a href="https://github.com/Keel-Linux/tracker/issues/31">0026</a>)</li>
-              <li>Cloud advanced en tres nodos, elección y aislamiento (<a href="https://github.com/Keel-Linux/tracker/issues/33">0028</a>)</li>
-              <li>Retorno automático tras ponerse al día por completo en tres nodos; el operador sigue eligiendo, manual por defecto (<a href="https://github.com/Keel-Linux/tracker/issues/36">0031</a>)</li>
-              <li>Controlador de la dirección de servicio que reescribe <code>AllowedIPs</code> desde etcd (<a href="https://github.com/Keel-Linux/tracker/issues/34">0029</a>)</li>
-              <li>Overlay de Syncthing, solo envío y solo recepción invertidos en la promoción (<a href="https://github.com/Keel-Linux/tracker/issues/37">0032</a>)</li>
-              <li>Resumen de Monit a etcd, alertas de la malla por vigilancia (<a href="https://github.com/Keel-Linux/tracker/issues/45">0040</a>)</li>
-            </ul>
-            <p class="hint"><strong>Avance.</strong> En curso. Dos nodos de Keel Web en ubicaciones distintas están unidos por una overlay WireGuard, declarada en la especificación de instancia de cada nodo. Un nodo ya se une con un solo comando: <code>keel mesh invite</code> en el primer nodo y <code>keel mesh join</code> en el nodo nuevo (decisión 0048). Cada aplicación de la versión 2026-11-10 superó la prueba de cloud simple (2 nodos en 2 sitios) y la prueba de cloud advanced (2 nodos y un testigo).</p>
-            <p class="done-when"><strong>Terminada cuando</strong> una prueba de tres contenedores instala el segundo y el tercer nodo por descubrimiento, conmuta por error automáticamente, mueve la dirección de servicio, invierte las carpetas de Syncthing, vuelve tras ponerse al día y notifica el resumen de Monit de cada nodo a través de etcd.</p>
-          </div>
-        </li>
-
-        <li class="phase" id="phase-6" data-reveal>
-          <span class="phase-dot" aria-hidden="true">6</span>
-          <div class="card">
-            <div class="phase-head">
-              <h2>Fase 6: aplicaciones por manifiesto</h2>
-              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>0 de 3 hechas</p>
-            </div>
-            <ul class="tasks">
-              <li>Odoo por manifiesto, actualizado con apt (<a href="https://github.com/Keel-Linux/tracker/issues/44">0039</a>)</li>
-              <li>Nextcloud por manifiesto</li>
-              <li>Mastodon como prueba de referencia (<a href="https://github.com/Keel-Linux/tracker/issues/40">0035</a>)</li>
-            </ul>
-            <p class="done-when"><strong>Terminada cuando</strong> cada una supera la prueba en simple y cloud advanced solo a partir de su manifiesto más su inithook, Mastodon la última.</p>
-          </div>
-        </li>
-
-        <li class="phase" id="phase-7" data-reveal>
-          <span class="phase-dot" aria-hidden="true">7</span>
-          <div class="card">
-            <div class="phase-head">
-              <h2>Fase 7: almacenamiento de objetos y copia de seguridad</h2>
-              <p class="progress" style="margin:0"><span class="track" aria-hidden="true"><span class="fill" style="--w:0%"></span></span>0 de 4 hechas</p>
-            </div>
-            <ul class="tasks">
-              <li>Garage empaquetado; overlay <code>s3</code> con zonas a partir de la etiqueta de sitio (<a href="https://github.com/Keel-Linux/tracker/issues/43">0038</a>)</li>
-              <li>Appliance Keel Backup (<a href="https://github.com/Keel-Linux/tracker/issues/42">0037</a>)</li>
-              <li>Abstracción de backend de TKLBAM orientada a Keel Backup</li>
-              <li>Prueba periódica de restauración en un contenedor desechable, notificada a etcd</li>
-            </ul>
-            <p class="done-when"><strong>Terminada cuando</strong> se hace una copia de seguridad de una aplicación desde su standby a Keel Backup en otro sitio, y una prueba de restauración programada tiene éxito y es visible en etcd.</p>
-          </div>
-        </li>
-
-        <li class="phase" id="open-items" data-reveal>
-          <span class="phase-dot" aria-hidden="true">?</span>
-          <div class="card">
-            <div class="phase-head">
-              <h2>Cuestiones de arquitectura pendientes</h2>
-            </div>
-            <ul class="tasks">
-              <li>Sucesor de DNS para nodos detrás de NAT con prefijos IPv6 cambiantes; PowerDNS alimentado desde etcd es lo probable, sin decidir (<a href="https://github.com/Keel-Linux/tracker/issues/29">0024</a>)</li>
-              <li>Elasticsearch u OpenSearch (<a href="https://github.com/Keel-Linux/tracker/issues/38">0033</a>)</li>
-              <li>MongoDB y CouchDB: aplazados</li>
+              <li><strong>Pixelfed.</strong> Fotos federadas sobre LNMP con MariaDB (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0088-pixelfed-on-lnmp.md">0088</a>, propuesta). Se ejecutó una prueba a mano. No hay ninguna imagen construida.</li>
+              <li><strong>Imagen de Mailman 3.</strong> La imagen usa los paquetes de Debian 13. Primero necesita una decisión sobre el correo entrante, porque Postfix solo escucha en loopback (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0092-mail-local-mta-keel-relay.md">0092</a>, <a href="https://git.pop.coop/Keel-Linux/tracker/issues/20">tracker#20</a>).</li>
+              <li><strong>Imágenes OCI.</strong> Cada plantilla LXC también como imagen OCI de una sola capa. Primero necesita una nota de decisión, porque el proyecto tiene una regla contra Docker (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/67">tracker#67</a>).</li>
             </ul>
           </div>
         </li>

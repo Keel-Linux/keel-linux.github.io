@@ -49,7 +49,7 @@ msgstr "Ir al contenido"
 msgid "Keel Linux, home"
 msgstr "Keel Linux, inicio"
 
-#: appliances.html:70 appliances.html:559 architecture.html:52 architecture.html:290 cloud.html:52 cloud.html:229 community.html:52 community.html:188 guidelines.html:52 guidelines.html:175 index.html:52 index.html:500 packages.html:52 packages.html:152 roadmap.html:52 roadmap.html:260 security.html:52 security.html:223 start.html:52 start.html:283 start.html:306
+#: appliances.html:70 appliances.html:559 architecture.html:52 architecture.html:290 cloud.html:52 cloud.html:229 community.html:52 community.html:188 guidelines.html:52 guidelines.html:175 index.html:52 index.html:500 packages.html:52 packages.html:152 roadmap.html:52 roadmap.html:211 security.html:52 security.html:223 start.html:52 start.html:283 start.html:306
 msgid "Keel Linux"
 msgstr "Keel Linux"
 
@@ -57,31 +57,31 @@ msgstr "Keel Linux"
 msgid "Main"
 msgstr "Principal"
 
-#: appliances.html:74 appliances.html:566 architecture.html:56 architecture.html:297 cloud.html:56 cloud.html:236 community.html:56 community.html:195 guidelines.html:56 guidelines.html:182 index.html:56 index.html:87 index.html:151 index.html:507 packages.html:56 packages.html:159 roadmap.html:56 roadmap.html:267 security.html:56 security.html:230 start.html:56 start.html:78 start.html:313
+#: appliances.html:74 appliances.html:566 architecture.html:56 architecture.html:297 cloud.html:56 cloud.html:236 community.html:56 community.html:195 guidelines.html:56 guidelines.html:182 index.html:56 index.html:87 index.html:151 index.html:507 packages.html:56 packages.html:159 roadmap.html:56 roadmap.html:218 security.html:56 security.html:230 start.html:56 start.html:78 start.html:313
 msgid "Start here"
 msgstr "Empezar aquí"
 
-#: appliances.html:75 appliances.html:96 appliances.html:567 architecture.html:57 architecture.html:91 architecture.html:153 architecture.html:298 cloud.html:57 cloud.html:237 community.html:57 community.html:196 guidelines.html:57 guidelines.html:183 index.html:57 index.html:508 packages.html:57 packages.html:160 roadmap.html:57 roadmap.html:268 security.html:57 security.html:231 start.html:57 start.html:314
+#: appliances.html:75 appliances.html:96 appliances.html:567 architecture.html:57 architecture.html:91 architecture.html:153 architecture.html:298 cloud.html:57 cloud.html:237 community.html:57 community.html:196 guidelines.html:57 guidelines.html:183 index.html:57 index.html:508 packages.html:57 packages.html:160 roadmap.html:57 roadmap.html:219 security.html:57 security.html:231 start.html:57 start.html:314
 msgid "Appliances"
 msgstr "Appliances"
 
-#: appliances.html:76 appliances.html:568 architecture.html:58 architecture.html:78 architecture.html:299 cloud.html:58 cloud.html:238 community.html:58 community.html:197 guidelines.html:58 guidelines.html:184 index.html:58 index.html:487 index.html:509 packages.html:58 packages.html:161 roadmap.html:58 roadmap.html:269 security.html:58 security.html:232 start.html:58 start.html:315
+#: appliances.html:76 appliances.html:568 architecture.html:58 architecture.html:78 architecture.html:299 cloud.html:58 cloud.html:238 community.html:58 community.html:197 guidelines.html:58 guidelines.html:184 index.html:58 index.html:487 index.html:509 packages.html:58 packages.html:161 roadmap.html:58 roadmap.html:220 security.html:58 security.html:232 start.html:58 start.html:315
 msgid "Architecture"
 msgstr "Arquitectura"
 
-#: appliances.html:77 appliances.html:569 architecture.html:59 architecture.html:300 cloud.html:59 cloud.html:239 community.html:59 community.html:198 guidelines.html:59 guidelines.html:185 index.html:59 index.html:325 index.html:488 index.html:510 packages.html:59 packages.html:162 roadmap.html:59 roadmap.html:270 security.html:59 security.html:78 security.html:233 start.html:59 start.html:316
+#: appliances.html:77 appliances.html:569 architecture.html:59 architecture.html:300 cloud.html:59 cloud.html:239 community.html:59 community.html:198 guidelines.html:59 guidelines.html:185 index.html:59 index.html:325 index.html:488 index.html:510 packages.html:59 packages.html:162 roadmap.html:59 roadmap.html:221 security.html:59 security.html:78 security.html:233 start.html:59 start.html:316
 msgid "Security"
 msgstr "Seguridad"
 
-#: appliances.html:78 appliances.html:570 architecture.html:60 architecture.html:301 cloud.html:60 cloud.html:78 cloud.html:240 community.html:60 community.html:199 guidelines.html:60 guidelines.html:186 index.html:60 index.html:489 index.html:511 packages.html:60 packages.html:163 roadmap.html:60 roadmap.html:271 security.html:60 security.html:234 start.html:60 start.html:317
+#: appliances.html:78 appliances.html:570 architecture.html:60 architecture.html:301 cloud.html:60 cloud.html:78 cloud.html:240 community.html:60 community.html:199 guidelines.html:60 guidelines.html:186 index.html:60 index.html:489 index.html:511 packages.html:60 packages.html:163 roadmap.html:60 roadmap.html:222 security.html:60 security.html:234 start.html:60 start.html:317
 msgid "Cloud &amp; replication"
 msgstr "Nube &amp; replicación"
 
-#: appliances.html:79 appliances.html:573 architecture.html:61 architecture.html:304 cloud.html:61 cloud.html:243 community.html:61 community.html:202 guidelines.html:61 guidelines.html:189 index.html:61 index.html:514 packages.html:61 packages.html:166 roadmap.html:61 roadmap.html:78 roadmap.html:274 security.html:61 security.html:237 start.html:61 start.html:320
+#: appliances.html:79 appliances.html:573 architecture.html:61 architecture.html:304 cloud.html:61 cloud.html:243 community.html:61 community.html:202 guidelines.html:61 guidelines.html:189 index.html:61 index.html:514 packages.html:61 packages.html:166 roadmap.html:61 roadmap.html:78 roadmap.html:225 security.html:61 security.html:237 start.html:61 start.html:320
 msgid "Roadmap"
 msgstr "Hoja de ruta"
 
-#: appliances.html:80 appliances.html:572 architecture.html:62 architecture.html:303 cloud.html:62 cloud.html:242 community.html:62 community.html:78 community.html:201 guidelines.html:62 guidelines.html:188 index.html:62 index.html:513 packages.html:62 packages.html:165 roadmap.html:62 roadmap.html:273 security.html:62 security.html:236 start.html:62 start.html:319
+#: appliances.html:80 appliances.html:572 architecture.html:62 architecture.html:303 cloud.html:62 cloud.html:242 community.html:62 community.html:78 community.html:201 guidelines.html:62 guidelines.html:188 index.html:62 index.html:513 packages.html:62 packages.html:165 roadmap.html:62 roadmap.html:224 security.html:62 security.html:236 start.html:62 start.html:319
 msgid "Community"
 msgstr "Comunidad"
 
@@ -1053,7 +1053,7 @@ msgstr "Pruebe una imagen y cuéntenoslo"
 msgid "Open an issue or a pull request on <a href=\"https://git.pop.coop/Keel-Linux\">git.pop.coop</a>, or on <a href=\"https://github.com/Keel-Linux\">GitHub</a>. A bridge copies issues, comments and pull requests between the two. You can also write in the <a href=\"https://forum.proxmox.com/threads/186841/\">Proxmox forum thread</a>."
 msgstr "Abra una incidencia o una pull request en <a href=\"https://git.pop.coop/Keel-Linux\">git.pop.coop</a> o en <a href=\"https://github.com/Keel-Linux\">GitHub</a>. Un puente copia las incidencias, los comentarios y las pull requests entre los dos. También puede escribir en el <a href=\"https://forum.proxmox.com/threads/186841/\">hilo del foro de Proxmox</a>."
 
-#: appliances.html:547 appliances.html:582 architecture.html:313 cloud.html:252 community.html:211 guidelines.html:198 index.html:134 index.html:523 packages.html:175 roadmap.html:283 security.html:246 start.html:329
+#: appliances.html:547 appliances.html:582 architecture.html:313 cloud.html:252 community.html:211 guidelines.html:198 index.html:134 index.html:523 packages.html:175 roadmap.html:234 security.html:246 start.html:329
 msgid "Proxmox forum thread"
 msgstr "Hilo del foro de Proxmox"
 
@@ -1061,51 +1061,51 @@ msgstr "Hilo del foro de Proxmox"
 msgid "News"
 msgstr "Novedades"
 
-#: appliances.html:560 architecture.html:291 cloud.html:230 community.html:189 guidelines.html:176 index.html:501 packages.html:153 roadmap.html:261 security.html:224 start.html:307
+#: appliances.html:560 architecture.html:291 cloud.html:230 community.html:189 guidelines.html:176 index.html:501 packages.html:153 roadmap.html:212 security.html:224 start.html:307
 msgid "Composable, mesh-native appliances on Debian 13. IPv6-first and declarative. An independent fork of TurnKey Linux 19."
 msgstr "Appliances componibles y nativas de malla sobre Debian 13. IPv6 primero y declarativas. Un fork independiente de TurnKey Linux 19."
 
-#: appliances.html:562 appliances.html:563 architecture.html:293 architecture.html:294 cloud.html:232 cloud.html:233 community.html:191 community.html:192 guidelines.html:178 guidelines.html:179 index.html:503 index.html:504 packages.html:155 packages.html:156 roadmap.html:263 roadmap.html:264 security.html:226 security.html:227 start.html:309 start.html:310
+#: appliances.html:562 appliances.html:563 architecture.html:293 architecture.html:294 cloud.html:232 cloud.html:233 community.html:191 community.html:192 guidelines.html:178 guidelines.html:179 index.html:503 index.html:504 packages.html:155 packages.html:156 roadmap.html:214 roadmap.html:215 security.html:226 security.html:227 start.html:309 start.html:310
 msgid "Site"
 msgstr "Sitio"
 
-#: appliances.html:565 architecture.html:296 cloud.html:235 community.html:194 guidelines.html:181 index.html:506 packages.html:158 roadmap.html:266 security.html:229 start.html:312
+#: appliances.html:565 architecture.html:296 cloud.html:235 community.html:194 guidelines.html:181 index.html:506 packages.html:158 roadmap.html:217 security.html:229 start.html:312
 msgid "Home"
 msgstr "Inicio"
 
-#: appliances.html:571 architecture.html:302 cloud.html:241 community.html:200 guidelines.html:187 index.html:512 packages.html:78 packages.html:164 roadmap.html:272 security.html:235 start.html:318
+#: appliances.html:571 architecture.html:302 cloud.html:241 community.html:200 guidelines.html:187 index.html:512 packages.html:78 packages.html:164 roadmap.html:223 security.html:235 start.html:318
 msgid "Packages and Debian"
 msgstr "Paquetes y Debian"
 
-#: appliances.html:574 architecture.html:305 cloud.html:244 community.html:203 guidelines.html:78 guidelines.html:190 index.html:515 packages.html:167 roadmap.html:275 security.html:238 start.html:321
+#: appliances.html:574 architecture.html:305 cloud.html:244 community.html:203 guidelines.html:78 guidelines.html:190 index.html:515 packages.html:167 roadmap.html:226 security.html:238 start.html:321
 msgid "Guidelines"
 msgstr "Directrices"
 
-#: appliances.html:577 appliances.html:578 architecture.html:308 architecture.html:309 cloud.html:247 cloud.html:248 community.html:206 community.html:207 guidelines.html:193 guidelines.html:194 index.html:518 index.html:519 packages.html:170 packages.html:171 roadmap.html:278 roadmap.html:279 security.html:241 security.html:242 start.html:324 start.html:325
+#: appliances.html:577 appliances.html:578 architecture.html:308 architecture.html:309 cloud.html:247 cloud.html:248 community.html:206 community.html:207 guidelines.html:193 guidelines.html:194 index.html:518 index.html:519 packages.html:170 packages.html:171 roadmap.html:229 roadmap.html:230 security.html:241 security.html:242 start.html:324 start.html:325
 msgid "Source"
 msgstr "Código fuente"
 
-#: appliances.html:580 architecture.html:311 cloud.html:250 community.html:209 guidelines.html:196 index.html:521 packages.html:173 roadmap.html:281 security.html:244 start.html:327
+#: appliances.html:580 architecture.html:311 cloud.html:250 community.html:209 guidelines.html:196 index.html:521 packages.html:173 roadmap.html:232 security.html:244 start.html:327
 msgid "git.pop.coop, the source"
 msgstr "git.pop.coop, el código fuente"
 
-#: appliances.html:581 architecture.html:312 cloud.html:251 community.html:210 guidelines.html:197 index.html:522 packages.html:174 roadmap.html:282 security.html:245 start.html:328
+#: appliances.html:581 architecture.html:312 cloud.html:251 community.html:210 guidelines.html:197 index.html:522 packages.html:174 roadmap.html:233 security.html:245 start.html:328
 msgid "github.com/keel-linux, the mirror"
 msgstr "github.com/keel-linux, el espejo"
 
-#: appliances.html:583 architecture.html:314 cloud.html:253 community.html:212 guidelines.html:199 index.html:524 packages.html:176 roadmap.html:284 security.html:247 start.html:330
+#: appliances.html:583 architecture.html:314 cloud.html:253 community.html:212 guidelines.html:199 index.html:524 packages.html:176 roadmap.html:235 security.html:247 start.html:330
 msgid "keel, the spec and the command"
 msgstr "keel, la especificación y el comando"
 
-#: appliances.html:584 architecture.html:315 cloud.html:254 community.html:213 guidelines.html:200 index.html:525 packages.html:177 roadmap.html:285 security.html:248 start.html:331
+#: appliances.html:584 architecture.html:315 cloud.html:254 community.html:213 guidelines.html:200 index.html:525 packages.html:177 roadmap.html:236 security.html:248 start.html:331
 msgid "The tracker"
 msgstr "El gestor de incidencias"
 
-#: appliances.html:585 architecture.html:316 cloud.html:255 community.html:214 guidelines.html:201 index.html:526 packages.html:178 roadmap.html:286 security.html:249 start.html:332
+#: appliances.html:585 architecture.html:316 cloud.html:255 community.html:214 guidelines.html:201 index.html:526 packages.html:178 roadmap.html:237 security.html:249 start.html:332
 msgid "Roadmap, tracker#46"
 msgstr "Hoja de ruta, tracker#46"
 
-#: appliances.html:589 architecture.html:320 cloud.html:259 community.html:218 guidelines.html:205 index.html:530 packages.html:182 roadmap.html:290 security.html:253 start.html:336
+#: appliances.html:589 architecture.html:320 cloud.html:259 community.html:218 guidelines.html:205 index.html:530 packages.html:182 roadmap.html:241 security.html:253 start.html:336
 msgid "Keel Linux is compatible with TurnKey Linux appliances. TurnKey Linux is a trademark of its owners; Keel Linux is an independent project."
 msgstr "Keel Linux es compatible con las appliances de TurnKey Linux. TurnKey Linux es una marca de sus propietarios; Keel Linux es un proyecto independiente."
 
@@ -3246,16 +3246,16 @@ msgid "Roadmap, Keel Linux"
 msgstr "Hoja de ruta, Keel Linux"
 
 #: roadmap.html:7
-msgid "The Keel Linux roadmap, phase by phase: Keel Core, data appliances, Keel Web, runtimes, the mesh control plane, applications by manifest, object storage and backup. Mirrored from tracker#46."
-msgstr "La hoja de ruta de Keel Linux, fase a fase: Keel Core, appliances de datos, Keel Web, entornos de ejecución, el plano de control de la malla, aplicaciones por manifiesto, almacenamiento de objetos y copia de seguridad. Copia de tracker#46."
+msgid "The Keel Linux roadmap, status as of 2026-12-04: the work done since September 2026, the work in progress, the next work and the parked ideas."
+msgstr "La hoja de ruta de Keel Linux, estado a 2026-12-04: el trabajo hecho desde septiembre de 2026, el trabajo en curso, el trabajo siguiente y las ideas aparcadas."
 
 #: roadmap.html:18 roadmap.html:23
 msgid "Keel Linux roadmap"
 msgstr "Hoja de ruta de Keel Linux"
 
 #: roadmap.html:19 roadmap.html:24
-msgid "Eight phases, one layer at a time, each done only when it holds on a built image."
-msgstr "Ocho fases, una capa cada vez, y cada una se da por terminada solo cuando se cumple en una imagen construida."
+msgid "Status as of 2026-12-04: done since September, in progress, next, and parked ideas."
+msgstr "Estado a 2026-12-04: lo hecho desde septiembre, lo que está en curso, lo siguiente y las ideas aparcadas."
 
 #: roadmap.html:77
 msgid "<a href=\"index.html\">Home</a> / Roadmap"
@@ -3266,296 +3266,224 @@ msgid "One layer at a time"
 msgstr "Una capa cada vez"
 
 #: roadmap.html:80
-msgid "Every phase ships something testable, and a phase is done only when its criterion holds on a built image, not on a machine assembled by hand. Release 2026-11-10 of the stable channel has Keel Core, Keel Web and 6 more images. Release 2026-11-11 added Keel MariaDB, Keel Redis and Keel ntfy. Release 2026-11-12 gave a new revision to 7 of the images. The <a href=\"appliances.html\">appliances page</a> lists them."
-msgstr "Cada fase entrega algo que se puede probar, y una fase solo está terminada cuando su criterio se cumple en una imagen construida, no en una máquina montada a mano. La versión 2026-11-10 del canal estable tiene Keel Core, Keel Web y 6 imágenes más. La versión 2026-11-11 añadió Keel MariaDB, Keel Redis y Keel ntfy. La versión 2026-11-12 dio una nueva revisión a 7 de las imágenes. La <a href=\"appliances.html\">página de appliances</a> las enumera."
+msgid "<strong>Status as of 2026-12-04.</strong> The stable channel holds release 2026-12-03 with 11 images. The testing channel holds release 2026-12-04 with Keel Nextcloud 19.0-6 and Keel NodeBB 19.0-11. The APT suite <code>trixie</code> holds keel 0.23.118."
+msgstr "<strong>Estado a 2026-12-04.</strong> El canal estable contiene la versión 2026-12-03 con 11 imágenes. El canal de pruebas contiene la versión 2026-12-04 con Keel Nextcloud 19.0-6 y Keel NodeBB 19.0-11. La suite APT <code>trixie</code> contiene keel 0.23.118."
 
 #: roadmap.html:81
-msgid "A copy of <a href=\"https://github.com/Keel-Linux/tracker/issues/46\">tracker#46</a> as of 2026-09-30, with progress notes from 2026-10-03 and from 2026-11-10. The tracker is the source; where the two differ, the tracker is right. Decision numbers link to their issue on the tracker."
-msgstr "Una copia de <a href=\"https://github.com/Keel-Linux/tracker/issues/46\">tracker#46</a> a fecha de 2026-09-30, con notas de avance del 2026-10-03 y del 2026-11-10. El gestor de incidencias es la fuente; donde los dos difieren, tiene razón el gestor de incidencias. Los números de decisión enlazan a su incidencia en el gestor."
+msgid "This page shows the work that is done since September 2026, the work in progress, the next work and the parked ideas. The next work and the parked ideas have no date and no promise. The <a href=\"appliances.html\">appliances page</a> lists the images."
+msgstr "Esta página muestra el trabajo hecho desde septiembre de 2026, el trabajo en curso, el trabajo siguiente y las ideas aparcadas. El trabajo siguiente y las ideas aparcadas no tienen fecha ni garantía. La <a href=\"appliances.html\">página de appliances</a> enumera las imágenes."
 
-#: roadmap.html:86
+#: roadmap.html:82
+msgid "Each item links to its decision note, its evidence or its release. The notes and the evidence are in the <a href=\"https://git.pop.coop/Keel-Linux/handbook\">handbook</a>. If this page and the handbook differ, the handbook is right."
+msgstr "Cada elemento enlaza a su nota de decisión, su evidencia o su versión. Las notas y la evidencia están en el <a href=\"https://git.pop.coop/Keel-Linux/handbook\">manual</a>. Si esta página y el manual difieren, tiene razón el manual."
+
+#: roadmap.html:87
 msgid "Show tasks"
 msgstr "Mostrar tareas"
 
-#: roadmap.html:87
-msgid "All tasks"
-msgstr "Todas las tareas"
-
 #: roadmap.html:88
+msgid "All items"
+msgstr "Todos los elementos"
+
+#: roadmap.html:89
 msgid "Open"
 msgstr "Abiertas"
 
-#: roadmap.html:89
+#: roadmap.html:90
 msgid "Done"
 msgstr "Hechas"
 
-#: roadmap.html:97
-msgid "Phase 0: sharpen the axe"
-msgstr "Fase 0: afilar el hacha"
-
-#: roadmap.html:98 roadmap.html:138
-msgid "<span class=\"track\" aria-hidden=\"true\"><span class=\"fill\" style=\"--w:0%\"></span></span>0 of 5 done"
-msgstr "<span class=\"track\" aria-hidden=\"true\"><span class=\"fill\" style=\"--w:0%\"></span></span>0 de 5 hechas"
+#: roadmap.html:98
+msgid "Done since September 2026"
+msgstr "Hecho desde septiembre de 2026"
 
 #: roadmap.html:101
-msgid "Record the decisions, 0023 to 0040"
-msgstr "Registrar las decisiones, 0023 a 0040"
-
-#: roadmap.html:102
-msgid "Map them against 0000 to 0022; the maintainer confirms the review notes"
-msgstr "Contrastarlas con 0000 a 0022; el mantenedor confirma las notas de revisión"
+msgid "Stable releases and their images"
+msgstr "Versiones estables y sus imágenes"
 
 #: roadmap.html:103
-msgid "Specify the manifest format, the pivot of backup, monitoring, upgrade, replication and discovery (<a href=\"https://github.com/Keel-Linux/tracker/issues/39\">tracker#39</a>; version 1 decided in 0041)"
-msgstr "Especificar el formato del manifiesto, el eje de la copia de seguridad, la monitorización, la actualización, la replicación y el descubrimiento (<a href=\"https://github.com/Keel-Linux/tracker/issues/39\">tracker#39</a>; versión 1 decidida en 0041)"
+msgid "Release 2026-11-10 of the stable channel holds Keel Core, Keel Web and 6 more images. Each image has a container template and an ISO image (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-10-release-2026-11-10.md\">evidence</a>)."
+msgstr "La versión 2026-11-10 del canal estable contiene Keel Core, Keel Web y 6 imágenes más. Cada imagen tiene una plantilla de contenedor y una imagen ISO (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-10-release-2026-11-10.md\">evidencia</a>)."
 
 #: roadmap.html:104
-msgid "The maintainer validates the WordPress test image for simple and cloud simple"
-msgstr "El mantenedor valida la imagen de prueba de WordPress para simple y cloud simple"
+msgid "Release 2026-11-11 adds Keel MariaDB, Keel Redis and Keel ntfy (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-10-release-2026-11-11.md\">evidence</a>)."
+msgstr "La versión 2026-11-11 añade Keel MariaDB, Keel Redis y Keel ntfy (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-10-release-2026-11-11.md\">evidencia</a>)."
 
 #: roadmap.html:105
-msgid "An attended release replaces the published layers that still carry private keys"
-msgstr "Una publicación supervisada sustituye las capas publicadas que aún contienen claves privadas"
+msgid "Release 2026-11-12 gives a new revision to the 7 images that hold Coraza. The new revision corrects a defect of Coraza with a request body that has no content type (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-13-release-2026-11-12.md\">evidence</a>)."
+msgstr "La versión 2026-11-12 da una nueva revisión a las 7 imágenes que contienen Coraza. La nueva revisión corrige un defecto de Coraza con el cuerpo de una petición sin tipo de contenido (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-13-release-2026-11-12.md\">evidencia</a>)."
+
+#: roadmap.html:106
+msgid "Release 2026-12-03 holds 11 images: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo and ntfy. Each image passed the commissioning test of decision <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0075-commissioning-test.md\">0075</a> before the signature (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-12-04-release-2026-12-03.md\">evidence</a>)."
+msgstr "La versión 2026-12-03 contiene 11 imágenes: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo y ntfy. Cada imagen superó la prueba de puesta en servicio de la decisión <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0075-commissioning-test.md\">0075</a> antes de la firma (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-12-04-release-2026-12-03.md\">evidencia</a>)."
 
 #: roadmap.html:107
-msgid "<strong>Progress.</strong> The layers and images that carried shared keys were withdrawn on 2 October, and signed rebuilds replaced them on the testing channel: <a href=\"https://github.com/Keel-Linux/keel-core/releases/tag/testing-19.0-8-step10-20261003\">Keel Core 19.0-8</a> and <a href=\"https://github.com/Keel-Linux/keel-web/releases/tag/testing-19.0-3-step10-20261003\">Keel Web 19.0-3</a>. On 10 November, release 2026-11-10 of the stable channel replaced them with Keel Core 19.0-13 and Keel Web 19.0-13."
-msgstr "<strong>Avance.</strong> Las capas e imágenes que contenían claves compartidas se retiraron el 2 de octubre, y compilaciones firmadas las sustituyeron en el canal de pruebas: <a href=\"https://github.com/Keel-Linux/keel-core/releases/tag/testing-19.0-8-step10-20261003\">Keel Core 19.0-8</a> y <a href=\"https://github.com/Keel-Linux/keel-web/releases/tag/testing-19.0-3-step10-20261003\">Keel Web 19.0-3</a>. El 10 de noviembre, la versión 2026-11-10 del canal estable las sustituyó por Keel Core 19.0-13 y Keel Web 19.0-13."
+msgid "The testing channel holds the laboratory images of decision <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0095-laboratory-and-product-one-queue.md\">0095</a>. Release 2026-12-04 holds <a href=\"https://git.pop.coop/Keel-Linux/keel-nextcloud/releases/tag/19.0-6\">Keel Nextcloud 19.0-6</a> and <a href=\"https://git.pop.coop/Keel-Linux/keel-nodebb/releases/tag/19.0-11\">Keel NodeBB 19.0-11</a>."
+msgstr "El canal de pruebas contiene las imágenes de laboratorio de la decisión <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0095-laboratory-and-product-one-queue.md\">0095</a>. La versión 2026-12-04 contiene <a href=\"https://git.pop.coop/Keel-Linux/keel-nextcloud/releases/tag/19.0-6\">Keel Nextcloud 19.0-6</a> y <a href=\"https://git.pop.coop/Keel-Linux/keel-nodebb/releases/tag/19.0-11\">Keel NodeBB 19.0-11</a>."
 
-#: roadmap.html:108
-msgid "<strong>Done when</strong> the manifest schema is reviewed with WordPress, Odoo and Mastodon examples, the WordPress test image passes the maintainer's test, and no published layer carries a shared key."
-msgstr "<strong>Terminada cuando</strong> el esquema del manifiesto se revisa con ejemplos de WordPress, Odoo y Mastodon, la imagen de prueba de WordPress supera la prueba del mantenedor y ninguna capa publicada contiene una clave compartida."
+#: roadmap.html:110
+msgid "Cloud modes and failover on poor networks"
+msgstr "Modos cloud y conmutación por error en redes deficientes"
+
+#: roadmap.html:112
+msgid "All work that spans nodes is designed and tested for 250 ms with jitter and loss. Application files replicate with Syncthing, with one writer for each application (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0050-the-keel-poor-networks-and-file-replication.md\">0050</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-24-syncthing-0050-wordpress-odoo-cross-site.md\">evidence</a>)."
+msgstr "Todo el trabajo que abarca varios nodos se diseña y se prueba para 250 ms con jitter y pérdida. Los archivos de las aplicaciones se replican con Syncthing, con un solo escritor por aplicación (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0050-the-keel-poor-networks-and-file-replication.md\">0050</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-24-syncthing-0050-wordpress-odoo-cross-site.md\">evidencia</a>)."
+
+#: roadmap.html:113
+msgid "A node joins the mesh with one command: <code>keel mesh invite</code> on the first node and <code>keel mesh join</code> on the new node (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0048-joining-the-mesh-with-one-command.md\">0048</a>)."
+msgstr "Un nodo se une a la malla con un solo comando: <code>keel mesh invite</code> en el primer nodo y <code>keel mesh join</code> en el nodo nuevo (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0048-joining-the-mesh-with-one-command.md\">0048</a>)."
+
+#: roadmap.html:114
+msgid "The PostgreSQL pair promotes its standby, and the old primary comes back as a replica (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0054-the-postgresql-database-pair.md\">0054</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-18-postgresql-pg-rewind.md\">evidence</a>). The MariaDB pair passed its test on real Proxmox nodes (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-08-mariadb-pair-real.md\">evidence</a>)."
+msgstr "El par de PostgreSQL promueve su standby, y el antiguo primario vuelve como réplica (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0054-the-postgresql-database-pair.md\">0054</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-18-postgresql-pg-rewind.md\">evidencia</a>). El par de MariaDB superó su prueba en nodos reales de Proxmox (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-08-mariadb-pair-real.md\">evidencia</a>)."
+
+#: roadmap.html:115
+msgid "An etcd witness on a third site moves a pair to cloud advanced (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0057-an-etcd-witness-and-a-pair-that-moves-to-cloud-advanced.md\">0057</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-15-pair-etcd-failover-real.md\">evidence</a>)."
+msgstr "Un testigo etcd en un tercer sitio pasa un par a cloud advanced (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0057-an-etcd-witness-and-a-pair-that-moves-to-cloud-advanced.md\">0057</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-15-pair-etcd-failover-real.md\">evidencia</a>)."
 
 #: roadmap.html:116
-msgid "Phase 1: Keel Core"
-msgstr "Fase 1: Keel Core"
+msgid "For release 2026-12-03, each application with a cloud mode passed cloud simple and cloud advanced on 2 sites."
+msgstr "Para la versión 2026-12-03, cada aplicación con modo cloud superó cloud simple y cloud advanced en 2 sitios."
 
-#: roadmap.html:117
-msgid "<span class=\"track\" aria-hidden=\"true\"><span class=\"fill\" style=\"--w:14.3%\"></span></span>1 of 7 done"
-msgstr "<span class=\"track\" aria-hidden=\"true\"><span class=\"fill\" style=\"--w:14.3%\"></span></span>1 de 7 hechas"
-
-#: roadmap.html:120
-msgid "WireGuard in Core (<a href=\"https://github.com/Keel-Linux/tracker/issues/29\">0024</a>)"
-msgstr "WireGuard en Core (<a href=\"https://github.com/Keel-Linux/tracker/issues/29\">0024</a>)"
+#: roadmap.html:119
+msgid "The firewall and the init fence"
+msgstr "El cortafuegos y la barrera de inicio"
 
 #: roadmap.html:121
-msgid "CrowdSec in Core, installed and disabled (<a href=\"https://github.com/Keel-Linux/tracker/issues/34\">0029</a>)"
-msgstr "CrowdSec en Core, instalado y desactivado (<a href=\"https://github.com/Keel-Linux/tracker/issues/34\">0029</a>)"
+msgid "keel writes the firewall in every mode: one nftables table with a drop policy for inbound traffic (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0097-keel-writes-the-firewall-in-every-mode.md\">0097</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-24-keel-314-firewall-real-test-8.md\">evidence</a>). The <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/advisories/2026-11-23-no-inbound-firewall.md\">advisory of 2026-11-23</a> tells what to do on an older node."
+msgstr "keel escribe el cortafuegos en todos los modos: una tabla de nftables con política de descarte para el tráfico de entrada (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0097-keel-writes-the-firewall-in-every-mode.md\">0097</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-24-keel-314-firewall-real-test-8.md\">evidencia</a>). El <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/advisories/2026-11-23-no-inbound-firewall.md\">aviso del 2026-11-23</a> indica qué hacer en un nodo anterior."
 
 #: roadmap.html:122
-msgid "etcd overlay present and stopped (<a href=\"https://github.com/Keel-Linux/tracker/issues/30\">0025</a>, <a href=\"https://github.com/Keel-Linux/tracker/issues/41\">0036</a>)"
-msgstr "Overlay de etcd presente y detenida (<a href=\"https://github.com/Keel-Linux/tracker/issues/30\">0025</a>, <a href=\"https://github.com/Keel-Linux/tracker/issues/41\">0036</a>)"
-
-#: roadmap.html:123
-msgid "YAML always emitted, complete with defaults (<a href=\"https://github.com/Keel-Linux/tracker/issues/32\">0027</a>)"
-msgstr "YAML emitido siempre, completo con los valores predeterminados (<a href=\"https://github.com/Keel-Linux/tracker/issues/32\">0027</a>)"
-
-#: roadmap.html:124
-msgid "stable and testing tracks declared in the YAML (<a href=\"https://github.com/Keel-Linux/tracker/issues/44\">0039</a>)"
-msgstr "Ramas stable y testing declaradas en el YAML (<a href=\"https://github.com/Keel-Linux/tracker/issues/44\">0039</a>)"
+msgid "The init fence of the first boot writes its own nftables table and fails closed. If the fence cannot start, it opens no port (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-26-keel-0.23.112-round-2-real-test.md\">evidence</a>)."
+msgstr "La barrera de inicio del primer arranque escribe su propia tabla de nftables y falla en cerrado. Si la barrera no puede iniciarse, no abre ningún puerto (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-26-keel-0.23.112-round-2-real-test.md\">evidencia</a>)."
 
 #: roadmap.html:125
-msgid "Overlays shipped as <code>.deb</code> from the Keel repository (<a href=\"https://github.com/Keel-Linux/tracker/issues/41\">0036</a>, <a href=\"https://github.com/Keel-Linux/tracker/issues/44\">0039</a>)"
-msgstr "Overlays distribuidas como <code>.deb</code> desde el repositorio de Keel (<a href=\"https://github.com/Keel-Linux/tracker/issues/41\">0036</a>, <a href=\"https://github.com/Keel-Linux/tracker/issues/44\">0039</a>)"
+msgid "Administrator access by WireGuard"
+msgstr "Acceso de administración por WireGuard"
 
-#: roadmap.html:126
-msgid "Simple and advanced mode screen (<a href=\"https://github.com/Keel-Linux/tracker/issues/33\">0028</a>)"
-msgstr "Pantalla de modo simple y avanzado (<a href=\"https://github.com/Keel-Linux/tracker/issues/33\">0028</a>)"
+#: roadmap.html:127
+msgid "Administrator access goes only through a Keel WireGuard network. The computer of the administrator is a restricted access peer, not a mesh member (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0098-administrator-access-through-wireguard.md\">0098</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-25-keel-0.23.105-access-and-certificate-real-test.md\">evidence</a>). The test did not include macOS."
+msgstr "El acceso de administración pasa solo por una red WireGuard de Keel. El ordenador del administrador es un par de acceso restringido, no un miembro de la malla (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0098-administrator-access-through-wireguard.md\">0098</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-25-keel-0.23.105-access-and-certificate-real-test.md\">evidencia</a>). La prueba no incluyó macOS."
 
 #: roadmap.html:128
-msgid "<strong>Progress.</strong> Keel Core 19.0-13 is in release 2026-11-10 of the stable channel, signed, built from Debian and the Keel archive only. First boot asks for the FQDN, runs unattended without hanging, and installs security updates without blocking the boot."
-msgstr "<strong>Avance.</strong> Keel Core 19.0-13 está en la versión 2026-11-10 del canal estable, firmada, construida solo desde Debian y el archivo de Keel. El primer arranque pide el FQDN, funciona de forma desatendida sin bloquearse e instala las actualizaciones de seguridad sin bloquear el arranque."
+msgid "The images of release 2026-12-03 show the access network on the usage screen, and no Webmin address."
+msgstr "Las imágenes de la versión 2026-12-03 muestran la red de acceso en la pantalla de uso, y ninguna dirección de Webmin."
 
-#: roadmap.html:129
-msgid "<strong>Done when</strong> a Core image boots in simple installation, emits a YAML that re-applies as a no-op, runs no etcd and no active CrowdSec, and upgrades one overlay with <code>apt upgrade</code> on the testing track."
-msgstr "<strong>Terminada cuando</strong> una imagen de Core arranca en instalación simple, emite un YAML que al volver a aplicarse no cambia nada, no ejecuta etcd ni CrowdSec activo y actualiza una overlay con <code>apt upgrade</code> en la rama de pruebas."
+#: roadmap.html:131
+msgid "The Proxmox cloud-init drive and the guest agent"
+msgstr "La unidad cloud-init de Proxmox y el agente invitado"
+
+#: roadmap.html:133
+msgid "A VM reads the cloud-init drive of Proxmox VE at the first boot, without the cloud-init package (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-26-keel-0.23.112-round-2-real-test.md\">evidence</a>)."
+msgstr "Una VM lee la unidad cloud-init de Proxmox VE en el primer arranque, sin el paquete cloud-init (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-26-keel-0.23.112-round-2-real-test.md\">evidencia</a>)."
+
+#: roadmap.html:134
+msgid "The QEMU guest agent accepts only an allow-list of commands: the commands that Proxmox VE sends by itself, and read-only information (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0099-the-qemu-guest-agent-accepts-an-allow-list.md\">0099</a>)."
+msgstr "El agente invitado de QEMU solo acepta una lista de comandos permitidos: los comandos que Proxmox VE envía por sí mismo y la información de solo lectura (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0099-the-qemu-guest-agent-accepts-an-allow-list.md\">0099</a>)."
 
 #: roadmap.html:137
-msgid "Phase 2: data appliances, standalone and paired"
-msgstr "Fase 2: appliances de datos, solas y en par"
+msgid "Signed channels and the 0090 upgrade test"
+msgstr "Canales firmados y la prueba de actualización 0090"
 
-#: roadmap.html:141
-msgid "MariaDB standalone and paired; the pair, seeding and read-only replica are mostly done in keel 0.11"
-msgstr "MariaDB sola y en par; el par, la siembra y la réplica de solo lectura están casi terminados en keel 0.11"
+#: roadmap.html:139
+msgid "Each purpose has its own key: main, security, testing and images (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0055-one-key-per-purpose-signed-on-the-build-host.md\">0055</a>). For releases 2026-12-03 and 2026-12-04, a public check found 26 of 26 checksum signatures good."
+msgstr "Cada propósito tiene su propia clave: main, security, testing e images (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0055-one-key-per-purpose-signed-on-the-build-host.md\">0055</a>). Para las versiones 2026-12-03 y 2026-12-04, una comprobación pública encontró correctas 26 de 26 firmas de sumas de comprobación."
 
-#: roadmap.html:142
-msgid "PostgreSQL standalone and paired"
-msgstr "PostgreSQL sola y en par"
+#: roadmap.html:140
+msgid "Before a core package goes to <code>trixie</code>, an upgrade test runs on one node of each published application (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0090-an-upgrade-test-before-a-package-goes-to-stable.md\">0090</a>). The test ran for keel <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-13-upgrade-test-keel-0.23.97-confconsole-keel25.md\">0.23.97</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-24-keel-0.23.98-upgrade-test.md\">0.23.98</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-24-keel-0.23.100-upgrade-test.md\">0.23.100</a> and <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-26-keel-0.23.115-0090-upgrade-test.md\">0.23.115</a>. A person runs the test. The automatic test is not built."
+msgstr "Antes de que un paquete central pase a <code>trixie</code>, se ejecuta una prueba de actualización en un nodo de cada aplicación publicada (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0090-an-upgrade-test-before-a-package-goes-to-stable.md\">0090</a>). La prueba se ejecutó para keel <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-13-upgrade-test-keel-0.23.97-confconsole-keel25.md\">0.23.97</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-24-keel-0.23.98-upgrade-test.md\">0.23.98</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-24-keel-0.23.100-upgrade-test.md\">0.23.100</a> y <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-26-keel-0.23.115-0090-upgrade-test.md\">0.23.115</a>. Una persona ejecuta la prueba. La prueba automática no está construida."
 
 #: roadmap.html:143
-msgid "Redis standalone and paired"
-msgstr "Redis sola y en par"
-
-#: roadmap.html:144
-msgid "The semi-synchronous setup for MariaDB and the timeout policy for both engines (<a href=\"https://github.com/Keel-Linux/tracker/issues/36\">0031</a>)"
-msgstr "La configuración semisíncrona de MariaDB y la política de tiempos de espera de ambos motores (<a href=\"https://github.com/Keel-Linux/tracker/issues/36\">0031</a>)"
+msgid "ISO images"
+msgstr "Imágenes ISO"
 
 #: roadmap.html:145
-msgid "Automatic failback after full catch-up, for the pair; the default stays the operator's, manual (<a href=\"https://github.com/Keel-Linux/tracker/issues/36\">0031</a>)"
-msgstr "Retorno automático tras ponerse al día por completo, para el par; el valor predeterminado sigue siendo el del operador, manual (<a href=\"https://github.com/Keel-Linux/tracker/issues/36\">0031</a>)"
-
-#: roadmap.html:147
-msgid "<strong>Progress.</strong> Keel PostgreSQL 19.0-9 is in release 2026-11-10 of the stable channel. Keel MariaDB 19.0-12 and Keel Redis 19.0-13 are in release 2026-11-11. PostgreSQL and MariaDB passed the commissioning test in simple, cloud simple and cloud advanced mode. The Redis image has no pair."
-msgstr "<strong>Avance.</strong> Keel PostgreSQL 19.0-9 está en la versión 2026-11-10 del canal estable. Keel MariaDB 19.0-12 y Keel Redis 19.0-13 están en la versión 2026-11-11. PostgreSQL y MariaDB superaron la prueba de puesta en servicio en los modos simple, cloud simple y cloud advanced. La imagen de Redis no tiene par."
+msgid "Each release ships the container template and the ISO image from one build, and publishes them only when both pass (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0052-every-release-ships-both-formats.md\">0052</a>). The commissioning test installs a VM from each ISO image."
+msgstr "Cada versión distribuye la plantilla de contenedor y la imagen ISO de una misma compilación, y solo las publica cuando ambas pasan (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0052-every-release-ships-both-formats.md\">0052</a>). La prueba de puesta en servicio instala una VM a partir de cada imagen ISO."
 
 #: roadmap.html:148
-msgid "<strong>Done when</strong> each engine passes a two-container gate in cloud simple: write on the primary, read on the standby, commit latency and the synchronous or semi-synchronous fallback measured, promotion by hand."
-msgstr "<strong>Terminada cuando</strong> cada motor supera una prueba de dos contenedores en cloud simple: escritura en el primario, lectura en el standby, latencia de commit y respaldo síncrono o semisíncrono medidos, promoción manual."
+msgid "The new site and the community note"
+msgstr "El nuevo sitio y la nota de la comunidad"
 
-#: roadmap.html:156
-msgid "Phase 3: Keel Web"
-msgstr "Fase 3: Keel Web"
+#: roadmap.html:150
+msgid "The site has new pages: <a href=\"start.html\">Start here</a>, <a href=\"packages.html\">Packages and Debian</a> and <a href=\"community.html\">Community</a>. Each application has a documentation page at <code>keellinux.org/apps/NAME/</code> (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0077-application-pages.md\">0077</a>)."
+msgstr "El sitio tiene páginas nuevas: <a href=\"start.html\">Empezar aquí</a>, <a href=\"packages.html\">Paquetes y Debian</a> y <a href=\"community.html\">Comunidad</a>. Cada aplicación tiene una página de documentación en <code>keellinux.org/apps/NAME/</code> (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0077-application-pages.md\">0077</a>)."
 
-#: roadmap.html:157 roadmap.html:174 roadmap.html:211
-msgid "<span class=\"track\" aria-hidden=\"true\"><span class=\"fill\" style=\"--w:0%\"></span></span>0 of 3 done"
-msgstr "<span class=\"track\" aria-hidden=\"true\"><span class=\"fill\" style=\"--w:0%\"></span></span>0 de 3 hechas"
+#: roadmap.html:151
+msgid "The community note is accepted: Mailman 3 lists with HyperKitty, and accounts on git.pop.coop that a person approves (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0100-community-lists-accounts-and-conduct.md\">0100</a>)."
+msgstr "La nota de la comunidad está aceptada: listas de Mailman 3 con HyperKitty, y cuentas en git.pop.coop que aprueba una persona (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0100-community-lists-accounts-and-conduct.md\">0100</a>)."
 
 #: roadmap.html:160
-msgid "WAF: the Coraza connector, ModSecurity v3, or Coraza as a proxy (<a href=\"https://github.com/Keel-Linux/tracker/issues/35\">0030</a>)"
-msgstr "WAF: el conector de Coraza, ModSecurity v3 o Coraza como proxy (<a href=\"https://github.com/Keel-Linux/tracker/issues/35\">0030</a>)"
+msgid "In progress"
+msgstr "En curso"
 
-#: roadmap.html:161
-msgid "Anubis packaged in the Keel repository"
-msgstr "Anubis empaquetado en el repositorio de Keel"
-
-#: roadmap.html:162
-msgid "nginx overlay and the Keel Web recipe; Coraza and Anubis disabled in simple"
-msgstr "Overlay de nginx y la receta de Keel Web; Coraza y Anubis desactivados en simple"
+#: roadmap.html:163
+msgid "<strong>PowerDNS failover.</strong> Keel DNS on PowerDNS Authoritative, with an automatic failover of names (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0045-keel-dns-powerdns-authoritative.md\">0045</a>, accepted 2026-12-03). Work item 1 is merged: the replica of a pair gets the web certificate of the primary (keel 0.23.119). keel 0.23.119 is in no APT suite. Its test on real nodes has no result yet (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/50\">tracker#50</a>)."
+msgstr "<strong>Conmutación por error de PowerDNS.</strong> Keel DNS sobre PowerDNS Authoritative, con conmutación por error automática de los nombres (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0045-keel-dns-powerdns-authoritative.md\">0045</a>, aceptada el 2026-12-03). La tarea 1 está fusionada: la réplica de un par recibe el certificado web del primario (keel 0.23.119). keel 0.23.119 no está en ninguna suite APT. Su prueba en nodos reales aún no tiene resultado (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/50\">tracker#50</a>)."
 
 #: roadmap.html:164
-msgid "<strong>Progress.</strong> Keel Web 19.0-14 is in release 2026-11-12 of the stable channel, signed. In simple mode it serves HTTPS with the machine's own certificate; cloud mode adds Coraza and Anubis."
-msgstr "<strong>Avance.</strong> Keel Web 19.0-14 está en la versión 2026-11-12 del canal estable, firmada. En modo simple sirve HTTPS con el certificado propio de la máquina; el modo cloud añade Coraza y Anubis."
+msgid "<strong>Webmin retirement.</strong> The administrator uses SSH, confconsole and SFTP. The confconsole menus call keel, which writes the instance file (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0094-webmin-retired.md\">0094</a>). Webmin is no longer on the usage screen. The removal of Webmin is not built."
+msgstr "<strong>Retirada de Webmin.</strong> El administrador usa SSH, confconsole y SFTP. Los menús de confconsole llaman a keel, que escribe el archivo de instancia (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0094-webmin-retired.md\">0094</a>). Webmin ya no está en la pantalla de uso. La eliminación de Webmin no está construida."
 
 #: roadmap.html:165
-msgid "<strong>Done when</strong> Keel Web in advanced mode blocks a Core Rule Set test payload, challenges a browser through Anubis, lets exempt crawlers through, and in simple mode is plain Nginx."
-msgstr "<strong>Terminada cuando</strong> Keel Web en modo avanzado bloquea una carga de prueba del Core Rule Set, desafía a un navegador mediante Anubis, deja pasar a los rastreadores exentos y en modo simple es Nginx sin más."
+msgid "<strong>Community lists.</strong> The lists of decision 0100 wait for a decision for inbound mail and for the Mailman 3 image. Until then, use the issues on git.pop.coop (<a href=\"community.html\">Community</a>)."
+msgstr "<strong>Listas de la comunidad.</strong> Las listas de la decisión 0100 esperan una decisión sobre el correo entrante y la imagen de Mailman 3. Hasta entonces, use las incidencias de git.pop.coop (<a href=\"community.html\">Comunidad</a>)."
 
-#: roadmap.html:173
-msgid "Phase 4: runtimes, and WordPress on Keel PHP"
-msgstr "Fase 4: entornos de ejecución, y WordPress sobre Keel PHP"
+#: roadmap.html:166
+msgid "<strong>Site translation.</strong> The site gets 6 more languages: pt-BR, es, zh-CN, fr, ru and ar. A pull request for this work is in progress (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/68\">tracker#68</a>)."
+msgstr "<strong>Traducción del sitio.</strong> El sitio recibe 6 idiomas más: pt-BR, es, zh-CN, fr, ru y ar. Una pull request para este trabajo está en curso (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/68\">tracker#68</a>)."
 
-#: roadmap.html:177
-msgid "php-fpm overlay; Keel PHP is Keel Web plus php-fpm (<a href=\"https://github.com/Keel-Linux/tracker/issues/28\">0023</a>)"
-msgstr "Overlay de php-fpm; Keel PHP es Keel Web más php-fpm (<a href=\"https://github.com/Keel-Linux/tracker/issues/28\">0023</a>)"
+#: roadmap.html:175
+msgid "Next"
+msgstr "Siguiente"
 
 #: roadmap.html:178
-msgid "WordPress as the first application built from a manifest, which retires Apache for WordPress (<a href=\"https://github.com/Keel-Linux/tracker/issues/39\">0034</a>)"
-msgstr "WordPress como primera aplicación construida a partir de un manifiesto, lo que retira Apache para WordPress (<a href=\"https://github.com/Keel-Linux/tracker/issues/39\">0034</a>)"
+msgid "<strong>Nextcloud migration from TurnKey.</strong> A migration guide, and a path tested on a real copy before Keel Nextcloud goes to the stable channel (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/64\">tracker#64</a>)."
+msgstr "<strong>Migración de Nextcloud desde TurnKey.</strong> Una guía de migración y un camino probado en una copia real antes de que Keel Nextcloud pase al canal estable (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/64\">tracker#64</a>)."
 
 #: roadmap.html:179
-msgid "python, ruby, nodejs and go overlays (<a href=\"https://github.com/Keel-Linux/tracker/issues/41\">0036</a>)"
-msgstr "Overlays de python, ruby, nodejs y go (<a href=\"https://github.com/Keel-Linux/tracker/issues/41\">0036</a>)"
+msgid "<strong>Odoo migration guide.</strong> A guide to move a TurnKey Odoo to Keel Odoo (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/65\">tracker#65</a>)."
+msgstr "<strong>Guía de migración de Odoo.</strong> Una guía para pasar de un Odoo de TurnKey a Keel Odoo (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/65\">tracker#65</a>)."
+
+#: roadmap.html:180
+msgid "<strong>Upstream package pipeline.</strong> A daily check looks for a new upstream version. An automated repair step makes the update, and the CI judges it (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0096-upstream-packages-update-by-themselves.md\">0096</a>, not built). The pilot is Anubis 1.28.2, to <code>trixie-testing</code> only."
+msgstr "<strong>Cadena de paquetes upstream.</strong> Una comprobación diaria busca una nueva versión upstream. Un paso de reparación automatizado hace la actualización, y la CI la evalúa (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0096-upstream-packages-update-by-themselves.md\">0096</a>, no construida). El piloto es Anubis 1.28.2, solo hacia <code>trixie-testing</code>."
 
 #: roadmap.html:181
-msgid "<strong>Done when</strong> WordPress on Keel PHP passes the appliance gate in simple and cloud simple, built from its manifest, with no Apache in the image."
-msgstr "<strong>Terminada cuando</strong> WordPress sobre Keel PHP supera la prueba de appliance en simple y cloud simple, construido a partir de su manifiesto, sin Apache en la imagen."
+msgid "<strong>Loops image.</strong> Loops, federated short videos, on LNMP with MariaDB, in the testing channel only, because upstream is a beta (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0086-loops-on-lnmp.md\">0086</a>, proposed). The first pair test in cloud advanced passed after 3 defects (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-12-loops-pair-test.md\">evidence</a>)."
+msgstr "<strong>Imagen de Loops.</strong> Loops, vídeos cortos federados, sobre LNMP con MariaDB, solo en el canal de pruebas, porque upstream es una beta (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0086-loops-on-lnmp.md\">0086</a>, propuesta). La primera prueba de par en cloud advanced se superó después de 3 defectos (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-12-loops-pair-test.md\">evidencia</a>)."
 
-#: roadmap.html:189
-msgid "Phase 5: mesh control plane"
-msgstr "Fase 5: plano de control de la malla"
+#: roadmap.html:182
+msgid "<strong>OJS.</strong> Open Journal Systems 3.5 LTS as Keel packages on LNMP, so that <code>apt upgrade</code> moves a journal to the next build (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0084-ojs-as-a-keel-package-upgrade-with-apt.md\">0084</a>). 8 tests on real machines come before the release. Tests 1 to 5 are done."
+msgstr "<strong>OJS.</strong> Open Journal Systems 3.5 LTS como paquetes de Keel sobre LNMP, para que <code>apt upgrade</code> lleve una revista a la siguiente compilación (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0084-ojs-as-a-keel-package-upgrade-with-apt.md\">0084</a>). Antes de la versión hay 8 pruebas en máquinas reales. Las pruebas 1 a 5 están hechas."
 
-#: roadmap.html:190
-msgid "<span class=\"track\" aria-hidden=\"true\"><span class=\"fill\" style=\"--w:0%\"></span></span>0 of 7 done"
-msgstr "<span class=\"track\" aria-hidden=\"true\"><span class=\"fill\" style=\"--w:0%\"></span></span>0 de 7 hechas"
+#: roadmap.html:183
+msgid "<strong>LNMN and LNPN.</strong> Two Node.js bases for an application of the user: <code>lnmn</code> on Keel Web with MariaDB, <code>lnpn</code> on LNPP (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0091-nodejs-bases-lnmn-and-lnpn.md\">0091</a>)."
+msgstr "<strong>LNMN y LNPN.</strong> Dos bases de Node.js para una aplicación del usuario: <code>lnmn</code> sobre Keel Web con MariaDB, <code>lnpn</code> sobre LNPP (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0091-nodejs-bases-lnmn-and-lnpn.md\">0091</a>)."
+
+#: roadmap.html:184
+msgid "<strong>keellinux-dev build host.</strong> A Keel image for the build host, which replaces the TurnKey tkldev VM. A decision note comes first (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/66\">tracker#66</a>)."
+msgstr "<strong>Host de compilación keellinux-dev.</strong> Una imagen de Keel para el host de compilación, que sustituye a la VM tkldev de TurnKey. Primero viene una nota de decisión (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/66\">tracker#66</a>)."
 
 #: roadmap.html:193
-msgid "etcd registry: key layout and node announcement (<a href=\"https://github.com/Keel-Linux/tracker/issues/30\">0025</a>)"
-msgstr "Registro etcd: estructura de claves y anuncio de nodos (<a href=\"https://github.com/Keel-Linux/tracker/issues/30\">0025</a>)"
-
-#: roadmap.html:194
-msgid "Installation by discovery (<a href=\"https://github.com/Keel-Linux/tracker/issues/31\">0026</a>)"
-msgstr "Instalación por descubrimiento (<a href=\"https://github.com/Keel-Linux/tracker/issues/31\">0026</a>)"
+msgid "Parked ideas"
+msgstr "Ideas aparcadas"
 
 #: roadmap.html:195
-msgid "Cloud advanced on three nodes, election and fencing (<a href=\"https://github.com/Keel-Linux/tracker/issues/33\">0028</a>)"
-msgstr "Cloud advanced en tres nodos, elección y aislamiento (<a href=\"https://github.com/Keel-Linux/tracker/issues/33\">0028</a>)"
-
-#: roadmap.html:196
-msgid "Automatic failback after full catch-up on three nodes; the operator still chooses, default manual (<a href=\"https://github.com/Keel-Linux/tracker/issues/36\">0031</a>)"
-msgstr "Retorno automático tras ponerse al día por completo en tres nodos; el operador sigue eligiendo, manual por defecto (<a href=\"https://github.com/Keel-Linux/tracker/issues/36\">0031</a>)"
+msgid "Each idea has a note or an issue. No work on it is in progress."
+msgstr "Cada idea tiene una nota o una incidencia. No hay trabajo en curso sobre ellas."
 
 #: roadmap.html:197
-msgid "Service address controller rewriting <code>AllowedIPs</code> from etcd (<a href=\"https://github.com/Keel-Linux/tracker/issues/34\">0029</a>)"
-msgstr "Controlador de la dirección de servicio que reescribe <code>AllowedIPs</code> desde etcd (<a href=\"https://github.com/Keel-Linux/tracker/issues/34\">0029</a>)"
+msgid "<strong>Pixelfed.</strong> Federated photos on LNMP with MariaDB (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0088-pixelfed-on-lnmp.md\">0088</a>, proposed). One test by hand ran. No image is built."
+msgstr "<strong>Pixelfed.</strong> Fotos federadas sobre LNMP con MariaDB (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0088-pixelfed-on-lnmp.md\">0088</a>, propuesta). Se ejecutó una prueba a mano. No hay ninguna imagen construida."
 
 #: roadmap.html:198
-msgid "Syncthing overlay, send-only and receive-only flipped on promotion (<a href=\"https://github.com/Keel-Linux/tracker/issues/37\">0032</a>)"
-msgstr "Overlay de Syncthing, solo envío y solo recepción invertidos en la promoción (<a href=\"https://github.com/Keel-Linux/tracker/issues/37\">0032</a>)"
+msgid "<strong>Mailman 3 image.</strong> The image uses the Debian 13 packages. It needs a decision for inbound mail first, because Postfix listens on the loopback only (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0092-mail-local-mta-keel-relay.md\">0092</a>, <a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/20\">tracker#20</a>)."
+msgstr "<strong>Imagen de Mailman 3.</strong> La imagen usa los paquetes de Debian 13. Primero necesita una decisión sobre el correo entrante, porque Postfix solo escucha en loopback (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0092-mail-local-mta-keel-relay.md\">0092</a>, <a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/20\">tracker#20</a>)."
 
 #: roadmap.html:199
-msgid "Monit summary to etcd, mesh alerting by watch (<a href=\"https://github.com/Keel-Linux/tracker/issues/45\">0040</a>)"
-msgstr "Resumen de Monit a etcd, alertas de la malla por vigilancia (<a href=\"https://github.com/Keel-Linux/tracker/issues/45\">0040</a>)"
-
-#: roadmap.html:201
-msgid "<strong>Progress.</strong> Under way. Two Keel Web nodes in different locations are joined over a WireGuard overlay, declared in each node's instance spec. A node now joins with one command: <code>keel mesh invite</code> on the first node and <code>keel mesh join</code> on the new node (decision 0048). Each application of release 2026-11-10 passed the test of cloud simple (2 nodes on 2 sites) and the test of cloud advanced (2 nodes and a witness)."
-msgstr "<strong>Avance.</strong> En curso. Dos nodos de Keel Web en ubicaciones distintas están unidos por una overlay WireGuard, declarada en la especificación de instancia de cada nodo. Un nodo ya se une con un solo comando: <code>keel mesh invite</code> en el primer nodo y <code>keel mesh join</code> en el nodo nuevo (decisión 0048). Cada aplicación de la versión 2026-11-10 superó la prueba de cloud simple (2 nodos en 2 sitios) y la prueba de cloud advanced (2 nodos y un testigo)."
-
-#: roadmap.html:202
-msgid "<strong>Done when</strong> a three-container gate installs the second and third node by discovery, fails over automatically, moves the service address, flips the Syncthing folders, fails back after catch-up, and reports each node's Monit summary through etcd."
-msgstr "<strong>Terminada cuando</strong> una prueba de tres contenedores instala el segundo y el tercer nodo por descubrimiento, conmuta por error automáticamente, mueve la dirección de servicio, invierte las carpetas de Syncthing, vuelve tras ponerse al día y notifica el resumen de Monit de cada nodo a través de etcd."
-
-#: roadmap.html:210
-msgid "Phase 6: applications by manifest"
-msgstr "Fase 6: aplicaciones por manifiesto"
-
-#: roadmap.html:214
-msgid "Odoo by manifest, updated with apt (<a href=\"https://github.com/Keel-Linux/tracker/issues/44\">0039</a>)"
-msgstr "Odoo por manifiesto, actualizado con apt (<a href=\"https://github.com/Keel-Linux/tracker/issues/44\">0039</a>)"
-
-#: roadmap.html:215
-msgid "Nextcloud by manifest"
-msgstr "Nextcloud por manifiesto"
-
-#: roadmap.html:216
-msgid "Mastodon as the reference proof (<a href=\"https://github.com/Keel-Linux/tracker/issues/40\">0035</a>)"
-msgstr "Mastodon como prueba de referencia (<a href=\"https://github.com/Keel-Linux/tracker/issues/40\">0035</a>)"
-
-#: roadmap.html:218
-msgid "<strong>Done when</strong> each passes the gate in simple and cloud advanced from its manifest alone plus its inithook, Mastodon last."
-msgstr "<strong>Terminada cuando</strong> cada una supera la prueba en simple y cloud advanced solo a partir de su manifiesto más su inithook, Mastodon la última."
-
-#: roadmap.html:226
-msgid "Phase 7: object storage and backup"
-msgstr "Fase 7: almacenamiento de objetos y copia de seguridad"
-
-#: roadmap.html:227
-msgid "<span class=\"track\" aria-hidden=\"true\"><span class=\"fill\" style=\"--w:0%\"></span></span>0 of 4 done"
-msgstr "<span class=\"track\" aria-hidden=\"true\"><span class=\"fill\" style=\"--w:0%\"></span></span>0 de 4 hechas"
-
-#: roadmap.html:230
-msgid "Garage packaged; <code>s3</code> overlay with zones from the site label (<a href=\"https://github.com/Keel-Linux/tracker/issues/43\">0038</a>)"
-msgstr "Garage empaquetado; overlay <code>s3</code> con zonas a partir de la etiqueta de sitio (<a href=\"https://github.com/Keel-Linux/tracker/issues/43\">0038</a>)"
-
-#: roadmap.html:231
-msgid "Keel Backup appliance (<a href=\"https://github.com/Keel-Linux/tracker/issues/42\">0037</a>)"
-msgstr "Appliance Keel Backup (<a href=\"https://github.com/Keel-Linux/tracker/issues/42\">0037</a>)"
-
-#: roadmap.html:232
-msgid "TKLBAM backend abstraction targeting Keel Backup"
-msgstr "Abstracción de backend de TKLBAM orientada a Keel Backup"
-
-#: roadmap.html:233
-msgid "Periodic restore test into a throwaway container, reported to etcd"
-msgstr "Prueba periódica de restauración en un contenedor desechable, notificada a etcd"
-
-#: roadmap.html:235
-msgid "<strong>Done when</strong> an application is backed up from its standby to Keel Backup in another site, and a scheduled restore test succeeds and is visible in etcd."
-msgstr "<strong>Terminada cuando</strong> se hace una copia de seguridad de una aplicación desde su standby a Keel Backup en otro sitio, y una prueba de restauración programada tiene éxito y es visible en etcd."
-
-#: roadmap.html:243
-msgid "Open architecture items"
-msgstr "Cuestiones de arquitectura pendientes"
-
-#: roadmap.html:246
-msgid "DNS successor for nodes behind NAT with changing IPv6 prefixes; PowerDNS fed from etcd is likely, not decided (<a href=\"https://github.com/Keel-Linux/tracker/issues/29\">0024</a>)"
-msgstr "Sucesor de DNS para nodos detrás de NAT con prefijos IPv6 cambiantes; PowerDNS alimentado desde etcd es lo probable, sin decidir (<a href=\"https://github.com/Keel-Linux/tracker/issues/29\">0024</a>)"
-
-#: roadmap.html:247
-msgid "Elasticsearch or OpenSearch (<a href=\"https://github.com/Keel-Linux/tracker/issues/38\">0033</a>)"
-msgstr "Elasticsearch u OpenSearch (<a href=\"https://github.com/Keel-Linux/tracker/issues/38\">0033</a>)"
-
-#: roadmap.html:248
-msgid "MongoDB and CouchDB: deferred"
-msgstr "MongoDB y CouchDB: aplazados"
+msgid "<strong>OCI images.</strong> Each LXC template also as an OCI image with one layer. It needs a decision note first, because the project has a rule against Docker (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/67\">tracker#67</a>)."
+msgstr "<strong>Imágenes OCI.</strong> Cada plantilla LXC también como imagen OCI de una sola capa. Primero necesita una nota de decisión, porque el proyecto tiene una regla contra Docker (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/67\">tracker#67</a>)."
 
 #: security.html:6
 msgid "Security, Keel Linux"
