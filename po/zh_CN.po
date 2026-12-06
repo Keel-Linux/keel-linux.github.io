@@ -49,7 +49,7 @@ msgstr "跳到正文"
 msgid "Keel Linux, home"
 msgstr "Keel Linux，首页"
 
-#: appliances.html:70 appliances.html:559 architecture.html:52 architecture.html:290 cloud.html:52 cloud.html:229 community.html:52 community.html:188 guidelines.html:52 guidelines.html:175 index.html:52 index.html:500 packages.html:52 packages.html:152 roadmap.html:52 roadmap.html:212 security.html:52 security.html:223 start.html:52 start.html:283 start.html:306
+#: appliances.html:70 appliances.html:559 architecture.html:52 architecture.html:302 cloud.html:52 cloud.html:229 community.html:52 community.html:188 guidelines.html:52 guidelines.html:175 index.html:52 index.html:500 packages.html:52 packages.html:152 roadmap.html:52 roadmap.html:212 security.html:52 security.html:223 start.html:52 start.html:283 start.html:306
 msgid "Keel Linux"
 msgstr "Keel Linux"
 
@@ -57,31 +57,31 @@ msgstr "Keel Linux"
 msgid "Main"
 msgstr "主菜单"
 
-#: appliances.html:74 appliances.html:566 architecture.html:56 architecture.html:297 cloud.html:56 cloud.html:236 community.html:56 community.html:195 guidelines.html:56 guidelines.html:182 index.html:56 index.html:87 index.html:151 index.html:507 packages.html:56 packages.html:159 roadmap.html:56 roadmap.html:219 security.html:56 security.html:230 start.html:56 start.html:78 start.html:313
+#: appliances.html:74 appliances.html:566 architecture.html:56 architecture.html:309 cloud.html:56 cloud.html:236 community.html:56 community.html:195 guidelines.html:56 guidelines.html:182 index.html:56 index.html:87 index.html:151 index.html:507 packages.html:56 packages.html:159 roadmap.html:56 roadmap.html:219 security.html:56 security.html:230 start.html:56 start.html:78 start.html:313
 msgid "Start here"
 msgstr "从这里开始"
 
-#: appliances.html:75 appliances.html:96 appliances.html:567 architecture.html:57 architecture.html:91 architecture.html:153 architecture.html:298 cloud.html:57 cloud.html:237 community.html:57 community.html:196 guidelines.html:57 guidelines.html:183 index.html:57 index.html:508 packages.html:57 packages.html:160 roadmap.html:57 roadmap.html:220 security.html:57 security.html:231 start.html:57 start.html:314
+#: appliances.html:75 appliances.html:96 appliances.html:567 architecture.html:57 architecture.html:92 architecture.html:165 architecture.html:310 cloud.html:57 cloud.html:237 community.html:57 community.html:196 guidelines.html:57 guidelines.html:183 index.html:57 index.html:508 packages.html:57 packages.html:160 roadmap.html:57 roadmap.html:220 security.html:57 security.html:231 start.html:57 start.html:314
 msgid "Appliances"
 msgstr "应用设备"
 
-#: appliances.html:76 appliances.html:568 architecture.html:58 architecture.html:78 architecture.html:299 cloud.html:58 cloud.html:238 community.html:58 community.html:197 guidelines.html:58 guidelines.html:184 index.html:58 index.html:487 index.html:509 packages.html:58 packages.html:161 roadmap.html:58 roadmap.html:221 security.html:58 security.html:232 start.html:58 start.html:315
+#: appliances.html:76 appliances.html:568 architecture.html:58 architecture.html:78 architecture.html:311 cloud.html:58 cloud.html:238 community.html:58 community.html:197 guidelines.html:58 guidelines.html:184 index.html:58 index.html:487 index.html:509 packages.html:58 packages.html:161 roadmap.html:58 roadmap.html:221 security.html:58 security.html:232 start.html:58 start.html:315
 msgid "Architecture"
 msgstr "架构"
 
-#: appliances.html:77 appliances.html:569 architecture.html:59 architecture.html:300 cloud.html:59 cloud.html:239 community.html:59 community.html:198 guidelines.html:59 guidelines.html:185 index.html:59 index.html:325 index.html:488 index.html:510 packages.html:59 packages.html:162 roadmap.html:59 roadmap.html:222 security.html:59 security.html:78 security.html:233 start.html:59 start.html:316
+#: appliances.html:77 appliances.html:569 architecture.html:59 architecture.html:312 cloud.html:59 cloud.html:239 community.html:59 community.html:198 guidelines.html:59 guidelines.html:185 index.html:59 index.html:325 index.html:488 index.html:510 packages.html:59 packages.html:162 roadmap.html:59 roadmap.html:222 security.html:59 security.html:78 security.html:233 start.html:59 start.html:316
 msgid "Security"
 msgstr "安全"
 
-#: appliances.html:78 appliances.html:570 architecture.html:60 architecture.html:301 cloud.html:60 cloud.html:78 cloud.html:240 community.html:60 community.html:199 guidelines.html:60 guidelines.html:186 index.html:60 index.html:489 index.html:511 packages.html:60 packages.html:163 roadmap.html:60 roadmap.html:223 security.html:60 security.html:234 start.html:60 start.html:317
+#: appliances.html:78 appliances.html:570 architecture.html:60 architecture.html:313 cloud.html:60 cloud.html:78 cloud.html:240 community.html:60 community.html:199 guidelines.html:60 guidelines.html:186 index.html:60 index.html:489 index.html:511 packages.html:60 packages.html:163 roadmap.html:60 roadmap.html:223 security.html:60 security.html:234 start.html:60 start.html:317
 msgid "Cloud &amp; replication"
 msgstr "云 &amp; 复制"
 
-#: appliances.html:79 appliances.html:573 architecture.html:61 architecture.html:304 cloud.html:61 cloud.html:243 community.html:61 community.html:202 guidelines.html:61 guidelines.html:189 index.html:61 index.html:514 packages.html:61 packages.html:166 roadmap.html:61 roadmap.html:78 roadmap.html:226 security.html:61 security.html:237 start.html:61 start.html:320
+#: appliances.html:79 appliances.html:573 architecture.html:61 architecture.html:316 cloud.html:61 cloud.html:243 community.html:61 community.html:202 guidelines.html:61 guidelines.html:189 index.html:61 index.html:514 packages.html:61 packages.html:166 roadmap.html:61 roadmap.html:78 roadmap.html:226 security.html:61 security.html:237 start.html:61 start.html:320
 msgid "Roadmap"
 msgstr "路线图"
 
-#: appliances.html:80 appliances.html:572 architecture.html:62 architecture.html:303 cloud.html:62 cloud.html:242 community.html:62 community.html:78 community.html:201 guidelines.html:62 guidelines.html:188 index.html:62 index.html:513 packages.html:62 packages.html:165 roadmap.html:62 roadmap.html:225 security.html:62 security.html:236 start.html:62 start.html:319
+#: appliances.html:80 appliances.html:572 architecture.html:62 architecture.html:315 cloud.html:62 cloud.html:242 community.html:62 community.html:78 community.html:201 guidelines.html:62 guidelines.html:188 index.html:62 index.html:513 packages.html:62 packages.html:165 roadmap.html:62 roadmap.html:225 security.html:62 security.html:236 start.html:62 start.html:319
 msgid "Community"
 msgstr "社区"
 
@@ -825,7 +825,7 @@ msgstr "基于 FreeSWITCH 的 PBX 和 VoIP"
 msgid "Fediverse (ActivityPub)"
 msgstr "联邦宇宙（ActivityPub）"
 
-#: appliances.html:413 architecture.html:180
+#: appliances.html:413 architecture.html:192
 msgid "Mastodon"
 msgstr "Mastodon"
 
@@ -1053,7 +1053,7 @@ msgstr "测试镜像并告诉我们"
 msgid "Open an issue or a pull request on <a href=\"https://git.pop.coop/Keel-Linux\">git.pop.coop</a>, or on <a href=\"https://github.com/Keel-Linux\">GitHub</a>. A bridge copies issues, comments and pull requests between the two. You can also write in the <a href=\"https://forum.proxmox.com/threads/186841/\">Proxmox forum thread</a>."
 msgstr "在 <a href=\"https://git.pop.coop/Keel-Linux\">git.pop.coop</a> 或 <a href=\"https://github.com/Keel-Linux\">GitHub</a> 上提交 issue 或拉取请求。一个桥接程序会在两者之间复制 issue、评论和拉取请求。您也可以在 <a href=\"https://forum.proxmox.com/threads/186841/\">Proxmox 论坛帖子</a>中留言。"
 
-#: appliances.html:547 appliances.html:582 architecture.html:313 cloud.html:252 community.html:211 guidelines.html:198 index.html:134 index.html:523 packages.html:175 roadmap.html:235 security.html:246 start.html:329
+#: appliances.html:547 appliances.html:582 architecture.html:325 cloud.html:252 community.html:211 guidelines.html:198 index.html:134 index.html:523 packages.html:175 roadmap.html:235 security.html:246 start.html:329
 msgid "Proxmox forum thread"
 msgstr "Proxmox 论坛帖子"
 
@@ -1061,51 +1061,51 @@ msgstr "Proxmox 论坛帖子"
 msgid "News"
 msgstr "新闻"
 
-#: appliances.html:560 architecture.html:291 cloud.html:230 community.html:189 guidelines.html:176 index.html:501 packages.html:153 roadmap.html:213 security.html:224 start.html:307
+#: appliances.html:560 architecture.html:303 cloud.html:230 community.html:189 guidelines.html:176 index.html:501 packages.html:153 roadmap.html:213 security.html:224 start.html:307
 msgid "Composable, mesh-native appliances on Debian 13. IPv6-first and declarative. An independent fork of TurnKey Linux 19."
 msgstr "基于 Debian 13 的可组合、原生网状网络的应用设备。IPv6 优先，声明式。TurnKey Linux 19 的独立分支。"
 
-#: appliances.html:562 appliances.html:563 architecture.html:293 architecture.html:294 cloud.html:232 cloud.html:233 community.html:191 community.html:192 guidelines.html:178 guidelines.html:179 index.html:503 index.html:504 packages.html:155 packages.html:156 roadmap.html:215 roadmap.html:216 security.html:226 security.html:227 start.html:309 start.html:310
+#: appliances.html:562 appliances.html:563 architecture.html:305 architecture.html:306 cloud.html:232 cloud.html:233 community.html:191 community.html:192 guidelines.html:178 guidelines.html:179 index.html:503 index.html:504 packages.html:155 packages.html:156 roadmap.html:215 roadmap.html:216 security.html:226 security.html:227 start.html:309 start.html:310
 msgid "Site"
 msgstr "网站"
 
-#: appliances.html:565 architecture.html:296 cloud.html:235 community.html:194 guidelines.html:181 index.html:506 packages.html:158 roadmap.html:218 security.html:229 start.html:312
+#: appliances.html:565 architecture.html:308 cloud.html:235 community.html:194 guidelines.html:181 index.html:506 packages.html:158 roadmap.html:218 security.html:229 start.html:312
 msgid "Home"
 msgstr "首页"
 
-#: appliances.html:571 architecture.html:302 cloud.html:241 community.html:200 guidelines.html:187 index.html:512 packages.html:78 packages.html:164 roadmap.html:224 security.html:235 start.html:318
+#: appliances.html:571 architecture.html:314 cloud.html:241 community.html:200 guidelines.html:187 index.html:512 packages.html:78 packages.html:164 roadmap.html:224 security.html:235 start.html:318
 msgid "Packages and Debian"
 msgstr "软件包与 Debian"
 
-#: appliances.html:574 architecture.html:305 cloud.html:244 community.html:203 guidelines.html:78 guidelines.html:190 index.html:515 packages.html:167 roadmap.html:227 security.html:238 start.html:321
+#: appliances.html:574 architecture.html:317 cloud.html:244 community.html:203 guidelines.html:78 guidelines.html:190 index.html:515 packages.html:167 roadmap.html:227 security.html:238 start.html:321
 msgid "Guidelines"
 msgstr "指南"
 
-#: appliances.html:577 appliances.html:578 architecture.html:308 architecture.html:309 cloud.html:247 cloud.html:248 community.html:206 community.html:207 guidelines.html:193 guidelines.html:194 index.html:518 index.html:519 packages.html:170 packages.html:171 roadmap.html:230 roadmap.html:231 security.html:241 security.html:242 start.html:324 start.html:325
+#: appliances.html:577 appliances.html:578 architecture.html:320 architecture.html:321 cloud.html:247 cloud.html:248 community.html:206 community.html:207 guidelines.html:193 guidelines.html:194 index.html:518 index.html:519 packages.html:170 packages.html:171 roadmap.html:230 roadmap.html:231 security.html:241 security.html:242 start.html:324 start.html:325
 msgid "Source"
 msgstr "源代码"
 
-#: appliances.html:580 architecture.html:311 cloud.html:250 community.html:209 guidelines.html:196 index.html:521 packages.html:173 roadmap.html:233 security.html:244 start.html:327
+#: appliances.html:580 architecture.html:323 cloud.html:250 community.html:209 guidelines.html:196 index.html:521 packages.html:173 roadmap.html:233 security.html:244 start.html:327
 msgid "git.pop.coop, the source"
 msgstr "git.pop.coop，源代码"
 
-#: appliances.html:581 architecture.html:312 cloud.html:251 community.html:210 guidelines.html:197 index.html:522 packages.html:174 roadmap.html:234 security.html:245 start.html:328
+#: appliances.html:581 architecture.html:324 cloud.html:251 community.html:210 guidelines.html:197 index.html:522 packages.html:174 roadmap.html:234 security.html:245 start.html:328
 msgid "github.com/keel-linux, the mirror"
 msgstr "github.com/keel-linux，镜像"
 
-#: appliances.html:583 architecture.html:314 cloud.html:253 community.html:212 guidelines.html:199 index.html:524 packages.html:176 roadmap.html:236 security.html:247 start.html:330
+#: appliances.html:583 architecture.html:326 cloud.html:253 community.html:212 guidelines.html:199 index.html:524 packages.html:176 roadmap.html:236 security.html:247 start.html:330
 msgid "keel, the spec and the command"
 msgstr "keel，规范与命令"
 
-#: appliances.html:584 architecture.html:315 cloud.html:254 community.html:213 guidelines.html:200 index.html:525 packages.html:177 roadmap.html:237 security.html:248 start.html:331
+#: appliances.html:584 architecture.html:327 cloud.html:254 community.html:213 guidelines.html:200 index.html:525 packages.html:177 roadmap.html:237 security.html:248 start.html:331
 msgid "The tracker"
 msgstr "问题跟踪"
 
-#: appliances.html:585 architecture.html:316 cloud.html:255 community.html:214 guidelines.html:201 index.html:526 packages.html:178 roadmap.html:238 security.html:249 start.html:332
+#: appliances.html:585 architecture.html:328 cloud.html:255 community.html:214 guidelines.html:201 index.html:526 packages.html:178 roadmap.html:238 security.html:249 start.html:332
 msgid "Roadmap, tracker#46"
 msgstr "路线图，tracker#46"
 
-#: appliances.html:589 architecture.html:320 cloud.html:259 community.html:218 guidelines.html:205 index.html:530 packages.html:182 roadmap.html:242 security.html:253 start.html:336
+#: appliances.html:589 architecture.html:332 cloud.html:259 community.html:218 guidelines.html:205 index.html:530 packages.html:182 roadmap.html:242 security.html:253 start.html:336
 msgid "Keel Linux is compatible with TurnKey Linux appliances. TurnKey Linux is a trademark of its owners; Keel Linux is an independent project."
 msgstr "Keel Linux 与 TurnKey Linux 应用设备兼容。TurnKey Linux 是其所有者的商标；Keel Linux 是一个独立项目。"
 
@@ -1134,8 +1134,8 @@ msgid "Composition on a mesh"
 msgstr "在网状网络上组合"
 
 #: architecture.html:80
-msgid "Keel Linux builds appliances from small components instead of shipping one image per stack. Each component is a Debian package, each machine is one YAML file, and the machines find each other over a WireGuard mesh that is IPv6-first."
-msgstr "Keel Linux 用小组件构建应用设备，而不是为每个技术栈发布一个镜像。每个组件是一个 Debian 软件包，每台机器是一个 YAML 文件，机器之间通过 IPv6 优先的 WireGuard 网状网络互相发现。"
+msgid "Keel Linux builds appliances from small components instead of shipping one image per stack. Each component is an overlay, a Debian package of its own, and the recipe of an image puts the overlays and the application together at build time. Each machine is one YAML file, and the machines find each other over a WireGuard mesh that is IPv6-first."
+msgstr "Keel Linux 用小组件构建设备，而不是每个技术栈发布一个镜像。每个组件是一个 overlay，即一个独立的 Debian 软件包；镜像的配方在构建时把 overlay 和应用组合在一起。每台机器是一个 YAML 文件，机器之间通过 IPv6 优先的 WireGuard 网状网络互相发现。"
 
 #: architecture.html:81
 msgid "Decided 2026-09-30"
@@ -1149,491 +1149,515 @@ msgstr "spec、inspect、diff、apply 现已可用"
 msgid "On this page"
 msgstr "本页内容"
 
-#: architecture.html:89 architecture.html:103 architecture.html:156 index.html:250
+#: architecture.html:89 architecture.html:104
+msgid "How Keel is built"
+msgstr "Keel 如何构建"
+
+#: architecture.html:90 architecture.html:115 architecture.html:168 index.html:250
 msgid "Composition"
 msgstr "组合"
 
-#: architecture.html:90 architecture.html:134 architecture.html:138
+#: architecture.html:91 architecture.html:146 architecture.html:150
 msgid "Overlays"
 msgstr "叠加层"
 
-#: architecture.html:92 architecture.html:171
+#: architecture.html:93 architecture.html:183
 msgid "Applications"
 msgstr "应用"
 
-#: architecture.html:93 architecture.html:191
+#: architecture.html:94 architecture.html:203
 msgid "The manifest"
 msgstr "清单"
 
-#: architecture.html:94
+#: architecture.html:95
 msgid "The spec"
 msgstr "规范"
 
-#: architecture.html:95 architecture.html:250
+#: architecture.html:96 architecture.html:262
 msgid "IPv6-first"
 msgstr "IPv6 优先"
 
-#: architecture.html:96
+#: architecture.html:97
 msgid "Layers"
 msgstr "层"
 
-#: architecture.html:97
+#: architecture.html:98
 msgid "Upgrades"
 msgstr "升级"
 
-#: architecture.html:104
+#: architecture.html:105
+msgid "Keel builds its images with the TurnKey Linux build process, forked and adapted: <code>fab</code>, and for each image a plan of packages, <code>conf.d</code> scripts and an overlay of files, from the repositories <code>fab</code>, <code>buildtasks</code> and <code>common</code>. Keel adds layers: each image is built on the layer of its parent, for example WordPress on LNMP."
+msgstr "Keel 用 TurnKey Linux 的构建流程构建镜像，经过分叉和调整：<code>fab</code>，以及每个镜像的软件包计划、<code>conf.d</code> 脚本和文件 overlay，来自 <code>fab</code>、<code>buildtasks</code> 和 <code>common</code> 仓库。Keel 增加了层：每个镜像构建在其父镜像的层之上，例如 WordPress 构建在 LNMP 之上。"
+
+#: architecture.html:107
+msgid "<strong>An application is not a Debian package.</strong> The recipe of the image installs it at build time. For example, WordPress comes from its release archive with a pinned digest, and Odoo from its git repository at a fixed revision. OJS is the exception: Keel packages it for apt (decision 0084), so that <code>apt upgrade</code> moves a journal to the next release."
+msgstr "<strong>应用不是 Debian 软件包。</strong>镜像的配方在构建时安装它。例如，WordPress 来自其发布归档，摘要固定；Odoo 来自其 git 仓库的固定修订版。OJS 是例外：Keel 为 apt 打包它（决定 0084），这样 <code>apt upgrade</code> 就能把期刊升级到下一个版本。"
+
+#: architecture.html:108
+msgid "<strong>What is a Debian package.</strong> Each overlay, as <code>keel-overlay-NAME</code> (decision 0039), the <code>keel</code> tool, and the package of each base appliance. For example, <code>keel-web</code> holds the manifest of the appliance and its Nginx configuration. The <code>common</code> repository holds the overlay packages and the build code that the images share."
+msgstr "<strong>什么是 Debian 软件包。</strong>每个 overlay，名为 <code>keel-overlay-NAME</code>（决定 0039）；<code>keel</code> 工具；以及每个基础设备的软件包。例如，<code>keel-web</code> 包含设备的清单和它的 Nginx 配置。<code>common</code> 仓库包含 overlay 软件包和各镜像共享的构建代码。"
+
+#: architecture.html:109
+msgid "<strong>The manifests hold the facts.</strong> Each overlay package and each appliance installs a YAML manifest under <code>/usr/share/keel/</code>: the processes, their ports and their exposure, the overlays that run in each installation mode, and the paths that hold data."
+msgstr "<strong>清单记录事实。</strong>每个 overlay 软件包和每个设备在 <code>/usr/share/keel/</code> 下安装一个 YAML 清单：进程、其端口和暴露方式、每种安装模式下运行的 overlay，以及保存数据的路径。"
+
+#: architecture.html:110
+msgid "<strong>The spec holds the choices.</strong> Each machine has one file, <code>/etc/keel/instance.yaml</code>: the mode, the names, the certificate policy and the peers. <code>keel spec apply</code> makes the machine agree with the manifests and the spec. <code>keel diff</code> shows where the machine is different from the spec."
+msgstr "<strong>规格记录选择。</strong>每台机器有一个文件 <code>/etc/keel/instance.yaml</code>：模式、名称、证书策略和对等节点。<code>keel spec apply</code> 使机器与清单和规格一致。<code>keel diff</code> 显示机器与规格的不同之处。"
+
+#: architecture.html:116
 msgid "Each service, PostgreSQL, MariaDB, Redis or Nginx, is a first-class component that runs standalone or is consumed by another appliance. The stack that used to be LAMP becomes LEMP (Linux, Nginx, PHP-FPM and a database), and LEMP is a recipe built from components, not an image with an identity of its own."
 msgstr "每个服务（PostgreSQL、MariaDB、Redis 或 Nginx）都是一等组件，可以独立运行，也可以由另一个应用设备使用。原来的 LAMP 栈变为 LEMP（Linux、Nginx、PHP-FPM 和一个数据库），而 LEMP 是由组件构建的配方，不是一个有自己身份的镜像。"
 
-#: architecture.html:106
+#: architecture.html:118
 msgid "The rule"
 msgstr "规则"
 
-#: architecture.html:107
+#: architecture.html:119
 msgid "What two or more images use is an overlay, kept in <code>common</code> with its configuration and first boot scripts. A named combination with an identity is an appliance."
 msgstr "两个或更多镜像使用的东西是叠加层，与其配置和首次启动脚本一起放在 <code>common</code> 中。有身份的命名组合是应用设备。"
 
-#: architecture.html:111 index.html:256
+#: architecture.html:123 index.html:256
 msgid "An appliance, top to bottom"
 msgstr "一个应用设备，从上到下"
 
-#: architecture.html:113 architecture.html:175 index.html:258 start.html:103
+#: architecture.html:125 architecture.html:187 index.html:258 start.html:103
 msgid "Application"
 msgstr "应用"
 
-#: architecture.html:113
+#: architecture.html:125
 msgid "a manifest and an application inithook"
 msgstr "一个清单和一个应用 inithook"
 
-#: architecture.html:113
+#: architecture.html:125
 msgid "Phases 4 and 6"
 msgstr "阶段 4 和 6"
 
-#: architecture.html:114 index.html:259
+#: architecture.html:126 index.html:259
 msgid "Runtime"
 msgstr "运行时"
 
-#: architecture.html:114
+#: architecture.html:126
 msgid "Keel PHP, Python, Ruby or Node: Keel Web and the runtime"
 msgstr "Keel PHP、Python、Ruby 或 Node：Keel Web 和运行时"
 
-#: architecture.html:114
+#: architecture.html:126
 msgid "Phase 4"
 msgstr "阶段 4"
 
-#: architecture.html:115 architecture.html:159 index.html:157 index.html:260 start.html:106
+#: architecture.html:127 architecture.html:171 index.html:157 index.html:260 start.html:106
 msgid "Keel Web"
 msgstr "Keel Web"
 
-#: architecture.html:115 architecture.html:159
+#: architecture.html:127 architecture.html:171
 msgid "Core, nginx, coraza, anubis"
 msgstr "Core、nginx、coraza、anubis"
 
-#: architecture.html:115
+#: architecture.html:127
 msgid "Phase 3"
 msgstr "阶段 3"
 
-#: architecture.html:116 architecture.html:158 index.html:261 start.html:105
+#: architecture.html:128 architecture.html:170 index.html:261 start.html:105
 msgid "Keel Core"
 msgstr "Keel Core"
 
-#: architecture.html:116 architecture.html:158
+#: architecture.html:128 architecture.html:170
 msgid "Debian, wireguard, etcd, crowdsec, the installer"
 msgstr "Debian、wireguard、etcd、crowdsec、安装程序"
 
-#: architecture.html:116
+#: architecture.html:128
 msgid "Phase 1"
 msgstr "阶段 1"
 
-#: architecture.html:119 index.html:264
+#: architecture.html:131 index.html:264
 msgid "WireGuard<br>mesh"
 msgstr "WireGuard<br>网状网络"
 
-#: architecture.html:121 index.html:266
+#: architecture.html:133 index.html:266
 msgid "Data services, beside it"
 msgstr "数据服务，位于旁边"
 
-#: architecture.html:123 architecture.html:160
+#: architecture.html:135 architecture.html:172
 msgid "Keel PostgreSQL, Keel MariaDB"
 msgstr "Keel PostgreSQL、Keel MariaDB"
 
-#: architecture.html:123 architecture.html:160
+#: architecture.html:135 architecture.html:172
 msgid "Core, the database, vip, syncthing"
 msgstr "Core、数据库、vip、syncthing"
 
-#: architecture.html:124 architecture.html:161 index.html:163 start.html:111
+#: architecture.html:136 architecture.html:173 index.html:163 start.html:111
 msgid "Keel Redis"
 msgstr "Keel Redis"
 
-#: architecture.html:124 architecture.html:161
+#: architecture.html:136 architecture.html:173
 msgid "Core, redis"
 msgstr "Core、redis"
 
-#: architecture.html:125 index.html:270
+#: architecture.html:137 index.html:270
 msgid "Search"
 msgstr "搜索"
 
-#: architecture.html:125
+#: architecture.html:137
 msgid "Elasticsearch or OpenSearch, not yet chosen"
 msgstr "Elasticsearch 或 OpenSearch，尚未选定"
 
-#: architecture.html:126 index.html:271
+#: architecture.html:138 index.html:271
 msgid "Object storage"
 msgstr "对象存储"
 
-#: architecture.html:126
+#: architecture.html:138
 msgid "Garage, as an <code>s3</code> overlay"
 msgstr "Garage，作为 <code>s3</code> 叠加层"
 
-#: architecture.html:130
+#: architecture.html:142
 msgid "Embedded in a simple installation; discovered on the mesh in an advanced one. A search index is derived data: it is rebuilt when a node joins and never replicated by file. Decisions <a href=\"https://github.com/Keel-Linux/tracker/issues/28\">0023</a>, <a href=\"https://github.com/Keel-Linux/tracker/issues/38\">0033</a> and <a href=\"https://github.com/Keel-Linux/tracker/issues/41\">0036</a>."
 msgstr "在 simple 安装中内嵌；在高级安装中通过网状网络发现。搜索索引是派生数据：节点加入时重建，从不按文件复制。决策 <a href=\"https://github.com/Keel-Linux/tracker/issues/28\">0023</a>、<a href=\"https://github.com/Keel-Linux/tracker/issues/38\">0033</a> 和 <a href=\"https://github.com/Keel-Linux/tracker/issues/41\">0036</a>。"
 
-#: architecture.html:135
+#: architecture.html:147
 msgid "An overlay is one component: its packages, its configuration and its first boot scripts. Under decision 0039 each overlay is its own Debian source package, <code>keel-overlay-&lt;name&gt;</code>, released on its own with its own changelog."
 msgstr "叠加层是一个组件：它的软件包、它的配置和它的首次启动脚本。根据决策 0039，每个叠加层都是独立的 Debian 源码包 <code>keel-overlay-&lt;name&gt;</code>，单独发布，有自己的变更日志。"
 
-#: architecture.html:136 architecture.html:154 architecture.html:173 architecture.html:218 cloud.html:166 security.html:145 start.html:101 start.html:281
+#: architecture.html:148 architecture.html:166 architecture.html:185 architecture.html:230 cloud.html:166 security.html:145 start.html:101 start.html:281
 msgid "Scrollable table"
 msgstr "可滚动表格"
 
-#: architecture.html:138
+#: architecture.html:150
 msgid "Group"
 msgstr "组"
 
-#: architecture.html:138 cloud.html:168
+#: architecture.html:150 cloud.html:168
 msgid "Default"
 msgstr "默认"
 
-#: architecture.html:140 security.html:172
+#: architecture.html:152 security.html:172
 msgid "Mesh"
 msgstr "网状网络"
 
-#: architecture.html:140
+#: architecture.html:152
 msgid "wireguard, etcd, vip, syncthing"
 msgstr "wireguard、etcd、vip、syncthing"
 
-#: architecture.html:140
+#: architecture.html:152
 msgid "etcd stopped"
 msgstr "etcd 已停止"
 
-#: architecture.html:141
+#: architecture.html:153
 msgid "Protection"
 msgstr "防护"
 
-#: architecture.html:141
+#: architecture.html:153
 msgid "crowdsec, coraza, anubis"
 msgstr "crowdsec、coraza、anubis"
 
-#: architecture.html:141 security.html:150 security.html:151 security.html:151 security.html:152 security.html:154 security.html:155
+#: architecture.html:153 security.html:150 security.html:151 security.html:151 security.html:152 security.html:154 security.html:155
 msgid "disabled"
 msgstr "已禁用"
 
-#: architecture.html:142 security.html:153 security.html:154 security.html:155
+#: architecture.html:154 security.html:153 security.html:154 security.html:155
 msgid "Web"
 msgstr "Web"
 
-#: architecture.html:142 security.html:153
+#: architecture.html:154 security.html:153
 msgid "nginx"
 msgstr "nginx"
 
-#: architecture.html:143
+#: architecture.html:155
 msgid "Runtimes"
 msgstr "运行时"
 
-#: architecture.html:143
+#: architecture.html:155
 msgid "php-fpm, python, ruby, nodejs, go"
 msgstr "php-fpm、python、ruby、nodejs、go"
 
-#: architecture.html:144
+#: architecture.html:156
 msgid "Data"
 msgstr "数据"
 
-#: architecture.html:144
+#: architecture.html:156
 msgid "postgresql, mariadb, redis, a search engine"
 msgstr "postgresql、mariadb、redis、一个搜索引擎"
 
-#: architecture.html:145
+#: architecture.html:157
 msgid "Installer"
 msgstr "安装程序"
 
-#: architecture.html:145
+#: architecture.html:157
 msgid "simple and advanced installation, cloud simple and cloud advanced, discovery, YAML emission and consumption"
 msgstr "simple 和高级安装，cloud simple 和 cloud advanced，发现，YAML 的生成和读取"
 
-#: architecture.html:149
+#: architecture.html:161
 msgid "Apache is not an overlay: it is retired as the default web server and migrated appliance by appliance. The WordPress test images built today still use it, until Keel PHP exists."
 msgstr "Apache 不是叠加层：它不再作为默认 Web 服务器，正在逐个应用设备迁移。在 Keel PHP 出现之前，目前构建的 WordPress 测试镜像仍使用它。"
 
-#: architecture.html:156 security.html:147
+#: architecture.html:168 security.html:147
 msgid "Appliance"
 msgstr "应用设备"
 
-#: architecture.html:162
+#: architecture.html:174
 msgid "Keel search"
 msgstr "Keel search"
 
-#: architecture.html:162
+#: architecture.html:174
 msgid "Core, the search engine"
 msgstr "Core、搜索引擎"
 
-#: architecture.html:163
+#: architecture.html:175
 msgid "Keel PHP"
 msgstr "Keel PHP"
 
-#: architecture.html:163
+#: architecture.html:175
 msgid "Web, php-fpm; replaces LAMP and LAPP"
 msgstr "Web、php-fpm；取代 LAMP 和 LAPP"
 
-#: architecture.html:164
+#: architecture.html:176
 msgid "Keel Python, Keel Ruby, Keel Node"
 msgstr "Keel Python、Keel Ruby、Keel Node"
 
-#: architecture.html:164
+#: architecture.html:176
 msgid "Web and the runtime"
 msgstr "Web 和运行时"
 
-#: architecture.html:172
+#: architecture.html:184
 msgid "An application appliance declares its runtime, the data services it consumes, the paths of its durable state and its workers. Workers are stateless: they read a queue and write to data services, never to local disk. <span class=\"badge badge-goal\">Planned, Phases 4 and 6</span>"
 msgstr "应用类应用设备声明其运行时、它使用的数据服务、其持久状态的路径以及它的工作进程。工作进程是无状态的：它们读取队列并写入数据服务，从不写入本地磁盘。<span class=\"badge badge-goal\">计划中，阶段 4 和 6</span>"
 
-#: architecture.html:175
+#: architecture.html:187
 msgid "Consumes"
 msgstr "使用"
 
-#: architecture.html:175
+#: architecture.html:187
 msgid "Replicated state, workers"
 msgstr "复制的状态，工作进程"
 
-#: architecture.html:177
+#: architecture.html:189
 msgid "WordPress"
 msgstr "WordPress"
 
-#: architecture.html:177
+#: architecture.html:189
 msgid "PHP, MariaDB"
 msgstr "PHP、MariaDB"
 
-#: architecture.html:177
+#: architecture.html:189
 msgid "wp-content"
 msgstr "wp-content"
 
-#: architecture.html:178
+#: architecture.html:190
 msgid "Nextcloud"
 msgstr "Nextcloud"
 
-#: architecture.html:178
+#: architecture.html:190
 msgid "PHP, MariaDB, Redis, optionally search"
 msgstr "PHP、MariaDB、Redis，可选搜索"
 
-#: architecture.html:178
+#: architecture.html:190
 msgid "data"
 msgstr "data"
 
-#: architecture.html:179
+#: architecture.html:191
 msgid "Odoo"
 msgstr "Odoo"
 
-#: architecture.html:179
+#: architecture.html:191
 msgid "Python, PostgreSQL, optionally Redis"
 msgstr "Python、PostgreSQL，可选 Redis"
 
-#: architecture.html:179
+#: architecture.html:191
 msgid "filestore and addons; cron and queue workers"
 msgstr "filestore 和 addons；cron 和队列工作进程"
 
-#: architecture.html:180
+#: architecture.html:192
 msgid "Ruby, PostgreSQL, Redis, optionally search"
 msgstr "Ruby、PostgreSQL、Redis，可选搜索"
 
-#: architecture.html:180
+#: architecture.html:192
 msgid "media; Sidekiq"
 msgstr "media；Sidekiq"
 
-#: architecture.html:181
+#: architecture.html:193
 msgid "Ghost"
 msgstr "Ghost"
 
-#: architecture.html:181
+#: architecture.html:193
 msgid "Node, MariaDB"
 msgstr "Node、MariaDB"
 
-#: architecture.html:182
+#: architecture.html:194
 msgid "Discourse"
 msgstr "Discourse"
 
-#: architecture.html:182
+#: architecture.html:194
 msgid "Ruby, PostgreSQL, Redis"
 msgstr "Ruby、PostgreSQL、Redis"
 
-#: architecture.html:182
+#: architecture.html:194
 msgid "Sidekiq"
 msgstr "Sidekiq"
 
-#: architecture.html:183
+#: architecture.html:195
 msgid "Gitea or Forgejo"
 msgstr "Gitea 或 Forgejo"
 
-#: architecture.html:183
+#: architecture.html:195
 msgid "Web, go, PostgreSQL"
 msgstr "Web、go、PostgreSQL"
 
-#: architecture.html:183
+#: architecture.html:195
 msgid "repositories"
 msgstr "仓库"
 
-#: architecture.html:187
+#: architecture.html:199
 msgid "Mastodon is the reference appliance: Ruby, Node.js, PostgreSQL, Redis, Sidekiq and usually object storage and search make it the heaviest of the set, so it is the proof of the composition model. It is built last in its phase, after WordPress, Odoo and Nextcloud (<a href=\"https://github.com/Keel-Linux/tracker/issues/40\">0035</a>)."
 msgstr "Mastodon 是参考应用设备：Ruby、Node.js、PostgreSQL、Redis、Sidekiq，通常还有对象存储和搜索，使它成为这组中最重的一个，因此它是组合模型的验证。它在其阶段中最后构建，在 WordPress、Odoo 和 Nextcloud 之后（<a href=\"https://github.com/Keel-Linux/tracker/issues/40\">0035</a>）。"
 
-#: architecture.html:192
+#: architecture.html:204
 msgid "Backup, monitoring, upgrades, directory replication and discovery all read the same facts: which paths hold data, which processes to watch, what a node offers. So the manifest format came first. Version 1 is decided, and its reader is the first step of the implementation (<a href=\"https://github.com/Keel-Linux/tracker/issues/39\">tracker#39</a>). <span class=\"badge badge-decided\">Decided, 0041</span>"
 msgstr "备份、监控、升级、目录复制和发现都读取相同的事实：哪些路径存放数据，监视哪些进程，一个节点提供什么。因此清单格式最先确定。第 1 版已决定，其读取程序是实现的第一步（<a href=\"https://github.com/Keel-Linux/tracker/issues/39\">tracker#39</a>）。<span class=\"badge badge-decided\">已决定，0041</span>"
 
-#: architecture.html:194
-msgid "<strong>Two kinds, one schema.</strong> An overlay manifest ships in each overlay's package and says what it runs. An appliance manifest ships in each appliance's package and says what it is built on and which overlays it adds."
-msgstr "<strong>两种类型，一个模式。</strong>叠加层清单随每个叠加层的软件包发布，说明它运行什么。应用设备清单随每个应用设备的软件包发布，说明它基于什么构建以及它添加哪些叠加层。"
+#: architecture.html:206
+msgid "<strong>Two kinds, one schema.</strong> An overlay manifest ships in each overlay's package and says what it runs. An appliance manifest ships in the package of a base appliance, or in the image of an application, and says what it is built on and which overlays it adds."
+msgstr "<strong>两种类型，一个模式。</strong>overlay 清单随每个 overlay 的软件包提供，说明它运行什么。设备清单随基础设备的软件包或应用的镜像提供，说明它基于什么构建以及增加哪些 overlay。"
 
-#: architecture.html:195
+#: architecture.html:207
 msgid "<strong>The manifest owns facts, the spec owns choices.</strong> A manifest never names a host, an address, a secret file or a count."
 msgstr "<strong>清单负责事实，规范负责选择。</strong>清单从不写主机名、地址、密钥文件或数量。"
 
-#: architecture.html:196
+#: architecture.html:208
 msgid "<strong>A state per installation mode.</strong> Every overlay is <code>enabled</code>, <code>disabled</code> or <code>ask</code> in each of the three modes. The image is the same; the mode decides what runs."
 msgstr "<strong>每种安装模式一个状态。</strong>每个叠加层在三种模式中的每一种中都是 <code>enabled</code>、<code>disabled</code> 或 <code>ask</code>。镜像相同；模式决定运行什么。"
 
-#: architecture.html:197
+#: architecture.html:209
 msgid "<strong>Inheritance is additive.</strong> Keel Web in a simple installation is one thing for every appliance built on it."
 msgstr "<strong>继承只做加法。</strong>simple 安装中的 Keel Web 对基于它构建的每个应用设备都是同一个东西。"
 
-#: architecture.html:198
+#: architecture.html:210
 msgid "<strong>Derived, never declared.</strong> Monit's checks, the firewall, the backup set, the Syncthing folders and the registry entry are rendered from the manifests."
 msgstr "<strong>派生，从不声明。</strong>Monit 的检查、防火墙、备份集、Syncthing 文件夹和注册表条目都由清单生成。"
 
-#: architecture.html:199
+#: architecture.html:211
 msgid "<strong>Versioned by an integer</strong>, with unknown keys refused at every level."
 msgstr "<strong>用整数标记版本</strong>，在每一层都拒绝未知的键。"
 
-#: architecture.html:201
+#: architecture.html:213
 msgid "The Keel Web appliance manifest"
 msgstr "Keel Web 应用设备清单"
 
-#: architecture.html:212
+#: architecture.html:224
 msgid "From the version 1 format. Keel Web has no process of its own; its manifest is three lines of states over Core's."
 msgstr "取自第 1 版格式。Keel Web 没有自己的进程；它的清单是在 Core 之上的三行状态。"
 
-#: architecture.html:216
+#: architecture.html:228
 msgid "The spec: one file is the truth"
 msgstr "规范：一个文件就是事实"
 
-#: architecture.html:217
+#: architecture.html:229
 msgid "The instance spec, <code>/etc/keel/instance.yaml</code>, declares one machine: its names, IPv6 network, certificate policy, users, secrets by reference, database role and monitoring. It is rendered into the variables TurnKey's first boot hooks already read, so no hook has to know that it exists, and the <code>keel</code> command and the console are both clients of the same library. <span class=\"badge badge-live\">Working today</span>"
 msgstr "实例规范 <code>/etc/keel/instance.yaml</code> 声明一台机器：它的名称、IPv6 网络、证书策略、用户、按引用给出的密钥、数据库角色和监控。它被转换为 TurnKey 首次启动钩子已经读取的变量，因此没有钩子需要知道它的存在；<code>keel</code> 命令和控制台都是同一个库的客户端程序。<span class=\"badge badge-live\">现已可用</span>"
 
-#: architecture.html:220
+#: architecture.html:232
 msgid "Command"
 msgstr "命令"
 
-#: architecture.html:220
+#: architecture.html:232
 msgid "What it does"
 msgstr "作用"
 
-#: architecture.html:222
+#: architecture.html:234
 msgid "Write a spec from the running machine or an offline root, every field with its source or the reason it was not inferred. Secrets are never read."
 msgstr "从运行中的机器或离线根目录写出规范，每个字段都附有来源或无法推断的原因。从不读取密钥。"
 
-#: architecture.html:223
+#: architecture.html:235
 msgid "Report drift between the spec and the machine, field by field, through the same collector."
 msgstr "通过同一个收集器，逐字段报告规范与机器之间的偏差。"
 
-#: architecture.html:224
+#: architecture.html:236
 msgid "Converge what the spec declares, only where it differs. Safe to run again."
 msgstr "只在有差异的地方，使机器收敛到规范声明的状态。可以安全地再次运行。"
 
-#: architecture.html:225
+#: architecture.html:237
 msgid "Report every error in the spec, not just the first."
 msgstr "报告规范中的每个错误，而不只是第一个。"
 
-#: architecture.html:226
+#: architecture.html:238
 msgid "Keep a network change; without it, the change reverts by itself."
 msgstr "保留网络更改；如果不运行它，更改会自动回退。"
 
-#: architecture.html:230
+#: architecture.html:242
 msgid "Part of an instance spec"
 msgstr "实例规范的一部分"
 
-#: architecture.html:246
+#: architecture.html:258
 msgid "Decided next (<a href=\"https://github.com/Keel-Linux/tracker/issues/32\">0027</a>, 0041): every installation, simple or advanced, by hand or automated, emits its complete YAML with every default written out, and re-emits it after every upgrade. The spec gains the appliance, the installation mode and the state of every overlay."
 msgstr "下一步已决定（<a href=\"https://github.com/Keel-Linux/tracker/issues/32\">0027</a>、0041）：每次安装，无论 simple 还是高级，手动还是自动，都生成完整的 YAML，写出每个默认值，并在每次升级后重新生成。规范将增加应用设备、安装模式和每个叠加层的状态。"
 
-#: architecture.html:251
+#: architecture.html:263
 msgid "Every appliance is reachable on a routable address of its own, such as <code>2001:db8:4b1::10</code>, with an ACME certificate and its own host keys. No port mapping. IPv4 is optional and never assumed, and the project's examples and defaults use IPv6."
 msgstr "每个应用设备都可以通过它自己的可路由地址访问，例如 <code>2001:db8:4b1::10</code>，带 ACME 证书和它自己的主机密钥。没有端口映射。IPv4 是可选的，从不默认存在，项目的示例和默认值都使用 IPv6。"
 
-#: architecture.html:253
+#: architecture.html:265
 msgid "<strong>Between nodes,</strong> native IPv6 goes direct. An IPv4-only node enters the mesh through a rendezvous point that translates (NAT64 with Tayga, in Debian 13)."
 msgstr "<strong>在节点之间，</strong>原生 IPv6 直接连接。纯 IPv4 节点通过一个做地址转换的汇合点进入网状网络（使用 Tayga 的 NAT64，在 Debian 13 中）。"
 
-#: architecture.html:254
+#: architecture.html:266
 msgid "<strong>On the mesh,</strong> <code>keel network wireguard suggest-address</code> prints a random unique local IPv6 address with its /64 for the first node of an overlay."
 msgstr "<strong>在网状网络上，</strong><code>keel network wireguard suggest-address</code> 为叠加网络的第一个节点输出一个随机的唯一本地 IPv6 地址及其 /64。"
 
-#: architecture.html:255
+#: architecture.html:267
 msgid "<strong>In the spec,</strong> nameservers are listed IPv6 first, and a database listens on literal addresses such as <code>::1</code>, because on Debian <code>localhost</code> is an IPv4-only name."
 msgstr "<strong>在规范中，</strong>域名服务器先列出 IPv6，数据库监听字面地址，例如 <code>::1</code>，因为在 Debian 上 <code>localhost</code> 是一个只有 IPv4 的名称。"
 
-#: architecture.html:260 index.html:399
+#: architecture.html:272 index.html:399
 msgid "Signed, content-addressed layers"
 msgstr "签名的、按内容寻址的层"
 
-#: architecture.html:261
+#: architecture.html:273
 msgid "An appliance is assembled from read-only layers, one per appliance in the chain. Each layer is a deterministic tarball with a sha256, listed in a plain-text <em>layer manifest</em> that is signed by the project key and tied to a git commit. The same commit and manifest give the same bytes, and an update downloads only the layer that changed."
 msgstr "应用设备由只读层组装而成，链中每个应用设备一层。每一层都是一个带 sha256 的确定性 tar 包，列在一个纯文本的<em>层清单</em>中，该清单由项目密钥签名，并与一个 git 提交绑定。同一提交和清单产生相同的字节，更新只下载发生变化的层。"
 
-#: architecture.html:263
+#: architecture.html:275
 msgid "<code>keel pull</code> fetches the layers the cache lacks, from a directory or an https URL, checking every digest."
 msgstr "<code>keel pull</code> 从目录或 https URL 获取缓存中缺少的层，并校验每个摘要。"
 
-#: architecture.html:264
+#: architecture.html:276
 msgid "<code>keel assemble</code> extracts a cached chain into a root filesystem and packs it as a Proxmox template with its sha512."
 msgstr "<code>keel assemble</code> 把缓存的层链解压为根文件系统，并打包为带 sha512 的 Proxmox 模板。"
 
-#: architecture.html:265
+#: architecture.html:277
 msgid "<code>keel verify</code> checks installed layers against their manifests."
 msgstr "<code>keel verify</code> 根据清单校验已安装的层。"
 
-#: architecture.html:266
+#: architecture.html:278
 msgid "Layers are published on two channels, <code>stable</code> and <code>testing</code>; a third channel would need a decision of its own."
 msgstr "层在两个通道上发布：<code>stable</code> 和 <code>testing</code>；第三个通道需要单独的决策。"
 
-#: architecture.html:268
+#: architecture.html:280
 msgid "Build measurements, on the build host with unmodified TurnKey 19.0 recipes: core layer 326 MB, LAMP stack delta 80 MB, WordPress app delta 133 MB, WordPress rebuilt on cached layers in 69 s instead of 451 s. <a href=\"index.html#how-it-is-built\">On the home page</a>."
 msgstr "构建测量数据，在构建主机上使用未修改的 TurnKey 19.0 配方：core 层 326 MB，LAMP 栈增量 80 MB，WordPress 应用增量 133 MB，在缓存的层上重建 WordPress 用时 69 秒，而不是 451 秒。<a href=\"index.html#how-it-is-built\">见首页</a>。"
 
-#: architecture.html:272
+#: architecture.html:284
 msgid "Upgrades come from the Keel repository"
 msgstr "升级来自 Keel 软件仓库"
 
-#: architecture.html:273
+#: architecture.html:285
 msgid "Decided, 0039"
 msgstr "已决定，0039"
 
-#: architecture.html:275
-msgid "Everything Keel installs is a <code>.deb</code> in the Keel repository, overlays included, and <code>apt upgrade</code> is the only update mechanism."
-msgstr "Keel 安装的一切都是 Keel 软件仓库中的 <code>.deb</code>，包括叠加层，<code>apt upgrade</code> 是唯一的更新机制。"
+#: architecture.html:287
+msgid "Everything Keel installs is to be a <code>.deb</code> in the Keel repository, overlays included, and <code>apt upgrade</code> the only update mechanism. Today the overlays, the <code>keel</code> tool, the base appliances and the Node.js runtime are packages. Most applications are still installed at build time (<a href=\"#built\">How Keel is built</a>)."
+msgstr "Keel 安装的一切都将是 Keel 仓库中的 <code>.deb</code>，包括 overlay，而 <code>apt upgrade</code> 是唯一的更新机制。目前，overlay、<code>keel</code> 工具、基础设备和 Node.js 运行时都是软件包。大多数应用仍在构建时安装（<a href=\"#built\">Keel 如何构建</a>）。"
 
-#: architecture.html:276
-msgid "Application packages carry a post-install migration hook, such as Odoo's module update or Mastodon's <code>db:migrate</code>."
-msgstr "应用软件包带有安装后迁移钩子，例如 Odoo 的模块更新或 Mastodon 的 <code>db:migrate</code>。"
+#: architecture.html:288
+msgid "When an application becomes a package, it carries a post-install migration hook, such as Odoo's module update or Mastodon's <code>db:migrate</code>."
+msgstr "当应用成为软件包时，它带有安装后迁移钩子，例如 Odoo 的模块更新或 Mastodon 的 <code>db:migrate</code>。"
 
-#: architecture.html:277
+#: architecture.html:289
 msgid "Upgrades are ordered across the mesh: a database primary hands over to its standby, upgrades, and takes the role back after catching up."
 msgstr "升级在网状网络中按顺序进行：数据库主节点交给其备用节点，升级，追上数据后再收回角色。"
 
-#: architecture.html:278
+#: architecture.html:290
 msgid "Two tracks, <code>stable</code> and <code>testing</code>, declared in the YAML. A simple installation defaults to stable, with unattended upgrades for security only."
 msgstr "两个轨道 <code>stable</code> 和 <code>testing</code>，在 YAML 中声明。simple 安装默认使用 stable，只对安全更新做无人值守升级。"
 
-#: architecture.html:279
+#: architecture.html:291
 msgid "The archive is built from a dated, pinned pool, so every image rebuilds from the project's own archive."
 msgstr "软件仓库由一个注明日期、版本固定的池构建，因此每个镜像都可以从项目自己的仓库重建。"
 
@@ -2666,8 +2690,8 @@ msgid "Upgraded with apt, backed up off-site"
 msgstr "用 apt 升级，异地备份"
 
 #: index.html:240
-msgid "Everything Keel installs becomes a <code>.deb</code> in the Keel repository, on a stable or a testing track declared in the YAML. A database primary hands over before it upgrades. Backups go to a Keel Backup appliance in another site, and restores are tested on a schedule."
-msgstr "Keel 安装的一切都成为 Keel 软件仓库中的 <code>.deb</code>，位于 YAML 中声明的 stable 或 testing 轨道上。数据库主节点在升级前先交出角色。备份发送到另一站点的 Keel Backup 应用设备，并按计划测试恢复。"
+msgid "Everything Keel installs is to become a <code>.deb</code> in the Keel repository, on a stable or a testing track declared in the YAML. Today most applications are still installed when the image is built. A database primary hands over before it upgrades. Backups go to a Keel Backup appliance in another site, and restores are tested on a schedule."
+msgstr "Keel 安装的一切都将成为 Keel 仓库中的 <code>.deb</code>，位于 YAML 中声明的 stable 或 testing 轨道上。目前大多数应用仍在构建镜像时安装。数据库主节点在升级前先交接。备份发送到另一个站点的 Keel Backup 设备，恢复按计划进行测试。"
 
 #: index.html:251
 msgid "Small components, joined by the mesh"
@@ -3130,8 +3154,8 @@ msgid "A Debian stable base, and a Keel channel for what moves faster"
 msgstr "Debian 稳定版基础，以及用于更新更快的软件的 Keel 通道"
 
 #: packages.html:80
-msgid "Keel is Debian 13 with its security updates. Runtimes and applications that move faster than Debian stable come as Keel packages through a signed channel. We want our packages to be useful to Debian too."
-msgstr "Keel 是带安全更新的 Debian 13。更新速度快于 Debian 稳定版的运行时和应用，作为 Keel 软件包通过签名通道提供。我们希望我们的软件包也对 Debian 有用。"
+msgid "Keel is Debian 13 with its security updates. Runtimes that move faster than Debian stable come as Keel packages through a signed channel. Most applications are installed in the image at build time; OJS is a Keel package. We want our packages to be useful to Debian too."
+msgstr "Keel 是带安全更新的 Debian 13。更新速度快于 Debian 稳定版的运行时，作为 Keel 软件包通过签名通道提供。大多数应用在构建时安装到镜像中；OJS 是一个 Keel 软件包。我们希望我们的软件包也对 Debian 有用。"
 
 #: packages.html:88 packages.html:97
 msgid "The base: Debian stable"
@@ -3166,8 +3190,8 @@ msgid "Each node gets the Debian security updates every day, from the Debian sec
 msgstr "每个节点每天从 Debian 安全仓库获取 Debian 安全更新。"
 
 #: packages.html:108
-msgid "A runtime or an application whose upstream moves faster than Debian stable comes as a Keel package. Each Keel package goes through the same path:"
-msgstr "上游更新速度快于 Debian 稳定版的运行时或应用，作为 Keel 软件包提供。每个 Keel 软件包都经过同样的路径："
+msgid "A runtime whose upstream moves faster than Debian stable comes as a Keel package. So do the overlays, the <code>keel</code> tool, the base appliances and OJS. Each Keel package goes through the same path:"
+msgstr "上游更新速度快于 Debian 稳定版的运行时作为 Keel 软件包提供。overlay、<code>keel</code> 工具、基础设备和 OJS 也是如此。每个 Keel 软件包都经过同样的路径："
 
 #: packages.html:110
 msgid "The Keel pool, where the package is built."
