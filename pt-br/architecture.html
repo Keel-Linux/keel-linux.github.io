@@ -104,7 +104,7 @@
         <p class="crumbs"><a href="index.html">Início</a> / Arquitetura</p>
         <span class="eyebrow">Arquitetura</span>
         <h1 id="page-title">Composição sobre uma malha</h1>
-        <p class="lead">O Keel Linux monta appliances a partir de componentes pequenos, em vez de entregar uma imagem por pilha. Cada componente é um pacote Debian, cada máquina é um arquivo YAML, e as máquinas se encontram por uma malha WireGuard com IPv6 em primeiro lugar.</p>
+        <p class="lead">O Keel Linux monta appliances a partir de componentes pequenos, em vez de entregar uma imagem por stack. Cada componente é um overlay, um pacote Debian próprio, e a receita de uma imagem junta os overlays e a aplicação no momento da construção. Cada máquina é um arquivo YAML, e as máquinas se encontram por uma malha WireGuard que é IPv6 primeiro.</p>
         <p><span class="badge badge-decided">Decidido em 2026-09-30</span> <span class="badge badge-live">spec, inspect, diff, apply funcionam hoje</span></p>
       </div>
     </section>
@@ -113,6 +113,7 @@
       <nav class="toc" aria-label="Nesta página">
         <h2>Nesta página</h2>
         <ol>
+          <li><a href="#built">Como o Keel é construído</a></li>
           <li><a href="#composition">Composição</a></li>
           <li><a href="#overlays">Overlays</a></li>
           <li><a href="#appliances">Appliances</a></li>
@@ -126,6 +127,17 @@
       </nav>
 
       <div class="prose">
+        <section id="built" aria-labelledby="built-title">
+          <h2 id="built-title">Como o Keel é construído</h2>
+          <p>O Keel constrói as imagens com o processo de construção do TurnKey Linux, em um fork adaptado: <code>fab</code> e, para cada imagem, um plano de pacotes, scripts <code>conf.d</code> e um overlay de arquivos, dos repositórios <code>fab</code>, <code>buildtasks</code> e <code>common</code>. O Keel acrescenta camadas: cada imagem é construída sobre a camada da sua mãe, por exemplo o WordPress sobre o LNMP.</p>
+          <ul>
+            <li><strong>Uma aplicação não é um pacote Debian.</strong> A receita da imagem a instala no momento da construção. Por exemplo, o WordPress vem do arquivo da sua versão com um digest fixo, e o Odoo do seu repositório git em uma revisão fixa. O OJS é a exceção: o Keel o empacota para o apt (decisão 0084), para que <code>apt upgrade</code> leve uma revista à versão seguinte.</li>
+            <li><strong>O que é um pacote Debian.</strong> Cada overlay, como <code>keel-overlay-NAME</code> (decisão 0039), a ferramenta <code>keel</code> e o pacote de cada appliance de base. Por exemplo, <code>keel-web</code> contém o manifesto do appliance e a sua configuração Nginx. O repositório <code>common</code> contém os pacotes dos overlays e o código de construção que as imagens compartilham.</li>
+            <li><strong>Os manifestos contêm os fatos.</strong> Cada pacote de overlay e cada appliance instala um manifesto YAML em <code>/usr/share/keel/</code>: os processos, as suas portas e a sua exposição, os overlays que rodam em cada modo de instalação e os caminhos que guardam dados.</li>
+            <li><strong>O spec contém as escolhas.</strong> Cada máquina tem um arquivo, <code>/etc/keel/instance.yaml</code>: o modo, os nomes, a política de certificado e os pares. <code>keel spec apply</code> faz a máquina concordar com os manifestos e o spec. <code>keel diff</code> mostra onde a máquina difere do spec.</li>
+          </ul>
+        </section>
+
         <section id="composition" aria-labelledby="composition-title">
           <h2 id="composition-title">Composição</h2>
           <p>Cada serviço, PostgreSQL, MariaDB, Redis ou Nginx, é um componente de primeira classe que roda sozinho ou é consumido por outro appliance. A pilha que era LAMP vira LEMP (Linux, Nginx, PHP-FPM e um banco de dados), e o LEMP é uma receita montada com componentes, não uma imagem com identidade própria.</p>
@@ -218,7 +230,7 @@
           <h2 id="manifest-title">O manifesto</h2>
           <p>Backup, monitoramento, atualizações, replicação de diretórios e descoberta leem os mesmos fatos: quais caminhos guardam dados, quais processos vigiar, o que um nó oferece. Por isso o formato do manifesto veio primeiro. A versão 1 está decidida, e o leitor dela é o primeiro passo da implementação (<a href="https://github.com/Keel-Linux/tracker/issues/39">tracker#39</a>). <span class="badge badge-decided">Decidido, 0041</span></p>
           <ul>
-            <li><strong>Dois tipos, um esquema.</strong> Um manifesto de overlay vem no pacote de cada overlay e diz o que ele executa. Um manifesto de appliance vem no pacote de cada appliance e diz sobre o que ele é montado e quais overlays ele acrescenta.</li>
+            <li><strong>Dois tipos, um esquema.</strong> Um manifesto de overlay vai no pacote de cada overlay e diz o que ele executa. Um manifesto de appliance vai no pacote de um appliance de base, ou na imagem de uma aplicação, e diz sobre o que ele é construído e quais overlays acrescenta.</li>
             <li><strong>O manifesto guarda os fatos, a spec guarda as escolhas.</strong> Um manifesto nunca nomeia um host, um endereço, um arquivo de segredo ou uma quantidade.</li>
             <li><strong>Um estado por modo de instalação.</strong> Cada overlay fica <code>enabled</code>, <code>disabled</code> ou <code>ask</code> em cada um dos três modos. A imagem é a mesma; o modo decide o que roda.</li>
             <li><strong>A herança é aditiva.</strong> O Keel Web em uma instalação simples é a mesma coisa para todo appliance montado sobre ele.</li>
@@ -299,8 +311,8 @@
           <h2 id="upgrades-title">As atualizações vêm do repositório Keel</h2>
           <p><span class="badge badge-decided">Decidido, 0039</span></p>
           <ul>
-            <li>Tudo o que o Keel instala é um <code>.deb</code> no repositório Keel, inclusive os overlays, e <code>apt upgrade</code> é o único mecanismo de atualização.</li>
-            <li>Os pacotes de aplicação trazem um hook de migração pós-instalação, como a atualização de módulos do Odoo ou o <code>db:migrate</code> do Mastodon.</li>
+            <li>Tudo o que o Keel instala deve ser um <code>.deb</code> no repositório Keel, inclusive os overlays, e <code>apt upgrade</code> o único mecanismo de atualização. Hoje os overlays, a ferramenta <code>keel</code>, os appliances de base e o runtime Node.js são pacotes. A maior parte das aplicações ainda é instalada no momento da construção (<a href="#built">Como o Keel é construído</a>).</li>
+            <li>Quando uma aplicação se torna um pacote, ela traz um hook de migração pós-instalação, como a atualização de módulos do Odoo ou o <code>db:migrate</code> do Mastodon.</li>
             <li>As atualizações são ordenadas na malha: um primário de banco de dados passa o papel para o standby, atualiza e retoma o papel depois de alcançar o standby.</li>
             <li>Duas trilhas, <code>stable</code> e <code>testing</code>, declaradas no YAML. Uma instalação simples usa stable por padrão, com atualizações automáticas só de segurança.</li>
             <li>O arquivo é montado a partir de um pool datado e fixado, então cada imagem é reconstruída a partir do próprio arquivo do projeto.</li>

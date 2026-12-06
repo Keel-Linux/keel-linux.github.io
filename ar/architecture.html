@@ -104,7 +104,7 @@
         <p class="crumbs"><a href="index.html">الرئيسية</a> / البنية</p>
         <span class="eyebrow">البنية</span>
         <h1 id="page-title">التركيب فوق شبكة متداخلة</h1>
-        <p class="lead">يبني Keel Linux الأجهزة الجاهزة من مكونات صغيرة بدلًا من شحن صورة واحدة لكل مجموعة برمجيات. كل مكون حزمة Debian، وكل جهاز ملف YAML واحد، وتجد الأجهزة بعضها عبر شبكة WireGuard متداخلة تضع IPv6 أولًا.</p>
+        <p class="lead">يبني Keel Linux الأجهزة من مكونات صغيرة بدلًا من إصدار صورة لكل حزمة تقنيات. كل مكون هو overlay، أي حزمة Debian مستقلة، وتجمع وصفة الصورة الـ overlays والتطبيق معًا وقت البناء. كل آلة هي ملف YAML واحد، وتجد الآلات بعضها عبر شبكة WireGuard تضع IPv6 أولًا.</p>
         <p><span class="badge badge-decided">تقرّر في 2026-09-30</span> <span class="badge badge-live">الأوامر spec وinspect وdiff وapply تعمل اليوم</span></p>
       </div>
     </section>
@@ -113,6 +113,7 @@
       <nav class="toc" aria-label="في هذه الصفحة">
         <h2>في هذه الصفحة</h2>
         <ol>
+          <li><a href="#built">كيف يُبنى Keel</a></li>
           <li><a href="#composition">التركيب</a></li>
           <li><a href="#overlays">الطبقات الإضافية</a></li>
           <li><a href="#appliances">الأجهزة الجاهزة</a></li>
@@ -126,6 +127,17 @@
       </nav>
 
       <div class="prose">
+        <section id="built" aria-labelledby="built-title">
+          <h2 id="built-title">كيف يُبنى Keel</h2>
+          <p>يبني Keel صوره بعملية بناء TurnKey Linux، بعد تفريعها وتكييفها: <code>fab</code>، ولكل صورة خطة حزم وسكربتات <code>conf.d</code> وoverlay من الملفات، من المستودعات <code>fab</code> و<code>buildtasks</code> و<code>common</code>. يضيف Keel الطبقات: تُبنى كل صورة على طبقة الصورة الأم، مثل WordPress على LNMP.</p>
+          <ul>
+            <li><strong>التطبيق ليس حزمة Debian.</strong> تثبّته وصفة الصورة وقت البناء. مثلًا، يأتي WordPress من أرشيف إصداره بخلاصة مثبّتة، ويأتي Odoo من مستودع git الخاص به عند مراجعة ثابتة. OJS هو الاستثناء: يحزمه Keel لـ apt (القرار 0084)، كي ينقل <code>apt upgrade</code> المجلة إلى الإصدار التالي.</li>
+            <li><strong>ما هو حزمة Debian.</strong> كل overlay، باسم <code>keel-overlay-NAME</code> (القرار 0039)، وأداة <code>keel</code>، وحزمة كل جهاز أساسي. مثلًا، تحمل <code>keel-web</code> بيان الجهاز وإعداد Nginx الخاص به. يحمل مستودع <code>common</code> حزم الـ overlays وشيفرة البناء التي تتشاركها الصور.</li>
+            <li><strong>البيانات (manifests) تحمل الحقائق.</strong> تثبّت كل حزمة overlay وكل جهاز بيانًا بصيغة YAML تحت <code>/usr/share/keel/</code>: العمليات ومنافذها وطريقة كشفها، والـ overlays التي تعمل في كل وضع تثبيت، والمسارات التي تحفظ البيانات.</li>
+            <li><strong>المواصفة تحمل الخيارات.</strong> لكل آلة ملف واحد، <code>/etc/keel/instance.yaml</code>: الوضع والأسماء وسياسة الشهادة والنظراء. يجعل <code>keel spec apply</code> الآلة متوافقة مع البيانات والمواصفة. ويُظهر <code>keel diff</code> مواضع اختلاف الآلة عن المواصفة.</li>
+          </ul>
+        </section>
+
         <section id="composition" aria-labelledby="composition-title">
           <h2 id="composition-title">التركيب</h2>
           <p>كل خدمة، سواء PostgreSQL أو MariaDB أو Redis أو Nginx، مكوّن أساسي يعمل وحده أو يستخدمه جهاز جاهز آخر. المجموعة التي كانت LAMP تصبح LEMP (Linux وNginx وPHP-FPM وقاعدة بيانات)، وLEMP وصفة مبنية من مكونات، وليست صورة لها هوية خاصة بها.</p>
@@ -218,7 +230,7 @@
           <h2 id="manifest-title">البيان</h2>
           <p>النسخ الاحتياطي والمراقبة والترقيات ونسخ المجلدات والاكتشاف كلها تقرأ الحقائق نفسها: أي المسارات تحمل البيانات، وأي العمليات تجب مراقبتها، وماذا تقدّم العقدة. لذلك جاء تنسيق البيان أولًا. تقرّر الإصدار 1، وقارئه هو الخطوة الأولى في التنفيذ (<a href="https://github.com/Keel-Linux/tracker/issues/39">tracker#39</a>). <span class="badge badge-decided">تقرّر، 0041</span></p>
           <ul>
-            <li><strong>نوعان، ومخطط واحد.</strong> يُشحن بيان الطبقة الإضافية في حزمة كل طبقة إضافية ويذكر ما تشغّله. ويُشحن بيان الجهاز الجاهز في حزمة كل جهاز جاهز ويذكر ما بُني عليه وأي طبقات إضافية يضيفها.</li>
+            <li><strong>نوعان ومخطط واحد.</strong> يأتي بيان الـ overlay في حزمة كل overlay ويقول ما الذي يشغّله. ويأتي بيان الجهاز في حزمة جهاز أساسي أو في صورة تطبيق، ويقول على أي شيء بُني وأي overlays يضيف.</li>
             <li><strong>البيان يملك الحقائق، والمواصفة تملك الخيارات.</strong> لا يذكر البيان أبدًا اسم مضيف أو عنوانًا أو ملف سر أو عددًا.</li>
             <li><strong>حالة لكل وضع تثبيت.</strong> كل طبقة إضافية إما <code>enabled</code> أو <code>disabled</code> أو <code>ask</code> في كل وضع من الأوضاع الثلاثة. الصورة واحدة؛ والوضع يقرّر ما يعمل.</li>
             <li><strong>الوراثة إضافية.</strong> Keel Web في التثبيت البسيط هو الشيء نفسه لكل جهاز جاهز مبني عليه.</li>
@@ -299,8 +311,8 @@
           <h2 id="upgrades-title">الترقيات تأتي من مستودع Keel</h2>
           <p><span class="badge badge-decided">تقرّر، 0039</span></p>
           <ul>
-            <li>كل ما يثبّته Keel هو حزمة <code>.deb</code> في مستودع Keel، بما في ذلك الطبقات الإضافية، و<code>apt upgrade</code> هو آلية التحديث الوحيدة.</li>
-            <li>تحمل حزم التطبيقات خطاف ترحيل بعد التثبيت، مثل تحديث وحدات Odoo أو <code>db:migrate</code> في Mastodon.</li>
+            <li>كل ما يثبّته Keel سيكون حزمة <code>.deb</code> في مستودع Keel، بما في ذلك الـ overlays، و<code>apt upgrade</code> هو آلية التحديث الوحيدة. اليوم، الـ overlays وأداة <code>keel</code> والأجهزة الأساسية وبيئة تشغيل Node.js حزم. ومعظم التطبيقات ما زال يُثبَّت وقت البناء (<a href="#built">كيف يُبنى Keel</a>).</li>
+            <li>حين يصبح التطبيق حزمة، يحمل خطاف ترحيل بعد التثبيت، مثل تحديث وحدات Odoo أو <code>db:migrate</code> في Mastodon.</li>
             <li>تُرتَّب الترقيات عبر الشبكة المتداخلة: يسلّم الخادم الأساسي لقاعدة البيانات الدور إلى خادمه الاحتياطي، ويترقّى، ثم يستعيد الدور بعد أن يلحق بالبيانات.</li>
             <li>مساران، <code>stable</code> و<code>testing</code>، يُعلنان في ملف YAML. القيمة الافتراضية للتثبيت البسيط هي stable، مع ترقيات تلقائية للأمان فقط.</li>
             <li>يُبنى الأرشيف من مجمّع مؤرخ ومثبّت الإصدارات، لذلك تُعاد كل صورة من أرشيف المشروع نفسه.</li>

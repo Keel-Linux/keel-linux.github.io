@@ -104,7 +104,7 @@
         <p class="crumbs"><a href="index.html">首页</a> / 架构</p>
         <span class="eyebrow">架构</span>
         <h1 id="page-title">在网状网络上组合</h1>
-        <p class="lead">Keel Linux 用小组件构建应用设备，而不是为每个技术栈发布一个镜像。每个组件是一个 Debian 软件包，每台机器是一个 YAML 文件，机器之间通过 IPv6 优先的 WireGuard 网状网络互相发现。</p>
+        <p class="lead">Keel Linux 用小组件构建设备，而不是每个技术栈发布一个镜像。每个组件是一个 overlay，即一个独立的 Debian 软件包；镜像的配方在构建时把 overlay 和应用组合在一起。每台机器是一个 YAML 文件，机器之间通过 IPv6 优先的 WireGuard 网状网络互相发现。</p>
         <p><span class="badge badge-decided">2026-09-30 决定</span> <span class="badge badge-live">spec、inspect、diff、apply 现已可用</span></p>
       </div>
     </section>
@@ -113,6 +113,7 @@
       <nav class="toc" aria-label="本页内容">
         <h2>本页内容</h2>
         <ol>
+          <li><a href="#built">Keel 如何构建</a></li>
           <li><a href="#composition">组合</a></li>
           <li><a href="#overlays">叠加层</a></li>
           <li><a href="#appliances">应用设备</a></li>
@@ -126,6 +127,17 @@
       </nav>
 
       <div class="prose">
+        <section id="built" aria-labelledby="built-title">
+          <h2 id="built-title">Keel 如何构建</h2>
+          <p>Keel 用 TurnKey Linux 的构建流程构建镜像，经过分叉和调整：<code>fab</code>，以及每个镜像的软件包计划、<code>conf.d</code> 脚本和文件 overlay，来自 <code>fab</code>、<code>buildtasks</code> 和 <code>common</code> 仓库。Keel 增加了层：每个镜像构建在其父镜像的层之上，例如 WordPress 构建在 LNMP 之上。</p>
+          <ul>
+            <li><strong>应用不是 Debian 软件包。</strong>镜像的配方在构建时安装它。例如，WordPress 来自其发布归档，摘要固定；Odoo 来自其 git 仓库的固定修订版。OJS 是例外：Keel 为 apt 打包它（决定 0084），这样 <code>apt upgrade</code> 就能把期刊升级到下一个版本。</li>
+            <li><strong>什么是 Debian 软件包。</strong>每个 overlay，名为 <code>keel-overlay-NAME</code>（决定 0039）；<code>keel</code> 工具；以及每个基础设备的软件包。例如，<code>keel-web</code> 包含设备的清单和它的 Nginx 配置。<code>common</code> 仓库包含 overlay 软件包和各镜像共享的构建代码。</li>
+            <li><strong>清单记录事实。</strong>每个 overlay 软件包和每个设备在 <code>/usr/share/keel/</code> 下安装一个 YAML 清单：进程、其端口和暴露方式、每种安装模式下运行的 overlay，以及保存数据的路径。</li>
+            <li><strong>规格记录选择。</strong>每台机器有一个文件 <code>/etc/keel/instance.yaml</code>：模式、名称、证书策略和对等节点。<code>keel spec apply</code> 使机器与清单和规格一致。<code>keel diff</code> 显示机器与规格的不同之处。</li>
+          </ul>
+        </section>
+
         <section id="composition" aria-labelledby="composition-title">
           <h2 id="composition-title">组合</h2>
           <p>每个服务（PostgreSQL、MariaDB、Redis 或 Nginx）都是一等组件，可以独立运行，也可以由另一个应用设备使用。原来的 LAMP 栈变为 LEMP（Linux、Nginx、PHP-FPM 和一个数据库），而 LEMP 是由组件构建的配方，不是一个有自己身份的镜像。</p>
@@ -218,7 +230,7 @@
           <h2 id="manifest-title">清单</h2>
           <p>备份、监控、升级、目录复制和发现都读取相同的事实：哪些路径存放数据，监视哪些进程，一个节点提供什么。因此清单格式最先确定。第 1 版已决定，其读取程序是实现的第一步（<a href="https://github.com/Keel-Linux/tracker/issues/39">tracker#39</a>）。<span class="badge badge-decided">已决定，0041</span></p>
           <ul>
-            <li><strong>两种类型，一个模式。</strong>叠加层清单随每个叠加层的软件包发布，说明它运行什么。应用设备清单随每个应用设备的软件包发布，说明它基于什么构建以及它添加哪些叠加层。</li>
+            <li><strong>两种类型，一个模式。</strong>overlay 清单随每个 overlay 的软件包提供，说明它运行什么。设备清单随基础设备的软件包或应用的镜像提供，说明它基于什么构建以及增加哪些 overlay。</li>
             <li><strong>清单负责事实，规范负责选择。</strong>清单从不写主机名、地址、密钥文件或数量。</li>
             <li><strong>每种安装模式一个状态。</strong>每个叠加层在三种模式中的每一种中都是 <code>enabled</code>、<code>disabled</code> 或 <code>ask</code>。镜像相同；模式决定运行什么。</li>
             <li><strong>继承只做加法。</strong>simple 安装中的 Keel Web 对基于它构建的每个应用设备都是同一个东西。</li>
@@ -299,8 +311,8 @@
           <h2 id="upgrades-title">升级来自 Keel 软件仓库</h2>
           <p><span class="badge badge-decided">已决定，0039</span></p>
           <ul>
-            <li>Keel 安装的一切都是 Keel 软件仓库中的 <code>.deb</code>，包括叠加层，<code>apt upgrade</code> 是唯一的更新机制。</li>
-            <li>应用软件包带有安装后迁移钩子，例如 Odoo 的模块更新或 Mastodon 的 <code>db:migrate</code>。</li>
+            <li>Keel 安装的一切都将是 Keel 仓库中的 <code>.deb</code>，包括 overlay，而 <code>apt upgrade</code> 是唯一的更新机制。目前，overlay、<code>keel</code> 工具、基础设备和 Node.js 运行时都是软件包。大多数应用仍在构建时安装（<a href="#built">Keel 如何构建</a>）。</li>
+            <li>当应用成为软件包时，它带有安装后迁移钩子，例如 Odoo 的模块更新或 Mastodon 的 <code>db:migrate</code>。</li>
             <li>升级在网状网络中按顺序进行：数据库主节点交给其备用节点，升级，追上数据后再收回角色。</li>
             <li>两个轨道 <code>stable</code> 和 <code>testing</code>，在 YAML 中声明。simple 安装默认使用 stable，只对安全更新做无人值守升级。</li>
             <li>软件仓库由一个注明日期、版本固定的池构建，因此每个镜像都可以从项目自己的仓库重建。</li>

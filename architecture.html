@@ -101,7 +101,7 @@
         <p class="crumbs"><a href="index.html">Home</a> / Architecture</p>
         <span class="eyebrow">Architecture</span>
         <h1 id="page-title">Composition on a mesh</h1>
-        <p class="lead">Keel Linux builds appliances from small components instead of shipping one image per stack. Each component is a Debian package, each machine is one YAML file, and the machines find each other over a WireGuard mesh that is IPv6-first.</p>
+        <p class="lead">Keel Linux builds appliances from small components instead of shipping one image per stack. Each component is an overlay, a Debian package of its own, and the recipe of an image puts the overlays and the application together at build time. Each machine is one YAML file, and the machines find each other over a WireGuard mesh that is IPv6-first.</p>
         <p><span class="badge badge-decided">Decided 2026-09-30</span> <span class="badge badge-live">spec, inspect, diff, apply working today</span></p>
       </div>
     </section>
@@ -110,6 +110,7 @@
       <nav class="toc" aria-label="On this page">
         <h2>On this page</h2>
         <ol>
+          <li><a href="#built">How Keel is built</a></li>
           <li><a href="#composition">Composition</a></li>
           <li><a href="#overlays">Overlays</a></li>
           <li><a href="#appliances">Appliances</a></li>
@@ -123,6 +124,17 @@
       </nav>
 
       <div class="prose">
+        <section id="built" aria-labelledby="built-title">
+          <h2 id="built-title">How Keel is built</h2>
+          <p>Keel builds its images with the TurnKey Linux build process, forked and adapted: <code>fab</code>, and for each image a plan of packages, <code>conf.d</code> scripts and an overlay of files, from the repositories <code>fab</code>, <code>buildtasks</code> and <code>common</code>. Keel adds layers: each image is built on the layer of its parent, for example WordPress on LNMP.</p>
+          <ul>
+            <li><strong>An application is not a Debian package.</strong> The recipe of the image installs it at build time. For example, WordPress comes from its release archive with a pinned digest, and Odoo from its git repository at a fixed revision. OJS is the exception: Keel packages it for apt (decision 0084), so that <code>apt upgrade</code> moves a journal to the next release.</li>
+            <li><strong>What is a Debian package.</strong> Each overlay, as <code>keel-overlay-NAME</code> (decision 0039), the <code>keel</code> tool, and the package of each base appliance. For example, <code>keel-web</code> holds the manifest of the appliance and its Nginx configuration. The <code>common</code> repository holds the overlay packages and the build code that the images share.</li>
+            <li><strong>The manifests hold the facts.</strong> Each overlay package and each appliance installs a YAML manifest under <code>/usr/share/keel/</code>: the processes, their ports and their exposure, the overlays that run in each installation mode, and the paths that hold data.</li>
+            <li><strong>The spec holds the choices.</strong> Each machine has one file, <code>/etc/keel/instance.yaml</code>: the mode, the names, the certificate policy and the peers. <code>keel spec apply</code> makes the machine agree with the manifests and the spec. <code>keel diff</code> shows where the machine is different from the spec.</li>
+          </ul>
+        </section>
+
         <section id="composition" aria-labelledby="composition-title">
           <h2 id="composition-title">Composition</h2>
           <p>Each service, PostgreSQL, MariaDB, Redis or Nginx, is a first-class component that runs standalone or is consumed by another appliance. The stack that used to be LAMP becomes LEMP (Linux, Nginx, PHP-FPM and a database), and LEMP is a recipe built from components, not an image with an identity of its own.</p>
@@ -215,7 +227,7 @@
           <h2 id="manifest-title">The manifest</h2>
           <p>Backup, monitoring, upgrades, directory replication and discovery all read the same facts: which paths hold data, which processes to watch, what a node offers. So the manifest format came first. Version 1 is decided, and its reader is the first step of the implementation (<a href="https://github.com/Keel-Linux/tracker/issues/39">tracker#39</a>). <span class="badge badge-decided">Decided, 0041</span></p>
           <ul>
-            <li><strong>Two kinds, one schema.</strong> An overlay manifest ships in each overlay's package and says what it runs. An appliance manifest ships in each appliance's package and says what it is built on and which overlays it adds.</li>
+            <li><strong>Two kinds, one schema.</strong> An overlay manifest ships in each overlay's package and says what it runs. An appliance manifest ships in the package of a base appliance, or in the image of an application, and says what it is built on and which overlays it adds.</li>
             <li><strong>The manifest owns facts, the spec owns choices.</strong> A manifest never names a host, an address, a secret file or a count.</li>
             <li><strong>A state per installation mode.</strong> Every overlay is <code>enabled</code>, <code>disabled</code> or <code>ask</code> in each of the three modes. The image is the same; the mode decides what runs.</li>
             <li><strong>Inheritance is additive.</strong> Keel Web in a simple installation is one thing for every appliance built on it.</li>
@@ -296,8 +308,8 @@
           <h2 id="upgrades-title">Upgrades come from the Keel repository</h2>
           <p><span class="badge badge-decided">Decided, 0039</span></p>
           <ul>
-            <li>Everything Keel installs is a <code>.deb</code> in the Keel repository, overlays included, and <code>apt upgrade</code> is the only update mechanism.</li>
-            <li>Application packages carry a post-install migration hook, such as Odoo's module update or Mastodon's <code>db:migrate</code>.</li>
+            <li>Everything Keel installs is to be a <code>.deb</code> in the Keel repository, overlays included, and <code>apt upgrade</code> the only update mechanism. Today the overlays, the <code>keel</code> tool, the base appliances and the Node.js runtime are packages. Most applications are still installed at build time (<a href="#built">How Keel is built</a>).</li>
+            <li>When an application becomes a package, it carries a post-install migration hook, such as Odoo's module update or Mastodon's <code>db:migrate</code>.</li>
             <li>Upgrades are ordered across the mesh: a database primary hands over to its standby, upgrades, and takes the role back after catching up.</li>
             <li>Two tracks, <code>stable</code> and <code>testing</code>, declared in the YAML. A simple installation defaults to stable, with unattended upgrades for security only.</li>
             <li>The archive is built from a dated, pinned pool, so every image rebuilds from the project's own archive.</li>

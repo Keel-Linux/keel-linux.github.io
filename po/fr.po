@@ -49,7 +49,7 @@ msgstr "Aller au contenu"
 msgid "Keel Linux, home"
 msgstr "Keel Linux, accueil"
 
-#: appliances.html:70 appliances.html:559 architecture.html:52 architecture.html:290 cloud.html:52 cloud.html:229 community.html:52 community.html:188 guidelines.html:52 guidelines.html:175 index.html:52 index.html:500 packages.html:52 packages.html:152 roadmap.html:52 roadmap.html:212 security.html:52 security.html:223 start.html:52 start.html:283 start.html:306
+#: appliances.html:70 appliances.html:559 architecture.html:52 architecture.html:302 cloud.html:52 cloud.html:229 community.html:52 community.html:188 guidelines.html:52 guidelines.html:175 index.html:52 index.html:500 packages.html:52 packages.html:152 roadmap.html:52 roadmap.html:212 security.html:52 security.html:223 start.html:52 start.html:283 start.html:306
 msgid "Keel Linux"
 msgstr "Keel Linux"
 
@@ -57,31 +57,31 @@ msgstr "Keel Linux"
 msgid "Main"
 msgstr "Menu principal"
 
-#: appliances.html:74 appliances.html:566 architecture.html:56 architecture.html:297 cloud.html:56 cloud.html:236 community.html:56 community.html:195 guidelines.html:56 guidelines.html:182 index.html:56 index.html:87 index.html:151 index.html:507 packages.html:56 packages.html:159 roadmap.html:56 roadmap.html:219 security.html:56 security.html:230 start.html:56 start.html:78 start.html:313
+#: appliances.html:74 appliances.html:566 architecture.html:56 architecture.html:309 cloud.html:56 cloud.html:236 community.html:56 community.html:195 guidelines.html:56 guidelines.html:182 index.html:56 index.html:87 index.html:151 index.html:507 packages.html:56 packages.html:159 roadmap.html:56 roadmap.html:219 security.html:56 security.html:230 start.html:56 start.html:78 start.html:313
 msgid "Start here"
 msgstr "Commencer ici"
 
-#: appliances.html:75 appliances.html:96 appliances.html:567 architecture.html:57 architecture.html:91 architecture.html:153 architecture.html:298 cloud.html:57 cloud.html:237 community.html:57 community.html:196 guidelines.html:57 guidelines.html:183 index.html:57 index.html:508 packages.html:57 packages.html:160 roadmap.html:57 roadmap.html:220 security.html:57 security.html:231 start.html:57 start.html:314
+#: appliances.html:75 appliances.html:96 appliances.html:567 architecture.html:57 architecture.html:92 architecture.html:165 architecture.html:310 cloud.html:57 cloud.html:237 community.html:57 community.html:196 guidelines.html:57 guidelines.html:183 index.html:57 index.html:508 packages.html:57 packages.html:160 roadmap.html:57 roadmap.html:220 security.html:57 security.html:231 start.html:57 start.html:314
 msgid "Appliances"
 msgstr "Appliances"
 
-#: appliances.html:76 appliances.html:568 architecture.html:58 architecture.html:78 architecture.html:299 cloud.html:58 cloud.html:238 community.html:58 community.html:197 guidelines.html:58 guidelines.html:184 index.html:58 index.html:487 index.html:509 packages.html:58 packages.html:161 roadmap.html:58 roadmap.html:221 security.html:58 security.html:232 start.html:58 start.html:315
+#: appliances.html:76 appliances.html:568 architecture.html:58 architecture.html:78 architecture.html:311 cloud.html:58 cloud.html:238 community.html:58 community.html:197 guidelines.html:58 guidelines.html:184 index.html:58 index.html:487 index.html:509 packages.html:58 packages.html:161 roadmap.html:58 roadmap.html:221 security.html:58 security.html:232 start.html:58 start.html:315
 msgid "Architecture"
 msgstr "Architecture"
 
-#: appliances.html:77 appliances.html:569 architecture.html:59 architecture.html:300 cloud.html:59 cloud.html:239 community.html:59 community.html:198 guidelines.html:59 guidelines.html:185 index.html:59 index.html:325 index.html:488 index.html:510 packages.html:59 packages.html:162 roadmap.html:59 roadmap.html:222 security.html:59 security.html:78 security.html:233 start.html:59 start.html:316
+#: appliances.html:77 appliances.html:569 architecture.html:59 architecture.html:312 cloud.html:59 cloud.html:239 community.html:59 community.html:198 guidelines.html:59 guidelines.html:185 index.html:59 index.html:325 index.html:488 index.html:510 packages.html:59 packages.html:162 roadmap.html:59 roadmap.html:222 security.html:59 security.html:78 security.html:233 start.html:59 start.html:316
 msgid "Security"
 msgstr "Sécurité"
 
-#: appliances.html:78 appliances.html:570 architecture.html:60 architecture.html:301 cloud.html:60 cloud.html:78 cloud.html:240 community.html:60 community.html:199 guidelines.html:60 guidelines.html:186 index.html:60 index.html:489 index.html:511 packages.html:60 packages.html:163 roadmap.html:60 roadmap.html:223 security.html:60 security.html:234 start.html:60 start.html:317
+#: appliances.html:78 appliances.html:570 architecture.html:60 architecture.html:313 cloud.html:60 cloud.html:78 cloud.html:240 community.html:60 community.html:199 guidelines.html:60 guidelines.html:186 index.html:60 index.html:489 index.html:511 packages.html:60 packages.html:163 roadmap.html:60 roadmap.html:223 security.html:60 security.html:234 start.html:60 start.html:317
 msgid "Cloud &amp; replication"
 msgstr "Cloud &amp; réplication"
 
-#: appliances.html:79 appliances.html:573 architecture.html:61 architecture.html:304 cloud.html:61 cloud.html:243 community.html:61 community.html:202 guidelines.html:61 guidelines.html:189 index.html:61 index.html:514 packages.html:61 packages.html:166 roadmap.html:61 roadmap.html:78 roadmap.html:226 security.html:61 security.html:237 start.html:61 start.html:320
+#: appliances.html:79 appliances.html:573 architecture.html:61 architecture.html:316 cloud.html:61 cloud.html:243 community.html:61 community.html:202 guidelines.html:61 guidelines.html:189 index.html:61 index.html:514 packages.html:61 packages.html:166 roadmap.html:61 roadmap.html:78 roadmap.html:226 security.html:61 security.html:237 start.html:61 start.html:320
 msgid "Roadmap"
 msgstr "Feuille de route"
 
-#: appliances.html:80 appliances.html:572 architecture.html:62 architecture.html:303 cloud.html:62 cloud.html:242 community.html:62 community.html:78 community.html:201 guidelines.html:62 guidelines.html:188 index.html:62 index.html:513 packages.html:62 packages.html:165 roadmap.html:62 roadmap.html:225 security.html:62 security.html:236 start.html:62 start.html:319
+#: appliances.html:80 appliances.html:572 architecture.html:62 architecture.html:315 cloud.html:62 cloud.html:242 community.html:62 community.html:78 community.html:201 guidelines.html:62 guidelines.html:188 index.html:62 index.html:513 packages.html:62 packages.html:165 roadmap.html:62 roadmap.html:225 security.html:62 security.html:236 start.html:62 start.html:319
 msgid "Community"
 msgstr "Communauté"
 
@@ -825,7 +825,7 @@ msgstr "PBX et VoIP sur FreeSWITCH"
 msgid "Fediverse (ActivityPub)"
 msgstr "Fediverse (ActivityPub)"
 
-#: appliances.html:413 architecture.html:180
+#: appliances.html:413 architecture.html:192
 msgid "Mastodon"
 msgstr "Mastodon"
 
@@ -1053,7 +1053,7 @@ msgstr "Testez une image et dites-le-nous"
 msgid "Open an issue or a pull request on <a href=\"https://git.pop.coop/Keel-Linux\">git.pop.coop</a>, or on <a href=\"https://github.com/Keel-Linux\">GitHub</a>. A bridge copies issues, comments and pull requests between the two. You can also write in the <a href=\"https://forum.proxmox.com/threads/186841/\">Proxmox forum thread</a>."
 msgstr "Ouvrez un ticket ou une pull request sur <a href=\"https://git.pop.coop/Keel-Linux\">git.pop.coop</a>, ou sur <a href=\"https://github.com/Keel-Linux\">GitHub</a>. Une passerelle copie les tickets, les commentaires et les pull requests entre les deux. Vous pouvez aussi écrire dans le <a href=\"https://forum.proxmox.com/threads/186841/\">fil du forum Proxmox</a>."
 
-#: appliances.html:547 appliances.html:582 architecture.html:313 cloud.html:252 community.html:211 guidelines.html:198 index.html:134 index.html:523 packages.html:175 roadmap.html:235 security.html:246 start.html:329
+#: appliances.html:547 appliances.html:582 architecture.html:325 cloud.html:252 community.html:211 guidelines.html:198 index.html:134 index.html:523 packages.html:175 roadmap.html:235 security.html:246 start.html:329
 msgid "Proxmox forum thread"
 msgstr "Fil du forum Proxmox"
 
@@ -1061,51 +1061,51 @@ msgstr "Fil du forum Proxmox"
 msgid "News"
 msgstr "Actualités"
 
-#: appliances.html:560 architecture.html:291 cloud.html:230 community.html:189 guidelines.html:176 index.html:501 packages.html:153 roadmap.html:213 security.html:224 start.html:307
+#: appliances.html:560 architecture.html:303 cloud.html:230 community.html:189 guidelines.html:176 index.html:501 packages.html:153 roadmap.html:213 security.html:224 start.html:307
 msgid "Composable, mesh-native appliances on Debian 13. IPv6-first and declarative. An independent fork of TurnKey Linux 19."
 msgstr "Des appliances composables et nativement en maillage sur Debian 13. IPv6 d'abord et déclaratives. Un fork indépendant de TurnKey Linux 19."
 
-#: appliances.html:562 appliances.html:563 architecture.html:293 architecture.html:294 cloud.html:232 cloud.html:233 community.html:191 community.html:192 guidelines.html:178 guidelines.html:179 index.html:503 index.html:504 packages.html:155 packages.html:156 roadmap.html:215 roadmap.html:216 security.html:226 security.html:227 start.html:309 start.html:310
+#: appliances.html:562 appliances.html:563 architecture.html:305 architecture.html:306 cloud.html:232 cloud.html:233 community.html:191 community.html:192 guidelines.html:178 guidelines.html:179 index.html:503 index.html:504 packages.html:155 packages.html:156 roadmap.html:215 roadmap.html:216 security.html:226 security.html:227 start.html:309 start.html:310
 msgid "Site"
 msgstr "Site"
 
-#: appliances.html:565 architecture.html:296 cloud.html:235 community.html:194 guidelines.html:181 index.html:506 packages.html:158 roadmap.html:218 security.html:229 start.html:312
+#: appliances.html:565 architecture.html:308 cloud.html:235 community.html:194 guidelines.html:181 index.html:506 packages.html:158 roadmap.html:218 security.html:229 start.html:312
 msgid "Home"
 msgstr "Accueil"
 
-#: appliances.html:571 architecture.html:302 cloud.html:241 community.html:200 guidelines.html:187 index.html:512 packages.html:78 packages.html:164 roadmap.html:224 security.html:235 start.html:318
+#: appliances.html:571 architecture.html:314 cloud.html:241 community.html:200 guidelines.html:187 index.html:512 packages.html:78 packages.html:164 roadmap.html:224 security.html:235 start.html:318
 msgid "Packages and Debian"
 msgstr "Paquets et Debian"
 
-#: appliances.html:574 architecture.html:305 cloud.html:244 community.html:203 guidelines.html:78 guidelines.html:190 index.html:515 packages.html:167 roadmap.html:227 security.html:238 start.html:321
+#: appliances.html:574 architecture.html:317 cloud.html:244 community.html:203 guidelines.html:78 guidelines.html:190 index.html:515 packages.html:167 roadmap.html:227 security.html:238 start.html:321
 msgid "Guidelines"
 msgstr "Règles"
 
-#: appliances.html:577 appliances.html:578 architecture.html:308 architecture.html:309 cloud.html:247 cloud.html:248 community.html:206 community.html:207 guidelines.html:193 guidelines.html:194 index.html:518 index.html:519 packages.html:170 packages.html:171 roadmap.html:230 roadmap.html:231 security.html:241 security.html:242 start.html:324 start.html:325
+#: appliances.html:577 appliances.html:578 architecture.html:320 architecture.html:321 cloud.html:247 cloud.html:248 community.html:206 community.html:207 guidelines.html:193 guidelines.html:194 index.html:518 index.html:519 packages.html:170 packages.html:171 roadmap.html:230 roadmap.html:231 security.html:241 security.html:242 start.html:324 start.html:325
 msgid "Source"
 msgstr "Source"
 
-#: appliances.html:580 architecture.html:311 cloud.html:250 community.html:209 guidelines.html:196 index.html:521 packages.html:173 roadmap.html:233 security.html:244 start.html:327
+#: appliances.html:580 architecture.html:323 cloud.html:250 community.html:209 guidelines.html:196 index.html:521 packages.html:173 roadmap.html:233 security.html:244 start.html:327
 msgid "git.pop.coop, the source"
 msgstr "git.pop.coop, la source"
 
-#: appliances.html:581 architecture.html:312 cloud.html:251 community.html:210 guidelines.html:197 index.html:522 packages.html:174 roadmap.html:234 security.html:245 start.html:328
+#: appliances.html:581 architecture.html:324 cloud.html:251 community.html:210 guidelines.html:197 index.html:522 packages.html:174 roadmap.html:234 security.html:245 start.html:328
 msgid "github.com/keel-linux, the mirror"
 msgstr "github.com/keel-linux, le miroir"
 
-#: appliances.html:583 architecture.html:314 cloud.html:253 community.html:212 guidelines.html:199 index.html:524 packages.html:176 roadmap.html:236 security.html:247 start.html:330
+#: appliances.html:583 architecture.html:326 cloud.html:253 community.html:212 guidelines.html:199 index.html:524 packages.html:176 roadmap.html:236 security.html:247 start.html:330
 msgid "keel, the spec and the command"
 msgstr "keel, la spec et la commande"
 
-#: appliances.html:584 architecture.html:315 cloud.html:254 community.html:213 guidelines.html:200 index.html:525 packages.html:177 roadmap.html:237 security.html:248 start.html:331
+#: appliances.html:584 architecture.html:327 cloud.html:254 community.html:213 guidelines.html:200 index.html:525 packages.html:177 roadmap.html:237 security.html:248 start.html:331
 msgid "The tracker"
 msgstr "Le tracker"
 
-#: appliances.html:585 architecture.html:316 cloud.html:255 community.html:214 guidelines.html:201 index.html:526 packages.html:178 roadmap.html:238 security.html:249 start.html:332
+#: appliances.html:585 architecture.html:328 cloud.html:255 community.html:214 guidelines.html:201 index.html:526 packages.html:178 roadmap.html:238 security.html:249 start.html:332
 msgid "Roadmap, tracker#46"
 msgstr "Feuille de route, tracker#46"
 
-#: appliances.html:589 architecture.html:320 cloud.html:259 community.html:218 guidelines.html:205 index.html:530 packages.html:182 roadmap.html:242 security.html:253 start.html:336
+#: appliances.html:589 architecture.html:332 cloud.html:259 community.html:218 guidelines.html:205 index.html:530 packages.html:182 roadmap.html:242 security.html:253 start.html:336
 msgid "Keel Linux is compatible with TurnKey Linux appliances. TurnKey Linux is a trademark of its owners; Keel Linux is an independent project."
 msgstr "Keel Linux est compatible avec les appliances TurnKey Linux. TurnKey Linux est une marque de ses propriétaires ; Keel Linux est un projet indépendant."
 
@@ -1134,8 +1134,8 @@ msgid "Composition on a mesh"
 msgstr "La composition sur un maillage"
 
 #: architecture.html:80
-msgid "Keel Linux builds appliances from small components instead of shipping one image per stack. Each component is a Debian package, each machine is one YAML file, and the machines find each other over a WireGuard mesh that is IPv6-first."
-msgstr "Keel Linux construit les appliances à partir de petits composants au lieu de livrer une image par pile. Chaque composant est un paquet Debian, chaque machine est un fichier YAML, et les machines se trouvent entre elles par un maillage WireGuard en IPv6 d'abord."
+msgid "Keel Linux builds appliances from small components instead of shipping one image per stack. Each component is an overlay, a Debian package of its own, and the recipe of an image puts the overlays and the application together at build time. Each machine is one YAML file, and the machines find each other over a WireGuard mesh that is IPv6-first."
+msgstr "Keel Linux construit des appliances à partir de petits composants, au lieu de livrer une image par pile. Chaque composant est un overlay, un paquet Debian à part entière, et la recette d'une image assemble les overlays et l'application au moment de la construction. Chaque machine est un fichier YAML, et les machines se trouvent par un maillage WireGuard qui est d'abord IPv6."
 
 #: architecture.html:81
 msgid "Decided 2026-09-30"
@@ -1149,491 +1149,515 @@ msgstr "spec, inspect, diff, apply fonctionnent aujourd'hui"
 msgid "On this page"
 msgstr "Sur cette page"
 
-#: architecture.html:89 architecture.html:103 architecture.html:156 index.html:250
+#: architecture.html:89 architecture.html:104
+msgid "How Keel is built"
+msgstr "Comment Keel est construit"
+
+#: architecture.html:90 architecture.html:115 architecture.html:168 index.html:250
 msgid "Composition"
 msgstr "Composition"
 
-#: architecture.html:90 architecture.html:134 architecture.html:138
+#: architecture.html:91 architecture.html:146 architecture.html:150
 msgid "Overlays"
 msgstr "Overlays"
 
-#: architecture.html:92 architecture.html:171
+#: architecture.html:93 architecture.html:183
 msgid "Applications"
 msgstr "Applications"
 
-#: architecture.html:93 architecture.html:191
+#: architecture.html:94 architecture.html:203
 msgid "The manifest"
 msgstr "Le manifeste"
 
-#: architecture.html:94
+#: architecture.html:95
 msgid "The spec"
 msgstr "La spec"
 
-#: architecture.html:95 architecture.html:250
+#: architecture.html:96 architecture.html:262
 msgid "IPv6-first"
 msgstr "IPv6 d'abord"
 
-#: architecture.html:96
+#: architecture.html:97
 msgid "Layers"
 msgstr "Couches"
 
-#: architecture.html:97
+#: architecture.html:98
 msgid "Upgrades"
 msgstr "Mises à jour"
 
-#: architecture.html:104
+#: architecture.html:105
+msgid "Keel builds its images with the TurnKey Linux build process, forked and adapted: <code>fab</code>, and for each image a plan of packages, <code>conf.d</code> scripts and an overlay of files, from the repositories <code>fab</code>, <code>buildtasks</code> and <code>common</code>. Keel adds layers: each image is built on the layer of its parent, for example WordPress on LNMP."
+msgstr "Keel construit ses images avec le processus de construction de TurnKey Linux, dans un fork adapté : <code>fab</code> et, pour chaque image, un plan de paquets, des scripts <code>conf.d</code> et un overlay de fichiers, depuis les dépôts <code>fab</code>, <code>buildtasks</code> et <code>common</code>. Keel ajoute des couches : chaque image est construite sur la couche de son parent, par exemple WordPress sur LNMP."
+
+#: architecture.html:107
+msgid "<strong>An application is not a Debian package.</strong> The recipe of the image installs it at build time. For example, WordPress comes from its release archive with a pinned digest, and Odoo from its git repository at a fixed revision. OJS is the exception: Keel packages it for apt (decision 0084), so that <code>apt upgrade</code> moves a journal to the next release."
+msgstr "<strong>Une application n'est pas un paquet Debian.</strong> La recette de l'image l'installe au moment de la construction. Par exemple, WordPress vient de l'archive de sa version avec une empreinte fixée, et Odoo de son dépôt git à une révision fixe. OJS est l'exception : Keel le met en paquet pour apt (décision 0084), afin que <code>apt upgrade</code> amène une revue à la version suivante."
+
+#: architecture.html:108
+msgid "<strong>What is a Debian package.</strong> Each overlay, as <code>keel-overlay-NAME</code> (decision 0039), the <code>keel</code> tool, and the package of each base appliance. For example, <code>keel-web</code> holds the manifest of the appliance and its Nginx configuration. The <code>common</code> repository holds the overlay packages and the build code that the images share."
+msgstr "<strong>Ce qui est un paquet Debian.</strong> Chaque overlay, sous le nom <code>keel-overlay-NAME</code> (décision 0039), l'outil <code>keel</code>, et le paquet de chaque appliance de base. Par exemple, <code>keel-web</code> contient le manifeste de l'appliance et sa configuration Nginx. Le dépôt <code>common</code> contient les paquets des overlays et le code de construction que les images partagent."
+
+#: architecture.html:109
+msgid "<strong>The manifests hold the facts.</strong> Each overlay package and each appliance installs a YAML manifest under <code>/usr/share/keel/</code>: the processes, their ports and their exposure, the overlays that run in each installation mode, and the paths that hold data."
+msgstr "<strong>Les manifestes contiennent les faits.</strong> Chaque paquet d'overlay et chaque appliance installe un manifeste YAML sous <code>/usr/share/keel/</code> : les processus, leurs ports et leur exposition, les overlays qui tournent dans chaque mode d'installation, et les chemins qui contiennent des données."
+
+#: architecture.html:110
+msgid "<strong>The spec holds the choices.</strong> Each machine has one file, <code>/etc/keel/instance.yaml</code>: the mode, the names, the certificate policy and the peers. <code>keel spec apply</code> makes the machine agree with the manifests and the spec. <code>keel diff</code> shows where the machine is different from the spec."
+msgstr "<strong>La spec contient les choix.</strong> Chaque machine a un fichier, <code>/etc/keel/instance.yaml</code> : le mode, les noms, la politique de certificat et les pairs. <code>keel spec apply</code> met la machine en accord avec les manifestes et la spec. <code>keel diff</code> montre où la machine diffère de la spec."
+
+#: architecture.html:116
 msgid "Each service, PostgreSQL, MariaDB, Redis or Nginx, is a first-class component that runs standalone or is consumed by another appliance. The stack that used to be LAMP becomes LEMP (Linux, Nginx, PHP-FPM and a database), and LEMP is a recipe built from components, not an image with an identity of its own."
 msgstr "Chaque service, PostgreSQL, MariaDB, Redis ou Nginx, est un composant à part entière qui fonctionne seul ou qui est utilisé par une autre appliance. La pile qui était LAMP devient LEMP (Linux, Nginx, PHP-FPM et une base de données), et LEMP est une recette construite à partir de composants, pas une image avec sa propre identité."
 
-#: architecture.html:106
+#: architecture.html:118
 msgid "The rule"
 msgstr "La règle"
 
-#: architecture.html:107
+#: architecture.html:119
 msgid "What two or more images use is an overlay, kept in <code>common</code> with its configuration and first boot scripts. A named combination with an identity is an appliance."
 msgstr "Ce que deux images ou plus utilisent est un overlay, conservé dans <code>common</code> avec sa configuration et ses scripts de premier démarrage. Une combinaison nommée, avec une identité, est une appliance."
 
-#: architecture.html:111 index.html:256
+#: architecture.html:123 index.html:256
 msgid "An appliance, top to bottom"
 msgstr "Une appliance, de haut en bas"
 
-#: architecture.html:113 architecture.html:175 index.html:258 start.html:103
+#: architecture.html:125 architecture.html:187 index.html:258 start.html:103
 msgid "Application"
 msgstr "Application"
 
-#: architecture.html:113
+#: architecture.html:125
 msgid "a manifest and an application inithook"
 msgstr "un manifeste et un inithook d'application"
 
-#: architecture.html:113
+#: architecture.html:125
 msgid "Phases 4 and 6"
 msgstr "Phases 4 et 6"
 
-#: architecture.html:114 index.html:259
+#: architecture.html:126 index.html:259
 msgid "Runtime"
 msgstr "Environnement d'exécution"
 
-#: architecture.html:114
+#: architecture.html:126
 msgid "Keel PHP, Python, Ruby or Node: Keel Web and the runtime"
 msgstr "Keel PHP, Python, Ruby ou Node : Keel Web et l'environnement d'exécution"
 
-#: architecture.html:114
+#: architecture.html:126
 msgid "Phase 4"
 msgstr "Phase 4"
 
-#: architecture.html:115 architecture.html:159 index.html:157 index.html:260 start.html:106
+#: architecture.html:127 architecture.html:171 index.html:157 index.html:260 start.html:106
 msgid "Keel Web"
 msgstr "Keel Web"
 
-#: architecture.html:115 architecture.html:159
+#: architecture.html:127 architecture.html:171
 msgid "Core, nginx, coraza, anubis"
 msgstr "Core, nginx, coraza, anubis"
 
-#: architecture.html:115
+#: architecture.html:127
 msgid "Phase 3"
 msgstr "Phase 3"
 
-#: architecture.html:116 architecture.html:158 index.html:261 start.html:105
+#: architecture.html:128 architecture.html:170 index.html:261 start.html:105
 msgid "Keel Core"
 msgstr "Keel Core"
 
-#: architecture.html:116 architecture.html:158
+#: architecture.html:128 architecture.html:170
 msgid "Debian, wireguard, etcd, crowdsec, the installer"
 msgstr "Debian, wireguard, etcd, crowdsec, l'installateur"
 
-#: architecture.html:116
+#: architecture.html:128
 msgid "Phase 1"
 msgstr "Phase 1"
 
-#: architecture.html:119 index.html:264
+#: architecture.html:131 index.html:264
 msgid "WireGuard<br>mesh"
 msgstr "Maillage<br>WireGuard"
 
-#: architecture.html:121 index.html:266
+#: architecture.html:133 index.html:266
 msgid "Data services, beside it"
 msgstr "Services de données, à côté"
 
-#: architecture.html:123 architecture.html:160
+#: architecture.html:135 architecture.html:172
 msgid "Keel PostgreSQL, Keel MariaDB"
 msgstr "Keel PostgreSQL, Keel MariaDB"
 
-#: architecture.html:123 architecture.html:160
+#: architecture.html:135 architecture.html:172
 msgid "Core, the database, vip, syncthing"
 msgstr "Core, la base de données, vip, syncthing"
 
-#: architecture.html:124 architecture.html:161 index.html:163 start.html:111
+#: architecture.html:136 architecture.html:173 index.html:163 start.html:111
 msgid "Keel Redis"
 msgstr "Keel Redis"
 
-#: architecture.html:124 architecture.html:161
+#: architecture.html:136 architecture.html:173
 msgid "Core, redis"
 msgstr "Core, redis"
 
-#: architecture.html:125 index.html:270
+#: architecture.html:137 index.html:270
 msgid "Search"
 msgstr "Recherche"
 
-#: architecture.html:125
+#: architecture.html:137
 msgid "Elasticsearch or OpenSearch, not yet chosen"
 msgstr "Elasticsearch ou OpenSearch, pas encore choisi"
 
-#: architecture.html:126 index.html:271
+#: architecture.html:138 index.html:271
 msgid "Object storage"
 msgstr "Stockage objet"
 
-#: architecture.html:126
+#: architecture.html:138
 msgid "Garage, as an <code>s3</code> overlay"
 msgstr "Garage, sous forme d'overlay <code>s3</code>"
 
-#: architecture.html:130
+#: architecture.html:142
 msgid "Embedded in a simple installation; discovered on the mesh in an advanced one. A search index is derived data: it is rebuilt when a node joins and never replicated by file. Decisions <a href=\"https://github.com/Keel-Linux/tracker/issues/28\">0023</a>, <a href=\"https://github.com/Keel-Linux/tracker/issues/38\">0033</a> and <a href=\"https://github.com/Keel-Linux/tracker/issues/41\">0036</a>."
 msgstr "Intégré dans une installation simple ; découvert sur le maillage dans une installation avancée. Un index de recherche est une donnée dérivée : il est reconstruit quand un nœud rejoint le maillage et n'est jamais répliqué par fichier. Décisions <a href=\"https://github.com/Keel-Linux/tracker/issues/28\">0023</a>, <a href=\"https://github.com/Keel-Linux/tracker/issues/38\">0033</a> et <a href=\"https://github.com/Keel-Linux/tracker/issues/41\">0036</a>."
 
-#: architecture.html:135
+#: architecture.html:147
 msgid "An overlay is one component: its packages, its configuration and its first boot scripts. Under decision 0039 each overlay is its own Debian source package, <code>keel-overlay-&lt;name&gt;</code>, released on its own with its own changelog."
 msgstr "Un overlay est un composant : ses paquets, sa configuration et ses scripts de premier démarrage. Selon la décision 0039, chaque overlay est son propre paquet source Debian, <code>keel-overlay-&lt;name&gt;</code>, publié séparément avec son propre changelog."
 
-#: architecture.html:136 architecture.html:154 architecture.html:173 architecture.html:218 cloud.html:166 security.html:145 start.html:101 start.html:281
+#: architecture.html:148 architecture.html:166 architecture.html:185 architecture.html:230 cloud.html:166 security.html:145 start.html:101 start.html:281
 msgid "Scrollable table"
 msgstr "Tableau défilant"
 
-#: architecture.html:138
+#: architecture.html:150
 msgid "Group"
 msgstr "Groupe"
 
-#: architecture.html:138 cloud.html:168
+#: architecture.html:150 cloud.html:168
 msgid "Default"
 msgstr "Par défaut"
 
-#: architecture.html:140 security.html:172
+#: architecture.html:152 security.html:172
 msgid "Mesh"
 msgstr "Maillage"
 
-#: architecture.html:140
+#: architecture.html:152
 msgid "wireguard, etcd, vip, syncthing"
 msgstr "wireguard, etcd, vip, syncthing"
 
-#: architecture.html:140
+#: architecture.html:152
 msgid "etcd stopped"
 msgstr "etcd arrêté"
 
-#: architecture.html:141
+#: architecture.html:153
 msgid "Protection"
 msgstr "Protection"
 
-#: architecture.html:141
+#: architecture.html:153
 msgid "crowdsec, coraza, anubis"
 msgstr "crowdsec, coraza, anubis"
 
-#: architecture.html:141 security.html:150 security.html:151 security.html:151 security.html:152 security.html:154 security.html:155
+#: architecture.html:153 security.html:150 security.html:151 security.html:151 security.html:152 security.html:154 security.html:155
 msgid "disabled"
 msgstr "désactivé"
 
-#: architecture.html:142 security.html:153 security.html:154 security.html:155
+#: architecture.html:154 security.html:153 security.html:154 security.html:155
 msgid "Web"
 msgstr "Web"
 
-#: architecture.html:142 security.html:153
+#: architecture.html:154 security.html:153
 msgid "nginx"
 msgstr "nginx"
 
-#: architecture.html:143
+#: architecture.html:155
 msgid "Runtimes"
 msgstr "Environnements d'exécution"
 
-#: architecture.html:143
+#: architecture.html:155
 msgid "php-fpm, python, ruby, nodejs, go"
 msgstr "php-fpm, python, ruby, nodejs, go"
 
-#: architecture.html:144
+#: architecture.html:156
 msgid "Data"
 msgstr "Données"
 
-#: architecture.html:144
+#: architecture.html:156
 msgid "postgresql, mariadb, redis, a search engine"
 msgstr "postgresql, mariadb, redis, un moteur de recherche"
 
-#: architecture.html:145
+#: architecture.html:157
 msgid "Installer"
 msgstr "Installateur"
 
-#: architecture.html:145
+#: architecture.html:157
 msgid "simple and advanced installation, cloud simple and cloud advanced, discovery, YAML emission and consumption"
 msgstr "installation simple et avancée, cloud simple et cloud advanced, découverte, émission et lecture du YAML"
 
-#: architecture.html:149
+#: architecture.html:161
 msgid "Apache is not an overlay: it is retired as the default web server and migrated appliance by appliance. The WordPress test images built today still use it, until Keel PHP exists."
 msgstr "Apache n'est pas un overlay : il n'est plus le serveur web par défaut et il est remplacé appliance par appliance. Les images de test WordPress construites aujourd'hui l'utilisent encore, jusqu'à l'arrivée de Keel PHP."
 
-#: architecture.html:156 security.html:147
+#: architecture.html:168 security.html:147
 msgid "Appliance"
 msgstr "Appliance"
 
-#: architecture.html:162
+#: architecture.html:174
 msgid "Keel search"
 msgstr "Keel search"
 
-#: architecture.html:162
+#: architecture.html:174
 msgid "Core, the search engine"
 msgstr "Core, le moteur de recherche"
 
-#: architecture.html:163
+#: architecture.html:175
 msgid "Keel PHP"
 msgstr "Keel PHP"
 
-#: architecture.html:163
+#: architecture.html:175
 msgid "Web, php-fpm; replaces LAMP and LAPP"
 msgstr "Web, php-fpm ; remplace LAMP et LAPP"
 
-#: architecture.html:164
+#: architecture.html:176
 msgid "Keel Python, Keel Ruby, Keel Node"
 msgstr "Keel Python, Keel Ruby, Keel Node"
 
-#: architecture.html:164
+#: architecture.html:176
 msgid "Web and the runtime"
 msgstr "Web et l'environnement d'exécution"
 
-#: architecture.html:172
+#: architecture.html:184
 msgid "An application appliance declares its runtime, the data services it consumes, the paths of its durable state and its workers. Workers are stateless: they read a queue and write to data services, never to local disk. <span class=\"badge badge-goal\">Planned, Phases 4 and 6</span>"
 msgstr "Une appliance d'application déclare son environnement d'exécution, les services de données qu'elle utilise, les chemins de son état durable et ses workers. Les workers sont sans état : ils lisent une file d'attente et écrivent dans les services de données, jamais sur le disque local. <span class=\"badge badge-goal\">Prévu, phases 4 et 6</span>"
 
-#: architecture.html:175
+#: architecture.html:187
 msgid "Consumes"
 msgstr "Utilise"
 
-#: architecture.html:175
+#: architecture.html:187
 msgid "Replicated state, workers"
 msgstr "État répliqué, workers"
 
-#: architecture.html:177
+#: architecture.html:189
 msgid "WordPress"
 msgstr "WordPress"
 
-#: architecture.html:177
+#: architecture.html:189
 msgid "PHP, MariaDB"
 msgstr "PHP, MariaDB"
 
-#: architecture.html:177
+#: architecture.html:189
 msgid "wp-content"
 msgstr "wp-content"
 
-#: architecture.html:178
+#: architecture.html:190
 msgid "Nextcloud"
 msgstr "Nextcloud"
 
-#: architecture.html:178
+#: architecture.html:190
 msgid "PHP, MariaDB, Redis, optionally search"
 msgstr "PHP, MariaDB, Redis, recherche en option"
 
-#: architecture.html:178
+#: architecture.html:190
 msgid "data"
 msgstr "data"
 
-#: architecture.html:179
+#: architecture.html:191
 msgid "Odoo"
 msgstr "Odoo"
 
-#: architecture.html:179
+#: architecture.html:191
 msgid "Python, PostgreSQL, optionally Redis"
 msgstr "Python, PostgreSQL, Redis en option"
 
-#: architecture.html:179
+#: architecture.html:191
 msgid "filestore and addons; cron and queue workers"
 msgstr "filestore et addons ; workers cron et de file d'attente"
 
-#: architecture.html:180
+#: architecture.html:192
 msgid "Ruby, PostgreSQL, Redis, optionally search"
 msgstr "Ruby, PostgreSQL, Redis, recherche en option"
 
-#: architecture.html:180
+#: architecture.html:192
 msgid "media; Sidekiq"
 msgstr "media ; Sidekiq"
 
-#: architecture.html:181
+#: architecture.html:193
 msgid "Ghost"
 msgstr "Ghost"
 
-#: architecture.html:181
+#: architecture.html:193
 msgid "Node, MariaDB"
 msgstr "Node, MariaDB"
 
-#: architecture.html:182
+#: architecture.html:194
 msgid "Discourse"
 msgstr "Discourse"
 
-#: architecture.html:182
+#: architecture.html:194
 msgid "Ruby, PostgreSQL, Redis"
 msgstr "Ruby, PostgreSQL, Redis"
 
-#: architecture.html:182
+#: architecture.html:194
 msgid "Sidekiq"
 msgstr "Sidekiq"
 
-#: architecture.html:183
+#: architecture.html:195
 msgid "Gitea or Forgejo"
 msgstr "Gitea ou Forgejo"
 
-#: architecture.html:183
+#: architecture.html:195
 msgid "Web, go, PostgreSQL"
 msgstr "Web, go, PostgreSQL"
 
-#: architecture.html:183
+#: architecture.html:195
 msgid "repositories"
 msgstr "dépôts"
 
-#: architecture.html:187
+#: architecture.html:199
 msgid "Mastodon is the reference appliance: Ruby, Node.js, PostgreSQL, Redis, Sidekiq and usually object storage and search make it the heaviest of the set, so it is the proof of the composition model. It is built last in its phase, after WordPress, Odoo and Nextcloud (<a href=\"https://github.com/Keel-Linux/tracker/issues/40\">0035</a>)."
 msgstr "Mastodon est l'appliance de référence : Ruby, Node.js, PostgreSQL, Redis, Sidekiq et, en général, le stockage objet et la recherche en font la plus lourde de l'ensemble, donc elle sert de preuve au modèle de composition. Elle est construite en dernier dans sa phase, après WordPress, Odoo et Nextcloud (<a href=\"https://github.com/Keel-Linux/tracker/issues/40\">0035</a>)."
 
-#: architecture.html:192
+#: architecture.html:204
 msgid "Backup, monitoring, upgrades, directory replication and discovery all read the same facts: which paths hold data, which processes to watch, what a node offers. So the manifest format came first. Version 1 is decided, and its reader is the first step of the implementation (<a href=\"https://github.com/Keel-Linux/tracker/issues/39\">tracker#39</a>). <span class=\"badge badge-decided\">Decided, 0041</span>"
 msgstr "La sauvegarde, la supervision, les mises à jour, la réplication de répertoires et la découverte lisent toutes les mêmes faits : quels chemins contiennent des données, quels processus surveiller, ce qu'un nœud offre. Le format du manifeste est donc venu en premier. La version 1 est décidée, et son lecteur est la première étape de l'implémentation (<a href=\"https://github.com/Keel-Linux/tracker/issues/39\">tracker#39</a>). <span class=\"badge badge-decided\">Décidé, 0041</span>"
 
-#: architecture.html:194
-msgid "<strong>Two kinds, one schema.</strong> An overlay manifest ships in each overlay's package and says what it runs. An appliance manifest ships in each appliance's package and says what it is built on and which overlays it adds."
-msgstr "<strong>Deux types, un seul schéma.</strong> Un manifeste d'overlay est livré dans le paquet de chaque overlay et dit ce qu'il exécute. Un manifeste d'appliance est livré dans le paquet de chaque appliance et dit sur quoi elle est construite et quels overlays elle ajoute."
+#: architecture.html:206
+msgid "<strong>Two kinds, one schema.</strong> An overlay manifest ships in each overlay's package and says what it runs. An appliance manifest ships in the package of a base appliance, or in the image of an application, and says what it is built on and which overlays it adds."
+msgstr "<strong>Deux types, un schéma.</strong> Un manifeste d'overlay est livré dans le paquet de chaque overlay et dit ce qu'il exécute. Un manifeste d'appliance est livré dans le paquet d'une appliance de base, ou dans l'image d'une application, et dit sur quoi elle est construite et quels overlays elle ajoute."
 
-#: architecture.html:195
+#: architecture.html:207
 msgid "<strong>The manifest owns facts, the spec owns choices.</strong> A manifest never names a host, an address, a secret file or a count."
 msgstr "<strong>Le manifeste porte les faits, la spec porte les choix.</strong> Un manifeste ne nomme jamais un hôte, une adresse, un fichier secret ni un nombre."
 
-#: architecture.html:196
+#: architecture.html:208
 msgid "<strong>A state per installation mode.</strong> Every overlay is <code>enabled</code>, <code>disabled</code> or <code>ask</code> in each of the three modes. The image is the same; the mode decides what runs."
 msgstr "<strong>Un état par mode d'installation.</strong> Chaque overlay est <code>enabled</code>, <code>disabled</code> ou <code>ask</code> dans chacun des trois modes. L'image est la même ; le mode décide de ce qui s'exécute."
 
-#: architecture.html:197
+#: architecture.html:209
 msgid "<strong>Inheritance is additive.</strong> Keel Web in a simple installation is one thing for every appliance built on it."
 msgstr "<strong>L'héritage est additif.</strong> Keel Web dans une installation simple est la même chose pour chaque appliance construite dessus."
 
-#: architecture.html:198
+#: architecture.html:210
 msgid "<strong>Derived, never declared.</strong> Monit's checks, the firewall, the backup set, the Syncthing folders and the registry entry are rendered from the manifests."
 msgstr "<strong>Dérivé, jamais déclaré.</strong> Les vérifications de Monit, le pare-feu, l'ensemble à sauvegarder, les dossiers Syncthing et l'entrée du registre sont générés à partir des manifestes."
 
-#: architecture.html:199
+#: architecture.html:211
 msgid "<strong>Versioned by an integer</strong>, with unknown keys refused at every level."
 msgstr "<strong>Versionné par un entier</strong>, et les clés inconnues sont refusées à tous les niveaux."
 
-#: architecture.html:201
+#: architecture.html:213
 msgid "The Keel Web appliance manifest"
 msgstr "Le manifeste d'appliance de Keel Web"
 
-#: architecture.html:212
+#: architecture.html:224
 msgid "From the version 1 format. Keel Web has no process of its own; its manifest is three lines of states over Core's."
 msgstr "Selon le format de la version 1. Keel Web n'a pas de processus propre ; son manifeste fait trois lignes d'états par-dessus ceux de Core."
 
-#: architecture.html:216
+#: architecture.html:228
 msgid "The spec: one file is the truth"
 msgstr "La spec : un seul fichier fait foi"
 
-#: architecture.html:217
+#: architecture.html:229
 msgid "The instance spec, <code>/etc/keel/instance.yaml</code>, declares one machine: its names, IPv6 network, certificate policy, users, secrets by reference, database role and monitoring. It is rendered into the variables TurnKey's first boot hooks already read, so no hook has to know that it exists, and the <code>keel</code> command and the console are both clients of the same library. <span class=\"badge badge-live\">Working today</span>"
 msgstr "La spec d'instance, <code>/etc/keel/instance.yaml</code>, déclare une machine : ses noms, son réseau IPv6, sa politique de certificats, ses utilisateurs, ses secrets par référence, son rôle de base de données et sa supervision. Elle est traduite dans les variables que les hooks de premier démarrage de TurnKey lisent déjà, donc aucun hook n'a besoin de savoir qu'elle existe, et la commande <code>keel</code> et la console sont toutes deux des clientes de la même bibliothèque. <span class=\"badge badge-live\">Fonctionne aujourd'hui</span>"
 
-#: architecture.html:220
+#: architecture.html:232
 msgid "Command"
 msgstr "Commande"
 
-#: architecture.html:220
+#: architecture.html:232
 msgid "What it does"
 msgstr "Ce qu'elle fait"
 
-#: architecture.html:222
+#: architecture.html:234
 msgid "Write a spec from the running machine or an offline root, every field with its source or the reason it was not inferred. Secrets are never read."
 msgstr "Écrit une spec à partir de la machine en marche ou d'une racine hors ligne, chaque champ avec sa source ou la raison pour laquelle il n'a pas été déduit. Les secrets ne sont jamais lus."
 
-#: architecture.html:223
+#: architecture.html:235
 msgid "Report drift between the spec and the machine, field by field, through the same collector."
 msgstr "Signale les écarts entre la spec et la machine, champ par champ, avec le même collecteur."
 
-#: architecture.html:224
+#: architecture.html:236
 msgid "Converge what the spec declares, only where it differs. Safe to run again."
 msgstr "Applique ce que la spec déclare, seulement là où il y a une différence. Peut être relancé sans risque."
 
-#: architecture.html:225
+#: architecture.html:237
 msgid "Report every error in the spec, not just the first."
 msgstr "Signale chaque erreur de la spec, pas seulement la première."
 
-#: architecture.html:226
+#: architecture.html:238
 msgid "Keep a network change; without it, the change reverts by itself."
 msgstr "Conserve un changement réseau ; sans cette commande, le changement est annulé de lui-même."
 
-#: architecture.html:230
+#: architecture.html:242
 msgid "Part of an instance spec"
 msgstr "Extrait d'une spec d'instance"
 
-#: architecture.html:246
+#: architecture.html:258
 msgid "Decided next (<a href=\"https://github.com/Keel-Linux/tracker/issues/32\">0027</a>, 0041): every installation, simple or advanced, by hand or automated, emits its complete YAML with every default written out, and re-emits it after every upgrade. The spec gains the appliance, the installation mode and the state of every overlay."
 msgstr "Décidé ensuite (<a href=\"https://github.com/Keel-Linux/tracker/issues/32\">0027</a>, 0041) : chaque installation, simple ou avancée, manuelle ou automatisée, émet son YAML complet avec toutes les valeurs par défaut écrites, et l'émet de nouveau après chaque mise à jour. La spec reçoit l'appliance, le mode d'installation et l'état de chaque overlay."
 
-#: architecture.html:251
+#: architecture.html:263
 msgid "Every appliance is reachable on a routable address of its own, such as <code>2001:db8:4b1::10</code>, with an ACME certificate and its own host keys. No port mapping. IPv4 is optional and never assumed, and the project's examples and defaults use IPv6."
 msgstr "Chaque appliance est joignable sur sa propre adresse routable, par exemple <code>2001:db8:4b1::10</code>, avec un certificat ACME et ses propres clés d'hôte. Pas de redirection de ports. IPv4 est facultatif et jamais supposé, et les exemples et valeurs par défaut du projet utilisent IPv6."
 
-#: architecture.html:253
+#: architecture.html:265
 msgid "<strong>Between nodes,</strong> native IPv6 goes direct. An IPv4-only node enters the mesh through a rendezvous point that translates (NAT64 with Tayga, in Debian 13)."
 msgstr "<strong>Entre les nœuds,</strong> l'IPv6 natif passe en direct. Un nœud uniquement IPv4 entre dans le maillage par un point de rendez-vous qui traduit (NAT64 avec Tayga, dans Debian 13)."
 
-#: architecture.html:254
+#: architecture.html:266
 msgid "<strong>On the mesh,</strong> <code>keel network wireguard suggest-address</code> prints a random unique local IPv6 address with its /64 for the first node of an overlay."
 msgstr "<strong>Sur le maillage,</strong> <code>keel network wireguard suggest-address</code> affiche une adresse IPv6 locale unique aléatoire, avec son /64, pour le premier nœud d'un overlay."
 
-#: architecture.html:255
+#: architecture.html:267
 msgid "<strong>In the spec,</strong> nameservers are listed IPv6 first, and a database listens on literal addresses such as <code>::1</code>, because on Debian <code>localhost</code> is an IPv4-only name."
 msgstr "<strong>Dans la spec,</strong> les serveurs de noms sont listés IPv6 d'abord, et une base de données écoute sur des adresses littérales comme <code>::1</code>, car sur Debian <code>localhost</code> est un nom uniquement IPv4."
 
-#: architecture.html:260 index.html:399
+#: architecture.html:272 index.html:399
 msgid "Signed, content-addressed layers"
 msgstr "Des couches signées et adressées par leur contenu"
 
-#: architecture.html:261
+#: architecture.html:273
 msgid "An appliance is assembled from read-only layers, one per appliance in the chain. Each layer is a deterministic tarball with a sha256, listed in a plain-text <em>layer manifest</em> that is signed by the project key and tied to a git commit. The same commit and manifest give the same bytes, and an update downloads only the layer that changed."
 msgstr "Une appliance est assemblée à partir de couches en lecture seule, une par appliance de la chaîne. Chaque couche est une archive tar déterministe avec un sha256, listée dans un <em>manifeste de couches</em> en texte brut, signé par la clé du projet et lié à un commit git. Le même commit et le même manifeste donnent les mêmes octets, et une mise à jour ne télécharge que la couche qui a changé."
 
-#: architecture.html:263
+#: architecture.html:275
 msgid "<code>keel pull</code> fetches the layers the cache lacks, from a directory or an https URL, checking every digest."
 msgstr "<code>keel pull</code> récupère les couches absentes du cache, depuis un répertoire ou une URL https, en vérifiant chaque empreinte."
 
-#: architecture.html:264
+#: architecture.html:276
 msgid "<code>keel assemble</code> extracts a cached chain into a root filesystem and packs it as a Proxmox template with its sha512."
 msgstr "<code>keel assemble</code> extrait une chaîne en cache dans un système de fichiers racine et l'empaquette en modèle Proxmox avec son sha512."
 
-#: architecture.html:265
+#: architecture.html:277
 msgid "<code>keel verify</code> checks installed layers against their manifests."
 msgstr "<code>keel verify</code> vérifie les couches installées par rapport à leurs manifestes."
 
-#: architecture.html:266
+#: architecture.html:278
 msgid "Layers are published on two channels, <code>stable</code> and <code>testing</code>; a third channel would need a decision of its own."
 msgstr "Les couches sont publiées sur deux canaux, <code>stable</code> et <code>testing</code> ; un troisième canal demanderait sa propre décision."
 
-#: architecture.html:268
+#: architecture.html:280
 msgid "Build measurements, on the build host with unmodified TurnKey 19.0 recipes: core layer 326 MB, LAMP stack delta 80 MB, WordPress app delta 133 MB, WordPress rebuilt on cached layers in 69 s instead of 451 s. <a href=\"index.html#how-it-is-built\">On the home page</a>."
 msgstr "Mesures de build, sur l'hôte de build avec les recettes TurnKey 19.0 non modifiées : couche core 326 Mo, delta de la pile LAMP 80 Mo, delta de l'application WordPress 133 Mo, WordPress reconstruit sur des couches en cache en 69 s au lieu de 451 s. <a href=\"index.html#how-it-is-built\">Sur la page d'accueil</a>."
 
-#: architecture.html:272
+#: architecture.html:284
 msgid "Upgrades come from the Keel repository"
 msgstr "Les mises à jour viennent du dépôt Keel"
 
-#: architecture.html:273
+#: architecture.html:285
 msgid "Decided, 0039"
 msgstr "Décidé, 0039"
 
-#: architecture.html:275
-msgid "Everything Keel installs is a <code>.deb</code> in the Keel repository, overlays included, and <code>apt upgrade</code> is the only update mechanism."
-msgstr "Tout ce que Keel installe est un <code>.deb</code> du dépôt Keel, overlays compris, et <code>apt upgrade</code> est le seul mécanisme de mise à jour."
+#: architecture.html:287
+msgid "Everything Keel installs is to be a <code>.deb</code> in the Keel repository, overlays included, and <code>apt upgrade</code> the only update mechanism. Today the overlays, the <code>keel</code> tool, the base appliances and the Node.js runtime are packages. Most applications are still installed at build time (<a href=\"#built\">How Keel is built</a>)."
+msgstr "Tout ce que Keel installe doit être un <code>.deb</code> dans le dépôt Keel, overlays compris, et <code>apt upgrade</code> le seul mécanisme de mise à jour. Aujourd'hui, les overlays, l'outil <code>keel</code>, les appliances de base et le runtime Node.js sont des paquets. La plupart des applications sont encore installées au moment de la construction (<a href=\"#built\">Comment Keel est construit</a>)."
 
-#: architecture.html:276
-msgid "Application packages carry a post-install migration hook, such as Odoo's module update or Mastodon's <code>db:migrate</code>."
-msgstr "Les paquets d'application portent un hook de migration après installation, comme la mise à jour des modules d'Odoo ou le <code>db:migrate</code> de Mastodon."
+#: architecture.html:288
+msgid "When an application becomes a package, it carries a post-install migration hook, such as Odoo's module update or Mastodon's <code>db:migrate</code>."
+msgstr "Quand une application devient un paquet, elle porte un hook de migration après installation, comme la mise à jour des modules d'Odoo ou le <code>db:migrate</code> de Mastodon."
 
-#: architecture.html:277
+#: architecture.html:289
 msgid "Upgrades are ordered across the mesh: a database primary hands over to its standby, upgrades, and takes the role back after catching up."
 msgstr "Les mises à jour sont ordonnées sur le maillage : un primaire de base de données passe la main à son secours, se met à jour, puis reprend le rôle après avoir rattrapé son retard."
 
-#: architecture.html:278
+#: architecture.html:290
 msgid "Two tracks, <code>stable</code> and <code>testing</code>, declared in the YAML. A simple installation defaults to stable, with unattended upgrades for security only."
 msgstr "Deux voies, <code>stable</code> et <code>testing</code>, déclarées dans le YAML. Une installation simple utilise stable par défaut, avec des mises à jour automatiques pour la sécurité uniquement."
 
-#: architecture.html:279
+#: architecture.html:291
 msgid "The archive is built from a dated, pinned pool, so every image rebuilds from the project's own archive."
 msgstr "L'archive est construite à partir d'un pool daté et figé, donc chaque image se reconstruit depuis l'archive propre du projet."
 
@@ -2666,8 +2690,8 @@ msgid "Upgraded with apt, backed up off-site"
 msgstr "Mis à jour avec apt, sauvegardé hors site"
 
 #: index.html:240
-msgid "Everything Keel installs becomes a <code>.deb</code> in the Keel repository, on a stable or a testing track declared in the YAML. A database primary hands over before it upgrades. Backups go to a Keel Backup appliance in another site, and restores are tested on a schedule."
-msgstr "Tout ce que Keel installe devient un <code>.deb</code> du dépôt Keel, sur une voie stable ou testing déclarée dans le YAML. Un primaire de base de données passe la main avant sa mise à jour. Les sauvegardes vont vers une appliance Keel Backup sur un autre site, et les restaurations sont testées selon un calendrier."
+msgid "Everything Keel installs is to become a <code>.deb</code> in the Keel repository, on a stable or a testing track declared in the YAML. Today most applications are still installed when the image is built. A database primary hands over before it upgrades. Backups go to a Keel Backup appliance in another site, and restores are tested on a schedule."
+msgstr "Tout ce que Keel installe doit devenir un <code>.deb</code> dans le dépôt Keel, sur une piste stable ou testing déclarée dans le YAML. Aujourd'hui, la plupart des applications sont encore installées quand l'image est construite. Un primaire de base de données passe la main avant sa mise à jour. Les sauvegardes vont vers une appliance Keel Backup sur un autre site, et les restaurations sont testées selon un calendrier."
 
 #: index.html:251
 msgid "Small components, joined by the mesh"
@@ -3130,8 +3154,8 @@ msgid "A Debian stable base, and a Keel channel for what moves faster"
 msgstr "Une base Debian stable, et un canal Keel pour ce qui évolue plus vite"
 
 #: packages.html:80
-msgid "Keel is Debian 13 with its security updates. Runtimes and applications that move faster than Debian stable come as Keel packages through a signed channel. We want our packages to be useful to Debian too."
-msgstr "Keel, c'est Debian 13 avec ses mises à jour de sécurité. Les environnements d'exécution et les applications qui évoluent plus vite que Debian stable arrivent sous forme de paquets Keel par un canal signé. Nous voulons que nos paquets soient utiles à Debian aussi."
+msgid "Keel is Debian 13 with its security updates. Runtimes that move faster than Debian stable come as Keel packages through a signed channel. Most applications are installed in the image at build time; OJS is a Keel package. We want our packages to be useful to Debian too."
+msgstr "Keel est Debian 13 avec ses mises à jour de sécurité. Les runtimes qui évoluent plus vite que Debian stable arrivent comme paquets Keel par un canal signé. La plupart des applications sont installées dans l'image au moment de la construction ; OJS est un paquet Keel. Nous voulons que nos paquets soient utiles à Debian aussi."
 
 #: packages.html:88 packages.html:97
 msgid "The base: Debian stable"
@@ -3166,8 +3190,8 @@ msgid "Each node gets the Debian security updates every day, from the Debian sec
 msgstr "Chaque nœud reçoit chaque jour les mises à jour de sécurité de Debian, depuis l'archive de sécurité de Debian."
 
 #: packages.html:108
-msgid "A runtime or an application whose upstream moves faster than Debian stable comes as a Keel package. Each Keel package goes through the same path:"
-msgstr "Un environnement d'exécution ou une application dont le projet amont évolue plus vite que Debian stable arrive sous forme de paquet Keel. Chaque paquet Keel suit le même chemin :"
+msgid "A runtime whose upstream moves faster than Debian stable comes as a Keel package. So do the overlays, the <code>keel</code> tool, the base appliances and OJS. Each Keel package goes through the same path:"
+msgstr "Un runtime dont l'upstream évolue plus vite que Debian stable arrive comme paquet Keel. De même pour les overlays, l'outil <code>keel</code>, les appliances de base et OJS. Chaque paquet Keel suit le même chemin :"
 
 #: packages.html:110
 msgid "The Keel pool, where the package is built."
