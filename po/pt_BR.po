@@ -114,7 +114,7 @@ msgid "46 appliances for Proxmox VE"
 msgstr "46 appliances para Proxmox VE"
 
 #: appliances.html:98
-msgid "The stable channel holds 12 applications, each as a signed LXC template and a signed ISO, from release 2026-12-08. The testing channel holds release 2026-12-04: Nextcloud 19.0-6, and NodeBB 19.0-11, which is now in the stable channel as 19.0-12. OpenCloud 19.0-4 is a signed pre-release image of release 2026-12-10. No channel names it. 33 more are in development. Every appliance is a mesh-native Proxmox container that can join a private cloud on day one."
+msgid "The stable channel holds 12 applications, each as a signed LXC template and a signed ISO, from release 2026-12-08. The testing channel holds release 2026-12-11: the 12 layers of release 2026-12-08 and OpenCloud 19.0-7. Nextcloud is not in it until its fix of the cloud seed passes the commissioning test again. 33 more are in development. Every appliance is a mesh-native Proxmox container that can join a private cloud on day one."
 msgstr ""
 
 #: appliances.html:105
@@ -170,7 +170,7 @@ msgid "Redis, ntfy and NodeBB have no cloud mode, so each has 6 passes: 4 for th
 msgstr "Redis, ntfy e NodeBB não têm modo de nuvem, então cada um tem 6 rodadas: 4 para o template e 2 para a ISO."
 
 #: appliances.html:126
-msgid "Release 2026-12-08 has 90 passes of its 24 images, on 2026-12-10."
+msgid "Release 2026-12-08 has 90 passes of its 24 images, on 2026-12-10. Testing release 2026-12-11 has 6 passes of the 2 images of OpenCloud 19.0-7."
 msgstr ""
 
 #: appliances.html:127
@@ -218,7 +218,7 @@ msgid "One card for each appliance"
 msgstr "Um cartão para cada appliance"
 
 #: appliances.html:145
-msgid "12 cards, one for each application of the stable channel, and 2 for the testing channel. Each version and link is the image that the channel holds now: release 2026-12-08 of the stable channel, release 2026-12-04 of the testing channel, and the pre-release image of OpenCloud of release 2026-12-10."
+msgid "12 cards, one for each application of the stable channel, and 2 for the testing channel. Each version and link is the image that the channel holds now: release 2026-12-08 of the stable channel and release 2026-12-11 of the testing channel. The Nextcloud card names the last image of Nextcloud that passed, which no channel names now."
 msgstr ""
 
 #: appliances.html:148
@@ -658,8 +658,8 @@ msgid "<strong>Modes.</strong> Simple, cloud simple and cloud advanced."
 msgstr "<strong>Modos.</strong> Simple, cloud simple e cloud advanced."
 
 #: appliances.html:318
-msgid "<strong>Status.</strong> Testing release 2026-12-04, signed. The commissioning test ran 8 passes on BR1 and BR2, all passed."
-msgstr "<strong>Status.</strong> Release de teste 2026-12-04, assinada. O teste de comissionamento executou 8 rodadas no BR1 e no BR2, todas aprovadas."
+msgid "<strong>Status.</strong> Signed image of release 2026-12-04. The commissioning test ran 8 passes on BR1 and BR2, all passed. It is not in testing release 2026-12-11: Nextcloud comes back after its fix of the cloud seed is in the archive and passes the commissioning test again. The files of 19.0-6 stay on the mirror."
+msgstr ""
 
 #: appliances.html:319
 msgid "Release 19.0-6"
@@ -686,19 +686,23 @@ msgid "<strong>Stack.</strong> OpenCloud 9.1.2 and its web interface 8.2.4 on We
 msgstr ""
 
 #: appliances.html:330
-msgid "<strong>Status.</strong> Signed pre-release image of release 2026-12-10. It is not in the Proxmox VE template index, and the channel pointers do not name it. The commissioning test ran 6 passes on BR1 and BR2, all passed."
+msgid "<strong>Status.</strong> Testing release 2026-12-11, signed, on the Web layer of stable release 2026-12-08. It is not in the Proxmox VE template index. The commissioning test ran 6 passes on BR1 and BR2, all passed."
 msgstr ""
 
 #: appliances.html:331
-msgid "Release 19.0-4"
+msgid "Page of Keel OpenCloud"
 msgstr ""
 
 #: appliances.html:331
-msgid "Template 19.0-4"
+msgid "Release 19.0-7"
 msgstr ""
 
 #: appliances.html:331
-msgid "ISO 19.0-4"
+msgid "Template 19.0-7"
+msgstr ""
+
+#: appliances.html:331
+msgid "ISO 19.0-7"
 msgstr ""
 
 #: appliances.html:340

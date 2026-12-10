@@ -10,7 +10,7 @@ not build anything, so what is in the repository is what the browser gets.
 |------|------------|
 | `index.html` | the home page, also served at `www` |
 | `start.html` | the quick start: an image of the stable channel, the first boot, admin access through WireGuard, the instance file, the cloud modes, and coming from TurnKey |
-| `appliances.html` | the images of the stable channel (release 2026-12-03) and of the testing channel (release 2026-12-04), how they were tested, and how to download and check one |
+| `appliances.html` | the images of the stable channel (release 2026-12-08) and of the testing channel (release 2026-12-11), how they were tested, and how to download and check one |
 | `architecture.html` | composition, overlays, appliances, the manifest, the spec, IPv6-first, layers and upgrades |
 | `security.html` | keys and identity, the request pipeline, what each installation mode enables, exposure classes |
 | `cloud.html` | installation modes, the mesh, the registry, failover, replication, backup and monitoring |
