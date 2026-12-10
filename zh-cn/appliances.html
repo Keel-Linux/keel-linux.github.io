@@ -122,7 +122,7 @@
         <p class="crumbs"><a href="index.html">首页</a> / 应用设备</p>
         <span class="eyebrow">应用设备</span>
         <h1 id="page-title">面向 Proxmox VE 的 46 个应用设备</h1>
-        <p class="lead">The stable channel holds 12 applications, each as a signed LXC template and a signed ISO, from release 2026-12-08. The testing channel holds release 2026-12-04: Nextcloud 19.0-6, and NodeBB 19.0-11, which is now in the stable channel as 19.0-12. OpenCloud 19.0-4 is a signed pre-release image of release 2026-12-10. No channel names it. 33 more are in development. Every appliance is a mesh-native Proxmox container that can join a private cloud on day one.</p>
+        <p class="lead">The stable channel holds 12 applications, each as a signed LXC template and a signed ISO, from release 2026-12-08. The testing channel holds release 2026-12-11: the 12 layers of release 2026-12-08 and OpenCloud 19.0-7. Nextcloud is not in it until its fix of the cloud seed passes the commissioning test again. 33 more are in development. Every appliance is a mesh-native Proxmox container that can join a private cloud on day one.</p>
       </div>
     </section>
 
@@ -150,7 +150,7 @@
               <li>镜像的每一轮都为绿色之前，不发布该镜像。</li>
               <li>有云模式的应用有 8 轮：模板 6 轮，ISO 2 轮。其卡片给出检查项的数量。</li>
               <li>Redis、ntfy 和 NodeBB 没有云模式，因此各有 6 轮：模板 4 轮，ISO 2 轮。</li>
-              <li>Release 2026-12-08 has 90 passes of its 24 images, on 2026-12-10.</li>
+              <li>Release 2026-12-08 has 90 passes of its 24 images, on 2026-12-10. Testing release 2026-12-11 has 6 passes of the 2 images of OpenCloud 19.0-7.</li>
               <li>每个应用的页面有验收表和每一轮的界面截图。</li>
             </ul>
             <p class="refs"><a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0075-commissioning-test.md">决策 0075，验收测试</a><a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0076-installation-mode-screens.md">决策 0076，安装模式界面</a></p>
@@ -169,7 +169,7 @@
         <div class="section-head" data-reveal>
           <span class="eyebrow">镜像</span>
           <h2 id="list-title">每个应用设备一张卡片</h2>
-          <p class="lead">12 cards, one for each application of the stable channel, and 2 for the testing channel. Each version and link is the image that the channel holds now: release 2026-12-08 of the stable channel, release 2026-12-04 of the testing channel, and the pre-release image of OpenCloud of release 2026-12-10.</p>
+          <p class="lead">12 cards, one for each application of the stable channel, and 2 for the testing channel. Each version and link is the image that the channel holds now: release 2026-12-08 of the stable channel and release 2026-12-11 of the testing channel. The Nextcloud card names the last image of Nextcloud that passed, which no channel names now.</p>
         </div>
         <div class="callout warn">
             <strong>公告 2026-11-23：较早的镜像没有入站防火墙规则</strong>
@@ -342,20 +342,20 @@
             <p><strong>组件。</strong>Nextcloud，基于 LNMP：nginx、MariaDB 和 PHP-FPM 8.4，每个节点上有 Redis。</p>
             <p><strong>高可用。</strong>LNMP 的 MariaDB 主备对和 VIP。只有负责写入的节点提供服务（决策 0087）。</p>
             <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。</p>
-            <p><strong>状态。</strong>测试发布版 2026-12-04，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮，全部通过。</p>
+            <p><strong>Status.</strong> Signed image of release 2026-12-04. The commissioning test ran 8 passes on BR1 and BR2, all passed. It is not in testing release 2026-12-11: Nextcloud comes back after its fix of the cloud seed is in the archive and passes the commissioning test again. The files of 19.0-6 stay on the mirror.</p>
             <p class="refs"><a href="https://git.pop.coop/Keel-Linux/keel-nextcloud/releases/tag/19.0-6">发布版 19.0-6</a><a href="https://mirror.keellinux.org/images/debian-13-keel-nextcloud_19.0-6_amd64.tar.zst">模板 19.0-6</a><a href="https://mirror.keellinux.org/images/debian-13-keel-nextcloud_19.0-6_amd64.iso">ISO 19.0-6</a></p>
           </li>
           <li class="card" id="opencloud" data-reveal data-reveal-delay="1">
             <div class="card-top">
               <span><span class="badge badge-partial">测试</span> <span class="badge badge-live">已签名</span></span>
-              <span class="hint" style="margin:0">19.0-4</span>
+              <span class="hint" style="margin:0">19.0-7</span>
             </div>
             <h3><img class="app-logo" src="../assets/keel-mark.svg" alt="">Keel OpenCloud</h3>
             <p>File storage and sharing.</p>
             <p><strong>Stack.</strong> OpenCloud 9.1.2 and its web interface 8.2.4 on Web, from Keel packages, with no container runtime (decision 0105).</p>
             <p><strong>模式。</strong>simple。此镜像暂无云模式。</p>
-            <p><strong>Status.</strong> Signed pre-release image of release 2026-12-10. It is not in the Proxmox VE template index, and the channel pointers do not name it. The commissioning test ran 6 passes on BR1 and BR2, all passed.</p>
-            <p class="refs"><a href="https://git.pop.coop/Keel-Linux/keel-opencloud/releases/tag/19.0-4">Release 19.0-4</a><a href="https://mirror.keellinux.org/images/debian-13-keel-opencloud_19.0-4_amd64.tar.zst">Template 19.0-4</a><a href="https://mirror.keellinux.org/images/debian-13-keel-opencloud_19.0-4_amd64.iso">ISO 19.0-4</a></p>
+            <p><strong>Status.</strong> Testing release 2026-12-11, signed, on the Web layer of stable release 2026-12-08. It is not in the Proxmox VE template index. The commissioning test ran 6 passes on BR1 and BR2, all passed.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/opencloud/">Page of Keel OpenCloud</a><a href="https://git.pop.coop/Keel-Linux/keel-opencloud/releases/tag/19.0-7">Release 19.0-7</a><a href="https://mirror.keellinux.org/images/debian-13-keel-opencloud_19.0-7_amd64.tar.zst">Template 19.0-7</a><a href="https://mirror.keellinux.org/images/debian-13-keel-opencloud_19.0-7_amd64.iso">ISO 19.0-7</a></p>
           </li>
         </ul>
       </div>

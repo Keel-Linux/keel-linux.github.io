@@ -122,7 +122,7 @@
         <p class="crumbs"><a href="index.html">Inicio</a> / Appliances</p>
         <span class="eyebrow">Appliances</span>
         <h1 id="page-title">46 appliances para Proxmox VE</h1>
-        <p class="lead">The stable channel holds 12 applications, each as a signed LXC template and a signed ISO, from release 2026-12-08. The testing channel holds release 2026-12-04: Nextcloud 19.0-6, and NodeBB 19.0-11, which is now in the stable channel as 19.0-12. OpenCloud 19.0-4 is a signed pre-release image of release 2026-12-10. No channel names it. 33 more are in development. Every appliance is a mesh-native Proxmox container that can join a private cloud on day one.</p>
+        <p class="lead">The stable channel holds 12 applications, each as a signed LXC template and a signed ISO, from release 2026-12-08. The testing channel holds release 2026-12-11: the 12 layers of release 2026-12-08 and OpenCloud 19.0-7. Nextcloud is not in it until its fix of the cloud seed passes the commissioning test again. 33 more are in development. Every appliance is a mesh-native Proxmox container that can join a private cloud on day one.</p>
       </div>
     </section>
 
@@ -150,7 +150,7 @@
               <li>No se publica ninguna imagen antes de que todas sus pasadas sean verdes.</li>
               <li>Una aplicación con los modos cloud tiene 8 pasadas: 6 para la plantilla y 2 para la ISO. Su tarjeta indica el número de comprobaciones.</li>
               <li>Redis, ntfy y NodeBB no tienen modo cloud, por lo que cada una tiene 6 pasadas: 4 para la plantilla y 2 para la ISO.</li>
-              <li>Release 2026-12-08 has 90 passes of its 24 images, on 2026-12-10.</li>
+              <li>Release 2026-12-08 has 90 passes of its 24 images, on 2026-12-10. Testing release 2026-12-11 has 6 passes of the 2 images of OpenCloud 19.0-7.</li>
               <li>La página de cada aplicación contiene la tabla de puesta en servicio y las pantallas de cada pasada.</li>
             </ul>
             <p class="refs"><a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0075-commissioning-test.md">Decisión 0075, la prueba de puesta en servicio</a><a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0076-installation-mode-screens.md">Decisión 0076, las pantallas de modo de instalación</a></p>
@@ -169,7 +169,7 @@
         <div class="section-head" data-reveal>
           <span class="eyebrow">Las imágenes</span>
           <h2 id="list-title">Una tarjeta para cada appliance</h2>
-          <p class="lead">12 cards, one for each application of the stable channel, and 2 for the testing channel. Each version and link is the image that the channel holds now: release 2026-12-08 of the stable channel, release 2026-12-04 of the testing channel, and the pre-release image of OpenCloud of release 2026-12-10.</p>
+          <p class="lead">12 cards, one for each application of the stable channel, and 2 for the testing channel. Each version and link is the image that the channel holds now: release 2026-12-08 of the stable channel and release 2026-12-11 of the testing channel. The Nextcloud card names the last image of Nextcloud that passed, which no channel names now.</p>
         </div>
         <div class="callout warn">
             <strong>Aviso 2026-11-23: sin regla de cortafuegos de entrada en imágenes anteriores</strong>
@@ -342,20 +342,20 @@
             <p><strong>Pila.</strong> Nextcloud sobre LNMP: nginx, MariaDB y PHP-FPM 8.4, con Redis en cada nodo.</p>
             <p><strong>Alta disponibilidad.</strong> El par de MariaDB y la VIP de LNMP. Solo sirve el nodo que escribe (decisión 0087).</p>
             <p><strong>Modos.</strong> Simple, cloud simple y cloud advanced.</p>
-            <p><strong>Estado.</strong> Versión de pruebas 2026-12-04, firmada. La prueba de puesta en servicio ejecutó 8 pasadas en BR1 y BR2, todas superadas.</p>
+            <p><strong>Status.</strong> Signed image of release 2026-12-04. The commissioning test ran 8 passes on BR1 and BR2, all passed. It is not in testing release 2026-12-11: Nextcloud comes back after its fix of the cloud seed is in the archive and passes the commissioning test again. The files of 19.0-6 stay on the mirror.</p>
             <p class="refs"><a href="https://git.pop.coop/Keel-Linux/keel-nextcloud/releases/tag/19.0-6">Versión 19.0-6</a><a href="https://mirror.keellinux.org/images/debian-13-keel-nextcloud_19.0-6_amd64.tar.zst">Plantilla 19.0-6</a><a href="https://mirror.keellinux.org/images/debian-13-keel-nextcloud_19.0-6_amd64.iso">ISO 19.0-6</a></p>
           </li>
           <li class="card" id="opencloud" data-reveal data-reveal-delay="1">
             <div class="card-top">
               <span><span class="badge badge-partial">Pruebas</span> <span class="badge badge-live">Firmada</span></span>
-              <span class="hint" style="margin:0">19.0-4</span>
+              <span class="hint" style="margin:0">19.0-7</span>
             </div>
             <h3><img class="app-logo" src="../assets/keel-mark.svg" alt="">Keel OpenCloud</h3>
             <p>File storage and sharing.</p>
             <p><strong>Stack.</strong> OpenCloud 9.1.2 and its web interface 8.2.4 on Web, from Keel packages, with no container runtime (decision 0105).</p>
             <p><strong>Modos.</strong> Simple. Esta imagen aún no tiene modo cloud.</p>
-            <p><strong>Status.</strong> Signed pre-release image of release 2026-12-10. It is not in the Proxmox VE template index, and the channel pointers do not name it. The commissioning test ran 6 passes on BR1 and BR2, all passed.</p>
-            <p class="refs"><a href="https://git.pop.coop/Keel-Linux/keel-opencloud/releases/tag/19.0-4">Release 19.0-4</a><a href="https://mirror.keellinux.org/images/debian-13-keel-opencloud_19.0-4_amd64.tar.zst">Template 19.0-4</a><a href="https://mirror.keellinux.org/images/debian-13-keel-opencloud_19.0-4_amd64.iso">ISO 19.0-4</a></p>
+            <p><strong>Status.</strong> Testing release 2026-12-11, signed, on the Web layer of stable release 2026-12-08. It is not in the Proxmox VE template index. The commissioning test ran 6 passes on BR1 and BR2, all passed.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/opencloud/">Page of Keel OpenCloud</a><a href="https://git.pop.coop/Keel-Linux/keel-opencloud/releases/tag/19.0-7">Release 19.0-7</a><a href="https://mirror.keellinux.org/images/debian-13-keel-opencloud_19.0-7_amd64.tar.zst">Template 19.0-7</a><a href="https://mirror.keellinux.org/images/debian-13-keel-opencloud_19.0-7_amd64.iso">ISO 19.0-7</a></p>
           </li>
         </ul>
       </div>
