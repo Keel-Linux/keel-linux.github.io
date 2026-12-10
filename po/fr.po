@@ -114,7 +114,7 @@ msgid "46 appliances for Proxmox VE"
 msgstr "46 appliances pour Proxmox VE"
 
 #: appliances.html:98
-msgid "The stable channel holds 12 applications, each as a signed LXC template and a signed ISO, from release 2026-12-08. The testing channel holds 2 more: Nextcloud, from release 2026-12-04, and OpenCloud, a signed pre-release image of release 2026-12-10. 33 more are in development. Every appliance is a mesh-native Proxmox container that can join a private cloud on day one."
+msgid "The stable channel holds 12 applications, each as a signed LXC template and a signed ISO, from release 2026-12-08. The testing channel holds release 2026-12-04: Nextcloud 19.0-6, and NodeBB 19.0-11, which is now in the stable channel as 19.0-12. OpenCloud 19.0-4 is a signed pre-release image of release 2026-12-10. No channel names it. 33 more are in development. Every appliance is a mesh-native Proxmox container that can join a private cloud on day one."
 msgstr ""
 
 #: appliances.html:105
@@ -254,7 +254,7 @@ msgid "<strong>Modes.</strong> Simple, cloud simple and cloud advanced. In cloud
 msgstr "<strong>Modes.</strong> Simple, cloud simple et cloud advanced. En cloud simple, vous promouvez la réplique à la main. En cloud advanced, la réplique prend le relais d'elle-même."
 
 #: appliances.html:161
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 271 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 397 checks, all passed."
 msgstr ""
 
 #: appliances.html:162
@@ -286,7 +286,7 @@ msgid "<strong>Stack.</strong> nginx, the Coraza WAF and Anubis, on Core."
 msgstr "<strong>Pile.</strong> nginx, le WAF Coraza et Anubis, sur Core."
 
 #: appliances.html:173
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 334 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 480 checks, all passed."
 msgstr ""
 
 #: appliances.html:174
@@ -310,7 +310,7 @@ msgid "<strong>High availability.</strong> A MariaDB pair with semi-synchronous 
 msgstr "<strong>Haute disponibilité.</strong> Une paire MariaDB avec réplication semi-synchrone et une VIP. Cloud advanced ajoute un etcd de 3 membres."
 
 #: appliances.html:186
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 414 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 588 checks, all passed."
 msgstr ""
 
 #: appliances.html:187
@@ -346,7 +346,7 @@ msgid "<strong>High availability.</strong> A PostgreSQL pair with a read-only st
 msgstr "<strong>Haute disponibilité.</strong> Une paire PostgreSQL avec un serveur de secours en lecture seule et une VIP. Cloud advanced ajoute un etcd de 3 membres."
 
 #: appliances.html:199
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 354 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 508 checks, all passed."
 msgstr ""
 
 #: appliances.html:200
@@ -382,7 +382,7 @@ msgid "<strong>High availability.</strong> A primary and a read-only standby, sy
 msgstr "<strong>Haute disponibilité.</strong> Un primaire et un serveur de secours en lecture seule, une validation synchrone et une VIP. Cloud advanced ajoute un etcd de 3 membres."
 
 #: appliances.html:212
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 291 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 421 checks, all passed."
 msgstr ""
 
 #: appliances.html:213
@@ -406,7 +406,7 @@ msgid "<strong>High availability.</strong> The MariaDB pair and the VIP of LNMP.
 msgstr "<strong>Haute disponibilité.</strong> La paire MariaDB et la VIP de LNMP."
 
 #: appliances.html:225
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 446 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 632 checks, all passed."
 msgstr ""
 
 #: appliances.html:226
@@ -438,7 +438,7 @@ msgid "<strong>Stack.</strong> WordPress 7.1.4 on LNMP: nginx, MariaDB and PHP-F
 msgstr "<strong>Pile.</strong> WordPress 7.1.4 sur LNMP : nginx, MariaDB et PHP-FPM 8.4."
 
 #: appliances.html:238
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 372 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 530 checks, all passed."
 msgstr ""
 
 #: appliances.html:239
@@ -474,7 +474,7 @@ msgid "<strong>High availability.</strong> The PostgreSQL pair and the VIP of LN
 msgstr "<strong>Haute disponibilité.</strong> La paire PostgreSQL et la VIP de LNPP."
 
 #: appliances.html:251
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 419 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 593 checks, all passed."
 msgstr ""
 
 #: appliances.html:252
@@ -510,7 +510,7 @@ msgid "<strong>High availability.</strong> A primary and a read-only replica, se
 msgstr "<strong>Haute disponibilité.</strong> Un primaire et une réplique en lecture seule, une réplication semi-synchrone et une VIP. Cloud advanced ajoute un etcd de 3 membres."
 
 #: appliances.html:264
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 345 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 487 checks, all passed."
 msgstr ""
 
 #: appliances.html:265

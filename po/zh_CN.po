@@ -114,7 +114,7 @@ msgid "46 appliances for Proxmox VE"
 msgstr "面向 Proxmox VE 的 46 个应用设备"
 
 #: appliances.html:98
-msgid "The stable channel holds 12 applications, each as a signed LXC template and a signed ISO, from release 2026-12-08. The testing channel holds 2 more: Nextcloud, from release 2026-12-04, and OpenCloud, a signed pre-release image of release 2026-12-10. 33 more are in development. Every appliance is a mesh-native Proxmox container that can join a private cloud on day one."
+msgid "The stable channel holds 12 applications, each as a signed LXC template and a signed ISO, from release 2026-12-08. The testing channel holds release 2026-12-04: Nextcloud 19.0-6, and NodeBB 19.0-11, which is now in the stable channel as 19.0-12. OpenCloud 19.0-4 is a signed pre-release image of release 2026-12-10. No channel names it. 33 more are in development. Every appliance is a mesh-native Proxmox container that can join a private cloud on day one."
 msgstr ""
 
 #: appliances.html:105
@@ -254,7 +254,7 @@ msgid "<strong>Modes.</strong> Simple, cloud simple and cloud advanced. In cloud
 msgstr "<strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。"
 
 #: appliances.html:161
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 271 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 397 checks, all passed."
 msgstr ""
 
 #: appliances.html:162
@@ -286,7 +286,7 @@ msgid "<strong>Stack.</strong> nginx, the Coraza WAF and Anubis, on Core."
 msgstr "<strong>组件。</strong>nginx、Coraza WAF 和 Anubis，基于 Core。"
 
 #: appliances.html:173
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 334 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 480 checks, all passed."
 msgstr ""
 
 #: appliances.html:174
@@ -310,7 +310,7 @@ msgid "<strong>High availability.</strong> A MariaDB pair with semi-synchronous 
 msgstr "<strong>高可用。</strong>一个 MariaDB 主备对，使用半同步复制和一个 VIP。cloud advanced 另加一个 3 成员的 etcd。"
 
 #: appliances.html:186
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 414 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 588 checks, all passed."
 msgstr ""
 
 #: appliances.html:187
@@ -346,7 +346,7 @@ msgid "<strong>High availability.</strong> A PostgreSQL pair with a read-only st
 msgstr "<strong>高可用。</strong>一个 PostgreSQL 主备对，带一个只读备用节点和一个 VIP。cloud advanced 另加一个 3 成员的 etcd。"
 
 #: appliances.html:199
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 354 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 508 checks, all passed."
 msgstr ""
 
 #: appliances.html:200
@@ -382,7 +382,7 @@ msgid "<strong>High availability.</strong> A primary and a read-only standby, sy
 msgstr "<strong>高可用。</strong>一个主节点和一个只读备用节点，同步提交和一个 VIP。cloud advanced 另加一个 3 成员的 etcd。"
 
 #: appliances.html:212
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 291 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 421 checks, all passed."
 msgstr ""
 
 #: appliances.html:213
@@ -406,7 +406,7 @@ msgid "<strong>High availability.</strong> The MariaDB pair and the VIP of LNMP.
 msgstr "<strong>高可用。</strong>LNMP 的 MariaDB 主备对和 VIP。"
 
 #: appliances.html:225
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 446 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 632 checks, all passed."
 msgstr ""
 
 #: appliances.html:226
@@ -438,7 +438,7 @@ msgid "<strong>Stack.</strong> WordPress 7.1.4 on LNMP: nginx, MariaDB and PHP-F
 msgstr "<strong>组件。</strong>WordPress 7.1.4，基于 LNMP：nginx、MariaDB 和 PHP-FPM 8.4。"
 
 #: appliances.html:238
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 372 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 530 checks, all passed."
 msgstr ""
 
 #: appliances.html:239
@@ -474,7 +474,7 @@ msgid "<strong>High availability.</strong> The PostgreSQL pair and the VIP of LN
 msgstr "<strong>高可用。</strong>LNPP 的 PostgreSQL 主备对和 VIP。"
 
 #: appliances.html:251
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 419 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 593 checks, all passed."
 msgstr ""
 
 #: appliances.html:252
@@ -510,7 +510,7 @@ msgid "<strong>High availability.</strong> A primary and a read-only replica, se
 msgstr "<strong>高可用。</strong>一个主节点和一个只读副本，半同步复制和一个 VIP。cloud advanced 另加一个 3 成员的 etcd。"
 
 #: appliances.html:264
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 345 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 487 checks, all passed."
 msgstr ""
 
 #: appliances.html:265
