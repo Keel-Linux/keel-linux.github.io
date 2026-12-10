@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Appliances, Keel Linux</title>
-  <meta name="description" content="Appliances Keel Linux pour Proxmox VE : 11 applications dans le canal stable signé, 2 dans le canal testing et 33 autres en développement. Nativement en maillage, répliquées entre sites, mises à jour avec apt.">
+  <meta name="description" content="Keel Linux appliances for Proxmox VE: 12 applications in the signed stable channel, 2 in the testing channel and 33 more in development. Mesh-native, replicated across sites, upgraded with apt.">
   <link rel="canonical" href="https://keellinux.org/fr/appliances.html">
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://keellinux.org/appliances.html">
@@ -25,13 +25,13 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Keel Linux">
   <meta property="og:url" content="https://keellinux.org/fr/appliances.html">
-  <meta property="og:title" content="Keel Linux : 46 appliances pour Proxmox VE">
-  <meta property="og:description" content="11 applications dans le canal stable signé, 2 dans le canal testing, 33 autres en développement. Nativement en maillage, répliquées entre sites, mises à jour avec apt.">
+  <meta property="og:title" content="Keel Linux: 47 appliances for Proxmox VE">
+  <meta property="og:description" content="12 applications in the signed stable channel, 2 in the testing channel, 33 more in development. Mesh-native, replicated across sites, upgraded with apt.">
   <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
   <meta property="og:image:alt" content="Le logo de Keel Linux">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Keel Linux : 46 appliances pour Proxmox VE">
-  <meta name="twitter:description" content="11 applications dans le canal stable signé, 2 dans le canal testing, 33 autres en développement. Nativement en maillage, répliquées entre sites, mises à jour avec apt.">
+  <meta name="twitter:title" content="Keel Linux: 47 appliances for Proxmox VE">
+  <meta name="twitter:description" content="12 applications in the signed stable channel, 2 in the testing channel, 33 more in development. Mesh-native, replicated across sites, upgraded with apt.">
   <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
   <link rel="stylesheet" href="../style.css?v=2026120401">
   <style>
@@ -122,7 +122,7 @@
         <p class="crumbs"><a href="index.html">Accueil</a> / Appliances</p>
         <span class="eyebrow">Appliances</span>
         <h1 id="page-title">46 appliances pour Proxmox VE</h1>
-        <p class="lead">Le canal stable contient 11 applications, chacune sous forme de modèle LXC signé et d'ISO signée, issues de la publication 2026-12-03. Le canal testing en contient 2 de plus, Nextcloud et NodeBB, issues de la publication 2026-12-04. 33 autres sont en développement. Chaque appliance est un conteneur Proxmox nativement en maillage, qui peut rejoindre un cloud privé dès le premier jour.</p>
+        <p class="lead">The stable channel holds 12 applications, each as a signed LXC template and a signed ISO, from release 2026-12-08. The testing channel holds 2 more: Nextcloud, from release 2026-12-04, and OpenCloud, a signed pre-release image of release 2026-12-10. 33 more are in development. Every appliance is a mesh-native Proxmox container that can join a private cloud on day one.</p>
       </div>
     </section>
 
@@ -150,7 +150,7 @@
               <li>Aucune image n'est publiée avant que toutes ses passes soient vertes.</li>
               <li>Une application avec les modes cloud a 8 passes : 6 pour le modèle et 2 pour l'ISO. Sa carte donne le nombre de vérifications.</li>
               <li>Redis, ntfy et NodeBB n'ont pas de mode cloud, donc chacun a 6 passes : 4 pour le modèle et 2 pour l'ISO.</li>
-              <li>La publication 2026-12-03 compte 90 passes pour 12 nouvelles images, et Core 19.0-16 a les 8 passes du 2026-11-27 avec les mêmes octets.</li>
+              <li>Release 2026-12-08 has 90 passes of its 24 images, on 2026-12-10.</li>
               <li>La page de chaque application contient le tableau de mise en service et les écrans de chaque passe.</li>
             </ul>
             <p class="refs"><a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0075-commissioning-test.md">Décision 0075, le test de mise en service</a><a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0076-installation-mode-screens.md">Décision 0076, les écrans des modes d'installation</a></p>
@@ -169,154 +169,166 @@
         <div class="section-head" data-reveal>
           <span class="eyebrow">Les images</span>
           <h2 id="list-title">Une carte par appliance</h2>
-          <p class="lead">11 cartes, une pour chaque application du canal stable, et 2 pour le canal testing. Chaque version et chaque lien correspondent à l'image que le canal contient maintenant : la publication 2026-12-03 du canal stable et la publication 2026-12-04 du canal testing.</p>
+          <p class="lead">12 cards, one for each application of the stable channel, and 2 for the testing channel. Each version and link is the image that the channel holds now: release 2026-12-08 of the stable channel, release 2026-12-04 of the testing channel, and the pre-release image of OpenCloud of release 2026-12-10.</p>
         </div>
         <div class="callout warn">
             <strong>Avis 2026-11-23 : aucune règle de pare-feu entrant dans les images antérieures</strong>
-            <p>Les images antérieures à la publication 2026-12-03 ne chargent aucun filtre de paquets entrants au démarrage. L'<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/advisories/2026-11-23-no-inbound-firewall.md">avis</a> liste les versions concernées et donne une solution provisoire testée avec le pare-feu de Proxmox VE. Les images de la publication 2026-12-03 chargent le pare-feu de <code>keel</code> (décision 0097) à la fin du premier démarrage : le trafic entrant est rejeté, sauf sur les ports déclarés. Jusque-là, la barrière du premier démarrage protège les ports web et Webmin.</p>
+            <p>The images before release 2026-12-03 load no inbound packet filter at boot. The <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/advisories/2026-11-23-no-inbound-firewall.md">advisory</a> lists the affected versions and gives a tested stopgap with the Proxmox VE firewall. The images of release 2026-12-03 and later load the firewall of <code>keel</code> (decision 0097) when the first boot is complete: inbound traffic is dropped, except the declared ports. Until then, the first boot fence covers the web ports and Webmin.</p>
         </div>
         <ul class="grid grid-3">
           <li class="card" id="core" data-reveal>
             <div class="card-top">
               <span><span class="badge badge-live">Stable</span> <span class="badge badge-live">Signée</span></span>
-              <span class="hint" style="margin:0">19.0-16</span>
+              <span class="hint" style="margin:0">19.0-17</span>
             </div>
             <h3><img class="app-logo" src="../assets/keel-mark.svg" alt="">Keel Core</h3>
             <p>La base de chaque appliance Keel.</p>
             <p><strong>Pile.</strong> Debian 13, WireGuard, etcd, CrowdSec et les outils du premier démarrage.</p>
             <p><strong>Modes.</strong> Simple, cloud simple et cloud advanced. En cloud simple, vous promouvez la réplique à la main. En cloud advanced, la réplique prend le relais d'elle-même.</p>
-            <p><strong>État.</strong> Publication stable 2026-12-03, signée. Le test de mise en service a exécuté 8 passes sur BR1 et BR2 les 2026-11-27 et 2026-11-28, avec les mêmes octets : 397 vérifications, toutes réussies.</p>
-            <p class="refs"><a href="https://keellinux.org/apps/core/">Page de Keel Core</a><a href="https://git.pop.coop/Keel-Linux/keel-core/releases/tag/19.0-16">Version 19.0-16</a><a href="https://mirror.keellinux.org/images/debian-13-keel-core_19.0-16_amd64.tar.zst">Modèle 19.0-16</a><a href="https://mirror.keellinux.org/images/debian-13-keel-core_19.0-16_amd64.iso">ISO 19.0-16</a></p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 271 checks, all passed.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/core/">Page de Keel Core</a><a href="https://git.pop.coop/Keel-Linux/keel-core/releases/tag/19.0-17">Release 19.0-17</a><a href="https://mirror.keellinux.org/images/debian-13-keel-core_19.0-17_amd64.tar.zst">Template 19.0-17</a><a href="https://mirror.keellinux.org/images/debian-13-keel-core_19.0-17_amd64.iso">ISO 19.0-17</a></p>
           </li>
           <li class="card" id="web" data-reveal data-reveal-delay="1">
             <div class="card-top">
               <span><span class="badge badge-live">Stable</span> <span class="badge badge-live">Signée</span></span>
-              <span class="hint" style="margin:0">19.0-16</span>
+              <span class="hint" style="margin:0">19.0-17</span>
             </div>
             <h3><img class="app-logo" src="../assets/logos/nginx.svg" alt="">Keel Web</h3>
             <p>La couche web sous les appliances web.</p>
             <p><strong>Pile.</strong> nginx, le WAF Coraza et Anubis, sur Core.</p>
             <p><strong>Modes.</strong> Simple, cloud simple et cloud advanced. En cloud simple, vous promouvez la réplique à la main. En cloud advanced, la réplique prend le relais d'elle-même.</p>
-            <p><strong>État.</strong> Publication stable 2026-12-03, signée. Le test de mise en service a exécuté 8 passes sur BR1 et BR2 : 480 vérifications, toutes réussies.</p>
-            <p class="refs"><a href="https://keellinux.org/apps/web/">Page de Keel Web</a><a href="https://git.pop.coop/Keel-Linux/keel-web/releases/tag/19.0-16">Version 19.0-16</a><a href="https://mirror.keellinux.org/images/debian-13-keel-web_19.0-16_amd64.tar.zst">Modèle 19.0-16</a><a href="https://mirror.keellinux.org/images/debian-13-keel-web_19.0-16_amd64.iso">ISO 19.0-16</a></p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 334 checks, all passed.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/web/">Page de Keel Web</a><a href="https://git.pop.coop/Keel-Linux/keel-web/releases/tag/19.0-17">Release 19.0-17</a><a href="https://mirror.keellinux.org/images/debian-13-keel-web_19.0-17_amd64.tar.zst">Template 19.0-17</a><a href="https://mirror.keellinux.org/images/debian-13-keel-web_19.0-17_amd64.iso">ISO 19.0-17</a></p>
           </li>
           <li class="card" id="lnmp" data-reveal data-reveal-delay="2">
             <div class="card-top">
               <span><span class="badge badge-live">Stable</span> <span class="badge badge-live">Signée</span></span>
-              <span class="hint" style="margin:0">19.0-9</span>
+              <span class="hint" style="margin:0">19.0-10</span>
             </div>
             <h3><img class="app-logo" src="../assets/logos/mariadb.svg" alt="">Keel LNMP</h3>
             <p>La pile de base pour les applications PHP.</p>
             <p><strong>Pile.</strong> nginx, MariaDB 11.8 et PHP-FPM 8.4, sur Web.</p>
             <p><strong>Haute disponibilité.</strong> Une paire MariaDB avec réplication semi-synchrone et une VIP. Cloud advanced ajoute un etcd de 3 membres.</p>
             <p><strong>Modes.</strong> Simple, cloud simple et cloud advanced. En cloud simple, vous promouvez la réplique à la main. En cloud advanced, la réplique prend le relais d'elle-même.</p>
-            <p><strong>État.</strong> Publication stable 2026-12-03, signée. Le test de mise en service a exécuté 8 passes sur BR1 et BR2 : 588 vérifications, toutes réussies.</p>
-            <p class="refs"><a href="https://keellinux.org/apps/lnmp/">Page de Keel LNMP</a><a href="https://git.pop.coop/Keel-Linux/keel-lnmp/releases/tag/19.0-9">Version 19.0-9</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnmp_19.0-9_amd64.tar.zst">Modèle 19.0-9</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnmp_19.0-9_amd64.iso">ISO 19.0-9</a></p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 414 checks, all passed.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/lnmp/">Page de Keel LNMP</a><a href="https://git.pop.coop/Keel-Linux/keel-lnmp/releases/tag/19.0-10">Version 19.0-10</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnmp_19.0-10_amd64.tar.zst">Modèle 19.0-10</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnmp_19.0-10_amd64.iso">ISO 19.0-10</a></p>
           </li>
           <li class="card" id="lnpp" data-reveal>
             <div class="card-top">
               <span><span class="badge badge-live">Stable</span> <span class="badge badge-live">Signée</span></span>
-              <span class="hint" style="margin:0">19.0-12</span>
+              <span class="hint" style="margin:0">19.0-13</span>
             </div>
             <h3><img class="app-logo" src="../assets/logos/postgresql.svg" alt="">Keel LNPP</h3>
             <p>La pile de base pour les applications Python.</p>
             <p><strong>Pile.</strong> nginx, PostgreSQL 17 et Python 3 avec gunicorn, sur Web.</p>
             <p><strong>Haute disponibilité.</strong> Une paire PostgreSQL avec un serveur de secours en lecture seule et une VIP. Cloud advanced ajoute un etcd de 3 membres.</p>
             <p><strong>Modes.</strong> Simple, cloud simple et cloud advanced. En cloud simple, vous promouvez la réplique à la main. En cloud advanced, la réplique prend le relais d'elle-même.</p>
-            <p><strong>État.</strong> Publication stable 2026-12-03, signée. Le test de mise en service a exécuté 8 passes sur BR1 et BR2 : 508 vérifications, toutes réussies.</p>
-            <p class="refs"><a href="https://keellinux.org/apps/lnpp/">Page de Keel LNPP</a><a href="https://git.pop.coop/Keel-Linux/keel-lnpp/releases/tag/19.0-12">Version 19.0-12</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnpp_19.0-12_amd64.tar.zst">Modèle 19.0-12</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnpp_19.0-12_amd64.iso">ISO 19.0-12</a></p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 354 checks, all passed.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/lnpp/">Page de Keel LNPP</a><a href="https://git.pop.coop/Keel-Linux/keel-lnpp/releases/tag/19.0-13">Release 19.0-13</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnpp_19.0-13_amd64.tar.zst">Template 19.0-13</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnpp_19.0-13_amd64.iso">ISO 19.0-13</a></p>
           </li>
           <li class="card" id="postgresql" data-reveal data-reveal-delay="1">
             <div class="card-top">
               <span><span class="badge badge-live">Stable</span> <span class="badge badge-live">Signée</span></span>
-              <span class="hint" style="margin:0">19.0-12</span>
+              <span class="hint" style="margin:0">19.0-13</span>
             </div>
             <h3><img class="app-logo" src="../assets/logos/postgresql.svg" alt="">Keel PostgreSQL</h3>
             <p>PostgreSQL sous forme d'appliance indépendante.</p>
             <p><strong>Pile.</strong> PostgreSQL 17 sur Core.</p>
             <p><strong>Haute disponibilité.</strong> Un primaire et un serveur de secours en lecture seule, une validation synchrone et une VIP. Cloud advanced ajoute un etcd de 3 membres.</p>
             <p><strong>Modes.</strong> Simple, cloud simple et cloud advanced. En cloud simple, vous promouvez la réplique à la main. En cloud advanced, la réplique prend le relais d'elle-même.</p>
-            <p><strong>État.</strong> Publication stable 2026-12-03, signée. Le test de mise en service a exécuté 8 passes sur BR1 et BR2 : 421 vérifications, toutes réussies.</p>
-            <p class="refs"><a href="https://keellinux.org/apps/postgresql/">Page de Keel PostgreSQL</a><a href="https://git.pop.coop/Keel-Linux/keel-postgresql/releases/tag/19.0-12">Version 19.0-12</a><a href="https://mirror.keellinux.org/images/debian-13-keel-postgresql_19.0-12_amd64.tar.zst">Modèle 19.0-12</a><a href="https://mirror.keellinux.org/images/debian-13-keel-postgresql_19.0-12_amd64.iso">ISO 19.0-12</a></p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 291 checks, all passed.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/postgresql/">Page de Keel PostgreSQL</a><a href="https://git.pop.coop/Keel-Linux/keel-postgresql/releases/tag/19.0-13">Release 19.0-13</a><a href="https://mirror.keellinux.org/images/debian-13-keel-postgresql_19.0-13_amd64.tar.zst">Template 19.0-13</a><a href="https://mirror.keellinux.org/images/debian-13-keel-postgresql_19.0-13_amd64.iso">ISO 19.0-13</a></p>
           </li>
           <li class="card" id="laravel" data-reveal data-reveal-delay="2">
             <div class="card-top">
               <span><span class="badge badge-live">Stable</span> <span class="badge badge-live">Signée</span></span>
-              <span class="hint" style="margin:0">19.0-10</span>
+              <span class="hint" style="margin:0">19.0-11</span>
             </div>
             <h3><img class="app-logo" src="../assets/logos/laravel.svg" alt="">Keel Laravel</h3>
             <p>Une base pour les applications Laravel.</p>
             <p><strong>Pile.</strong> Laravel 12 sur LNMP : nginx, MariaDB et PHP-FPM 8.4, avec Composer, Node.js et npm.</p>
             <p><strong>Haute disponibilité.</strong> La paire MariaDB et la VIP de LNMP.</p>
             <p><strong>Modes.</strong> Simple, cloud simple et cloud advanced. En cloud simple, vous promouvez la réplique à la main. En cloud advanced, la réplique prend le relais d'elle-même.</p>
-            <p><strong>État.</strong> Publication stable 2026-12-03, signée. Le test de mise en service a exécuté 8 passes sur BR1 et BR2 : 632 vérifications, toutes réussies.</p>
-            <p class="refs"><a href="https://keellinux.org/apps/laravel/">Page de Keel Laravel</a><a href="https://git.pop.coop/Keel-Linux/keel-laravel/releases/tag/19.0-10">Version 19.0-10</a><a href="https://mirror.keellinux.org/images/debian-13-keel-laravel_19.0-10_amd64.tar.zst">Modèle 19.0-10</a><a href="https://mirror.keellinux.org/images/debian-13-keel-laravel_19.0-10_amd64.iso">ISO 19.0-10</a></p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 446 checks, all passed.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/laravel/">Page de Keel Laravel</a><a href="https://git.pop.coop/Keel-Linux/keel-laravel/releases/tag/19.0-11">Version 19.0-11</a><a href="https://mirror.keellinux.org/images/debian-13-keel-laravel_19.0-11_amd64.tar.zst">Modèle 19.0-11</a><a href="https://mirror.keellinux.org/images/debian-13-keel-laravel_19.0-11_amd64.iso">ISO 19.0-11</a></p>
           </li>
           <li class="card" id="wordpress" data-reveal>
             <div class="card-top">
               <span><span class="badge badge-live">Stable</span> <span class="badge badge-live">Signée</span></span>
-              <span class="hint" style="margin:0">19.0-24</span>
+              <span class="hint" style="margin:0">19.0-26</span>
             </div>
             <h3><img class="app-logo" src="../assets/logos/wordpress.svg" alt="">Keel WordPress</h3>
             <p>Un site WordPress sur une paire de bases de données.</p>
             <p><strong>Pile.</strong> WordPress 7.1.4 sur LNMP : nginx, MariaDB et PHP-FPM 8.4.</p>
             <p><strong>Haute disponibilité.</strong> La paire MariaDB et la VIP de LNMP.</p>
             <p><strong>Modes.</strong> Simple, cloud simple et cloud advanced. En cloud simple, vous promouvez la réplique à la main. En cloud advanced, la réplique prend le relais d'elle-même.</p>
-            <p><strong>État.</strong> Publication stable 2026-12-03, signée. Le test de mise en service a exécuté 8 passes sur BR1 et BR2 : 530 vérifications, toutes réussies.</p>
-            <p class="refs"><a href="https://keellinux.org/apps/wordpress/">Page de Keel WordPress</a><a href="https://git.pop.coop/Keel-Linux/keel-wordpress/releases/tag/19.0-24">Version 19.0-24</a><a href="https://mirror.keellinux.org/images/debian-13-keel-wordpress_19.0-24_amd64.tar.zst">Modèle 19.0-24</a><a href="https://mirror.keellinux.org/images/debian-13-keel-wordpress_19.0-24_amd64.iso">ISO 19.0-24</a></p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 372 checks, all passed.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/wordpress/">Page de Keel WordPress</a><a href="https://git.pop.coop/Keel-Linux/keel-wordpress/releases/tag/19.0-26">Release 19.0-26</a><a href="https://mirror.keellinux.org/images/debian-13-keel-wordpress_19.0-26_amd64.tar.zst">Template 19.0-26</a><a href="https://mirror.keellinux.org/images/debian-13-keel-wordpress_19.0-26_amd64.iso">ISO 19.0-26</a></p>
           </li>
           <li class="card" id="odoo" data-reveal data-reveal-delay="1">
             <div class="card-top">
               <span><span class="badge badge-live">Stable</span> <span class="badge badge-live">Signée</span></span>
-              <span class="hint" style="margin:0">19.0-21</span>
+              <span class="hint" style="margin:0">19.0-22</span>
             </div>
             <h3><img class="app-logo" src="../assets/logos/odoo.svg" alt="">Keel Odoo</h3>
             <p>Odoo sur une paire de bases de données.</p>
             <p><strong>Pile.</strong> Odoo 18.0 Community sur LNPP : nginx et PostgreSQL 17.</p>
             <p><strong>Haute disponibilité.</strong> La paire PostgreSQL et la VIP de LNPP.</p>
             <p><strong>Modes.</strong> Simple, cloud simple et cloud advanced. En cloud simple, vous promouvez la réplique à la main. En cloud advanced, la réplique prend le relais d'elle-même.</p>
-            <p><strong>État.</strong> Publication stable 2026-12-03, signée. Le test de mise en service a exécuté 8 passes sur BR1 et BR2 : 593 vérifications, toutes réussies.</p>
-            <p class="refs"><a href="https://keellinux.org/apps/odoo/">Page de Keel Odoo</a><a href="https://git.pop.coop/Keel-Linux/keel-odoo/releases/tag/19.0-21">Version 19.0-21</a><a href="https://mirror.keellinux.org/images/debian-13-keel-odoo_19.0-21_amd64.tar.zst">Modèle 19.0-21</a><a href="https://mirror.keellinux.org/images/debian-13-keel-odoo_19.0-21_amd64.iso">ISO 19.0-21</a></p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 419 checks, all passed.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/odoo/">Page de Keel Odoo</a><a href="https://git.pop.coop/Keel-Linux/keel-odoo/releases/tag/19.0-22">Release 19.0-22</a><a href="https://mirror.keellinux.org/images/debian-13-keel-odoo_19.0-22_amd64.tar.zst">Template 19.0-22</a><a href="https://mirror.keellinux.org/images/debian-13-keel-odoo_19.0-22_amd64.iso">ISO 19.0-22</a></p>
           </li>
           <li class="card" id="mariadb" data-reveal data-reveal-delay="2">
             <div class="card-top">
               <span><span class="badge badge-live">Stable</span> <span class="badge badge-live">Signée</span></span>
-              <span class="hint" style="margin:0">19.0-14</span>
+              <span class="hint" style="margin:0">19.0-15</span>
             </div>
             <h3><img class="app-logo" src="../assets/logos/mariadb.svg" alt="">Keel MariaDB</h3>
             <p>MariaDB sous forme d'appliance indépendante.</p>
             <p><strong>Pile.</strong> MariaDB 11.8 sur Core.</p>
             <p><strong>Haute disponibilité.</strong> Un primaire et une réplique en lecture seule, une réplication semi-synchrone et une VIP. Cloud advanced ajoute un etcd de 3 membres.</p>
             <p><strong>Modes.</strong> Simple, cloud simple et cloud advanced. En cloud simple, vous promouvez la réplique à la main. En cloud advanced, la réplique prend le relais d'elle-même.</p>
-            <p><strong>État.</strong> Publication stable 2026-12-03, signée. Le test de mise en service a exécuté 8 passes sur BR1 et BR2 : 487 vérifications, toutes réussies.</p>
-            <p class="refs"><a href="https://keellinux.org/apps/mariadb/">Page de Keel MariaDB</a><a href="https://git.pop.coop/Keel-Linux/keel-mariadb/releases/tag/19.0-14">Version 19.0-14</a><a href="https://mirror.keellinux.org/images/debian-13-keel-mariadb_19.0-14_amd64.tar.zst">Modèle 19.0-14</a><a href="https://mirror.keellinux.org/images/debian-13-keel-mariadb_19.0-14_amd64.iso">ISO 19.0-14</a></p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 345 checks, all passed.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/mariadb/">Page de Keel MariaDB</a><a href="https://git.pop.coop/Keel-Linux/keel-mariadb/releases/tag/19.0-15">Version 19.0-15</a><a href="https://mirror.keellinux.org/images/debian-13-keel-mariadb_19.0-15_amd64.tar.zst">Modèle 19.0-15</a><a href="https://mirror.keellinux.org/images/debian-13-keel-mariadb_19.0-15_amd64.iso">ISO 19.0-15</a></p>
           </li>
           <li class="card" id="redis" data-reveal>
             <div class="card-top">
               <span><span class="badge badge-live">Stable</span> <span class="badge badge-live">Signée</span></span>
-              <span class="hint" style="margin:0">19.0-15</span>
+              <span class="hint" style="margin:0">19.0-16</span>
             </div>
             <h3><img class="app-logo" src="../assets/logos/redis.svg" alt="">Keel Redis</h3>
             <p>Redis pour les sessions, les files d'attente et les caches.</p>
             <p><strong>Pile.</strong> Redis 8.0 sur Core.</p>
             <p><strong>Modes.</strong> Simple. Cette image n'a pas de mode cloud.</p>
-            <p><strong>État.</strong> Publication stable 2026-12-03, signée. Le test de mise en service a exécuté 6 passes sur BR1 et BR2 : 176 vérifications, toutes réussies.</p>
-            <p class="refs"><a href="https://keellinux.org/apps/redis/">Page de Keel Redis</a><a href="https://git.pop.coop/Keel-Linux/keel-redis/releases/tag/19.0-15">Version 19.0-15</a><a href="https://mirror.keellinux.org/images/debian-13-keel-redis_19.0-15_amd64.tar.zst">Modèle 19.0-15</a><a href="https://mirror.keellinux.org/images/debian-13-keel-redis_19.0-15_amd64.iso">ISO 19.0-15</a></p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 6 passes on BR1 and BR2: 176 checks, all passed.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/redis/">Page de Keel Redis</a><a href="https://git.pop.coop/Keel-Linux/keel-redis/releases/tag/19.0-16">Version 19.0-16</a><a href="https://mirror.keellinux.org/images/debian-13-keel-redis_19.0-16_amd64.tar.zst">Modèle 19.0-16</a><a href="https://mirror.keellinux.org/images/debian-13-keel-redis_19.0-16_amd64.iso">ISO 19.0-16</a></p>
           </li>
           <li class="card" id="ntfy" data-reveal data-reveal-delay="1">
             <div class="card-top">
               <span><span class="badge badge-live">Stable</span> <span class="badge badge-live">Signée</span></span>
-              <span class="hint" style="margin:0">19.0-9</span>
+              <span class="hint" style="margin:0">19.0-10</span>
             </div>
             <h3><img class="app-logo" src="../assets/keel-mark.svg" alt="">Keel ntfy</h3>
             <p>Le serveur d'alertes d'un site : il envoie un message sur un téléphone.</p>
             <p><strong>Pile.</strong> ntfy 2.11 sur Web.</p>
             <p><strong>Modes.</strong> Simple. Cette image n'a pas de mode cloud.</p>
-            <p><strong>État.</strong> Publication stable 2026-12-03, signée. Le test de mise en service a exécuté 6 passes sur BR1 et BR2 : 246 vérifications, toutes réussies.</p>
-            <p class="refs"><a href="https://keellinux.org/apps/ntfy/">Page de Keel ntfy</a><a href="https://git.pop.coop/Keel-Linux/keel-ntfy/releases/tag/19.0-9">Version 19.0-9</a><a href="https://mirror.keellinux.org/images/debian-13-keel-ntfy_19.0-9_amd64.tar.zst">Modèle 19.0-9</a><a href="https://mirror.keellinux.org/images/debian-13-keel-ntfy_19.0-9_amd64.iso">ISO 19.0-9</a></p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 6 passes on BR1 and BR2: 246 checks, all passed.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/ntfy/">Page de Keel ntfy</a><a href="https://git.pop.coop/Keel-Linux/keel-ntfy/releases/tag/19.0-10">Version 19.0-10</a><a href="https://mirror.keellinux.org/images/debian-13-keel-ntfy_19.0-10_amd64.tar.zst">Modèle 19.0-10</a><a href="https://mirror.keellinux.org/images/debian-13-keel-ntfy_19.0-10_amd64.iso">ISO 19.0-10</a></p>
+          </li>
+          <li class="card" id="nodebb" data-reveal data-reveal-delay="2">
+            <div class="card-top">
+              <span><span class="badge badge-live">Stable</span> <span class="badge badge-live">Signée</span></span>
+              <span class="hint" style="margin:0">19.0-12</span>
+            </div>
+            <h3><img class="app-logo" src="../assets/keel-mark.svg" alt="">Keel NodeBB</h3>
+            <p>Un forum.</p>
+            <p><strong>Pile.</strong> NodeBB sur LNPP : nginx et PostgreSQL 17, avec Node.js 24 issu du paquet Keel (décision 0082).</p>
+            <p><strong>Modes.</strong> Simple. Cette image n'a pas encore de mode cloud.</p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 6 passes on BR1 and BR2: 206 checks, all passed.</p>
+            <p class="refs"><a href="https://keellinux.org/apps/nodebb/">Page of Keel NodeBB</a><a href="https://git.pop.coop/Keel-Linux/keel-nodebb/releases/tag/19.0-12">Version 19.0-12</a><a href="https://mirror.keellinux.org/images/debian-13-keel-nodebb_19.0-12_amd64.tar.zst">Modèle 19.0-12</a><a href="https://mirror.keellinux.org/images/debian-13-keel-nodebb_19.0-12_amd64.iso">ISO 19.0-12</a></p>
           </li>
         </ul>
-        <p class="compose-note">Les 22 images du canal stable sont signées : le modèle et l'ISO de chacune des 11 applications.</p>
+        <p class="compose-note">The 24 images of the stable channel are signed: the template and the ISO of each of the 12 applications.</p>
         <h3 id="testing" data-reveal>Le canal testing</h3>
         <p data-reveal>Le canal testing ne promet rien. Ses images ont réussi le même test de mise en service, et elles sont signées.</p>
         <ul class="grid grid-3">
@@ -333,17 +345,17 @@
             <p><strong>État.</strong> Publication testing 2026-12-04, signée. Le test de mise en service a exécuté 8 passes sur BR1 et BR2, toutes réussies.</p>
             <p class="refs"><a href="https://git.pop.coop/Keel-Linux/keel-nextcloud/releases/tag/19.0-6">Version 19.0-6</a><a href="https://mirror.keellinux.org/images/debian-13-keel-nextcloud_19.0-6_amd64.tar.zst">Modèle 19.0-6</a><a href="https://mirror.keellinux.org/images/debian-13-keel-nextcloud_19.0-6_amd64.iso">ISO 19.0-6</a></p>
           </li>
-          <li class="card" id="nodebb" data-reveal data-reveal-delay="1">
+          <li class="card" id="opencloud" data-reveal data-reveal-delay="1">
             <div class="card-top">
               <span><span class="badge badge-partial">Testing</span> <span class="badge badge-live">Signée</span></span>
-              <span class="hint" style="margin:0">19.0-11</span>
+              <span class="hint" style="margin:0">19.0-4</span>
             </div>
-            <h3><img class="app-logo" src="../assets/keel-mark.svg" alt="">Keel NodeBB</h3>
-            <p>Un forum.</p>
-            <p><strong>Pile.</strong> NodeBB sur LNPP : nginx et PostgreSQL 17, avec Node.js 24 issu du paquet Keel (décision 0082).</p>
+            <h3><img class="app-logo" src="../assets/keel-mark.svg" alt="">Keel OpenCloud</h3>
+            <p>File storage and sharing.</p>
+            <p><strong>Stack.</strong> OpenCloud 9.1.2 and its web interface 8.2.4 on Web, from Keel packages, with no container runtime (decision 0105).</p>
             <p><strong>Modes.</strong> Simple. Cette image n'a pas encore de mode cloud.</p>
-            <p><strong>État.</strong> Publication testing 2026-12-04, signée. Le test de mise en service a exécuté 6 passes sur BR1 et BR2, toutes réussies.</p>
-            <p class="refs"><a href="https://git.pop.coop/Keel-Linux/keel-nodebb/releases/tag/19.0-11">Version 19.0-11</a><a href="https://mirror.keellinux.org/images/debian-13-keel-nodebb_19.0-11_amd64.tar.zst">Modèle 19.0-11</a><a href="https://mirror.keellinux.org/images/debian-13-keel-nodebb_19.0-11_amd64.iso">ISO 19.0-11</a></p>
+            <p><strong>Status.</strong> Signed pre-release image of release 2026-12-10. It is not in the Proxmox VE template index, and the channel pointers do not name it. The commissioning test ran 6 passes on BR1 and BR2, all passed.</p>
+            <p class="refs"><a href="https://git.pop.coop/Keel-Linux/keel-opencloud/releases/tag/19.0-4">Release 19.0-4</a><a href="https://mirror.keellinux.org/images/debian-13-keel-opencloud_19.0-4_amd64.tar.zst">Template 19.0-4</a><a href="https://mirror.keellinux.org/images/debian-13-keel-opencloud_19.0-4_amd64.iso">ISO 19.0-4</a></p>
           </li>
         </ul>
       </div>
@@ -544,9 +556,9 @@ keel-pve download local keel-lnmp</pre>
             <li>Copiez le modèle dans <code>/var/lib/vz/template/cache/</code> sur le nœud Proxmox.</li>
             <li>Créez le conteneur.</li>
           </ol>
-          <pre class="code" tabindex="0" aria-label="Commandes qui téléchargent et vérifient un modèle Keel LNMP, puis créent un conteneur"><span class="c"># example: Keel LNMP 19.0-9. Change the names for another image.</span>
+          <pre class="code" tabindex="0" aria-label="Commandes qui téléchargent et vérifient un modèle Keel LNMP, puis créent un conteneur"><span class="c"># example: Keel LNMP 19.0-10. Change the names for another image.</span>
 M=https://mirror.keellinux.org/images
-F=debian-13-keel-lnmp_19.0-9_amd64.tar.zst
+F=debian-13-keel-lnmp_19.0-10_amd64.tar.zst
 curl -fLO $M/$F -O $M/$F.sha512 -O $M/$F.sha512.asc
 curl -fLO https://archive.keellinux.org/keel-images-keyring.asc
 
