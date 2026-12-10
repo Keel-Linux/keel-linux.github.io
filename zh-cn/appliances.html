@@ -122,7 +122,7 @@
         <p class="crumbs"><a href="index.html">首页</a> / 应用设备</p>
         <span class="eyebrow">应用设备</span>
         <h1 id="page-title">面向 Proxmox VE 的 46 个应用设备</h1>
-        <p class="lead">The stable channel holds 12 applications, each as a signed LXC template and a signed ISO, from release 2026-12-08. The testing channel holds 2 more: Nextcloud, from release 2026-12-04, and OpenCloud, a signed pre-release image of release 2026-12-10. 33 more are in development. Every appliance is a mesh-native Proxmox container that can join a private cloud on day one.</p>
+        <p class="lead">The stable channel holds 12 applications, each as a signed LXC template and a signed ISO, from release 2026-12-08. The testing channel holds release 2026-12-04: Nextcloud 19.0-6, and NodeBB 19.0-11, which is now in the stable channel as 19.0-12. OpenCloud 19.0-4 is a signed pre-release image of release 2026-12-10. No channel names it. 33 more are in development. Every appliance is a mesh-native Proxmox container that can join a private cloud on day one.</p>
       </div>
     </section>
 
@@ -185,7 +185,7 @@
             <p>每个 Keel 应用设备的基础。</p>
             <p><strong>组件。</strong>Debian 13、WireGuard、etcd、CrowdSec 和首次启动工具。</p>
             <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。</p>
-            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 271 checks, all passed.</p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 397 checks, all passed.</p>
             <p class="refs"><a href="https://keellinux.org/apps/core/">Keel Core 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-core/releases/tag/19.0-17">Release 19.0-17</a><a href="https://mirror.keellinux.org/images/debian-13-keel-core_19.0-17_amd64.tar.zst">Template 19.0-17</a><a href="https://mirror.keellinux.org/images/debian-13-keel-core_19.0-17_amd64.iso">ISO 19.0-17</a></p>
           </li>
           <li class="card" id="web" data-reveal data-reveal-delay="1">
@@ -197,7 +197,7 @@
             <p>Web 应用设备下面的 Web 层。</p>
             <p><strong>组件。</strong>nginx、Coraza WAF 和 Anubis，基于 Core。</p>
             <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。</p>
-            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 334 checks, all passed.</p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 480 checks, all passed.</p>
             <p class="refs"><a href="https://keellinux.org/apps/web/">Keel Web 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-web/releases/tag/19.0-17">Release 19.0-17</a><a href="https://mirror.keellinux.org/images/debian-13-keel-web_19.0-17_amd64.tar.zst">Template 19.0-17</a><a href="https://mirror.keellinux.org/images/debian-13-keel-web_19.0-17_amd64.iso">ISO 19.0-17</a></p>
           </li>
           <li class="card" id="lnmp" data-reveal data-reveal-delay="2">
@@ -210,7 +210,7 @@
             <p><strong>组件。</strong>nginx、MariaDB 11.8 和 PHP-FPM 8.4，基于 Web。</p>
             <p><strong>高可用。</strong>一个 MariaDB 主备对，使用半同步复制和一个 VIP。cloud advanced 另加一个 3 成员的 etcd。</p>
             <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。</p>
-            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 414 checks, all passed.</p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 588 checks, all passed.</p>
             <p class="refs"><a href="https://keellinux.org/apps/lnmp/">Keel LNMP 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-lnmp/releases/tag/19.0-10">发布版 19.0-10</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnmp_19.0-10_amd64.tar.zst">模板 19.0-10</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnmp_19.0-10_amd64.iso">ISO 19.0-10</a></p>
           </li>
           <li class="card" id="lnpp" data-reveal>
@@ -223,7 +223,7 @@
             <p><strong>组件。</strong>nginx、PostgreSQL 17 和带 gunicorn 的 Python 3，基于 Web。</p>
             <p><strong>高可用。</strong>一个 PostgreSQL 主备对，带一个只读备用节点和一个 VIP。cloud advanced 另加一个 3 成员的 etcd。</p>
             <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。</p>
-            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 354 checks, all passed.</p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 508 checks, all passed.</p>
             <p class="refs"><a href="https://keellinux.org/apps/lnpp/">Keel LNPP 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-lnpp/releases/tag/19.0-13">Release 19.0-13</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnpp_19.0-13_amd64.tar.zst">Template 19.0-13</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnpp_19.0-13_amd64.iso">ISO 19.0-13</a></p>
           </li>
           <li class="card" id="postgresql" data-reveal data-reveal-delay="1">
@@ -236,7 +236,7 @@
             <p><strong>组件。</strong>PostgreSQL 17，基于 Core。</p>
             <p><strong>高可用。</strong>一个主节点和一个只读备用节点，同步提交和一个 VIP。cloud advanced 另加一个 3 成员的 etcd。</p>
             <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。</p>
-            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 291 checks, all passed.</p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 421 checks, all passed.</p>
             <p class="refs"><a href="https://keellinux.org/apps/postgresql/">Keel PostgreSQL 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-postgresql/releases/tag/19.0-13">Release 19.0-13</a><a href="https://mirror.keellinux.org/images/debian-13-keel-postgresql_19.0-13_amd64.tar.zst">Template 19.0-13</a><a href="https://mirror.keellinux.org/images/debian-13-keel-postgresql_19.0-13_amd64.iso">ISO 19.0-13</a></p>
           </li>
           <li class="card" id="laravel" data-reveal data-reveal-delay="2">
@@ -249,7 +249,7 @@
             <p><strong>组件。</strong>Laravel 12，基于 LNMP：nginx、MariaDB 和 PHP-FPM 8.4，带 Composer、Node.js 和 npm。</p>
             <p><strong>高可用。</strong>LNMP 的 MariaDB 主备对和 VIP。</p>
             <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。</p>
-            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 446 checks, all passed.</p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 632 checks, all passed.</p>
             <p class="refs"><a href="https://keellinux.org/apps/laravel/">Keel Laravel 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-laravel/releases/tag/19.0-11">发布版 19.0-11</a><a href="https://mirror.keellinux.org/images/debian-13-keel-laravel_19.0-11_amd64.tar.zst">模板 19.0-11</a><a href="https://mirror.keellinux.org/images/debian-13-keel-laravel_19.0-11_amd64.iso">ISO 19.0-11</a></p>
           </li>
           <li class="card" id="wordpress" data-reveal>
@@ -262,7 +262,7 @@
             <p><strong>组件。</strong>WordPress 7.1.4，基于 LNMP：nginx、MariaDB 和 PHP-FPM 8.4。</p>
             <p><strong>高可用。</strong>LNMP 的 MariaDB 主备对和 VIP。</p>
             <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。</p>
-            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 372 checks, all passed.</p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 530 checks, all passed.</p>
             <p class="refs"><a href="https://keellinux.org/apps/wordpress/">Keel WordPress 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-wordpress/releases/tag/19.0-26">Release 19.0-26</a><a href="https://mirror.keellinux.org/images/debian-13-keel-wordpress_19.0-26_amd64.tar.zst">Template 19.0-26</a><a href="https://mirror.keellinux.org/images/debian-13-keel-wordpress_19.0-26_amd64.iso">ISO 19.0-26</a></p>
           </li>
           <li class="card" id="odoo" data-reveal data-reveal-delay="1">
@@ -275,7 +275,7 @@
             <p><strong>组件。</strong>Odoo 18.0 Community，基于 LNPP：nginx 和 PostgreSQL 17。</p>
             <p><strong>高可用。</strong>LNPP 的 PostgreSQL 主备对和 VIP。</p>
             <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。</p>
-            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 419 checks, all passed.</p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 593 checks, all passed.</p>
             <p class="refs"><a href="https://keellinux.org/apps/odoo/">Keel Odoo 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-odoo/releases/tag/19.0-22">Release 19.0-22</a><a href="https://mirror.keellinux.org/images/debian-13-keel-odoo_19.0-22_amd64.tar.zst">Template 19.0-22</a><a href="https://mirror.keellinux.org/images/debian-13-keel-odoo_19.0-22_amd64.iso">ISO 19.0-22</a></p>
           </li>
           <li class="card" id="mariadb" data-reveal data-reveal-delay="2">
@@ -288,7 +288,7 @@
             <p><strong>组件。</strong>MariaDB 11.8，基于 Core。</p>
             <p><strong>高可用。</strong>一个主节点和一个只读副本，半同步复制和一个 VIP。cloud advanced 另加一个 3 成员的 etcd。</p>
             <p><strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。</p>
-            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 345 checks, all passed.</p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 487 checks, all passed.</p>
             <p class="refs"><a href="https://keellinux.org/apps/mariadb/">Keel MariaDB 页面</a><a href="https://git.pop.coop/Keel-Linux/keel-mariadb/releases/tag/19.0-15">发布版 19.0-15</a><a href="https://mirror.keellinux.org/images/debian-13-keel-mariadb_19.0-15_amd64.tar.zst">模板 19.0-15</a><a href="https://mirror.keellinux.org/images/debian-13-keel-mariadb_19.0-15_amd64.iso">ISO 19.0-15</a></p>
           </li>
           <li class="card" id="redis" data-reveal>

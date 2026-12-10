@@ -122,7 +122,7 @@
         <p class="crumbs"><a href="index.html">Главная</a> / Устройства</p>
         <span class="eyebrow">Устройства</span>
         <h1 id="page-title">46 устройств для Proxmox VE</h1>
-        <p class="lead">The stable channel holds 12 applications, each as a signed LXC template and a signed ISO, from release 2026-12-08. The testing channel holds 2 more: Nextcloud, from release 2026-12-04, and OpenCloud, a signed pre-release image of release 2026-12-10. 33 more are in development. Every appliance is a mesh-native Proxmox container that can join a private cloud on day one.</p>
+        <p class="lead">The stable channel holds 12 applications, each as a signed LXC template and a signed ISO, from release 2026-12-08. The testing channel holds release 2026-12-04: Nextcloud 19.0-6, and NodeBB 19.0-11, which is now in the stable channel as 19.0-12. OpenCloud 19.0-4 is a signed pre-release image of release 2026-12-10. No channel names it. 33 more are in development. Every appliance is a mesh-native Proxmox container that can join a private cloud on day one.</p>
       </div>
     </section>
 
@@ -185,7 +185,7 @@
             <p>Основа каждого устройства Keel.</p>
             <p><strong>Состав.</strong> Debian 13, WireGuard, etcd, CrowdSec и инструменты первой загрузки.</p>
             <p><strong>Режимы.</strong> Simple, cloud simple и cloud advanced. В режиме cloud simple вы повышаете реплику вручную. В режиме cloud advanced реплика берёт работу на себя сама.</p>
-            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 271 checks, all passed.</p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 397 checks, all passed.</p>
             <p class="refs"><a href="https://keellinux.org/apps/core/">Страница Keel Core</a><a href="https://git.pop.coop/Keel-Linux/keel-core/releases/tag/19.0-17">Release 19.0-17</a><a href="https://mirror.keellinux.org/images/debian-13-keel-core_19.0-17_amd64.tar.zst">Template 19.0-17</a><a href="https://mirror.keellinux.org/images/debian-13-keel-core_19.0-17_amd64.iso">ISO 19.0-17</a></p>
           </li>
           <li class="card" id="web" data-reveal data-reveal-delay="1">
@@ -197,7 +197,7 @@
             <p>Веб-слой под веб-устройствами.</p>
             <p><strong>Состав.</strong> nginx, WAF Coraza и Anubis, поверх Core.</p>
             <p><strong>Режимы.</strong> Simple, cloud simple и cloud advanced. В режиме cloud simple вы повышаете реплику вручную. В режиме cloud advanced реплика берёт работу на себя сама.</p>
-            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 334 checks, all passed.</p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 480 checks, all passed.</p>
             <p class="refs"><a href="https://keellinux.org/apps/web/">Страница Keel Web</a><a href="https://git.pop.coop/Keel-Linux/keel-web/releases/tag/19.0-17">Release 19.0-17</a><a href="https://mirror.keellinux.org/images/debian-13-keel-web_19.0-17_amd64.tar.zst">Template 19.0-17</a><a href="https://mirror.keellinux.org/images/debian-13-keel-web_19.0-17_amd64.iso">ISO 19.0-17</a></p>
           </li>
           <li class="card" id="lnmp" data-reveal data-reveal-delay="2">
@@ -210,7 +210,7 @@
             <p><strong>Состав.</strong> nginx, MariaDB 11.8 и PHP-FPM 8.4, поверх Web.</p>
             <p><strong>Высокая доступность.</strong> Пара MariaDB с полусинхронной репликацией и VIP. Режим cloud advanced добавляет etcd из 3 членов.</p>
             <p><strong>Режимы.</strong> Simple, cloud simple и cloud advanced. В режиме cloud simple вы повышаете реплику вручную. В режиме cloud advanced реплика берёт работу на себя сама.</p>
-            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 414 checks, all passed.</p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 588 checks, all passed.</p>
             <p class="refs"><a href="https://keellinux.org/apps/lnmp/">Страница Keel LNMP</a><a href="https://git.pop.coop/Keel-Linux/keel-lnmp/releases/tag/19.0-10">Выпуск 19.0-10</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnmp_19.0-10_amd64.tar.zst">Шаблон 19.0-10</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnmp_19.0-10_amd64.iso">ISO 19.0-10</a></p>
           </li>
           <li class="card" id="lnpp" data-reveal>
@@ -223,7 +223,7 @@
             <p><strong>Состав.</strong> nginx, PostgreSQL 17 и Python 3 с gunicorn, поверх Web.</p>
             <p><strong>Высокая доступность.</strong> Пара PostgreSQL с резервным узлом только для чтения и VIP. Режим cloud advanced добавляет etcd из 3 членов.</p>
             <p><strong>Режимы.</strong> Simple, cloud simple и cloud advanced. В режиме cloud simple вы повышаете реплику вручную. В режиме cloud advanced реплика берёт работу на себя сама.</p>
-            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 354 checks, all passed.</p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 508 checks, all passed.</p>
             <p class="refs"><a href="https://keellinux.org/apps/lnpp/">Страница Keel LNPP</a><a href="https://git.pop.coop/Keel-Linux/keel-lnpp/releases/tag/19.0-13">Release 19.0-13</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnpp_19.0-13_amd64.tar.zst">Template 19.0-13</a><a href="https://mirror.keellinux.org/images/debian-13-keel-lnpp_19.0-13_amd64.iso">ISO 19.0-13</a></p>
           </li>
           <li class="card" id="postgresql" data-reveal data-reveal-delay="1">
@@ -236,7 +236,7 @@
             <p><strong>Состав.</strong> PostgreSQL 17 поверх Core.</p>
             <p><strong>Высокая доступность.</strong> Основной узел и резервный узел только для чтения, синхронная фиксация и VIP. Режим cloud advanced добавляет etcd из 3 членов.</p>
             <p><strong>Режимы.</strong> Simple, cloud simple и cloud advanced. В режиме cloud simple вы повышаете реплику вручную. В режиме cloud advanced реплика берёт работу на себя сама.</p>
-            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 291 checks, all passed.</p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 421 checks, all passed.</p>
             <p class="refs"><a href="https://keellinux.org/apps/postgresql/">Страница Keel PostgreSQL</a><a href="https://git.pop.coop/Keel-Linux/keel-postgresql/releases/tag/19.0-13">Release 19.0-13</a><a href="https://mirror.keellinux.org/images/debian-13-keel-postgresql_19.0-13_amd64.tar.zst">Template 19.0-13</a><a href="https://mirror.keellinux.org/images/debian-13-keel-postgresql_19.0-13_amd64.iso">ISO 19.0-13</a></p>
           </li>
           <li class="card" id="laravel" data-reveal data-reveal-delay="2">
@@ -249,7 +249,7 @@
             <p><strong>Состав.</strong> Laravel 12 поверх LNMP: nginx, MariaDB и PHP-FPM 8.4, с Composer, Node.js и npm.</p>
             <p><strong>Высокая доступность.</strong> Пара MariaDB и VIP из LNMP.</p>
             <p><strong>Режимы.</strong> Simple, cloud simple и cloud advanced. В режиме cloud simple вы повышаете реплику вручную. В режиме cloud advanced реплика берёт работу на себя сама.</p>
-            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 446 checks, all passed.</p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 632 checks, all passed.</p>
             <p class="refs"><a href="https://keellinux.org/apps/laravel/">Страница Keel Laravel</a><a href="https://git.pop.coop/Keel-Linux/keel-laravel/releases/tag/19.0-11">Выпуск 19.0-11</a><a href="https://mirror.keellinux.org/images/debian-13-keel-laravel_19.0-11_amd64.tar.zst">Шаблон 19.0-11</a><a href="https://mirror.keellinux.org/images/debian-13-keel-laravel_19.0-11_amd64.iso">ISO 19.0-11</a></p>
           </li>
           <li class="card" id="wordpress" data-reveal>
@@ -262,7 +262,7 @@
             <p><strong>Состав.</strong> WordPress 7.1.4 поверх LNMP: nginx, MariaDB и PHP-FPM 8.4.</p>
             <p><strong>Высокая доступность.</strong> Пара MariaDB и VIP из LNMP.</p>
             <p><strong>Режимы.</strong> Simple, cloud simple и cloud advanced. В режиме cloud simple вы повышаете реплику вручную. В режиме cloud advanced реплика берёт работу на себя сама.</p>
-            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 372 checks, all passed.</p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 530 checks, all passed.</p>
             <p class="refs"><a href="https://keellinux.org/apps/wordpress/">Страница Keel WordPress</a><a href="https://git.pop.coop/Keel-Linux/keel-wordpress/releases/tag/19.0-26">Release 19.0-26</a><a href="https://mirror.keellinux.org/images/debian-13-keel-wordpress_19.0-26_amd64.tar.zst">Template 19.0-26</a><a href="https://mirror.keellinux.org/images/debian-13-keel-wordpress_19.0-26_amd64.iso">ISO 19.0-26</a></p>
           </li>
           <li class="card" id="odoo" data-reveal data-reveal-delay="1">
@@ -275,7 +275,7 @@
             <p><strong>Состав.</strong> Odoo 18.0 Community поверх LNPP: nginx и PostgreSQL 17.</p>
             <p><strong>Высокая доступность.</strong> Пара PostgreSQL и VIP из LNPP.</p>
             <p><strong>Режимы.</strong> Simple, cloud simple и cloud advanced. В режиме cloud simple вы повышаете реплику вручную. В режиме cloud advanced реплика берёт работу на себя сама.</p>
-            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 419 checks, all passed.</p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 593 checks, all passed.</p>
             <p class="refs"><a href="https://keellinux.org/apps/odoo/">Страница Keel Odoo</a><a href="https://git.pop.coop/Keel-Linux/keel-odoo/releases/tag/19.0-22">Release 19.0-22</a><a href="https://mirror.keellinux.org/images/debian-13-keel-odoo_19.0-22_amd64.tar.zst">Template 19.0-22</a><a href="https://mirror.keellinux.org/images/debian-13-keel-odoo_19.0-22_amd64.iso">ISO 19.0-22</a></p>
           </li>
           <li class="card" id="mariadb" data-reveal data-reveal-delay="2">
@@ -288,7 +288,7 @@
             <p><strong>Состав.</strong> MariaDB 11.8 поверх Core.</p>
             <p><strong>Высокая доступность.</strong> Основной узел и реплика только для чтения, полусинхронная репликация и VIP. Режим cloud advanced добавляет etcd из 3 членов.</p>
             <p><strong>Режимы.</strong> Simple, cloud simple и cloud advanced. В режиме cloud simple вы повышаете реплику вручную. В режиме cloud advanced реплика берёт работу на себя сама.</p>
-            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 345 checks, all passed.</p>
+            <p><strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 487 checks, all passed.</p>
             <p class="refs"><a href="https://keellinux.org/apps/mariadb/">Страница Keel MariaDB</a><a href="https://git.pop.coop/Keel-Linux/keel-mariadb/releases/tag/19.0-15">Выпуск 19.0-15</a><a href="https://mirror.keellinux.org/images/debian-13-keel-mariadb_19.0-15_amd64.tar.zst">Шаблон 19.0-15</a><a href="https://mirror.keellinux.org/images/debian-13-keel-mariadb_19.0-15_amd64.iso">ISO 19.0-15</a></p>
           </li>
           <li class="card" id="redis" data-reveal>
