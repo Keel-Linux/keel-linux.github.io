@@ -483,7 +483,7 @@
         <div data-reveal>
           <span class="eyebrow">状态</span>
           <h2 id="status-title">已发布，并如实说明</h2>
-          <p>稳定通道有 11 个应用，来自发布版 2026-12-03：Core、Web、LNMP、LNPP、PostgreSQL、MariaDB、Redis、Laravel、WordPress、Odoo 和 ntfy。每个应用都是一个面向 Proxmox VE 的 LXC 模板和一个 ISO。22 个镜像全部已签名。Nextcloud 和 NodeBB 在测试通道中。<a href="appliances.html">应用设备页面</a>列出了每个镜像及其背后的测试。</p>
+          <p>The stable channel holds 12 applications, from release 2026-12-08: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo, ntfy and NodeBB. Each application is an LXC template for Proxmox VE and an ISO. All 24 images are signed. OpenCloud is in the testing channel, from release 2026-12-11. The <a href="appliances.html">appliances page</a> lists every image and the test behind it.</p>
           <p>每个镜像都在 2 个站点 BR1 和 BR2 上，以该应用的每种安装模式通过了验收测试。</p>
           <p>软件包来自 <a href="https://archive.keellinux.org/">archive.keellinux.org</a>，已签名：所有软件包先进入 testing 轨道，再由维护者提升到 stable 轨道。</p>
           <p>较早的故障切换测试在较早的构建上进行：在跨 2 个站点的主备对中切断或停止一个数据库节点，包括完全关闭容器，没有丢失任何已确认的写入。断开连接的副本保持只读，直到主节点恢复或 VIP 切换。</p>
@@ -498,7 +498,7 @@
           <ol class="focus-list">
             <li><span class="num">P4</span><div><strong>基于 nginx 的 Laravel、WordPress 和 Odoo</strong><p>这 3 个应用都在稳定通道中，基于 LNMP 和 LNPP。每个都有 simple、cloud simple 和 cloud advanced 模式。</p></div></li>
             <li><span class="num">P5</span><div><strong>网状网络和主备对</strong><p>在稳定通道的镜像中，云节点的首次启动会创建或加入网状网络。第一个节点显示一个邀请行，下一个节点用该行加入。</p></div></li>
-            <li><span class="num">P1</span><div><strong>应用发布</strong><p>发布版 2026-12-03 为稳定通道的 11 个应用提供了新修订版。Nextcloud 和 NodeBB 只在测试通道中。</p></div></li>
+            <li><span class="num">P1</span><div><strong>应用发布</strong><p>Release 2026-12-08 gave a new revision to the applications of the stable channel, and NodeBB joined them. OpenCloud is in the testing channel only.</p></div></li>
           </ol>
           <p class="hint" style="margin-top:1rem">决策：<a href="https://github.com/Keel-Linux/tracker/issues?q=is%3Aissue+ADR">tracker 上的 0023 到 0040</a>，以及<a href="https://github.com/Keel-Linux/tracker/issues/39">清单，tracker#39</a>。</p>
         </div>

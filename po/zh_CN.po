@@ -218,7 +218,7 @@ msgid "One card for each appliance"
 msgstr "每个应用设备一张卡片"
 
 #: appliances.html:145
-msgid "12 cards, one for each application of the stable channel, and 2 for the testing channel. Each version and link is the image that the channel holds now: release 2026-12-08 of the stable channel and release 2026-12-11 of the testing channel. The Nextcloud card names the last image of Nextcloud that passed, which no channel names now."
+msgid "12 cards, one for each application of the stable channel, one for OpenCloud in the testing channel, and one for Nextcloud, which is held out of the testing channel. Each version and link is the image that the channel holds now: release 2026-12-08 of the stable channel and release 2026-12-11 of the testing channel. The Nextcloud card names the last image of Nextcloud that passed, which no channel names now."
 msgstr ""
 
 #: appliances.html:148
@@ -633,9 +633,9 @@ msgstr "测试通道"
 msgid "The testing channel makes no promise. Its images passed the same commissioning test, and they are signed."
 msgstr "测试通道不作任何承诺。其镜像通过了同样的验收测试，并且已签名。"
 
-#: appliances.html:310 appliances.html:323
-msgid "Testing"
-msgstr "测试"
+#: appliances.html:310
+msgid "Held"
+msgstr ""
 
 #: appliances.html:313
 msgid "<img class=\"app-logo\" src=\"assets/logos/nextcloud.svg\" alt=\"\">Keel Nextcloud"
@@ -672,6 +672,10 @@ msgstr "模板 19.0-6"
 #: appliances.html:319
 msgid "ISO 19.0-6"
 msgstr "ISO 19.0-6"
+
+#: appliances.html:323
+msgid "Testing"
+msgstr "测试"
 
 #: appliances.html:326
 msgid "<img class=\"app-logo\" src=\"assets/keel-mark.svg\" alt=\"\">Keel OpenCloud"
@@ -3086,8 +3090,8 @@ msgid "Published, and plain about it"
 msgstr "已发布，并如实说明"
 
 #: index.html:459
-msgid "The stable channel holds 11 applications, from release 2026-12-03: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo and ntfy. Each application is an LXC template for Proxmox VE and an ISO. All 22 images are signed. Nextcloud and NodeBB are in the testing channel. The <a href=\"appliances.html\">appliances page</a> lists every image and the test behind it."
-msgstr "稳定通道有 11 个应用，来自发布版 2026-12-03：Core、Web、LNMP、LNPP、PostgreSQL、MariaDB、Redis、Laravel、WordPress、Odoo 和 ntfy。每个应用都是一个面向 Proxmox VE 的 LXC 模板和一个 ISO。22 个镜像全部已签名。Nextcloud 和 NodeBB 在测试通道中。<a href=\"appliances.html\">应用设备页面</a>列出了每个镜像及其背后的测试。"
+msgid "The stable channel holds 12 applications, from release 2026-12-08: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo, ntfy and NodeBB. Each application is an LXC template for Proxmox VE and an ISO. All 24 images are signed. OpenCloud is in the testing channel, from release 2026-12-11. The <a href=\"appliances.html\">appliances page</a> lists every image and the test behind it."
+msgstr ""
 
 #: index.html:460
 msgid "Each image passed the commissioning test on 2 sites, BR1 and BR2, in every installation mode of the application."
@@ -3150,8 +3154,8 @@ msgid "Application releases"
 msgstr "应用发布"
 
 #: index.html:474
-msgid "Release 2026-12-03 gave a new revision to the 11 applications of the stable channel. Nextcloud and NodeBB are in the testing channel only."
-msgstr "发布版 2026-12-03 为稳定通道的 11 个应用提供了新修订版。Nextcloud 和 NodeBB 只在测试通道中。"
+msgid "Release 2026-12-08 gave a new revision to the applications of the stable channel, and NodeBB joined them. OpenCloud is in the testing channel only."
+msgstr ""
 
 #: index.html:476
 msgid "Decisions: <a href=\"https://github.com/Keel-Linux/tracker/issues?q=is%3Aissue+ADR\">0023 to 0040 on the tracker</a>, and <a href=\"https://github.com/Keel-Linux/tracker/issues/39\">the manifest, tracker#39</a>."
@@ -3326,8 +3330,8 @@ msgid "One layer at a time"
 msgstr "一次一层"
 
 #: roadmap.html:80
-msgid "<strong>Status as of 2026-12-04.</strong> The stable channel holds release 2026-12-03 with 11 images. The testing channel holds release 2026-12-04 with Keel Nextcloud 19.0-6 and Keel NodeBB 19.0-11. The APT suite <code>trixie</code> holds keel 0.23.118."
-msgstr "<strong>截至 2026-12-04 的状态。</strong>稳定通道包含发布版 2026-12-03，共 11 个镜像。测试通道包含发布版 2026-12-04，其中有 Keel Nextcloud 19.0-6 和 Keel NodeBB 19.0-11。APT 套件 <code>trixie</code> 包含 keel 0.23.118。"
+msgid "<strong>Status as of 2026-12-10.</strong> The stable channel holds release 2026-12-08 with 12 applications. The testing channel holds release 2026-12-11: the 12 layers of release 2026-12-08 and Keel OpenCloud 19.0-7. The APT suite <code>trixie</code> holds keel 0.23.165."
+msgstr ""
 
 #: roadmap.html:81
 msgid "This page shows the work that is done since September 2026, the work in progress, the next work and the parked ideas. The next work and the parked ideas have no date and no promise. The <a href=\"appliances.html\">appliances page</a> lists the images."
@@ -3378,8 +3382,8 @@ msgid "Release 2026-12-03 holds 11 images: Core, Web, LNMP, LNPP, PostgreSQL, Ma
 msgstr "发布版 2026-12-03 包含 11 个镜像：Core、Web、LNMP、LNPP、PostgreSQL、MariaDB、Redis、Laravel、WordPress、Odoo 和 ntfy。每个镜像在签名之前都通过了决策 <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0075-commissioning-test.md\">0075</a> 的验收测试（<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-12-04-release-2026-12-03.md\">证据</a>）。"
 
 #: roadmap.html:107
-msgid "The testing channel holds the laboratory images of decision <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0095-laboratory-and-product-one-queue.md\">0095</a>. Release 2026-12-04 holds <a href=\"https://git.pop.coop/Keel-Linux/keel-nextcloud/releases/tag/19.0-6\">Keel Nextcloud 19.0-6</a> and <a href=\"https://git.pop.coop/Keel-Linux/keel-nodebb/releases/tag/19.0-11\">Keel NodeBB 19.0-11</a>."
-msgstr "测试通道包含决策 <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0095-laboratory-and-product-one-queue.md\">0095</a> 所说的实验室镜像。发布版 2026-12-04 包含 <a href=\"https://git.pop.coop/Keel-Linux/keel-nextcloud/releases/tag/19.0-6\">Keel Nextcloud 19.0-6</a> 和 <a href=\"https://git.pop.coop/Keel-Linux/keel-nodebb/releases/tag/19.0-11\">Keel NodeBB 19.0-11</a>。"
+msgid "The testing channel holds the laboratory images of decision <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0095-laboratory-and-product-one-queue.md\">0095</a>. Release 2026-12-11 holds <a href=\"https://git.pop.coop/Keel-Linux/keel-opencloud/releases/tag/19.0-7\">Keel OpenCloud 19.0-7</a>. <a href=\"https://git.pop.coop/Keel-Linux/keel-nextcloud/releases/tag/19.0-6\">Keel Nextcloud 19.0-6</a> waits for its fix of the cloud seed."
+msgstr ""
 
 #: roadmap.html:110
 msgid "Cloud modes and failover on poor networks"
@@ -3906,8 +3910,8 @@ msgid "Keel WordPress"
 msgstr "Keel WordPress"
 
 #: start.html:119
-msgid "Keel Nextcloud 19.0-6 and Keel NodeBB 19.0-11 are in the testing channel only. The testing channel makes no promise."
-msgstr "Keel Nextcloud 19.0-6 和 Keel NodeBB 19.0-11 只在测试通道中。测试通道不作任何承诺。"
+msgid "Keel OpenCloud 19.0-7 is in the testing channel only, from release 2026-12-11. Keel Nextcloud is out of the testing channel until its fix of the cloud seed passes the commissioning test again. The testing channel makes no promise."
+msgstr ""
 
 #: start.html:121
 msgid "The LXC template, with keel-pve"

@@ -483,7 +483,7 @@
         <div data-reveal>
           <span class="eyebrow">État</span>
           <h2 id="status-title">Publié, et dit simplement</h2>
-          <p>Le canal stable contient 11 applications, issues de la publication 2026-12-03 : Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo et ntfy. Chaque application est un modèle LXC pour Proxmox VE et une ISO. Les 22 images sont toutes signées. Nextcloud et NodeBB sont dans le canal testing. La <a href="appliances.html">page des appliances</a> liste chaque image et le test qui la valide.</p>
+          <p>The stable channel holds 12 applications, from release 2026-12-08: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo, ntfy and NodeBB. Each application is an LXC template for Proxmox VE and an ISO. All 24 images are signed. OpenCloud is in the testing channel, from release 2026-12-11. The <a href="appliances.html">appliances page</a> lists every image and the test behind it.</p>
           <p>Chaque image a réussi le test de mise en service sur 2 sites, BR1 et BR2, dans chaque mode d'installation de l'application.</p>
           <p>Les paquets viennent de <a href="https://archive.keellinux.org/">archive.keellinux.org</a>, signés, sur une voie testing que tout atteint d'abord et une voie stable vers laquelle le mainteneur fait des promotions.</p>
           <p>Des tests de bascule antérieurs, sur des builds antérieurs, ont coupé ou arrêté un nœud de base de données d'une paire sur 2 sites, y compris un arrêt complet du conteneur, et n'ont perdu aucune écriture confirmée. Une réplique déconnectée reste en lecture seule jusqu'au retour du primaire ou jusqu'à la bascule de la VIP.</p>
@@ -498,7 +498,7 @@
           <ol class="focus-list">
             <li><span class="num">P4</span><div><strong>Laravel, WordPress et Odoo sur nginx</strong><p>Les 3 sont dans le canal stable, sur LNMP et LNPP. Chacune a les modes simple, cloud simple et cloud advanced.</p></div></li>
             <li><span class="num">P5</span><div><strong>Le maillage et la paire</strong><p>Dans les images du canal stable, le premier démarrage d'un nœud cloud crée le maillage ou le rejoint. Le premier nœud affiche une ligne d'invitation, et le nœud suivant rejoint le maillage avec cette ligne.</p></div></li>
-            <li><span class="num">P1</span><div><strong>Publications des applications</strong><p>La publication 2026-12-03 a donné une nouvelle révision aux 11 applications du canal stable. Nextcloud et NodeBB sont uniquement dans le canal testing.</p></div></li>
+            <li><span class="num">P1</span><div><strong>Publications des applications</strong><p>Release 2026-12-08 gave a new revision to the applications of the stable channel, and NodeBB joined them. OpenCloud is in the testing channel only.</p></div></li>
           </ol>
           <p class="hint" style="margin-top:1rem">Décisions : <a href="https://github.com/Keel-Linux/tracker/issues?q=is%3Aissue+ADR">0023 à 0040 sur le tracker</a>, et <a href="https://github.com/Keel-Linux/tracker/issues/39">le manifeste, tracker#39</a>.</p>
         </div>
