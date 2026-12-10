@@ -26,16 +26,16 @@ msgid "Appliances, Keel Linux"
 msgstr "应用设备，Keel Linux"
 
 #: appliances.html:7
-msgid "Keel Linux appliances for Proxmox VE: 11 applications in the signed stable channel, 2 in the testing channel and 33 more in development. Mesh-native, replicated across sites, upgraded with apt."
-msgstr "面向 Proxmox VE 的 Keel Linux 应用设备：签名稳定通道中有 11 个应用，测试通道中有 2 个，另有 33 个正在开发。原生网状网络，跨站点复制，用 apt 升级。"
+msgid "Keel Linux appliances for Proxmox VE: 12 applications in the signed stable channel, 2 in the testing channel and 33 more in development. Mesh-native, replicated across sites, upgraded with apt."
+msgstr ""
 
 #: appliances.html:18 appliances.html:23
-msgid "Keel Linux: 46 appliances for Proxmox VE"
-msgstr "Keel Linux：面向 Proxmox VE 的 46 个应用设备"
+msgid "Keel Linux: 47 appliances for Proxmox VE"
+msgstr ""
 
 #: appliances.html:19 appliances.html:24
-msgid "11 applications in the signed stable channel, 2 in the testing channel, 33 more in development. Mesh-native, replicated across sites, upgraded with apt."
-msgstr "签名稳定通道中有 11 个应用，测试通道中有 2 个，另有 33 个正在开发。原生网状网络，跨站点复制，用 apt 升级。"
+msgid "12 applications in the signed stable channel, 2 in the testing channel, 33 more in development. Mesh-native, replicated across sites, upgraded with apt."
+msgstr ""
 
 #: appliances.html:21 architecture.html:21 cloud.html:21 community.html:21 guidelines.html:21 index.html:21 packages.html:21 roadmap.html:21 security.html:21 start.html:21
 msgid "The Keel Linux mark"
@@ -49,7 +49,7 @@ msgstr "跳到正文"
 msgid "Keel Linux, home"
 msgstr "Keel Linux，首页"
 
-#: appliances.html:70 appliances.html:559 architecture.html:52 architecture.html:302 cloud.html:52 cloud.html:229 community.html:52 community.html:188 guidelines.html:52 guidelines.html:175 index.html:52 index.html:500 packages.html:52 packages.html:152 roadmap.html:52 roadmap.html:212 security.html:52 security.html:223 start.html:52 start.html:283 start.html:306
+#: appliances.html:70 appliances.html:571 architecture.html:52 architecture.html:302 cloud.html:52 cloud.html:229 community.html:52 community.html:188 guidelines.html:52 guidelines.html:175 index.html:52 index.html:500 packages.html:52 packages.html:152 roadmap.html:52 roadmap.html:212 security.html:52 security.html:223 start.html:52 start.html:283 start.html:306
 msgid "Keel Linux"
 msgstr "Keel Linux"
 
@@ -57,31 +57,31 @@ msgstr "Keel Linux"
 msgid "Main"
 msgstr "主菜单"
 
-#: appliances.html:74 appliances.html:566 architecture.html:56 architecture.html:309 cloud.html:56 cloud.html:236 community.html:56 community.html:195 guidelines.html:56 guidelines.html:182 index.html:56 index.html:87 index.html:151 index.html:507 packages.html:56 packages.html:159 roadmap.html:56 roadmap.html:219 security.html:56 security.html:230 start.html:56 start.html:78 start.html:313
+#: appliances.html:74 appliances.html:578 architecture.html:56 architecture.html:309 cloud.html:56 cloud.html:236 community.html:56 community.html:195 guidelines.html:56 guidelines.html:182 index.html:56 index.html:87 index.html:151 index.html:507 packages.html:56 packages.html:159 roadmap.html:56 roadmap.html:219 security.html:56 security.html:230 start.html:56 start.html:78 start.html:313
 msgid "Start here"
 msgstr "从这里开始"
 
-#: appliances.html:75 appliances.html:96 appliances.html:567 architecture.html:57 architecture.html:92 architecture.html:165 architecture.html:310 cloud.html:57 cloud.html:237 community.html:57 community.html:196 guidelines.html:57 guidelines.html:183 index.html:57 index.html:508 packages.html:57 packages.html:160 roadmap.html:57 roadmap.html:220 security.html:57 security.html:231 start.html:57 start.html:314
+#: appliances.html:75 appliances.html:96 appliances.html:579 architecture.html:57 architecture.html:92 architecture.html:165 architecture.html:310 cloud.html:57 cloud.html:237 community.html:57 community.html:196 guidelines.html:57 guidelines.html:183 index.html:57 index.html:508 packages.html:57 packages.html:160 roadmap.html:57 roadmap.html:220 security.html:57 security.html:231 start.html:57 start.html:314
 msgid "Appliances"
 msgstr "应用设备"
 
-#: appliances.html:76 appliances.html:568 architecture.html:58 architecture.html:78 architecture.html:311 cloud.html:58 cloud.html:238 community.html:58 community.html:197 guidelines.html:58 guidelines.html:184 index.html:58 index.html:487 index.html:509 packages.html:58 packages.html:161 roadmap.html:58 roadmap.html:221 security.html:58 security.html:232 start.html:58 start.html:315
+#: appliances.html:76 appliances.html:580 architecture.html:58 architecture.html:78 architecture.html:311 cloud.html:58 cloud.html:238 community.html:58 community.html:197 guidelines.html:58 guidelines.html:184 index.html:58 index.html:487 index.html:509 packages.html:58 packages.html:161 roadmap.html:58 roadmap.html:221 security.html:58 security.html:232 start.html:58 start.html:315
 msgid "Architecture"
 msgstr "架构"
 
-#: appliances.html:77 appliances.html:569 architecture.html:59 architecture.html:312 cloud.html:59 cloud.html:239 community.html:59 community.html:198 guidelines.html:59 guidelines.html:185 index.html:59 index.html:325 index.html:488 index.html:510 packages.html:59 packages.html:162 roadmap.html:59 roadmap.html:222 security.html:59 security.html:78 security.html:233 start.html:59 start.html:316
+#: appliances.html:77 appliances.html:581 architecture.html:59 architecture.html:312 cloud.html:59 cloud.html:239 community.html:59 community.html:198 guidelines.html:59 guidelines.html:185 index.html:59 index.html:325 index.html:488 index.html:510 packages.html:59 packages.html:162 roadmap.html:59 roadmap.html:222 security.html:59 security.html:78 security.html:233 start.html:59 start.html:316
 msgid "Security"
 msgstr "安全"
 
-#: appliances.html:78 appliances.html:570 architecture.html:60 architecture.html:313 cloud.html:60 cloud.html:78 cloud.html:240 community.html:60 community.html:199 guidelines.html:60 guidelines.html:186 index.html:60 index.html:489 index.html:511 packages.html:60 packages.html:163 roadmap.html:60 roadmap.html:223 security.html:60 security.html:234 start.html:60 start.html:317
+#: appliances.html:78 appliances.html:582 architecture.html:60 architecture.html:313 cloud.html:60 cloud.html:78 cloud.html:240 community.html:60 community.html:199 guidelines.html:60 guidelines.html:186 index.html:60 index.html:489 index.html:511 packages.html:60 packages.html:163 roadmap.html:60 roadmap.html:223 security.html:60 security.html:234 start.html:60 start.html:317
 msgid "Cloud &amp; replication"
 msgstr "云 &amp; 复制"
 
-#: appliances.html:79 appliances.html:573 architecture.html:61 architecture.html:316 cloud.html:61 cloud.html:243 community.html:61 community.html:202 guidelines.html:61 guidelines.html:189 index.html:61 index.html:514 packages.html:61 packages.html:166 roadmap.html:61 roadmap.html:78 roadmap.html:226 security.html:61 security.html:237 start.html:61 start.html:320
+#: appliances.html:79 appliances.html:585 architecture.html:61 architecture.html:316 cloud.html:61 cloud.html:243 community.html:61 community.html:202 guidelines.html:61 guidelines.html:189 index.html:61 index.html:514 packages.html:61 packages.html:166 roadmap.html:61 roadmap.html:78 roadmap.html:226 security.html:61 security.html:237 start.html:61 start.html:320
 msgid "Roadmap"
 msgstr "路线图"
 
-#: appliances.html:80 appliances.html:572 architecture.html:62 architecture.html:315 cloud.html:62 cloud.html:242 community.html:62 community.html:78 community.html:201 guidelines.html:62 guidelines.html:188 index.html:62 index.html:513 packages.html:62 packages.html:165 roadmap.html:62 roadmap.html:225 security.html:62 security.html:236 start.html:62 start.html:319
+#: appliances.html:80 appliances.html:584 architecture.html:62 architecture.html:315 cloud.html:62 cloud.html:242 community.html:62 community.html:78 community.html:201 guidelines.html:62 guidelines.html:188 index.html:62 index.html:513 packages.html:62 packages.html:165 roadmap.html:62 roadmap.html:225 security.html:62 security.html:236 start.html:62 start.html:319
 msgid "Community"
 msgstr "社区"
 
@@ -114,8 +114,8 @@ msgid "46 appliances for Proxmox VE"
 msgstr "面向 Proxmox VE 的 46 个应用设备"
 
 #: appliances.html:98
-msgid "The stable channel holds 11 applications, each as a signed LXC template and a signed ISO, from release 2026-12-03. The testing channel holds 2 more, Nextcloud and NodeBB, from release 2026-12-04. 33 more are in development. Every appliance is a mesh-native Proxmox container that can join a private cloud on day one."
-msgstr "稳定通道有 11 个应用，每个应用都有一个签名的 LXC 模板和一个签名的 ISO，来自发布版 2026-12-03。测试通道另有 2 个应用：Nextcloud 和 NodeBB，来自发布版 2026-12-04。另有 33 个正在开发。每个应用设备都是原生网状网络的 Proxmox 容器，从第一天起就可以加入私有云。"
+msgid "The stable channel holds 12 applications, each as a signed LXC template and a signed ISO, from release 2026-12-08. The testing channel holds 2 more: Nextcloud, from release 2026-12-04, and OpenCloud, a signed pre-release image of release 2026-12-10. 33 more are in development. Every appliance is a mesh-native Proxmox container that can join a private cloud on day one."
+msgstr ""
 
 #: appliances.html:105
 msgid "Test method"
@@ -170,8 +170,8 @@ msgid "Redis, ntfy and NodeBB have no cloud mode, so each has 6 passes: 4 for th
 msgstr "Redis、ntfy 和 NodeBB 没有云模式，因此各有 6 轮：模板 4 轮，ISO 2 轮。"
 
 #: appliances.html:126
-msgid "Release 2026-12-03 has 90 passes of 12 new images, and Core 19.0-16 has the 8 passes of 2026-11-27 with the same bytes."
-msgstr "发布版 2026-12-03 包含 12 个新镜像的 90 轮，Core 19.0-16 使用 2026-11-27 的 8 轮，字节完全相同。"
+msgid "Release 2026-12-08 has 90 passes of its 24 images, on 2026-12-10."
+msgstr ""
 
 #: appliances.html:127
 msgid "The page of each application has the commissioning table and the screens of each pass."
@@ -218,22 +218,22 @@ msgid "One card for each appliance"
 msgstr "每个应用设备一张卡片"
 
 #: appliances.html:145
-msgid "11 cards, one for each application of the stable channel, and 2 for the testing channel. Each version and link is the image that the channel holds now: release 2026-12-03 of the stable channel, and release 2026-12-04 of the testing channel."
-msgstr "11 张卡片，稳定通道的每个应用一张，另有 2 张属于测试通道。每个版本和链接都是通道当前持有的镜像：稳定通道的发布版 2026-12-03，以及测试通道的发布版 2026-12-04。"
+msgid "12 cards, one for each application of the stable channel, and 2 for the testing channel. Each version and link is the image that the channel holds now: release 2026-12-08 of the stable channel, release 2026-12-04 of the testing channel, and the pre-release image of OpenCloud of release 2026-12-10."
+msgstr ""
 
 #: appliances.html:148
 msgid "Advisory 2026-11-23: no inbound firewall rule in earlier images"
 msgstr "公告 2026-11-23：较早的镜像没有入站防火墙规则"
 
 #: appliances.html:149
-msgid "The images before release 2026-12-03 load no inbound packet filter at boot. The <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/advisories/2026-11-23-no-inbound-firewall.md\">advisory</a> lists the affected versions and gives a tested stopgap with the Proxmox VE firewall. The images of release 2026-12-03 load the firewall of <code>keel</code> (decision 0097) when the first boot is complete: inbound traffic is dropped, except the declared ports. Until then, the first boot fence covers the web ports and Webmin."
-msgstr "发布版 2026-12-03 之前的镜像在启动时不加载入站数据包过滤器。该<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/advisories/2026-11-23-no-inbound-firewall.md\">公告</a>列出了受影响的版本，并给出一个用 Proxmox VE 防火墙的已测试临时措施。发布版 2026-12-03 的镜像在首次启动完成后加载 <code>keel</code> 的防火墙（决策 0097）：入站流量被丢弃，声明的端口除外。在此之前，首次启动防护覆盖 Web 端口和 Webmin。"
+msgid "The images before release 2026-12-03 load no inbound packet filter at boot. The <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/advisories/2026-11-23-no-inbound-firewall.md\">advisory</a> lists the affected versions and gives a tested stopgap with the Proxmox VE firewall. The images of release 2026-12-03 and later load the firewall of <code>keel</code> (decision 0097) when the first boot is complete: inbound traffic is dropped, except the declared ports. Until then, the first boot fence covers the web ports and Webmin."
+msgstr ""
 
-#: appliances.html:154 appliances.html:166 appliances.html:178 appliances.html:191 appliances.html:204 appliances.html:217 appliances.html:230 appliances.html:243 appliances.html:256 appliances.html:269 appliances.html:281
+#: appliances.html:154 appliances.html:166 appliances.html:178 appliances.html:191 appliances.html:204 appliances.html:217 appliances.html:230 appliances.html:243 appliances.html:256 appliances.html:269 appliances.html:281 appliances.html:293
 msgid "Stable"
 msgstr "稳定"
 
-#: appliances.html:154 appliances.html:166 appliances.html:178 appliances.html:191 appliances.html:204 appliances.html:217 appliances.html:230 appliances.html:243 appliances.html:256 appliances.html:269 appliances.html:281 appliances.html:298 appliances.html:311
+#: appliances.html:154 appliances.html:166 appliances.html:178 appliances.html:191 appliances.html:204 appliances.html:217 appliances.html:230 appliances.html:243 appliances.html:256 appliances.html:269 appliances.html:281 appliances.html:293 appliances.html:310 appliances.html:323
 msgid "Signed"
 msgstr "已签名"
 
@@ -254,24 +254,24 @@ msgid "<strong>Modes.</strong> Simple, cloud simple and cloud advanced. In cloud
 msgstr "<strong>模式。</strong>simple、cloud simple 和 cloud advanced。在 cloud simple 中，由您手动提升副本。在 cloud advanced 中，副本自动接管。"
 
 #: appliances.html:161
-msgid "<strong>Status.</strong> Stable release 2026-12-03, signed. The commissioning test ran 8 passes on BR1 and BR2 on 2026-11-27 and 2026-11-28, with the same bytes: 397 checks, all passed."
-msgstr "<strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试于 2026-11-27 和 2026-11-28 在 BR1 和 BR2 上运行了 8 轮，字节完全相同：397 项检查，全部通过。"
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 271 checks, all passed."
+msgstr ""
 
 #: appliances.html:162
 msgid "Page of Keel Core"
 msgstr "Keel Core 页面"
 
 #: appliances.html:162 appliances.html:174
-msgid "Release 19.0-16"
-msgstr "发布版 19.0-16"
+msgid "Release 19.0-17"
+msgstr ""
 
 #: appliances.html:162 appliances.html:174
-msgid "Template 19.0-16"
-msgstr "模板 19.0-16"
+msgid "Template 19.0-17"
+msgstr ""
 
 #: appliances.html:162 appliances.html:174
-msgid "ISO 19.0-16"
-msgstr "ISO 19.0-16"
+msgid "ISO 19.0-17"
+msgstr ""
 
 #: appliances.html:169
 msgid "<img class=\"app-logo\" src=\"assets/logos/nginx.svg\" alt=\"\">Keel Web"
@@ -286,8 +286,8 @@ msgid "<strong>Stack.</strong> nginx, the Coraza WAF and Anubis, on Core."
 msgstr "<strong>组件。</strong>nginx、Coraza WAF 和 Anubis，基于 Core。"
 
 #: appliances.html:173
-msgid "<strong>Status.</strong> Stable release 2026-12-03, signed. The commissioning test ran 8 passes on BR1 and BR2: 480 checks, all passed."
-msgstr "<strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮：480 项检查，全部通过。"
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 334 checks, all passed."
+msgstr ""
 
 #: appliances.html:174
 msgid "Page of Keel Web"
@@ -310,24 +310,24 @@ msgid "<strong>High availability.</strong> A MariaDB pair with semi-synchronous 
 msgstr "<strong>高可用。</strong>一个 MariaDB 主备对，使用半同步复制和一个 VIP。cloud advanced 另加一个 3 成员的 etcd。"
 
 #: appliances.html:186
-msgid "<strong>Status.</strong> Stable release 2026-12-03, signed. The commissioning test ran 8 passes on BR1 and BR2: 588 checks, all passed."
-msgstr "<strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮：588 项检查，全部通过。"
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 414 checks, all passed."
+msgstr ""
 
 #: appliances.html:187
 msgid "Page of Keel LNMP"
 msgstr "Keel LNMP 页面"
 
 #: appliances.html:187 appliances.html:289
-msgid "Release 19.0-9"
-msgstr "发布版 19.0-9"
+msgid "Release 19.0-10"
+msgstr "发布版 19.0-10"
 
 #: appliances.html:187 appliances.html:289
-msgid "Template 19.0-9"
-msgstr "模板 19.0-9"
+msgid "Template 19.0-10"
+msgstr "模板 19.0-10"
 
 #: appliances.html:187 appliances.html:289
-msgid "ISO 19.0-9"
-msgstr "ISO 19.0-9"
+msgid "ISO 19.0-10"
+msgstr "ISO 19.0-10"
 
 #: appliances.html:194
 msgid "<img class=\"app-logo\" src=\"assets/logos/postgresql.svg\" alt=\"\">Keel LNPP"
@@ -346,24 +346,24 @@ msgid "<strong>High availability.</strong> A PostgreSQL pair with a read-only st
 msgstr "<strong>高可用。</strong>一个 PostgreSQL 主备对，带一个只读备用节点和一个 VIP。cloud advanced 另加一个 3 成员的 etcd。"
 
 #: appliances.html:199
-msgid "<strong>Status.</strong> Stable release 2026-12-03, signed. The commissioning test ran 8 passes on BR1 and BR2: 508 checks, all passed."
-msgstr "<strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮：508 项检查，全部通过。"
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 354 checks, all passed."
+msgstr ""
 
 #: appliances.html:200
 msgid "Page of Keel LNPP"
 msgstr "Keel LNPP 页面"
 
 #: appliances.html:200 appliances.html:213
-msgid "Release 19.0-12"
-msgstr "发布版 19.0-12"
+msgid "Release 19.0-13"
+msgstr ""
 
 #: appliances.html:200 appliances.html:213
-msgid "Template 19.0-12"
-msgstr "模板 19.0-12"
+msgid "Template 19.0-13"
+msgstr ""
 
 #: appliances.html:200 appliances.html:213
-msgid "ISO 19.0-12"
-msgstr "ISO 19.0-12"
+msgid "ISO 19.0-13"
+msgstr ""
 
 #: appliances.html:207
 msgid "<img class=\"app-logo\" src=\"assets/logos/postgresql.svg\" alt=\"\">Keel PostgreSQL"
@@ -382,8 +382,8 @@ msgid "<strong>High availability.</strong> A primary and a read-only standby, sy
 msgstr "<strong>高可用。</strong>一个主节点和一个只读备用节点，同步提交和一个 VIP。cloud advanced 另加一个 3 成员的 etcd。"
 
 #: appliances.html:212
-msgid "<strong>Status.</strong> Stable release 2026-12-03, signed. The commissioning test ran 8 passes on BR1 and BR2: 421 checks, all passed."
-msgstr "<strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮：421 项检查，全部通过。"
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 291 checks, all passed."
+msgstr ""
 
 #: appliances.html:213
 msgid "Page of Keel PostgreSQL"
@@ -406,24 +406,24 @@ msgid "<strong>High availability.</strong> The MariaDB pair and the VIP of LNMP.
 msgstr "<strong>高可用。</strong>LNMP 的 MariaDB 主备对和 VIP。"
 
 #: appliances.html:225
-msgid "<strong>Status.</strong> Stable release 2026-12-03, signed. The commissioning test ran 8 passes on BR1 and BR2: 632 checks, all passed."
-msgstr "<strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮：632 项检查，全部通过。"
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 446 checks, all passed."
+msgstr ""
 
 #: appliances.html:226
 msgid "Page of Keel Laravel"
 msgstr "Keel Laravel 页面"
 
 #: appliances.html:226
-msgid "Release 19.0-10"
-msgstr "发布版 19.0-10"
+msgid "Release 19.0-11"
+msgstr "发布版 19.0-11"
 
 #: appliances.html:226
-msgid "Template 19.0-10"
-msgstr "模板 19.0-10"
+msgid "Template 19.0-11"
+msgstr "模板 19.0-11"
 
 #: appliances.html:226
-msgid "ISO 19.0-10"
-msgstr "ISO 19.0-10"
+msgid "ISO 19.0-11"
+msgstr "ISO 19.0-11"
 
 #: appliances.html:233
 msgid "<img class=\"app-logo\" src=\"assets/logos/wordpress.svg\" alt=\"\">Keel WordPress"
@@ -438,24 +438,24 @@ msgid "<strong>Stack.</strong> WordPress 7.1.4 on LNMP: nginx, MariaDB and PHP-F
 msgstr "<strong>组件。</strong>WordPress 7.1.4，基于 LNMP：nginx、MariaDB 和 PHP-FPM 8.4。"
 
 #: appliances.html:238
-msgid "<strong>Status.</strong> Stable release 2026-12-03, signed. The commissioning test ran 8 passes on BR1 and BR2: 530 checks, all passed."
-msgstr "<strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮：530 项检查，全部通过。"
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 372 checks, all passed."
+msgstr ""
 
 #: appliances.html:239
 msgid "Page of Keel WordPress"
 msgstr "Keel WordPress 页面"
 
 #: appliances.html:239
-msgid "Release 19.0-24"
-msgstr "发布版 19.0-24"
+msgid "Release 19.0-26"
+msgstr ""
 
 #: appliances.html:239
-msgid "Template 19.0-24"
-msgstr "模板 19.0-24"
+msgid "Template 19.0-26"
+msgstr ""
 
 #: appliances.html:239
-msgid "ISO 19.0-24"
-msgstr "ISO 19.0-24"
+msgid "ISO 19.0-26"
+msgstr ""
 
 #: appliances.html:246
 msgid "<img class=\"app-logo\" src=\"assets/logos/odoo.svg\" alt=\"\">Keel Odoo"
@@ -474,24 +474,24 @@ msgid "<strong>High availability.</strong> The PostgreSQL pair and the VIP of LN
 msgstr "<strong>高可用。</strong>LNPP 的 PostgreSQL 主备对和 VIP。"
 
 #: appliances.html:251
-msgid "<strong>Status.</strong> Stable release 2026-12-03, signed. The commissioning test ran 8 passes on BR1 and BR2: 593 checks, all passed."
-msgstr "<strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮：593 项检查，全部通过。"
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 419 checks, all passed."
+msgstr ""
 
 #: appliances.html:252
 msgid "Page of Keel Odoo"
 msgstr "Keel Odoo 页面"
 
 #: appliances.html:252
-msgid "Release 19.0-21"
-msgstr "发布版 19.0-21"
+msgid "Release 19.0-22"
+msgstr ""
 
 #: appliances.html:252
-msgid "Template 19.0-21"
-msgstr "模板 19.0-21"
+msgid "Template 19.0-22"
+msgstr ""
 
 #: appliances.html:252
-msgid "ISO 19.0-21"
-msgstr "ISO 19.0-21"
+msgid "ISO 19.0-22"
+msgstr ""
 
 #: appliances.html:259
 msgid "<img class=\"app-logo\" src=\"assets/logos/mariadb.svg\" alt=\"\">Keel MariaDB"
@@ -510,24 +510,24 @@ msgid "<strong>High availability.</strong> A primary and a read-only replica, se
 msgstr "<strong>高可用。</strong>一个主节点和一个只读副本，半同步复制和一个 VIP。cloud advanced 另加一个 3 成员的 etcd。"
 
 #: appliances.html:264
-msgid "<strong>Status.</strong> Stable release 2026-12-03, signed. The commissioning test ran 8 passes on BR1 and BR2: 487 checks, all passed."
-msgstr "<strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮：487 项检查，全部通过。"
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 345 checks, all passed."
+msgstr ""
 
 #: appliances.html:265
 msgid "Page of Keel MariaDB"
 msgstr "Keel MariaDB 页面"
 
 #: appliances.html:265
-msgid "Release 19.0-14"
-msgstr "发布版 19.0-14"
+msgid "Release 19.0-15"
+msgstr "发布版 19.0-15"
 
 #: appliances.html:265
-msgid "Template 19.0-14"
-msgstr "模板 19.0-14"
+msgid "Template 19.0-15"
+msgstr "模板 19.0-15"
 
 #: appliances.html:265
-msgid "ISO 19.0-14"
-msgstr "ISO 19.0-14"
+msgid "ISO 19.0-15"
+msgstr "ISO 19.0-15"
 
 #: appliances.html:272
 msgid "<img class=\"app-logo\" src=\"assets/logos/redis.svg\" alt=\"\">Keel Redis"
@@ -546,24 +546,24 @@ msgid "<strong>Modes.</strong> Simple. This image has no cloud mode."
 msgstr "<strong>模式。</strong>simple。此镜像没有云模式。"
 
 #: appliances.html:276
-msgid "<strong>Status.</strong> Stable release 2026-12-03, signed. The commissioning test ran 6 passes on BR1 and BR2: 176 checks, all passed."
-msgstr "<strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 6 轮：176 项检查，全部通过。"
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 6 passes on BR1 and BR2: 176 checks, all passed."
+msgstr ""
 
 #: appliances.html:277
 msgid "Page of Keel Redis"
 msgstr "Keel Redis 页面"
 
 #: appliances.html:277
-msgid "Release 19.0-15"
-msgstr "发布版 19.0-15"
+msgid "Release 19.0-16"
+msgstr "发布版 19.0-16"
 
 #: appliances.html:277
-msgid "Template 19.0-15"
-msgstr "模板 19.0-15"
+msgid "Template 19.0-16"
+msgstr "模板 19.0-16"
 
 #: appliances.html:277
-msgid "ISO 19.0-15"
-msgstr "ISO 19.0-15"
+msgid "ISO 19.0-16"
+msgstr "ISO 19.0-16"
 
 #: appliances.html:284
 msgid "<img class=\"app-logo\" src=\"assets/keel-mark.svg\" alt=\"\">Keel ntfy"
@@ -578,534 +578,566 @@ msgid "<strong>Stack.</strong> ntfy 2.11 on Web."
 msgstr "<strong>组件。</strong>ntfy 2.11，基于 Web。"
 
 #: appliances.html:288
-msgid "<strong>Status.</strong> Stable release 2026-12-03, signed. The commissioning test ran 6 passes on BR1 and BR2: 246 checks, all passed."
-msgstr "<strong>状态。</strong>稳定发布版 2026-12-03，已签名。验收测试在 BR1 和 BR2 上运行了 6 轮：246 项检查，全部通过。"
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 6 passes on BR1 and BR2: 246 checks, all passed."
+msgstr ""
 
 #: appliances.html:289
 msgid "Page of Keel ntfy"
 msgstr "Keel ntfy 页面"
 
-#: appliances.html:292
-msgid "The 22 images of the stable channel are signed: the template and the ISO of each of the 11 applications."
-msgstr "稳定通道的 22 个镜像都已签名：11 个应用中每个应用的模板和 ISO。"
-
-#: appliances.html:293
-msgid "The testing channel"
-msgstr "测试通道"
-
-#: appliances.html:294
-msgid "The testing channel makes no promise. Its images passed the same commissioning test, and they are signed."
-msgstr "测试通道不作任何承诺。其镜像通过了同样的验收测试，并且已签名。"
-
-#: appliances.html:298 appliances.html:311
-msgid "Testing"
-msgstr "测试"
-
-#: appliances.html:301
-msgid "<img class=\"app-logo\" src=\"assets/logos/nextcloud.svg\" alt=\"\">Keel Nextcloud"
-msgstr "<img class=\"app-logo\" src=\"assets/logos/nextcloud.svg\" alt=\"\">Keel Nextcloud"
-
-#: appliances.html:302
-msgid "File sync, calendar and contacts."
-msgstr "文件同步、日历和联系人。"
-
-#: appliances.html:303
-msgid "<strong>Stack.</strong> Nextcloud on LNMP: nginx, MariaDB and PHP-FPM 8.4, with Redis on each node."
-msgstr "<strong>组件。</strong>Nextcloud，基于 LNMP：nginx、MariaDB 和 PHP-FPM 8.4，每个节点上有 Redis。"
-
-#: appliances.html:304
-msgid "<strong>High availability.</strong> The MariaDB pair and the VIP of LNMP. Only the node that writes serves (decision 0087)."
-msgstr "<strong>高可用。</strong>LNMP 的 MariaDB 主备对和 VIP。只有负责写入的节点提供服务（决策 0087）。"
-
-#: appliances.html:305
-msgid "<strong>Modes.</strong> Simple, cloud simple and cloud advanced."
-msgstr "<strong>模式。</strong>simple、cloud simple 和 cloud advanced。"
-
-#: appliances.html:306
-msgid "<strong>Status.</strong> Testing release 2026-12-04, signed. The commissioning test ran 8 passes on BR1 and BR2, all passed."
-msgstr "<strong>状态。</strong>测试发布版 2026-12-04，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮，全部通过。"
-
-#: appliances.html:307
-msgid "Release 19.0-6"
-msgstr "发布版 19.0-6"
-
-#: appliances.html:307
-msgid "Template 19.0-6"
-msgstr "模板 19.0-6"
-
-#: appliances.html:307
-msgid "ISO 19.0-6"
-msgstr "ISO 19.0-6"
-
-#: appliances.html:314
+#: appliances.html:296
 msgid "<img class=\"app-logo\" src=\"assets/keel-mark.svg\" alt=\"\">Keel NodeBB"
 msgstr "<img class=\"app-logo\" src=\"assets/keel-mark.svg\" alt=\"\">Keel NodeBB"
 
-#: appliances.html:315
+#: appliances.html:297
 msgid "A forum."
 msgstr "一个论坛。"
 
-#: appliances.html:316
+#: appliances.html:298
 msgid "<strong>Stack.</strong> NodeBB on LNPP: nginx and PostgreSQL 17, with Node.js 24 from the Keel package (decision 0082)."
 msgstr "<strong>组件。</strong>NodeBB，基于 LNPP：nginx 和 PostgreSQL 17，Node.js 24 来自 Keel 软件包（决策 0082）。"
 
-#: appliances.html:317
+#: appliances.html:299 appliances.html:329
 msgid "<strong>Modes.</strong> Simple. This image has no cloud mode yet."
 msgstr "<strong>模式。</strong>simple。此镜像暂无云模式。"
 
+#: appliances.html:300
+msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 6 passes on BR1 and BR2: 206 checks, all passed."
+msgstr ""
+
+#: appliances.html:301
+msgid "Page of Keel NodeBB"
+msgstr ""
+
+#: appliances.html:301
+msgid "Release 19.0-12"
+msgstr "发布版 19.0-12"
+
+#: appliances.html:301
+msgid "Template 19.0-12"
+msgstr "模板 19.0-12"
+
+#: appliances.html:301
+msgid "ISO 19.0-12"
+msgstr "ISO 19.0-12"
+
+#: appliances.html:304
+msgid "The 24 images of the stable channel are signed: the template and the ISO of each of the 12 applications."
+msgstr ""
+
+#: appliances.html:305
+msgid "The testing channel"
+msgstr "测试通道"
+
+#: appliances.html:306
+msgid "The testing channel makes no promise. Its images passed the same commissioning test, and they are signed."
+msgstr "测试通道不作任何承诺。其镜像通过了同样的验收测试，并且已签名。"
+
+#: appliances.html:310 appliances.html:323
+msgid "Testing"
+msgstr "测试"
+
+#: appliances.html:313
+msgid "<img class=\"app-logo\" src=\"assets/logos/nextcloud.svg\" alt=\"\">Keel Nextcloud"
+msgstr "<img class=\"app-logo\" src=\"assets/logos/nextcloud.svg\" alt=\"\">Keel Nextcloud"
+
+#: appliances.html:314
+msgid "File sync, calendar and contacts."
+msgstr "文件同步、日历和联系人。"
+
+#: appliances.html:315
+msgid "<strong>Stack.</strong> Nextcloud on LNMP: nginx, MariaDB and PHP-FPM 8.4, with Redis on each node."
+msgstr "<strong>组件。</strong>Nextcloud，基于 LNMP：nginx、MariaDB 和 PHP-FPM 8.4，每个节点上有 Redis。"
+
+#: appliances.html:316
+msgid "<strong>High availability.</strong> The MariaDB pair and the VIP of LNMP. Only the node that writes serves (decision 0087)."
+msgstr "<strong>高可用。</strong>LNMP 的 MariaDB 主备对和 VIP。只有负责写入的节点提供服务（决策 0087）。"
+
+#: appliances.html:317
+msgid "<strong>Modes.</strong> Simple, cloud simple and cloud advanced."
+msgstr "<strong>模式。</strong>simple、cloud simple 和 cloud advanced。"
+
 #: appliances.html:318
-msgid "<strong>Status.</strong> Testing release 2026-12-04, signed. The commissioning test ran 6 passes on BR1 and BR2, all passed."
-msgstr "<strong>状态。</strong>测试发布版 2026-12-04，已签名。验收测试在 BR1 和 BR2 上运行了 6 轮，全部通过。"
+msgid "<strong>Status.</strong> Testing release 2026-12-04, signed. The commissioning test ran 8 passes on BR1 and BR2, all passed."
+msgstr "<strong>状态。</strong>测试发布版 2026-12-04，已签名。验收测试在 BR1 和 BR2 上运行了 8 轮，全部通过。"
 
 #: appliances.html:319
-msgid "Release 19.0-11"
-msgstr "发布版 19.0-11"
+msgid "Release 19.0-6"
+msgstr "发布版 19.0-6"
 
 #: appliances.html:319
-msgid "Template 19.0-11"
-msgstr "模板 19.0-11"
+msgid "Template 19.0-6"
+msgstr "模板 19.0-6"
 
 #: appliances.html:319
-msgid "ISO 19.0-11"
-msgstr "ISO 19.0-11"
+msgid "ISO 19.0-6"
+msgstr "ISO 19.0-6"
+
+#: appliances.html:326
+msgid "<img class=\"app-logo\" src=\"assets/keel-mark.svg\" alt=\"\">Keel OpenCloud"
+msgstr ""
+
+#: appliances.html:327
+msgid "File storage and sharing."
+msgstr ""
 
 #: appliances.html:328
+msgid "<strong>Stack.</strong> OpenCloud 9.1.2 and its web interface 8.2.4 on Web, from Keel packages, with no container runtime (decision 0105)."
+msgstr ""
+
+#: appliances.html:330
+msgid "<strong>Status.</strong> Signed pre-release image of release 2026-12-10. It is not in the Proxmox VE template index, and the channel pointers do not name it. The commissioning test ran 6 passes on BR1 and BR2, all passed."
+msgstr ""
+
+#: appliances.html:331
+msgid "Release 19.0-4"
+msgstr ""
+
+#: appliances.html:331
+msgid "Template 19.0-4"
+msgstr ""
+
+#: appliances.html:331
+msgid "ISO 19.0-4"
+msgstr ""
+
+#: appliances.html:340
 msgid "In development"
 msgstr "开发中"
 
-#: appliances.html:329
+#: appliances.html:341
 msgid "33 appliances on the roadmap"
 msgstr "路线图上的 33 个应用设备"
 
-#: appliances.html:330
+#: appliances.html:342
 msgid "Each of these will be a mesh-native Proxmox container with the same pair, VIP and etcd support as the current images. They are listed by category, not by release order."
 msgstr "它们都将是原生网状网络的 Proxmox 容器，与当前镜像一样支持主备对、VIP 和 etcd。它们按类别列出，不按发布顺序。"
 
-#: appliances.html:333
+#: appliances.html:345
 msgid "Infrastructure &amp; network"
 msgstr "基础设施 &amp; 网络"
 
-#: appliances.html:337
+#: appliances.html:349
 msgid "Tayga"
 msgstr "Tayga"
 
-#: appliances.html:337
+#: appliances.html:349
 msgid "NAT64 gateway for IPv6-only networks"
 msgstr "用于纯 IPv6 网络的 NAT64 网关"
 
-#: appliances.html:341
+#: appliances.html:353
 msgid "PowerDNS"
 msgstr "PowerDNS"
 
-#: appliances.html:341
+#: appliances.html:353
 msgid "Authoritative or recursive DNS with PostgreSQL"
 msgstr "使用 PostgreSQL 的权威或递归 DNS"
 
-#: appliances.html:345
+#: appliances.html:357
 msgid "MinIO"
 msgstr "MinIO"
 
-#: appliances.html:345
+#: appliances.html:357
 msgid "S3-compatible object storage"
 msgstr "兼容 S3 的对象存储"
 
-#: appliances.html:349
+#: appliances.html:361
 msgid "Grafana + Prometheus"
 msgstr "Grafana + Prometheus"
 
-#: appliances.html:349
+#: appliances.html:361
 msgid "Monitoring, metrics and dashboards"
 msgstr "监控、指标和仪表盘"
 
-#: appliances.html:353
+#: appliances.html:365
 msgid "Observium"
 msgstr "Observium"
 
-#: appliances.html:353
+#: appliances.html:365
 msgid "Network monitoring with autodiscovery"
 msgstr "带自动发现的网络监控"
 
-#: appliances.html:357
+#: appliances.html:369
 msgid "Ansible"
 msgstr "Ansible"
 
-#: appliances.html:357
+#: appliances.html:369
 msgid "Automation and configuration management"
 msgstr "自动化和配置管理"
 
-#: appliances.html:361
+#: appliances.html:373
 msgid "COTURN"
 msgstr "COTURN"
 
-#: appliances.html:361
+#: appliances.html:373
 msgid "TURN/STUN relay for NAT traversal"
 msgstr "用于 NAT 穿透的 TURN/STUN 中继"
 
-#: appliances.html:365
+#: appliances.html:377
 msgid "File Server"
 msgstr "File Server"
 
-#: appliances.html:365
+#: appliances.html:377
 msgid "Samba and NFS file sharing"
 msgstr "Samba 和 NFS 文件共享"
 
-#: appliances.html:369
+#: appliances.html:381
 msgid "Identity, security &amp; email"
 msgstr "身份、安全 &amp; 邮件"
 
-#: appliances.html:373
+#: appliances.html:385
 msgid "Vaultwarden"
 msgstr "Vaultwarden"
 
-#: appliances.html:373
+#: appliances.html:385
 msgid "Bitwarden-compatible password manager"
 msgstr "兼容 Bitwarden 的密码管理器"
 
-#: appliances.html:377
+#: appliances.html:389
 msgid "Zitadel"
 msgstr "Zitadel"
 
-#: appliances.html:377
+#: appliances.html:389
 msgid "Identity and access management (IAM)"
 msgstr "身份和访问管理（IAM）"
 
-#: appliances.html:381
+#: appliances.html:393
 msgid "Stalwart + Bulwark"
 msgstr "Stalwart + Bulwark"
 
-#: appliances.html:381
+#: appliances.html:393
 msgid "Mail server with spam and threat filtering"
 msgstr "带垃圾邮件和威胁过滤的邮件服务器"
 
-#: appliances.html:385
+#: appliances.html:397
 msgid "Communication &amp; collaboration"
 msgstr "通信 &amp; 协作"
 
-#: appliances.html:389
+#: appliances.html:401
 msgid "Jitsi Meet"
 msgstr "Jitsi Meet"
 
-#: appliances.html:389
+#: appliances.html:401
 msgid "Video conferencing with screen sharing"
 msgstr "带屏幕共享的视频会议"
 
-#: appliances.html:393
+#: appliances.html:405
 msgid "Mattermost"
 msgstr "Mattermost"
 
-#: appliances.html:393
+#: appliances.html:405
 msgid "Team messaging and collaboration"
 msgstr "团队消息和协作"
 
-#: appliances.html:397
+#: appliances.html:409
 msgid "SimpleX + Tor"
 msgstr "SimpleX + Tor"
 
-#: appliances.html:397
+#: appliances.html:409
 msgid "Private messaging with onion routing"
 msgstr "使用洋葱路由的私密消息"
 
-#: appliances.html:401
+#: appliances.html:413
 msgid "Etherpad"
 msgstr "Etherpad"
 
-#: appliances.html:401
+#: appliances.html:413
 msgid "Real-time collaborative text editor"
 msgstr "实时协作文本编辑器"
 
-#: appliances.html:405
+#: appliances.html:417
 msgid "FusionPBX"
 msgstr "FusionPBX"
 
-#: appliances.html:405
+#: appliances.html:417
 msgid "PBX and VoIP on FreeSWITCH"
 msgstr "基于 FreeSWITCH 的 PBX 和 VoIP"
 
-#: appliances.html:409
+#: appliances.html:421
 msgid "Fediverse (ActivityPub)"
 msgstr "联邦宇宙（ActivityPub）"
 
-#: appliances.html:413 architecture.html:192
+#: appliances.html:425 architecture.html:192
 msgid "Mastodon"
 msgstr "Mastodon"
 
-#: appliances.html:413
+#: appliances.html:425
 msgid "Federated social network"
 msgstr "联邦式社交网络"
 
-#: appliances.html:417
+#: appliances.html:429
 msgid "PeerTube"
 msgstr "PeerTube"
 
-#: appliances.html:417
+#: appliances.html:429
 msgid "Federated video hosting"
 msgstr "联邦式视频托管"
 
-#: appliances.html:421
+#: appliances.html:433
 msgid "Loops"
 msgstr "Loops"
 
-#: appliances.html:421
+#: appliances.html:433
 msgid "Federated short video sharing"
 msgstr "联邦式短视频分享"
 
-#: appliances.html:425
+#: appliances.html:437
 msgid "PieFed"
 msgstr "PieFed"
 
-#: appliances.html:425
+#: appliances.html:437
 msgid "Federated link aggregator"
 msgstr "联邦式链接聚合器"
 
-#: appliances.html:429
+#: appliances.html:441
 msgid "CMS, education &amp; wiki"
 msgstr "CMS、教育 &amp; 维基"
 
-#: appliances.html:433
+#: appliances.html:445
 msgid "Moodle"
 msgstr "Moodle"
 
-#: appliances.html:433
+#: appliances.html:445
 msgid "Learning management system"
 msgstr "学习管理系统"
 
-#: appliances.html:437
+#: appliances.html:449
 msgid "MediaWiki"
 msgstr "MediaWiki"
 
-#: appliances.html:437
+#: appliances.html:449
 msgid "Wiki engine behind Wikipedia"
 msgstr "Wikipedia 背后的维基引擎"
 
-#: appliances.html:441
+#: appliances.html:453
 msgid "LimeSurvey"
 msgstr "LimeSurvey"
 
-#: appliances.html:441
+#: appliances.html:453
 msgid "Online survey and questionnaire platform"
 msgstr "在线调查和问卷平台"
 
-#: appliances.html:445
+#: appliances.html:457
 msgid "Analytics &amp; business intelligence"
 msgstr "分析 &amp; 商业智能"
 
-#: appliances.html:449
+#: appliances.html:461
 msgid "Apache Superset"
 msgstr "Apache Superset"
 
-#: appliances.html:449
+#: appliances.html:461
 msgid "Data exploration and visualization with Celery"
 msgstr "使用 Celery 的数据探索和可视化"
 
-#: appliances.html:453
+#: appliances.html:465
 msgid "Plausible"
 msgstr "Plausible"
 
-#: appliances.html:453
+#: appliances.html:465
 msgid "Privacy-first web analytics"
 msgstr "隐私优先的网站分析"
 
-#: appliances.html:457
+#: appliances.html:469
 msgid "Development &amp; runtime"
 msgstr "开发 &amp; 运行时"
 
-#: appliances.html:461
+#: appliances.html:473
 msgid "Forgejo"
 msgstr "Forgejo"
 
-#: appliances.html:461
+#: appliances.html:473
 msgid "Self-hosted Git forge"
 msgstr "自托管 Git 代码托管平台"
 
-#: appliances.html:465
+#: appliances.html:477
 msgid "Node.js"
 msgstr "Node.js"
 
-#: appliances.html:465
+#: appliances.html:477
 msgid "JavaScript and TypeScript runtime"
 msgstr "JavaScript 和 TypeScript 运行时"
 
-#: appliances.html:469
+#: appliances.html:481
 msgid "Ruby on Rails"
 msgstr "Ruby on Rails"
 
-#: appliances.html:469
+#: appliances.html:481
 msgid "Web framework with PostgreSQL"
 msgstr "使用 PostgreSQL 的 Web 框架"
 
-#: appliances.html:473
+#: appliances.html:485
 msgid "Django"
 msgstr "Django"
 
-#: appliances.html:473
+#: appliances.html:485
 msgid "Python web framework with PostgreSQL"
 msgstr "使用 PostgreSQL 的 Python Web 框架"
 
-#: appliances.html:477
+#: appliances.html:489
 msgid "Tomcat"
 msgstr "Tomcat"
 
-#: appliances.html:477
+#: appliances.html:489
 msgid "Java web application server"
 msgstr "Java Web 应用服务器"
 
-#: appliances.html:481
+#: appliances.html:493
 msgid "Media, IoT &amp; database"
 msgstr "媒体、物联网 &amp; 数据库"
 
-#: appliances.html:485
+#: appliances.html:497
 msgid "Media Server"
 msgstr "Media Server"
 
-#: appliances.html:485
+#: appliances.html:497
 msgid "Jellyfin media streaming"
 msgstr "Jellyfin 流媒体"
 
-#: appliances.html:489
+#: appliances.html:501
 msgid "Zigbee2MQTT"
 msgstr "Zigbee2MQTT"
 
-#: appliances.html:489
+#: appliances.html:501
 msgid "IoT bridge from Zigbee to MQTT"
 msgstr "从 Zigbee 到 MQTT 的物联网网桥"
 
-#: appliances.html:493
+#: appliances.html:505
 msgid "CouchDB"
 msgstr "CouchDB"
 
-#: appliances.html:493
+#: appliances.html:505
 msgid "Document database with built-in replication"
 msgstr "内置复制的文档数据库"
 
-#: appliances.html:502 start.html:88
+#: appliances.html:514 start.html:88
 msgid "Get an image"
 msgstr "获取镜像"
 
-#: appliances.html:503
+#: appliances.html:515
 msgid "Download, check, create the container"
 msgstr "下载、校验、创建容器"
 
-#: appliances.html:504
+#: appliances.html:516
 msgid "The Templates dialog of the Proxmox web interface does not show Keel templates. Use <code>keel-pve</code>, or download the file from the mirror. The commands are the same as on the page of each application."
 msgstr "Proxmox Web 界面的“模板”对话框不显示 Keel 模板。请使用 <code>keel-pve</code>，或从镜像站下载文件。命令与每个应用页面上的相同。"
 
-#: appliances.html:507
+#: appliances.html:519
 msgid "With keel-pve"
 msgstr "使用 keel-pve"
 
-#: appliances.html:508
+#: appliances.html:520
 msgid "<code>keel-pve</code> gets the signed index of the Keel templates and checks the template against it. Install <code>keel-pve</code> from the Keel archive, suite <code>trixie-testing</code>. Then run these commands on the Proxmox node:"
 msgstr "<code>keel-pve</code> 获取 Keel 模板的签名索引，并用它校验模板。从 Keel 软件仓库的 <code>trixie-testing</code> 套件安装 <code>keel-pve</code>。然后在 Proxmox 节点上运行以下命令："
 
-#: appliances.html:509
+#: appliances.html:521
 msgid "Commands that download a Keel LNMP template with keel-pve"
 msgstr "用 keel-pve 下载 Keel LNMP 模板的命令"
 
-#: appliances.html:512
+#: appliances.html:524
 msgid "With the file"
 msgstr "使用文件"
 
-#: appliances.html:514 start.html:130
+#: appliances.html:526 start.html:130
 msgid "Download the template, its <code>.sha512</code> and its <code>.sha512.asc</code> from the mirror."
 msgstr "从镜像站下载模板、它的 <code>.sha512</code> 和它的 <code>.sha512.asc</code>。"
 
-#: appliances.html:515 start.html:131
+#: appliances.html:527 start.html:131
 msgid "Check the signature."
 msgstr "校验签名。"
 
-#: appliances.html:516 start.html:132
+#: appliances.html:528 start.html:132
 msgid "Check the digest."
 msgstr "校验摘要。"
 
-#: appliances.html:517 start.html:133
+#: appliances.html:529 start.html:133
 msgid "Copy the template to <code>/var/lib/vz/template/cache/</code> on the Proxmox node."
 msgstr "将模板复制到 Proxmox 节点上的 <code>/var/lib/vz/template/cache/</code>。"
 
-#: appliances.html:518 start.html:134
+#: appliances.html:530 start.html:134
 msgid "Make the container."
 msgstr "创建容器。"
 
-#: appliances.html:520
+#: appliances.html:532
 msgid "Commands that download and check a Keel LNMP template, then make a container"
 msgstr "下载并校验 Keel LNMP 模板，然后创建容器的命令"
 
-#: appliances.html:533
+#: appliances.html:545
 msgid "The <code>.sha512.asc</code> file holds two signatures: one by the archive key and one by the images key. The command uses the images keyring, so <code>sqv</code> prints \"Missing key\" for the archive key. This is expected. If <code>sqv</code> prints the fingerprint <code>E71DB9C3CA6AC18075395CC3ED3A709C4F3E2F3C</code>, the signature is good."
 msgstr "<code>.sha512.asc</code> 文件包含两个签名：一个由仓库密钥签名，一个由镜像密钥签名。该命令使用镜像密钥环，因此 <code>sqv</code> 对仓库密钥输出“Missing key”。这是预期的结果。如果 <code>sqv</code> 输出指纹 <code>E71DB9C3CA6AC18075395CC3ED3A709C4F3E2F3C</code>，则签名有效。"
 
-#: appliances.html:534
+#: appliances.html:546
 msgid "Start the container and log in on its console as root. The first boot asks its questions there."
 msgstr "启动容器，并在其控制台上以 root 登录。首次启动会在那里提出问题。"
 
-#: appliances.html:535
+#: appliances.html:547
 msgid "The ISO has the same 3 files: change <code>.tar.zst</code> to <code>.iso</code> in the names. Boot the machine from the ISO and install. The first boot of the installed system asks the same questions as the template."
 msgstr "ISO 有同样的 3 个文件：把文件名中的 <code>.tar.zst</code> 改为 <code>.iso</code>。从 ISO 启动机器并安装。已安装系统的首次启动会提出与模板相同的问题。"
 
-#: appliances.html:536
+#: appliances.html:548
 msgid "Cloud simple needs 2 nodes of the same appliance. Cloud advanced needs 2 data nodes and a witness. The page of each application has a guide for each mode, with one column for each node. The <a href=\"cloud.html#failover\">cloud page</a> describes the modes."
 msgstr "cloud simple 需要同一应用设备的 2 个节点。cloud advanced 需要 2 个数据节点和 1 个见证节点。每个应用的页面都有每种模式的指南，每个节点一栏。<a href=\"cloud.html#failover\">云页面</a>介绍了这些模式。"
 
-#: appliances.html:544
+#: appliances.html:556
 msgid "Test an image and tell us"
 msgstr "测试镜像并告诉我们"
 
-#: appliances.html:545
+#: appliances.html:557
 msgid "Open an issue or a pull request on <a href=\"https://git.pop.coop/Keel-Linux\">git.pop.coop</a>, or on <a href=\"https://github.com/Keel-Linux\">GitHub</a>. A bridge copies issues, comments and pull requests between the two. You can also write in the <a href=\"https://forum.proxmox.com/threads/186841/\">Proxmox forum thread</a>."
 msgstr "在 <a href=\"https://git.pop.coop/Keel-Linux\">git.pop.coop</a> 或 <a href=\"https://github.com/Keel-Linux\">GitHub</a> 上提交 issue 或拉取请求。一个桥接程序会在两者之间复制 issue、评论和拉取请求。您也可以在 <a href=\"https://forum.proxmox.com/threads/186841/\">Proxmox 论坛帖子</a>中留言。"
 
-#: appliances.html:547 appliances.html:582 architecture.html:325 cloud.html:252 community.html:211 guidelines.html:198 index.html:134 index.html:523 packages.html:175 roadmap.html:235 security.html:246 start.html:329
+#: appliances.html:559 appliances.html:594 architecture.html:325 cloud.html:252 community.html:211 guidelines.html:198 index.html:134 index.html:523 packages.html:175 roadmap.html:235 security.html:246 start.html:329
 msgid "Proxmox forum thread"
 msgstr "Proxmox 论坛帖子"
 
-#: appliances.html:548 index.html:143
+#: appliances.html:560 index.html:143
 msgid "News"
 msgstr "新闻"
 
-#: appliances.html:560 architecture.html:303 cloud.html:230 community.html:189 guidelines.html:176 index.html:501 packages.html:153 roadmap.html:213 security.html:224 start.html:307
+#: appliances.html:572 architecture.html:303 cloud.html:230 community.html:189 guidelines.html:176 index.html:501 packages.html:153 roadmap.html:213 security.html:224 start.html:307
 msgid "Composable, mesh-native appliances on Debian 13. IPv6-first and declarative. An independent fork of TurnKey Linux 19."
 msgstr "基于 Debian 13 的可组合、原生网状网络的应用设备。IPv6 优先，声明式。TurnKey Linux 19 的独立分支。"
 
-#: appliances.html:562 appliances.html:563 architecture.html:305 architecture.html:306 cloud.html:232 cloud.html:233 community.html:191 community.html:192 guidelines.html:178 guidelines.html:179 index.html:503 index.html:504 packages.html:155 packages.html:156 roadmap.html:215 roadmap.html:216 security.html:226 security.html:227 start.html:309 start.html:310
+#: appliances.html:574 appliances.html:575 architecture.html:305 architecture.html:306 cloud.html:232 cloud.html:233 community.html:191 community.html:192 guidelines.html:178 guidelines.html:179 index.html:503 index.html:504 packages.html:155 packages.html:156 roadmap.html:215 roadmap.html:216 security.html:226 security.html:227 start.html:309 start.html:310
 msgid "Site"
 msgstr "网站"
 
-#: appliances.html:565 architecture.html:308 cloud.html:235 community.html:194 guidelines.html:181 index.html:506 packages.html:158 roadmap.html:218 security.html:229 start.html:312
+#: appliances.html:577 architecture.html:308 cloud.html:235 community.html:194 guidelines.html:181 index.html:506 packages.html:158 roadmap.html:218 security.html:229 start.html:312
 msgid "Home"
 msgstr "首页"
 
-#: appliances.html:571 architecture.html:314 cloud.html:241 community.html:200 guidelines.html:187 index.html:512 packages.html:78 packages.html:164 roadmap.html:224 security.html:235 start.html:318
+#: appliances.html:583 architecture.html:314 cloud.html:241 community.html:200 guidelines.html:187 index.html:512 packages.html:78 packages.html:164 roadmap.html:224 security.html:235 start.html:318
 msgid "Packages and Debian"
 msgstr "软件包与 Debian"
 
-#: appliances.html:574 architecture.html:317 cloud.html:244 community.html:203 guidelines.html:78 guidelines.html:190 index.html:515 packages.html:167 roadmap.html:227 security.html:238 start.html:321
+#: appliances.html:586 architecture.html:317 cloud.html:244 community.html:203 guidelines.html:78 guidelines.html:190 index.html:515 packages.html:167 roadmap.html:227 security.html:238 start.html:321
 msgid "Guidelines"
 msgstr "指南"
 
-#: appliances.html:577 appliances.html:578 architecture.html:320 architecture.html:321 cloud.html:247 cloud.html:248 community.html:206 community.html:207 guidelines.html:193 guidelines.html:194 index.html:518 index.html:519 packages.html:170 packages.html:171 roadmap.html:230 roadmap.html:231 security.html:241 security.html:242 start.html:324 start.html:325
+#: appliances.html:589 appliances.html:590 architecture.html:320 architecture.html:321 cloud.html:247 cloud.html:248 community.html:206 community.html:207 guidelines.html:193 guidelines.html:194 index.html:518 index.html:519 packages.html:170 packages.html:171 roadmap.html:230 roadmap.html:231 security.html:241 security.html:242 start.html:324 start.html:325
 msgid "Source"
 msgstr "源代码"
 
-#: appliances.html:580 architecture.html:323 cloud.html:250 community.html:209 guidelines.html:196 index.html:521 packages.html:173 roadmap.html:233 security.html:244 start.html:327
+#: appliances.html:592 architecture.html:323 cloud.html:250 community.html:209 guidelines.html:196 index.html:521 packages.html:173 roadmap.html:233 security.html:244 start.html:327
 msgid "git.pop.coop, the source"
 msgstr "git.pop.coop，源代码"
 
-#: appliances.html:581 architecture.html:324 cloud.html:251 community.html:210 guidelines.html:197 index.html:522 packages.html:174 roadmap.html:234 security.html:245 start.html:328
+#: appliances.html:593 architecture.html:324 cloud.html:251 community.html:210 guidelines.html:197 index.html:522 packages.html:174 roadmap.html:234 security.html:245 start.html:328
 msgid "github.com/keel-linux, the mirror"
 msgstr "github.com/keel-linux，镜像"
 
-#: appliances.html:583 architecture.html:326 cloud.html:253 community.html:212 guidelines.html:199 index.html:524 packages.html:176 roadmap.html:236 security.html:247 start.html:330
+#: appliances.html:595 architecture.html:326 cloud.html:253 community.html:212 guidelines.html:199 index.html:524 packages.html:176 roadmap.html:236 security.html:247 start.html:330
 msgid "keel, the spec and the command"
 msgstr "keel，规范与命令"
 
-#: appliances.html:584 architecture.html:327 cloud.html:254 community.html:213 guidelines.html:200 index.html:525 packages.html:177 roadmap.html:237 security.html:248 start.html:331
+#: appliances.html:596 architecture.html:327 cloud.html:254 community.html:213 guidelines.html:200 index.html:525 packages.html:177 roadmap.html:237 security.html:248 start.html:331
 msgid "The tracker"
 msgstr "问题跟踪"
 
-#: appliances.html:585 architecture.html:328 cloud.html:255 community.html:214 guidelines.html:201 index.html:526 packages.html:178 roadmap.html:238 security.html:249 start.html:332
+#: appliances.html:597 architecture.html:328 cloud.html:255 community.html:214 guidelines.html:201 index.html:526 packages.html:178 roadmap.html:238 security.html:249 start.html:332
 msgid "Roadmap, tracker#46"
 msgstr "路线图，tracker#46"
 
-#: appliances.html:589 architecture.html:332 cloud.html:259 community.html:218 guidelines.html:205 index.html:530 packages.html:182 roadmap.html:242 security.html:253 start.html:336
+#: appliances.html:601 architecture.html:332 cloud.html:259 community.html:218 guidelines.html:205 index.html:530 packages.html:182 roadmap.html:242 security.html:253 start.html:336
 msgid "Keel Linux is compatible with TurnKey Linux appliances. TurnKey Linux is a trademark of its owners; Keel Linux is an independent project."
 msgstr "Keel Linux 与 TurnKey Linux 应用设备兼容。TurnKey Linux 是其所有者的商标；Keel Linux 是一个独立项目。"
 
