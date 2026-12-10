@@ -483,7 +483,7 @@
         <div data-reveal>
           <span class="eyebrow">Состояние</span>
           <h2 id="status-title">Опубликовано, и без прикрас</h2>
-          <p>Стабильный канал содержит 11 приложений из выпуска 2026-12-03: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo и ntfy. Каждое приложение представляет собой шаблон LXC для Proxmox VE и ISO. Все 22 образа подписаны. Nextcloud и NodeBB находятся в тестовом канале. <a href="appliances.html">Страница устройств</a> перечисляет каждый образ и тест, который за ним стоит.</p>
+          <p>The stable channel holds 12 applications, from release 2026-12-08: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo, ntfy and NodeBB. Each application is an LXC template for Proxmox VE and an ISO. All 24 images are signed. OpenCloud is in the testing channel, from release 2026-12-11. The <a href="appliances.html">appliances page</a> lists every image and the test behind it.</p>
           <p>Каждый образ прошёл приёмочный тест на 2 площадках, BR1 и BR2, в каждом режиме установки приложения.</p>
           <p>Пакеты приходят с <a href="https://archive.keellinux.org/">archive.keellinux.org</a>, подписанные, в тестовой ветке, куда сначала попадает всё, и в стабильной ветке, в которую их переводит сопровождающий.</p>
           <p>Более ранние тесты переключения при отказе, на более ранних сборках, отключали или останавливали один узел базы данных пары на 2 площадках, включая полное выключение контейнера, и не потеряли ни одной подтверждённой записи. Отключённая реплика остаётся только для чтения, пока не вернётся основной узел или пока VIP не переключится.</p>
@@ -498,7 +498,7 @@
           <ol class="focus-list">
             <li><span class="num">P4</span><div><strong>Laravel, WordPress и Odoo на nginx</strong><p>Все 3 находятся в стабильном канале, на LNMP и LNPP. У каждого есть режимы simple, cloud simple и cloud advanced.</p></div></li>
             <li><span class="num">P5</span><div><strong>Mesh-сеть и пара</strong><p>В образах стабильного канала первая загрузка облачного узла создаёт mesh-сеть или присоединяется к ней. Первый узел показывает строку приглашения, а следующий узел присоединяется с этой строкой.</p></div></li>
-            <li><span class="num">P1</span><div><strong>Выпуски приложений</strong><p>Выпуск 2026-12-03 дал новую ревизию 11 приложениям стабильного канала. Nextcloud и NodeBB находятся только в тестовом канале.</p></div></li>
+            <li><span class="num">P1</span><div><strong>Выпуски приложений</strong><p>Release 2026-12-08 gave a new revision to the applications of the stable channel, and NodeBB joined them. OpenCloud is in the testing channel only.</p></div></li>
           </ol>
           <p class="hint" style="margin-top:1rem">Решения: <a href="https://github.com/Keel-Linux/tracker/issues?q=is%3Aissue+ADR">с 0023 по 0040 в трекере</a> и <a href="https://github.com/Keel-Linux/tracker/issues/39">манифест, tracker#39</a>.</p>
         </div>

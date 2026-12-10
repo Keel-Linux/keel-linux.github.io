@@ -215,7 +215,7 @@ msgid "One card for each appliance"
 msgstr ""
 
 #: appliances.html:145
-msgid "12 cards, one for each application of the stable channel, and 2 for the testing channel. Each version and link is the image that the channel holds now: release 2026-12-08 of the stable channel and release 2026-12-11 of the testing channel. The Nextcloud card names the last image of Nextcloud that passed, which no channel names now."
+msgid "12 cards, one for each application of the stable channel, one for OpenCloud in the testing channel, and one for Nextcloud, which is held out of the testing channel. Each version and link is the image that the channel holds now: release 2026-12-08 of the stable channel and release 2026-12-11 of the testing channel. The Nextcloud card names the last image of Nextcloud that passed, which no channel names now."
 msgstr ""
 
 #: appliances.html:148
@@ -630,8 +630,8 @@ msgstr ""
 msgid "The testing channel makes no promise. Its images passed the same commissioning test, and they are signed."
 msgstr ""
 
-#: appliances.html:310 appliances.html:323
-msgid "Testing"
+#: appliances.html:310
+msgid "Held"
 msgstr ""
 
 #: appliances.html:313
@@ -668,6 +668,10 @@ msgstr ""
 
 #: appliances.html:319
 msgid "ISO 19.0-6"
+msgstr ""
+
+#: appliances.html:323
+msgid "Testing"
 msgstr ""
 
 #: appliances.html:326
@@ -3083,7 +3087,7 @@ msgid "Published, and plain about it"
 msgstr ""
 
 #: index.html:459
-msgid "The stable channel holds 11 applications, from release 2026-12-03: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo and ntfy. Each application is an LXC template for Proxmox VE and an ISO. All 22 images are signed. Nextcloud and NodeBB are in the testing channel. The <a href=\"appliances.html\">appliances page</a> lists every image and the test behind it."
+msgid "The stable channel holds 12 applications, from release 2026-12-08: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo, ntfy and NodeBB. Each application is an LXC template for Proxmox VE and an ISO. All 24 images are signed. OpenCloud is in the testing channel, from release 2026-12-11. The <a href=\"appliances.html\">appliances page</a> lists every image and the test behind it."
 msgstr ""
 
 #: index.html:460
@@ -3147,7 +3151,7 @@ msgid "Application releases"
 msgstr ""
 
 #: index.html:474
-msgid "Release 2026-12-03 gave a new revision to the 11 applications of the stable channel. Nextcloud and NodeBB are in the testing channel only."
+msgid "Release 2026-12-08 gave a new revision to the applications of the stable channel, and NodeBB joined them. OpenCloud is in the testing channel only."
 msgstr ""
 
 #: index.html:476
@@ -3323,7 +3327,7 @@ msgid "One layer at a time"
 msgstr ""
 
 #: roadmap.html:80
-msgid "<strong>Status as of 2026-12-04.</strong> The stable channel holds release 2026-12-03 with 11 images. The testing channel holds release 2026-12-04 with Keel Nextcloud 19.0-6 and Keel NodeBB 19.0-11. The APT suite <code>trixie</code> holds keel 0.23.118."
+msgid "<strong>Status as of 2026-12-10.</strong> The stable channel holds release 2026-12-08 with 12 applications. The testing channel holds release 2026-12-11: the 12 layers of release 2026-12-08 and Keel OpenCloud 19.0-7. The APT suite <code>trixie</code> holds keel 0.23.165."
 msgstr ""
 
 #: roadmap.html:81
@@ -3375,7 +3379,7 @@ msgid "Release 2026-12-03 holds 11 images: Core, Web, LNMP, LNPP, PostgreSQL, Ma
 msgstr ""
 
 #: roadmap.html:107
-msgid "The testing channel holds the laboratory images of decision <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0095-laboratory-and-product-one-queue.md\">0095</a>. Release 2026-12-04 holds <a href=\"https://git.pop.coop/Keel-Linux/keel-nextcloud/releases/tag/19.0-6\">Keel Nextcloud 19.0-6</a> and <a href=\"https://git.pop.coop/Keel-Linux/keel-nodebb/releases/tag/19.0-11\">Keel NodeBB 19.0-11</a>."
+msgid "The testing channel holds the laboratory images of decision <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0095-laboratory-and-product-one-queue.md\">0095</a>. Release 2026-12-11 holds <a href=\"https://git.pop.coop/Keel-Linux/keel-opencloud/releases/tag/19.0-7\">Keel OpenCloud 19.0-7</a>. <a href=\"https://git.pop.coop/Keel-Linux/keel-nextcloud/releases/tag/19.0-6\">Keel Nextcloud 19.0-6</a> waits for its fix of the cloud seed."
 msgstr ""
 
 #: roadmap.html:110
@@ -3903,7 +3907,7 @@ msgid "Keel WordPress"
 msgstr ""
 
 #: start.html:119
-msgid "Keel Nextcloud 19.0-6 and Keel NodeBB 19.0-11 are in the testing channel only. The testing channel makes no promise."
+msgid "Keel OpenCloud 19.0-7 is in the testing channel only, from release 2026-12-11. Keel Nextcloud is out of the testing channel until its fix of the cloud seed passes the commissioning test again. The testing channel makes no promise."
 msgstr ""
 
 #: start.html:121

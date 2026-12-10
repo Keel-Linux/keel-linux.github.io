@@ -483,7 +483,7 @@
         <div data-reveal>
           <span class="eyebrow">Status</span>
           <h2 id="status-title">Publicado, e sem rodeios</h2>
-          <p>O canal estável tem 11 aplicações, da release 2026-12-03: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo e ntfy. Cada aplicação é um template LXC para Proxmox VE e uma ISO. As 22 imagens são assinadas. Nextcloud e NodeBB estão no canal de teste. A <a href="appliances.html">página de appliances</a> lista cada imagem e o teste por trás dela.</p>
+          <p>The stable channel holds 12 applications, from release 2026-12-08: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo, ntfy and NodeBB. Each application is an LXC template for Proxmox VE and an ISO. All 24 images are signed. OpenCloud is in the testing channel, from release 2026-12-11. The <a href="appliances.html">appliances page</a> lists every image and the test behind it.</p>
           <p>Cada imagem passou no teste de comissionamento em 2 sites, BR1 e BR2, em todos os modos de instalação da aplicação.</p>
           <p>Os pacotes vêm de <a href="https://archive.keellinux.org/">archive.keellinux.org</a>, assinados, em uma trilha de teste que tudo alcança primeiro e uma trilha estável para a qual o mantenedor promove.</p>
           <p>Testes de failover anteriores, em builds anteriores, cortaram ou pararam um nó de banco de dados de um par em 2 sites, incluindo o desligamento completo de um contêiner, e não perderam nenhuma escrita confirmada. Uma réplica desconectada fica somente leitura até o primário voltar ou o VIP passar para outro nó.</p>
@@ -498,7 +498,7 @@
           <ol class="focus-list">
             <li><span class="num">P4</span><div><strong>Laravel, WordPress e Odoo sobre nginx</strong><p>Os 3 estão no canal estável, sobre LNMP e LNPP. Cada um tem os modos simple, cloud simple e cloud advanced.</p></div></li>
             <li><span class="num">P5</span><div><strong>A malha e o par</strong><p>Nas imagens do canal estável, o primeiro boot de um nó de nuvem cria a malha ou entra nela. O primeiro nó mostra uma linha de convite, e o nó seguinte entra com essa linha.</p></div></li>
-            <li><span class="num">P1</span><div><strong>Releases de aplicações</strong><p>A release 2026-12-03 trouxe uma nova revisão das 11 aplicações do canal estável. Nextcloud e NodeBB estão só no canal de teste.</p></div></li>
+            <li><span class="num">P1</span><div><strong>Releases de aplicações</strong><p>Release 2026-12-08 gave a new revision to the applications of the stable channel, and NodeBB joined them. OpenCloud is in the testing channel only.</p></div></li>
           </ol>
           <p class="hint" style="margin-top:1rem">Decisões: <a href="https://github.com/Keel-Linux/tracker/issues?q=is%3Aissue+ADR">0023 a 0040 no tracker</a>, e <a href="https://github.com/Keel-Linux/tracker/issues/39">o manifesto, tracker#39</a>.</p>
         </div>

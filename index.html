@@ -480,7 +480,7 @@
         <div data-reveal>
           <span class="eyebrow">Status</span>
           <h2 id="status-title">Published, and plain about it</h2>
-          <p>The stable channel holds 11 applications, from release 2026-12-03: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo and ntfy. Each application is an LXC template for Proxmox VE and an ISO. All 22 images are signed. Nextcloud and NodeBB are in the testing channel. The <a href="appliances.html">appliances page</a> lists every image and the test behind it.</p>
+          <p>The stable channel holds 12 applications, from release 2026-12-08: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo, ntfy and NodeBB. Each application is an LXC template for Proxmox VE and an ISO. All 24 images are signed. OpenCloud is in the testing channel, from release 2026-12-11. The <a href="appliances.html">appliances page</a> lists every image and the test behind it.</p>
           <p>Each image passed the commissioning test on 2 sites, BR1 and BR2, in every installation mode of the application.</p>
           <p>Packages come from <a href="https://archive.keellinux.org/">archive.keellinux.org</a>, signed, on a testing track that everything reaches first and a stable track the maintainer promotes to.</p>
           <p>Earlier failover tests, on earlier builds, cut or stopped one database node of a pair across 2 sites, including a full container shutdown, and lost no acknowledged write. A disconnected replica stays read-only until the primary returns or the VIP fails over.</p>
@@ -495,7 +495,7 @@
           <ol class="focus-list">
             <li><span class="num">P4</span><div><strong>Laravel, WordPress and Odoo on nginx</strong><p>All 3 are in the stable channel, on LNMP and LNPP. Each one has the modes simple, cloud simple and cloud advanced.</p></div></li>
             <li><span class="num">P5</span><div><strong>The mesh and the pair</strong><p>In the images of the stable channel, the first boot of a cloud node makes the mesh or joins it. The first node shows an invite line, and the next node joins with that line.</p></div></li>
-            <li><span class="num">P1</span><div><strong>Application releases</strong><p>Release 2026-12-03 gave a new revision to the 11 applications of the stable channel. Nextcloud and NodeBB are in the testing channel only.</p></div></li>
+            <li><span class="num">P1</span><div><strong>Application releases</strong><p>Release 2026-12-08 gave a new revision to the applications of the stable channel, and NodeBB joined them. OpenCloud is in the testing channel only.</p></div></li>
           </ol>
           <p class="hint" style="margin-top:1rem">Decisions: <a href="https://github.com/Keel-Linux/tracker/issues?q=is%3Aissue+ADR">0023 to 0040 on the tracker</a>, and <a href="https://github.com/Keel-Linux/tracker/issues/39">the manifest, tracker#39</a>.</p>
         </div>

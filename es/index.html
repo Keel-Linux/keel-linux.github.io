@@ -483,7 +483,7 @@
         <div data-reveal>
           <span class="eyebrow">Estado</span>
           <h2 id="status-title">Publicado, y con claridad</h2>
-          <p>El canal estable contiene 11 aplicaciones, de la versión 2026-12-03: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo y ntfy. Cada aplicación es una plantilla LXC para Proxmox VE y una ISO. Las 22 imágenes están firmadas. Nextcloud y NodeBB están en el canal de pruebas. La <a href="appliances.html">página de appliances</a> enumera cada imagen y la prueba que la respalda.</p>
+          <p>The stable channel holds 12 applications, from release 2026-12-08: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo, ntfy and NodeBB. Each application is an LXC template for Proxmox VE and an ISO. All 24 images are signed. OpenCloud is in the testing channel, from release 2026-12-11. The <a href="appliances.html">appliances page</a> lists every image and the test behind it.</p>
           <p>Cada imagen superó la prueba de puesta en servicio en 2 sitios, BR1 y BR2, en todos los modos de instalación de la aplicación.</p>
           <p>Los paquetes vienen de <a href="https://archive.keellinux.org/">archive.keellinux.org</a>, firmados, en una rama de pruebas a la que todo llega primero y una rama estable a la que el mantenedor los promueve.</p>
           <p>Pruebas anteriores de conmutación por error, sobre compilaciones anteriores, cortaron o detuvieron un nodo de base de datos de un par en 2 sitios, incluido un apagado completo del contenedor, y no perdieron ninguna escritura confirmada. Una réplica desconectada permanece en solo lectura hasta que vuelve el primario o la VIP conmuta.</p>
@@ -498,7 +498,7 @@
           <ol class="focus-list">
             <li><span class="num">P4</span><div><strong>Laravel, WordPress y Odoo sobre nginx</strong><p>Las 3 están en el canal estable, sobre LNMP y LNPP. Cada una tiene los modos simple, cloud simple y cloud advanced.</p></div></li>
             <li><span class="num">P5</span><div><strong>La malla y el par</strong><p>En las imágenes del canal estable, el primer arranque de un nodo cloud crea la malla o se une a ella. El primer nodo muestra una línea de invitación, y el siguiente nodo se une con esa línea.</p></div></li>
-            <li><span class="num">P1</span><div><strong>Versiones de aplicaciones</strong><p>La versión 2026-12-03 dio una nueva revisión a las 11 aplicaciones del canal estable. Nextcloud y NodeBB están solo en el canal de pruebas.</p></div></li>
+            <li><span class="num">P1</span><div><strong>Versiones de aplicaciones</strong><p>Release 2026-12-08 gave a new revision to the applications of the stable channel, and NodeBB joined them. OpenCloud is in the testing channel only.</p></div></li>
           </ol>
           <p class="hint" style="margin-top:1rem">Decisiones: <a href="https://github.com/Keel-Linux/tracker/issues?q=is%3Aissue+ADR">0023 a 0040 en el gestor de incidencias</a>, y <a href="https://github.com/Keel-Linux/tracker/issues/39">el manifiesto, tracker#39</a>.</p>
         </div>
