@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>路线图，Keel Linux</title>
-  <meta name="description" content="Keel Linux 路线图，截至 2026-12-04 的状态：2026 年 9 月以来已完成的工作、进行中的工作、下一步工作和搁置的想法。">
+  <meta name="description" content="The Keel Linux roadmap, status as of 2026-12-18: the work done since September 2026, the work in progress, the next work and the parked ideas.">
   <link rel="canonical" href="https://keellinux.org/zh-cn/roadmap.html">
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://keellinux.org/roadmap.html">
@@ -26,12 +26,12 @@
   <meta property="og:site_name" content="Keel Linux">
   <meta property="og:url" content="https://keellinux.org/zh-cn/roadmap.html">
   <meta property="og:title" content="Keel Linux 路线图">
-  <meta property="og:description" content="截至 2026-12-04 的状态：9 月以来已完成的工作、进行中的工作、下一步工作和搁置的想法。">
+  <meta property="og:description" content="Status as of 2026-12-18: done since September, in progress, next, and parked ideas.">
   <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
   <meta property="og:image:alt" content="Keel Linux 标志">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Keel Linux 路线图">
-  <meta name="twitter:description" content="截至 2026-12-04 的状态：9 月以来已完成的工作、进行中的工作、下一步工作和搁置的想法。">
+  <meta name="twitter:description" content="Status as of 2026-12-18: done since September, in progress, next, and parked ideas.">
   <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
   <link rel="stylesheet" href="../style.css?v=2026120401">
   <script>
@@ -104,7 +104,7 @@
         <p class="crumbs"><a href="index.html">首页</a> / 路线图</p>
         <span class="eyebrow">路线图</span>
         <h1 id="page-title">一次一层</h1>
-        <p class="lead"><strong>Status as of 2026-12-10.</strong> The stable channel holds release 2026-12-08 with 12 applications. The testing channel holds release 2026-12-11: the 12 layers of release 2026-12-08 and Keel OpenCloud 19.0-7. The APT suite <code>trixie</code> holds keel 0.23.165.</p>
+        <p class="lead"><strong>Status as of 2026-12-18.</strong> The stable channel holds release 2026-12-17 with 15 applications. The testing channel holds the same release. The APT suite <code>trixie</code> holds keel 0.23.179.</p>
         <p>本页显示 2026 年 9 月以来已完成的工作、进行中的工作、下一步工作和搁置的想法。下一步工作和搁置的想法没有日期，也不作承诺。<a href="appliances.html">应用设备页面</a>列出了镜像。</p>
         <p class="hint">每一项都链接到它的决策记录、证据或发布版。决策记录和证据都在 <a href="https://git.pop.coop/Keel-Linux/handbook">handbook</a> 中。如果本页与 handbook 不一致，以 handbook 为准。</p>
       </div>
@@ -131,7 +131,8 @@
               <li class="done">发布版 2026-11-11 新增 Keel MariaDB、Keel Redis 和 Keel ntfy（<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-10-release-2026-11-11.md">证据</a>）。</li>
               <li class="done">发布版 2026-11-12 为包含 Coraza 的 7 个镜像提供了新修订版。新修订版修正了 Coraza 在处理没有内容类型的请求体时的缺陷（<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-13-release-2026-11-12.md">证据</a>）。</li>
               <li class="done">发布版 2026-12-03 包含 11 个镜像：Core、Web、LNMP、LNPP、PostgreSQL、MariaDB、Redis、Laravel、WordPress、Odoo 和 ntfy。每个镜像在签名之前都通过了决策 <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0075-commissioning-test.md">0075</a> 的验收测试（<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-12-04-release-2026-12-03.md">证据</a>）。</li>
-              <li class="done">The testing channel holds the laboratory images of decision <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0095-laboratory-and-product-one-queue.md">0095</a>. Release 2026-12-11 holds <a href="https://git.pop.coop/Keel-Linux/keel-opencloud/releases/tag/19.0-7">Keel OpenCloud 19.0-7</a>. <a href="https://git.pop.coop/Keel-Linux/keel-nextcloud/releases/tag/19.0-6">Keel Nextcloud 19.0-6</a> waits for its fix of the cloud seed.</li>
+              <li class="done">The testing channel holds the laboratory images of decision <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0095-laboratory-and-product-one-queue.md">0095</a>. Now the testing channel holds release 2026-12-17, the same release as the stable channel.</li>
+              <li class="done">Release 2026-12-17 holds 15 applications. It adds <a href="https://keellinux.org/apps/nextcloud/">Keel Nextcloud</a>, <a href="https://keellinux.org/apps/opencloud/">Keel OpenCloud</a> and <a href="https://keellinux.org/apps/mdbook/">Keel MdBook</a> to the stable channel. Its 30 images passed 110 of 110 commissioning passes on BR1 and BR2 before the signature.</li>
             </ul>
 
             <h3 id="cloud">云模式和较差网络上的故障切换</h3>
@@ -202,7 +203,7 @@
               <h2>下一步</h2>
             </div>
             <ul class="tasks">
-              <li><strong>从 TurnKey 迁移 Nextcloud。</strong>一份迁移指南，以及在 Keel Nextcloud 进入稳定通道之前，在真实副本上测试过的迁移路径（<a href="https://git.pop.coop/Keel-Linux/tracker/issues/64">tracker#64</a>）。</li>
+              <li><strong>Nextcloud migration from TurnKey.</strong> A migration guide, and a path tested on a real copy of a TurnKey Nextcloud (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/64">tracker#64</a>).</li>
               <li><strong>Odoo 迁移指南。</strong>一份把 TurnKey Odoo 迁移到 Keel Odoo 的指南（<a href="https://git.pop.coop/Keel-Linux/tracker/issues/65">tracker#65</a>）。</li>
               <li><strong>上游软件包流水线。</strong>每天检查一次是否有新的上游版本。一个自动修复步骤完成更新，由 CI 判定结果（<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0096-upstream-packages-update-by-themselves.md">0096</a>，尚未构建）。试点是 Anubis 1.28.2，只进入 <code>trixie-testing</code>。</li>
               <li><strong>Loops 镜像。</strong>Loops（联邦式短视频），基于 LNMP 和 MariaDB，只在测试通道中，因为上游是 beta 版（<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0086-loops-on-lnmp.md">0086</a>，提议中）。cloud advanced 中的第一次主备对测试在修复 3 个缺陷后通过（<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-12-loops-pair-test.md">证据</a>）。</li>

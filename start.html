@@ -121,26 +121,30 @@
       <div class="prose">
         <section id="get" aria-labelledby="get-title">
           <h2 id="get-title">1. Get an image</h2>
-          <p>Release 2026-12-03 of the stable channel holds 11 applications. Each application is an LXC template for Proxmox VE and an ISO for a virtual or a real machine. All 22 images are signed. The page of each application gives its exact file names and digests.</p>
+          <p>Release 2026-12-17 of the stable channel holds 15 applications. Each application is an LXC template for Proxmox VE and an ISO for a virtual or a real machine. All 30 images are signed. The page of each application gives its exact file names and digests.</p>
           <div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0">
             <table>
               <thead><tr><th scope="col">Application</th><th scope="col">Version</th><th scope="col">Name for keel-pve</th></tr></thead>
               <tbody>
-                <tr><th scope="row"><a href="apps/core/">Keel Core</a></th><td>19.0-16</td><td><code>keel-core</code></td></tr>
-                <tr><th scope="row"><a href="apps/web/">Keel Web</a></th><td>19.0-16</td><td><code>keel-web</code></td></tr>
-                <tr><th scope="row"><a href="apps/lnmp/">Keel LNMP</a></th><td>19.0-9</td><td><code>keel-lnmp</code></td></tr>
-                <tr><th scope="row"><a href="apps/lnpp/">Keel LNPP</a></th><td>19.0-12</td><td><code>keel-lnpp</code></td></tr>
-                <tr><th scope="row"><a href="apps/postgresql/">Keel PostgreSQL</a></th><td>19.0-12</td><td><code>keel-postgresql</code></td></tr>
-                <tr><th scope="row"><a href="apps/mariadb/">Keel MariaDB</a></th><td>19.0-14</td><td><code>keel-mariadb</code></td></tr>
-                <tr><th scope="row"><a href="apps/redis/">Keel Redis</a></th><td>19.0-15</td><td><code>keel-redis</code></td></tr>
-                <tr><th scope="row"><a href="apps/laravel/">Keel Laravel</a></th><td>19.0-10</td><td><code>keel-laravel</code></td></tr>
-                <tr><th scope="row"><a href="apps/wordpress/">Keel WordPress</a></th><td>19.0-24</td><td><code>keel-wordpress</code></td></tr>
-                <tr><th scope="row"><a href="apps/odoo/">Keel Odoo</a></th><td>19.0-21</td><td><code>keel-odoo</code></td></tr>
-                <tr><th scope="row"><a href="apps/ntfy/">Keel ntfy</a></th><td>19.0-9</td><td><code>keel-ntfy</code></td></tr>
+                <tr><th scope="row"><a href="apps/core/">Keel Core</a></th><td>19.0-20</td><td><code>keel-core</code></td></tr>
+                <tr><th scope="row"><a href="apps/web/">Keel Web</a></th><td>19.0-18</td><td><code>keel-web</code></td></tr>
+                <tr><th scope="row"><a href="apps/lnmp/">Keel LNMP</a></th><td>19.0-11</td><td><code>keel-lnmp</code></td></tr>
+                <tr><th scope="row"><a href="apps/lnpp/">Keel LNPP</a></th><td>19.0-14</td><td><code>keel-lnpp</code></td></tr>
+                <tr><th scope="row"><a href="apps/postgresql/">Keel PostgreSQL</a></th><td>19.0-14</td><td><code>keel-postgresql</code></td></tr>
+                <tr><th scope="row"><a href="apps/mariadb/">Keel MariaDB</a></th><td>19.0-16</td><td><code>keel-mariadb</code></td></tr>
+                <tr><th scope="row"><a href="apps/redis/">Keel Redis</a></th><td>19.0-17</td><td><code>keel-redis</code></td></tr>
+                <tr><th scope="row"><a href="apps/laravel/">Keel Laravel</a></th><td>19.0-12</td><td><code>keel-laravel</code></td></tr>
+                <tr><th scope="row"><a href="apps/wordpress/">Keel WordPress</a></th><td>19.0-33</td><td><code>keel-wordpress</code></td></tr>
+                <tr><th scope="row"><a href="apps/odoo/">Keel Odoo</a></th><td>19.0-23</td><td><code>keel-odoo</code></td></tr>
+                <tr><th scope="row"><a href="apps/ntfy/">Keel ntfy</a></th><td>19.0-13</td><td><code>keel-ntfy</code></td></tr>
+                <tr><th scope="row"><a href="apps/nodebb/">Keel NodeBB</a></th><td>19.0-13</td><td><code>keel-nodebb</code></td></tr>
+                <tr><th scope="row"><a href="apps/nextcloud/">Keel Nextcloud</a></th><td>19.0-16</td><td><code>keel-nextcloud</code></td></tr>
+                <tr><th scope="row"><a href="apps/opencloud/">Keel OpenCloud</a></th><td>19.0-10</td><td><code>keel-opencloud</code></td></tr>
+                <tr><th scope="row"><a href="apps/mdbook/">Keel MdBook</a></th><td>19.0-3</td><td><code>keel-mdbook</code></td></tr>
               </tbody>
             </table>
           </div>
-          <p>Keel OpenCloud 19.0-7 is in the testing channel only, from release 2026-12-11. Keel Nextcloud is out of the testing channel until its fix of the cloud seed passes the commissioning test again. The testing channel makes no promise.</p>
+          <p>The testing channel holds the same release, 2026-12-17. The testing channel makes no promise.</p>
 
           <h3>The LXC template, with keel-pve</h3>
           <p>The Templates dialog of the Proxmox web interface does not show Keel templates. <code>keel-pve</code> gets the signed index of the Keel templates and checks each template against it. Install <code>keel-pve</code> on the Proxmox node from the Keel archive, suite <code>trixie-testing</code>, as <a href="https://git.pop.coop/Keel-Linux/keel-pve">its README</a> says. Then run these commands on the Proxmox node:</p>
@@ -157,9 +161,9 @@ keel-pve download local keel-wordpress</pre>
             <li>Copy the template to <code>/var/lib/vz/template/cache/</code> on the Proxmox node.</li>
             <li>Make the container.</li>
           </ol>
-          <pre class="code" tabindex="0" aria-label="Commands that download and check the Keel WordPress template, then make a container"><span class="c"># example: Keel WordPress 19.0-24. Change the names for another image.</span>
+          <pre class="code" tabindex="0" aria-label="Commands that download and check the Keel WordPress template, then make a container"><span class="c"># example: Keel WordPress 19.0-33. Change the names for another image.</span>
 M=https://mirror.keellinux.org/images
-F=debian-13-keel-wordpress_19.0-24_amd64.tar.zst
+F=debian-13-keel-wordpress_19.0-33_amd64.tar.zst
 curl -fLO $M/$F -O $M/$F.sha512 -O $M/$F.sha512.asc
 curl -fLO https://archive.keellinux.org/keel-images-keyring.asc
 

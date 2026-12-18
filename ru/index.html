@@ -102,7 +102,7 @@
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div>
-          <a class="status-pill" href="#status"><strong>Стабильный</strong> Стабильный канал: 11 приложений, подписаны. Узнать состояние</a>
+          <a class="status-pill" href="#status"><strong>Stable</strong> The stable channel: 15 applications, signed. Read the status</a>
           <h1 id="hero-title">Составные устройства <span class="accent">со встроенной mesh-сетью</span> на Debian.</h1>
           <p class="sub">Keel Linux представляет собой набор подписанных устройств на Debian 13 для Proxmox VE, которые работают на одном узле или как пара либо набор из трёх узлов с переключением при отказе.</p>
           <ul class="checks" aria-label="Три вещи, которые вы можете проверить">
@@ -140,7 +140,7 @@
         <div class="section-head" data-reveal>
           <span class="eyebrow">Сейчас</span>
           <h2 id="now-title">Устройства, которые поддерживают базу данных в работе на двух площадках</h2>
-          <p class="lead">Стабильный канал содержит 11 приложений для Proxmox VE: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, ntfy, Laravel, WordPress и Odoo. Laravel, WordPress и Odoo работают на стеках LNMP и LNPP.</p>
+          <p class="lead">The stable channel holds 15 applications for Proxmox VE: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, ntfy, Laravel, WordPress, Odoo, NodeBB, Nextcloud, OpenCloud and MdBook. Laravel, WordPress, Odoo and Nextcloud run on the LNMP and LNPP stacks.</p>
         </div>
         <ul class="grid grid-3">
           <li class="card" data-reveal>
@@ -153,7 +153,7 @@
           </li>
           <li class="card" data-reveal data-reveal-delay="2">
             <h3 style="margin-top:0">Подписанные образы</h3>
-            <p>22 образа стабильного канала, шаблон и ISO каждого приложения, имеют две подписи: одну ключом архива и одну ключом образов.</p>
+            <p>The 30 images of the stable channel, a template and an ISO of each application, carry two signatures: one by the archive key and one by the images key.</p>
           </li>
         </ul>
         <div class="actions" style="margin-top:1.5rem">
@@ -172,6 +172,12 @@
         </div>
         <ul class="grid grid-2">
           <li class="card" data-reveal>
+            <p class="hint" style="margin:0"><time datetime="2026-12-18">18 December 2026</time></p>
+            <h3>Release 2026-12-17: 15 stable applications, with Nextcloud, OpenCloud and MdBook</h3>
+            <p>Release 2026-12-17 of the stable channel gives a new revision to the 12 applications and adds 3: Keel Nextcloud 19.0-16, Keel OpenCloud 19.0-10 and Keel MdBook 19.0-3. Each of the 30 images is signed. Before the release, the images passed 110 of 110 commissioning passes on 2 sites, BR1 and BR2. The testing channel holds the same release.</p>
+            <p class="refs"><a href="appliances.html#nextcloud">Keel Nextcloud</a><a href="appliances.html#opencloud">Keel OpenCloud</a><a href="appliances.html#mdbook">Keel MdBook</a></p>
+          </li>
+          <li class="card" data-reveal data-reveal-delay="1">
             <p class="hint" style="margin:0"><time datetime="2026-12-03">3 декабря 2026 года</time></p>
             <h3>Выпуск 2026-12-03: 11 стабильных приложений с административным доступом через WireGuard</h3>
             <p>Выпуск 2026-12-03 стабильного канала даёт новую ревизию 11 приложениям: Keel Core 19.0-16, Web 19.0-16, LNMP 19.0-9, LNPP 19.0-12, PostgreSQL 19.0-12, MariaDB 19.0-14, Redis 19.0-15, Laravel 19.0-10, WordPress 19.0-24, Odoo 19.0-21 и ntfy 19.0-9. Каждый из 22 образов подписан. В каждом образе службы администрирования отвечают только в сети доступа Keel (решение 0098), и ни один публичный порт не обслуживает Webmin. Keel Nextcloud 19.0-6 и Keel NodeBB 19.0-11 находятся в тестовом канале. Перед выпуском каждый образ прошёл приёмочный тест на 2 площадках.</p>
@@ -282,8 +288,8 @@
           <div>
             <p class="stack-title" id="stack-label">Устройство сверху вниз</p>
             <ul class="stack" aria-labelledby="stack-label">
-              <li class="layer layer-app"><strong>Приложение</strong><span>Laravel, WordPress и Odoo в выпуске 2026-11-10; Nextcloud и Mastodon запланированы</span><em>стабильный</em></li>
-              <li class="layer layer-runtime"><strong>Среда выполнения</strong><span>LNMP (PHP-FPM) и LNPP (Python) в выпуске 2026-11-10; Ruby, Node.js и Go запланированы</span><em>стабильный</em></li>
+              <li class="layer layer-app"><strong>Приложение</strong><span>Laravel, WordPress, Odoo, NodeBB, Nextcloud, OpenCloud and MdBook in release 2026-12-17; Mastodon planned</span><em>стабильный</em></li>
+              <li class="layer layer-runtime"><strong>Среда выполнения</strong><span>LNMP (PHP-FPM), LNPP (Python) and Node.js in release 2026-12-17; Ruby and Go planned</span><em>стабильный</em></li>
               <li class="layer layer-web"><strong>Keel Web</strong><span>Nginx, WAF Coraza и Anubis</span><em>в работе сейчас</em></li>
               <li class="layer layer-core"><strong>Keel Core</strong><span>Debian 13, WireGuard, etcd, CrowdSec, установщик</span><em>в работе сейчас</em></li>
             </ul>
@@ -483,7 +489,7 @@
         <div data-reveal>
           <span class="eyebrow">Состояние</span>
           <h2 id="status-title">Опубликовано, и без прикрас</h2>
-          <p>The stable channel holds 12 applications, from release 2026-12-08: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo, ntfy and NodeBB. Each application is an LXC template for Proxmox VE and an ISO. All 24 images are signed. OpenCloud is in the testing channel, from release 2026-12-11. The <a href="appliances.html">appliances page</a> lists every image and the test behind it.</p>
+          <p>The stable channel holds 15 applications, from release 2026-12-17: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo, ntfy, NodeBB, Nextcloud, OpenCloud and MdBook. Each application is an LXC template for Proxmox VE and an ISO. All 30 images are signed. The testing channel holds the same release. The <a href="appliances.html">appliances page</a> lists every image and the test behind it.</p>
           <p>Каждый образ прошёл приёмочный тест на 2 площадках, BR1 и BR2, в каждом режиме установки приложения.</p>
           <p>Пакеты приходят с <a href="https://archive.keellinux.org/">archive.keellinux.org</a>, подписанные, в тестовой ветке, куда сначала попадает всё, и в стабильной ветке, в которую их переводит сопровождающий.</p>
           <p>Более ранние тесты переключения при отказе, на более ранних сборках, отключали или останавливали один узел базы данных пары на 2 площадках, включая полное выключение контейнера, и не потеряли ни одной подтверждённой записи. Отключённая реплика остаётся только для чтения, пока не вернётся основной узел или пока VIP не переключится.</p>
@@ -498,7 +504,7 @@
           <ol class="focus-list">
             <li><span class="num">P4</span><div><strong>Laravel, WordPress и Odoo на nginx</strong><p>Все 3 находятся в стабильном канале, на LNMP и LNPP. У каждого есть режимы simple, cloud simple и cloud advanced.</p></div></li>
             <li><span class="num">P5</span><div><strong>Mesh-сеть и пара</strong><p>В образах стабильного канала первая загрузка облачного узла создаёт mesh-сеть или присоединяется к ней. Первый узел показывает строку приглашения, а следующий узел присоединяется с этой строкой.</p></div></li>
-            <li><span class="num">P1</span><div><strong>Выпуски приложений</strong><p>Release 2026-12-08 gave a new revision to the applications of the stable channel, and NodeBB joined them. OpenCloud is in the testing channel only.</p></div></li>
+            <li><span class="num">P1</span><div><strong>Выпуски приложений</strong><p>Release 2026-12-17 gave a new revision to the applications of the stable channel, and Nextcloud, OpenCloud and MdBook joined them.</p></div></li>
           </ol>
           <p class="hint" style="margin-top:1rem">Решения: <a href="https://github.com/Keel-Linux/tracker/issues?q=is%3Aissue+ADR">с 0023 по 0040 в трекере</a> и <a href="https://github.com/Keel-Linux/tracker/issues/39">манифест, tracker#39</a>.</p>
         </div>

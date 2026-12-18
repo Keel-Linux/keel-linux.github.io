@@ -124,26 +124,30 @@
       <div class="prose">
         <section id="get" aria-labelledby="get-title">
           <h2 id="get-title">1. 获取镜像</h2>
-          <p>稳定通道的发布版 2026-12-03 有 11 个应用。每个应用都是一个面向 Proxmox VE 的 LXC 模板和一个用于虚拟机或物理机的 ISO。22 个镜像全部已签名。每个应用的页面给出了确切的文件名和摘要。</p>
+          <p>Release 2026-12-17 of the stable channel holds 15 applications. Each application is an LXC template for Proxmox VE and an ISO for a virtual or a real machine. All 30 images are signed. The page of each application gives its exact file names and digests.</p>
           <div class="table-wrap" role="region" aria-label="可滚动表格" tabindex="0">
             <table>
               <thead><tr><th scope="col">应用</th><th scope="col">版本</th><th scope="col">keel-pve 使用的名称</th></tr></thead>
               <tbody>
-                <tr><th scope="row"><a href="../apps/core/">Keel Core</a></th><td>19.0-16</td><td><code>keel-core</code></td></tr>
-                <tr><th scope="row"><a href="../apps/web/">Keel Web</a></th><td>19.0-16</td><td><code>keel-web</code></td></tr>
-                <tr><th scope="row"><a href="../apps/lnmp/">Keel LNMP</a></th><td>19.0-9</td><td><code>keel-lnmp</code></td></tr>
-                <tr><th scope="row"><a href="../apps/lnpp/">Keel LNPP</a></th><td>19.0-12</td><td><code>keel-lnpp</code></td></tr>
-                <tr><th scope="row"><a href="../apps/postgresql/">Keel PostgreSQL</a></th><td>19.0-12</td><td><code>keel-postgresql</code></td></tr>
-                <tr><th scope="row"><a href="../apps/mariadb/">Keel MariaDB</a></th><td>19.0-14</td><td><code>keel-mariadb</code></td></tr>
-                <tr><th scope="row"><a href="../apps/redis/">Keel Redis</a></th><td>19.0-15</td><td><code>keel-redis</code></td></tr>
-                <tr><th scope="row"><a href="../apps/laravel/">Keel Laravel</a></th><td>19.0-10</td><td><code>keel-laravel</code></td></tr>
-                <tr><th scope="row"><a href="../apps/wordpress/">Keel WordPress</a></th><td>19.0-24</td><td><code>keel-wordpress</code></td></tr>
-                <tr><th scope="row"><a href="../apps/odoo/">Keel Odoo</a></th><td>19.0-21</td><td><code>keel-odoo</code></td></tr>
-                <tr><th scope="row"><a href="../apps/ntfy/">Keel ntfy</a></th><td>19.0-9</td><td><code>keel-ntfy</code></td></tr>
+                <tr><th scope="row"><a href="../apps/core/">Keel Core</a></th><td>19.0-20</td><td><code>keel-core</code></td></tr>
+                <tr><th scope="row"><a href="../apps/web/">Keel Web</a></th><td>19.0-18</td><td><code>keel-web</code></td></tr>
+                <tr><th scope="row"><a href="../apps/lnmp/">Keel LNMP</a></th><td>19.0-11</td><td><code>keel-lnmp</code></td></tr>
+                <tr><th scope="row"><a href="../apps/lnpp/">Keel LNPP</a></th><td>19.0-14</td><td><code>keel-lnpp</code></td></tr>
+                <tr><th scope="row"><a href="../apps/postgresql/">Keel PostgreSQL</a></th><td>19.0-14</td><td><code>keel-postgresql</code></td></tr>
+                <tr><th scope="row"><a href="../apps/mariadb/">Keel MariaDB</a></th><td>19.0-16</td><td><code>keel-mariadb</code></td></tr>
+                <tr><th scope="row"><a href="../apps/redis/">Keel Redis</a></th><td>19.0-17</td><td><code>keel-redis</code></td></tr>
+                <tr><th scope="row"><a href="../apps/laravel/">Keel Laravel</a></th><td>19.0-12</td><td><code>keel-laravel</code></td></tr>
+                <tr><th scope="row"><a href="../apps/wordpress/">Keel WordPress</a></th><td>19.0-33</td><td><code>keel-wordpress</code></td></tr>
+                <tr><th scope="row"><a href="../apps/odoo/">Keel Odoo</a></th><td>19.0-23</td><td><code>keel-odoo</code></td></tr>
+                <tr><th scope="row"><a href="../apps/ntfy/">Keel ntfy</a></th><td>19.0-13</td><td><code>keel-ntfy</code></td></tr>
+                <tr><th scope="row"><a href="../apps/nodebb/">Keel NodeBB</a></th><td>19.0-13</td><td><code>keel-nodebb</code></td></tr>
+                <tr><th scope="row"><a href="../apps/nextcloud/">Keel Nextcloud</a></th><td>19.0-16</td><td><code>keel-nextcloud</code></td></tr>
+                <tr><th scope="row"><a href="../apps/opencloud/">Keel OpenCloud</a></th><td>19.0-10</td><td><code>keel-opencloud</code></td></tr>
+                <tr><th scope="row"><a href="../apps/mdbook/">Keel MdBook</a></th><td>19.0-3</td><td><code>keel-mdbook</code></td></tr>
               </tbody>
             </table>
           </div>
-          <p>Keel OpenCloud 19.0-7 is in the testing channel only, from release 2026-12-11. Keel Nextcloud is out of the testing channel until its fix of the cloud seed passes the commissioning test again. The testing channel makes no promise.</p>
+          <p>The testing channel holds the same release, 2026-12-17. The testing channel makes no promise.</p>
 
           <h3>LXC 模板，使用 keel-pve</h3>
           <p>Proxmox Web 界面的“模板”对话框不显示 Keel 模板。<code>keel-pve</code> 获取 Keel 模板的签名索引，并用它校验每个模板。按照<a href="https://git.pop.coop/Keel-Linux/keel-pve">其 README</a> 的说明，从 Keel 软件仓库的 <code>trixie-testing</code> 套件在 Proxmox 节点上安装 <code>keel-pve</code>。然后在 Proxmox 节点上运行以下命令：</p>
@@ -160,9 +164,9 @@ keel-pve download local keel-wordpress</pre>
             <li>将模板复制到 Proxmox 节点上的 <code>/var/lib/vz/template/cache/</code>。</li>
             <li>创建容器。</li>
           </ol>
-          <pre class="code" tabindex="0" aria-label="下载并校验 Keel WordPress 模板，然后创建容器的命令"><span class="c"># example: Keel WordPress 19.0-24. Change the names for another image.</span>
+          <pre class="code" tabindex="0" aria-label="下载并校验 Keel WordPress 模板，然后创建容器的命令"><span class="c"># example: Keel WordPress 19.0-33. Change the names for another image.</span>
 M=https://mirror.keellinux.org/images
-F=debian-13-keel-wordpress_19.0-24_amd64.tar.zst
+F=debian-13-keel-wordpress_19.0-33_amd64.tar.zst
 curl -fLO $M/$F -O $M/$F.sha512 -O $M/$F.sha512.asc
 curl -fLO https://archive.keellinux.org/keel-images-keyring.asc
 

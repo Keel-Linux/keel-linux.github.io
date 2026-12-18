@@ -26,7 +26,7 @@ msgid "Appliances, Keel Linux"
 msgstr "Appliances, Keel Linux"
 
 #: appliances.html:7
-msgid "Keel Linux appliances for Proxmox VE: 12 applications in the signed stable channel, 2 in the testing channel and 33 more in development. Mesh-native, replicated across sites, upgraded with apt."
+msgid "Keel Linux appliances for Proxmox VE: 15 applications in the signed stable channel and 33 more in development. Mesh-native, replicated across sites, upgraded with apt."
 msgstr ""
 
 #: appliances.html:18 appliances.html:23
@@ -34,7 +34,7 @@ msgid "Keel Linux: 47 appliances for Proxmox VE"
 msgstr ""
 
 #: appliances.html:19 appliances.html:24
-msgid "12 applications in the signed stable channel, 2 in the testing channel, 33 more in development. Mesh-native, replicated across sites, upgraded with apt."
+msgid "15 applications in the signed stable channel, 33 more in development. Mesh-native, replicated across sites, upgraded with apt."
 msgstr ""
 
 #: appliances.html:21 architecture.html:21 cloud.html:21 community.html:21 guidelines.html:21 index.html:21 packages.html:21 roadmap.html:21 security.html:21 start.html:21
@@ -49,7 +49,7 @@ msgstr "Ir al contenido"
 msgid "Keel Linux, home"
 msgstr "Keel Linux, inicio"
 
-#: appliances.html:70 appliances.html:583 architecture.html:52 architecture.html:302 cloud.html:52 cloud.html:229 community.html:52 community.html:188 guidelines.html:52 guidelines.html:175 index.html:52 index.html:500 packages.html:52 packages.html:152 roadmap.html:52 roadmap.html:212 security.html:52 security.html:223 start.html:52 start.html:283 start.html:306
+#: appliances.html:70 appliances.html:581 architecture.html:52 architecture.html:302 cloud.html:52 cloud.html:229 community.html:52 community.html:188 guidelines.html:52 guidelines.html:175 index.html:52 index.html:506 packages.html:52 packages.html:152 roadmap.html:52 roadmap.html:213 security.html:52 security.html:223 start.html:52 start.html:287 start.html:310
 msgid "Keel Linux"
 msgstr "Keel Linux"
 
@@ -57,31 +57,31 @@ msgstr "Keel Linux"
 msgid "Main"
 msgstr "Principal"
 
-#: appliances.html:74 appliances.html:590 architecture.html:56 architecture.html:309 cloud.html:56 cloud.html:236 community.html:56 community.html:195 guidelines.html:56 guidelines.html:182 index.html:56 index.html:87 index.html:151 index.html:507 packages.html:56 packages.html:159 roadmap.html:56 roadmap.html:219 security.html:56 security.html:230 start.html:56 start.html:78 start.html:313
+#: appliances.html:74 appliances.html:588 architecture.html:56 architecture.html:309 cloud.html:56 cloud.html:236 community.html:56 community.html:195 guidelines.html:56 guidelines.html:182 index.html:56 index.html:87 index.html:157 index.html:513 packages.html:56 packages.html:159 roadmap.html:56 roadmap.html:220 security.html:56 security.html:230 start.html:56 start.html:78 start.html:317
 msgid "Start here"
 msgstr "Empezar aquí"
 
-#: appliances.html:75 appliances.html:96 appliances.html:591 architecture.html:57 architecture.html:92 architecture.html:165 architecture.html:310 cloud.html:57 cloud.html:237 community.html:57 community.html:196 guidelines.html:57 guidelines.html:183 index.html:57 index.html:508 packages.html:57 packages.html:160 roadmap.html:57 roadmap.html:220 security.html:57 security.html:231 start.html:57 start.html:314
+#: appliances.html:75 appliances.html:96 appliances.html:589 architecture.html:57 architecture.html:92 architecture.html:165 architecture.html:310 cloud.html:57 cloud.html:237 community.html:57 community.html:196 guidelines.html:57 guidelines.html:183 index.html:57 index.html:514 packages.html:57 packages.html:160 roadmap.html:57 roadmap.html:221 security.html:57 security.html:231 start.html:57 start.html:318
 msgid "Appliances"
 msgstr "Appliances"
 
-#: appliances.html:76 appliances.html:592 architecture.html:58 architecture.html:78 architecture.html:311 cloud.html:58 cloud.html:238 community.html:58 community.html:197 guidelines.html:58 guidelines.html:184 index.html:58 index.html:487 index.html:509 packages.html:58 packages.html:161 roadmap.html:58 roadmap.html:221 security.html:58 security.html:232 start.html:58 start.html:315
+#: appliances.html:76 appliances.html:590 architecture.html:58 architecture.html:78 architecture.html:311 cloud.html:58 cloud.html:238 community.html:58 community.html:197 guidelines.html:58 guidelines.html:184 index.html:58 index.html:493 index.html:515 packages.html:58 packages.html:161 roadmap.html:58 roadmap.html:222 security.html:58 security.html:232 start.html:58 start.html:319
 msgid "Architecture"
 msgstr "Arquitectura"
 
-#: appliances.html:77 appliances.html:593 architecture.html:59 architecture.html:312 cloud.html:59 cloud.html:239 community.html:59 community.html:198 guidelines.html:59 guidelines.html:185 index.html:59 index.html:325 index.html:488 index.html:510 packages.html:59 packages.html:162 roadmap.html:59 roadmap.html:222 security.html:59 security.html:78 security.html:233 start.html:59 start.html:316
+#: appliances.html:77 appliances.html:591 architecture.html:59 architecture.html:312 cloud.html:59 cloud.html:239 community.html:59 community.html:198 guidelines.html:59 guidelines.html:185 index.html:59 index.html:331 index.html:494 index.html:516 packages.html:59 packages.html:162 roadmap.html:59 roadmap.html:223 security.html:59 security.html:78 security.html:233 start.html:59 start.html:320
 msgid "Security"
 msgstr "Seguridad"
 
-#: appliances.html:78 appliances.html:594 architecture.html:60 architecture.html:313 cloud.html:60 cloud.html:78 cloud.html:240 community.html:60 community.html:199 guidelines.html:60 guidelines.html:186 index.html:60 index.html:489 index.html:511 packages.html:60 packages.html:163 roadmap.html:60 roadmap.html:223 security.html:60 security.html:234 start.html:60 start.html:317
+#: appliances.html:78 appliances.html:592 architecture.html:60 architecture.html:313 cloud.html:60 cloud.html:78 cloud.html:240 community.html:60 community.html:199 guidelines.html:60 guidelines.html:186 index.html:60 index.html:495 index.html:517 packages.html:60 packages.html:163 roadmap.html:60 roadmap.html:224 security.html:60 security.html:234 start.html:60 start.html:321
 msgid "Cloud &amp; replication"
 msgstr "Nube &amp; replicación"
 
-#: appliances.html:79 appliances.html:597 architecture.html:61 architecture.html:316 cloud.html:61 cloud.html:243 community.html:61 community.html:202 guidelines.html:61 guidelines.html:189 index.html:61 index.html:514 packages.html:61 packages.html:166 roadmap.html:61 roadmap.html:78 roadmap.html:226 security.html:61 security.html:237 start.html:61 start.html:320
+#: appliances.html:79 appliances.html:595 architecture.html:61 architecture.html:316 cloud.html:61 cloud.html:243 community.html:61 community.html:202 guidelines.html:61 guidelines.html:189 index.html:61 index.html:520 packages.html:61 packages.html:166 roadmap.html:61 roadmap.html:78 roadmap.html:227 security.html:61 security.html:237 start.html:61 start.html:324
 msgid "Roadmap"
 msgstr "Hoja de ruta"
 
-#: appliances.html:80 appliances.html:596 architecture.html:62 architecture.html:315 cloud.html:62 cloud.html:242 community.html:62 community.html:78 community.html:201 guidelines.html:62 guidelines.html:188 index.html:62 index.html:513 packages.html:62 packages.html:165 roadmap.html:62 roadmap.html:225 security.html:62 security.html:236 start.html:62 start.html:319
+#: appliances.html:80 appliances.html:594 architecture.html:62 architecture.html:315 cloud.html:62 cloud.html:242 community.html:62 community.html:78 community.html:201 guidelines.html:62 guidelines.html:188 index.html:62 index.html:519 packages.html:62 packages.html:165 roadmap.html:62 roadmap.html:226 security.html:62 security.html:236 start.html:62 start.html:323
 msgid "Community"
 msgstr "Comunidad"
 
@@ -110,18 +110,18 @@ msgid "<a href=\"index.html\">Home</a> / Appliances"
 msgstr "<a href=\"index.html\">Inicio</a> / Appliances"
 
 #: appliances.html:97
-msgid "46 appliances for Proxmox VE"
-msgstr "46 appliances para Proxmox VE"
+msgid "48 appliances for Proxmox VE"
+msgstr ""
 
 #: appliances.html:98
-msgid "The stable channel holds 12 applications, each as a signed LXC template and a signed ISO, from release 2026-12-08. The testing channel holds release 2026-12-11: the 12 layers of release 2026-12-08 and OpenCloud 19.0-7. Nextcloud is not in it until its fix of the cloud seed passes the commissioning test again. 33 more are in development. Every appliance is a mesh-native Proxmox container that can join a private cloud on day one."
+msgid "The stable channel holds 15 applications, each as a signed LXC template and a signed ISO, from release 2026-12-17. The testing channel holds the same release. 33 more are in development. Every appliance is a mesh-native Proxmox container that can join a private cloud on day one."
 msgstr ""
 
 #: appliances.html:105
 msgid "Test method"
 msgstr "Método de prueba"
 
-#: appliances.html:106 index.html:169
+#: appliances.html:106 index.html:175
 msgid "How the images were tested"
 msgstr "Cómo se probaron las imágenes"
 
@@ -166,11 +166,11 @@ msgid "An application with the cloud modes has 8 passes: 6 for the template and 
 msgstr "Una aplicación con los modos cloud tiene 8 pasadas: 6 para la plantilla y 2 para la ISO. Su tarjeta indica el número de comprobaciones."
 
 #: appliances.html:125
-msgid "Redis, ntfy and NodeBB have no cloud mode, so each has 6 passes: 4 for the template and 2 for the ISO."
-msgstr "Redis, ntfy y NodeBB no tienen modo cloud, por lo que cada una tiene 6 pasadas: 4 para la plantilla y 2 para la ISO."
+msgid "Redis, ntfy, NodeBB, OpenCloud and MdBook have no cloud mode, so each has 6 passes: 4 for the template and 2 for the ISO."
+msgstr ""
 
 #: appliances.html:126
-msgid "Release 2026-12-08 has 90 passes of its 24 images, on 2026-12-10. Testing release 2026-12-11 has 6 passes of the 2 images of OpenCloud 19.0-7."
+msgid "Release 2026-12-17 has 110 passes of its 30 images, from 2026-12-17 to 2026-12-18. All 110 passed."
 msgstr ""
 
 #: appliances.html:127
@@ -209,7 +209,7 @@ msgstr "Evidencia: par de PostgreSQL"
 msgid "Evidence: Odoo 19.0-11"
 msgstr "Evidencia: Odoo 19.0-11"
 
-#: appliances.html:143 index.html:151 index.html:169
+#: appliances.html:143 index.html:157 index.html:175
 msgid "The images"
 msgstr "Las imágenes"
 
@@ -218,7 +218,7 @@ msgid "One card for each appliance"
 msgstr "Una tarjeta para cada appliance"
 
 #: appliances.html:145
-msgid "12 cards, one for each application of the stable channel, one for OpenCloud in the testing channel, and one for Nextcloud, which is held out of the testing channel. Each version and link is the image that the channel holds now: release 2026-12-08 of the stable channel and release 2026-12-11 of the testing channel. The Nextcloud card names the last image of Nextcloud that passed, which no channel names now."
+msgid "15 cards, one for each application of the stable channel. Each version and link is the image that the channel holds now: release 2026-12-17."
 msgstr ""
 
 #: appliances.html:148
@@ -229,11 +229,11 @@ msgstr "Aviso 2026-11-23: sin regla de cortafuegos de entrada en imágenes anter
 msgid "The images before release 2026-12-03 load no inbound packet filter at boot. The <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/advisories/2026-11-23-no-inbound-firewall.md\">advisory</a> lists the affected versions and gives a tested stopgap with the Proxmox VE firewall. The images of release 2026-12-03 and later load the firewall of <code>keel</code> (decision 0097) when the first boot is complete: inbound traffic is dropped, except the declared ports. Until then, the first boot fence covers the web ports and Webmin."
 msgstr ""
 
-#: appliances.html:154 appliances.html:166 appliances.html:178 appliances.html:191 appliances.html:204 appliances.html:217 appliances.html:230 appliances.html:243 appliances.html:256 appliances.html:269 appliances.html:281 appliances.html:293
+#: appliances.html:154 appliances.html:166 appliances.html:178 appliances.html:191 appliances.html:204 appliances.html:217 appliances.html:230 appliances.html:243 appliances.html:256 appliances.html:269 appliances.html:281 appliances.html:293 appliances.html:305 appliances.html:318 appliances.html:330
 msgid "Stable"
 msgstr "Estable"
 
-#: appliances.html:154 appliances.html:166 appliances.html:178 appliances.html:191 appliances.html:204 appliances.html:217 appliances.html:230 appliances.html:243 appliances.html:256 appliances.html:269 appliances.html:281 appliances.html:293 appliances.html:310 appliances.html:323
+#: appliances.html:154 appliances.html:166 appliances.html:178 appliances.html:191 appliances.html:204 appliances.html:217 appliances.html:230 appliances.html:243 appliances.html:256 appliances.html:269 appliances.html:281 appliances.html:293 appliances.html:305 appliances.html:318 appliances.html:330
 msgid "Signed"
 msgstr "Firmada"
 
@@ -254,23 +254,19 @@ msgid "<strong>Modes.</strong> Simple, cloud simple and cloud advanced. In cloud
 msgstr "<strong>Modos.</strong> Simple, cloud simple y cloud advanced. En cloud simple, la réplica se promueve a mano. En cloud advanced, la réplica toma el control por sí sola."
 
 #: appliances.html:161
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 397 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-17, signed. The commissioning test ran 8 passes on BR1 and BR2: 397 checks, all passed."
 msgstr ""
 
 #: appliances.html:162
 msgid "Page of Keel Core"
 msgstr "Página de Keel Core"
 
-#: appliances.html:162 appliances.html:174
-msgid "Release 19.0-17"
+#: appliances.html:162
+msgid "Template 19.0-20"
 msgstr ""
 
-#: appliances.html:162 appliances.html:174
-msgid "Template 19.0-17"
-msgstr ""
-
-#: appliances.html:162 appliances.html:174
-msgid "ISO 19.0-17"
+#: appliances.html:162
+msgid "ISO 19.0-20"
 msgstr ""
 
 #: appliances.html:169
@@ -286,12 +282,20 @@ msgid "<strong>Stack.</strong> nginx, the Coraza WAF and Anubis, on Core."
 msgstr "<strong>Pila.</strong> nginx, el WAF Coraza y Anubis, sobre Core."
 
 #: appliances.html:173
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 480 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-17, signed. The commissioning test ran 8 passes on BR1 and BR2: 480 checks, all passed."
 msgstr ""
 
 #: appliances.html:174
 msgid "Page of Keel Web"
 msgstr "Página de Keel Web"
+
+#: appliances.html:174
+msgid "Template 19.0-18"
+msgstr ""
+
+#: appliances.html:174
+msgid "ISO 19.0-18"
+msgstr ""
 
 #: appliances.html:181
 msgid "<img class=\"app-logo\" src=\"assets/logos/mariadb.svg\" alt=\"\">Keel LNMP"
@@ -310,24 +314,20 @@ msgid "<strong>High availability.</strong> A MariaDB pair with semi-synchronous 
 msgstr "<strong>Alta disponibilidad.</strong> Un par de MariaDB con replicación semisíncrona y una VIP. Cloud advanced añade un etcd de 3 miembros."
 
 #: appliances.html:186
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 588 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-17, signed. The commissioning test ran 8 passes on BR1 and BR2: 588 checks, all passed."
 msgstr ""
 
 #: appliances.html:187
 msgid "Page of Keel LNMP"
 msgstr "Página de Keel LNMP"
 
-#: appliances.html:187 appliances.html:289
-msgid "Release 19.0-10"
-msgstr "Versión 19.0-10"
+#: appliances.html:187
+msgid "Template 19.0-11"
+msgstr "Plantilla 19.0-11"
 
-#: appliances.html:187 appliances.html:289
-msgid "Template 19.0-10"
-msgstr "Plantilla 19.0-10"
-
-#: appliances.html:187 appliances.html:289
-msgid "ISO 19.0-10"
-msgstr "ISO 19.0-10"
+#: appliances.html:187
+msgid "ISO 19.0-11"
+msgstr "ISO 19.0-11"
 
 #: appliances.html:194
 msgid "<img class=\"app-logo\" src=\"assets/logos/postgresql.svg\" alt=\"\">Keel LNPP"
@@ -346,7 +346,7 @@ msgid "<strong>High availability.</strong> A PostgreSQL pair with a read-only st
 msgstr "<strong>Alta disponibilidad.</strong> Un par de PostgreSQL con un standby de solo lectura y una VIP. Cloud advanced añade un etcd de 3 miembros."
 
 #: appliances.html:199
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 508 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-17, signed. The commissioning test ran 8 passes on BR1 and BR2: 508 checks, all passed."
 msgstr ""
 
 #: appliances.html:200
@@ -354,15 +354,11 @@ msgid "Page of Keel LNPP"
 msgstr "Página de Keel LNPP"
 
 #: appliances.html:200 appliances.html:213
-msgid "Release 19.0-13"
+msgid "Template 19.0-14"
 msgstr ""
 
 #: appliances.html:200 appliances.html:213
-msgid "Template 19.0-13"
-msgstr ""
-
-#: appliances.html:200 appliances.html:213
-msgid "ISO 19.0-13"
+msgid "ISO 19.0-14"
 msgstr ""
 
 #: appliances.html:207
@@ -382,7 +378,7 @@ msgid "<strong>High availability.</strong> A primary and a read-only standby, sy
 msgstr "<strong>Alta disponibilidad.</strong> Un primario y un standby de solo lectura, commit síncrono y una VIP. Cloud advanced añade un etcd de 3 miembros."
 
 #: appliances.html:212
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 421 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-17, signed. The commissioning test ran 8 passes on BR1 and BR2: 421 checks, all passed."
 msgstr ""
 
 #: appliances.html:213
@@ -406,7 +402,7 @@ msgid "<strong>High availability.</strong> The MariaDB pair and the VIP of LNMP.
 msgstr "<strong>Alta disponibilidad.</strong> El par de MariaDB y la VIP de LNMP."
 
 #: appliances.html:225
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 632 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-17, signed. The commissioning test ran 8 passes on BR1 and BR2: 632 checks, all passed."
 msgstr ""
 
 #: appliances.html:226
@@ -414,16 +410,12 @@ msgid "Page of Keel Laravel"
 msgstr "Página de Keel Laravel"
 
 #: appliances.html:226
-msgid "Release 19.0-11"
-msgstr "Versión 19.0-11"
+msgid "Template 19.0-12"
+msgstr "Plantilla 19.0-12"
 
 #: appliances.html:226
-msgid "Template 19.0-11"
-msgstr "Plantilla 19.0-11"
-
-#: appliances.html:226
-msgid "ISO 19.0-11"
-msgstr "ISO 19.0-11"
+msgid "ISO 19.0-12"
+msgstr "ISO 19.0-12"
 
 #: appliances.html:233
 msgid "<img class=\"app-logo\" src=\"assets/logos/wordpress.svg\" alt=\"\">Keel WordPress"
@@ -438,7 +430,7 @@ msgid "<strong>Stack.</strong> WordPress 7.1.4 on LNMP: nginx, MariaDB and PHP-F
 msgstr "<strong>Pila.</strong> WordPress 7.1.4 sobre LNMP: nginx, MariaDB y PHP-FPM 8.4."
 
 #: appliances.html:238
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 530 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-17, signed. The commissioning test ran 8 passes on BR1 and BR2: 530 checks, all passed."
 msgstr ""
 
 #: appliances.html:239
@@ -446,15 +438,11 @@ msgid "Page of Keel WordPress"
 msgstr "Página de Keel WordPress"
 
 #: appliances.html:239
-msgid "Release 19.0-26"
+msgid "Template 19.0-33"
 msgstr ""
 
 #: appliances.html:239
-msgid "Template 19.0-26"
-msgstr ""
-
-#: appliances.html:239
-msgid "ISO 19.0-26"
+msgid "ISO 19.0-33"
 msgstr ""
 
 #: appliances.html:246
@@ -474,7 +462,7 @@ msgid "<strong>High availability.</strong> The PostgreSQL pair and the VIP of LN
 msgstr "<strong>Alta disponibilidad.</strong> El par de PostgreSQL y la VIP de LNPP."
 
 #: appliances.html:251
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 593 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-17, signed. The commissioning test ran 8 passes on BR1 and BR2: 593 checks, all passed."
 msgstr ""
 
 #: appliances.html:252
@@ -482,15 +470,11 @@ msgid "Page of Keel Odoo"
 msgstr "Página de Keel Odoo"
 
 #: appliances.html:252
-msgid "Release 19.0-22"
+msgid "Template 19.0-23"
 msgstr ""
 
 #: appliances.html:252
-msgid "Template 19.0-22"
-msgstr ""
-
-#: appliances.html:252
-msgid "ISO 19.0-22"
+msgid "ISO 19.0-23"
 msgstr ""
 
 #: appliances.html:259
@@ -510,24 +494,20 @@ msgid "<strong>High availability.</strong> A primary and a read-only replica, se
 msgstr "<strong>Alta disponibilidad.</strong> Un primario y una réplica de solo lectura, replicación semisíncrona y una VIP. Cloud advanced añade un etcd de 3 miembros."
 
 #: appliances.html:264
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 8 passes on BR1 and BR2: 487 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-17, signed. The commissioning test ran 8 passes on BR1 and BR2: 487 checks, all passed."
 msgstr ""
 
 #: appliances.html:265
 msgid "Page of Keel MariaDB"
 msgstr "Página de Keel MariaDB"
 
-#: appliances.html:265
-msgid "Release 19.0-15"
-msgstr "Versión 19.0-15"
+#: appliances.html:265 appliances.html:314
+msgid "Template 19.0-16"
+msgstr "Plantilla 19.0-16"
 
-#: appliances.html:265
-msgid "Template 19.0-15"
-msgstr "Plantilla 19.0-15"
-
-#: appliances.html:265
-msgid "ISO 19.0-15"
-msgstr "ISO 19.0-15"
+#: appliances.html:265 appliances.html:314
+msgid "ISO 19.0-16"
+msgstr "ISO 19.0-16"
 
 #: appliances.html:272
 msgid "<img class=\"app-logo\" src=\"assets/logos/redis.svg\" alt=\"\">Keel Redis"
@@ -546,7 +526,7 @@ msgid "<strong>Modes.</strong> Simple. This image has no cloud mode."
 msgstr "<strong>Modos.</strong> Simple. Esta imagen no tiene modo cloud."
 
 #: appliances.html:276
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 6 passes on BR1 and BR2: 176 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-17, signed. The commissioning test ran 6 passes on BR1 and BR2: 176 checks, all passed."
 msgstr ""
 
 #: appliances.html:277
@@ -554,16 +534,12 @@ msgid "Page of Keel Redis"
 msgstr "Página de Keel Redis"
 
 #: appliances.html:277
-msgid "Release 19.0-16"
-msgstr "Versión 19.0-16"
+msgid "Template 19.0-17"
+msgstr ""
 
 #: appliances.html:277
-msgid "Template 19.0-16"
-msgstr "Plantilla 19.0-16"
-
-#: appliances.html:277
-msgid "ISO 19.0-16"
-msgstr "ISO 19.0-16"
+msgid "ISO 19.0-17"
+msgstr ""
 
 #: appliances.html:284
 msgid "<img class=\"app-logo\" src=\"assets/keel-mark.svg\" alt=\"\">Keel ntfy"
@@ -578,12 +554,20 @@ msgid "<strong>Stack.</strong> ntfy 2.11 on Web."
 msgstr "<strong>Pila.</strong> ntfy 2.11 sobre Web."
 
 #: appliances.html:288
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 6 passes on BR1 and BR2: 246 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-17, signed. The commissioning test ran 6 passes on BR1 and BR2: 246 checks, all passed."
 msgstr ""
 
 #: appliances.html:289
 msgid "Page of Keel ntfy"
 msgstr "Página de Keel ntfy"
+
+#: appliances.html:289 appliances.html:301
+msgid "Template 19.0-13"
+msgstr ""
+
+#: appliances.html:289 appliances.html:301
+msgid "ISO 19.0-13"
+msgstr ""
 
 #: appliances.html:296
 msgid "<img class=\"app-logo\" src=\"assets/keel-mark.svg\" alt=\"\">Keel NodeBB"
@@ -597,583 +581,555 @@ msgstr "Un foro."
 msgid "<strong>Stack.</strong> NodeBB on LNPP: nginx and PostgreSQL 17, with Node.js 24 from the Keel package (decision 0082)."
 msgstr "<strong>Pila.</strong> NodeBB sobre LNPP: nginx y PostgreSQL 17, con Node.js 24 del paquete de Keel (decisión 0082)."
 
-#: appliances.html:299 appliances.html:329
+#: appliances.html:299 appliances.html:324
 msgid "<strong>Modes.</strong> Simple. This image has no cloud mode yet."
 msgstr "<strong>Modos.</strong> Simple. Esta imagen aún no tiene modo cloud."
 
 #: appliances.html:300
-msgid "<strong>Status.</strong> Stable release 2026-12-08, signed. The commissioning test ran 6 passes on BR1 and BR2: 206 checks, all passed."
+msgid "<strong>Status.</strong> Stable release 2026-12-17, signed. The commissioning test ran 6 passes on BR1 and BR2: 206 checks, all passed."
 msgstr ""
 
 #: appliances.html:301
 msgid "Page of Keel NodeBB"
 msgstr ""
 
-#: appliances.html:301
-msgid "Release 19.0-12"
-msgstr "Versión 19.0-12"
-
-#: appliances.html:301
-msgid "Template 19.0-12"
-msgstr "Plantilla 19.0-12"
-
-#: appliances.html:301
-msgid "ISO 19.0-12"
-msgstr "ISO 19.0-12"
-
-#: appliances.html:304
-msgid "The 24 images of the stable channel are signed: the template and the ISO of each of the 12 applications."
-msgstr ""
-
-#: appliances.html:305
-msgid "The testing channel"
-msgstr "El canal de pruebas"
-
-#: appliances.html:306
-msgid "The testing channel makes no promise. Its images passed the same commissioning test, and they are signed."
-msgstr "El canal de pruebas no ofrece ninguna garantía. Sus imágenes superaron la misma prueba de puesta en servicio y están firmadas."
-
-#: appliances.html:310
-msgid "Held"
-msgstr ""
-
-#: appliances.html:313
+#: appliances.html:308
 msgid "<img class=\"app-logo\" src=\"assets/logos/nextcloud.svg\" alt=\"\">Keel Nextcloud"
 msgstr "<img class=\"app-logo\" src=\"assets/logos/nextcloud.svg\" alt=\"\">Keel Nextcloud"
 
-#: appliances.html:314
+#: appliances.html:309
 msgid "File sync, calendar and contacts."
 msgstr "Sincronización de archivos, calendario y contactos."
 
-#: appliances.html:315
-msgid "<strong>Stack.</strong> Nextcloud on LNMP: nginx, MariaDB and PHP-FPM 8.4, with Redis on each node."
-msgstr "<strong>Pila.</strong> Nextcloud sobre LNMP: nginx, MariaDB y PHP-FPM 8.4, con Redis en cada nodo."
+#: appliances.html:310
+msgid "<strong>Stack.</strong> Nextcloud 35 on LNMP: nginx, MariaDB and PHP-FPM 8.4, with Redis on each node."
+msgstr ""
 
-#: appliances.html:316
+#: appliances.html:311
 msgid "<strong>High availability.</strong> The MariaDB pair and the VIP of LNMP. Only the node that writes serves (decision 0087)."
 msgstr "<strong>Alta disponibilidad.</strong> El par de MariaDB y la VIP de LNMP. Solo sirve el nodo que escribe (decisión 0087)."
 
-#: appliances.html:317
+#: appliances.html:312
 msgid "<strong>Modes.</strong> Simple, cloud simple and cloud advanced."
 msgstr "<strong>Modos.</strong> Simple, cloud simple y cloud advanced."
 
-#: appliances.html:318
-msgid "<strong>Status.</strong> Signed image of release 2026-12-04. The commissioning test ran 8 passes on BR1 and BR2, all passed. It is not in testing release 2026-12-11: Nextcloud comes back after its fix of the cloud seed is in the archive and passes the commissioning test again. The files of 19.0-6 stay on the mirror."
+#: appliances.html:313
+msgid "<strong>Status.</strong> Stable release 2026-12-17, signed. The commissioning test ran 8 passes on BR1 and BR2: 608 checks, all passed."
 msgstr ""
 
-#: appliances.html:319
-msgid "Release 19.0-6"
-msgstr "Versión 19.0-6"
+#: appliances.html:314
+msgid "Page of Keel Nextcloud"
+msgstr ""
 
-#: appliances.html:319
-msgid "Template 19.0-6"
-msgstr "Plantilla 19.0-6"
-
-#: appliances.html:319
-msgid "ISO 19.0-6"
-msgstr "ISO 19.0-6"
-
-#: appliances.html:323
-msgid "Testing"
-msgstr "Pruebas"
-
-#: appliances.html:326
+#: appliances.html:321
 msgid "<img class=\"app-logo\" src=\"assets/keel-mark.svg\" alt=\"\">Keel OpenCloud"
 msgstr ""
 
-#: appliances.html:327
+#: appliances.html:322
 msgid "File storage and sharing."
 msgstr ""
 
-#: appliances.html:328
-msgid "<strong>Stack.</strong> OpenCloud 9.1.2 and its web interface 8.2.4 on Web, from Keel packages, with no container runtime (decision 0105)."
+#: appliances.html:323
+msgid "<strong>Stack.</strong> OpenCloud 9.1.2 on Web, from Keel packages, with no container runtime (decision 0105)."
 msgstr ""
 
-#: appliances.html:330
-msgid "<strong>Status.</strong> Testing release 2026-12-11, signed, on the Web layer of stable release 2026-12-08. It is not in the Proxmox VE template index. The commissioning test ran 6 passes on BR1 and BR2, all passed."
+#: appliances.html:325
+msgid "<strong>Status.</strong> Stable release 2026-12-17, signed. The commissioning test ran 6 passes on BR1 and BR2: 222 checks, all passed."
 msgstr ""
 
-#: appliances.html:331
+#: appliances.html:326
 msgid "Page of Keel OpenCloud"
 msgstr ""
 
-#: appliances.html:331
-msgid "Release 19.0-7"
-msgstr ""
+#: appliances.html:326
+msgid "Template 19.0-10"
+msgstr "Plantilla 19.0-10"
 
-#: appliances.html:331
-msgid "Template 19.0-7"
-msgstr ""
+#: appliances.html:326
+msgid "ISO 19.0-10"
+msgstr "ISO 19.0-10"
 
-#: appliances.html:331
-msgid "ISO 19.0-7"
-msgstr ""
-
-#: appliances.html:335
-msgid "Next release"
-msgstr ""
-
-#: appliances.html:338
+#: appliances.html:333
 msgid "<img class=\"app-logo\" src=\"assets/keel-mark.svg\" alt=\"\">Keel MdBook"
 msgstr ""
 
-#: appliances.html:339
+#: appliances.html:334
 msgid "A documentation site from a git repository."
 msgstr ""
 
-#: appliances.html:340
+#: appliances.html:335
 msgid "<strong>Stack.</strong> mdBook 0.4.48 of Debian 13 on Web. The book lives on your git server: the node fetches it, builds it and serves it, at an interval or at once by a webhook (decision 0110)."
 msgstr ""
 
-#: appliances.html:341
+#: appliances.html:336
 msgid "<strong>Modes.</strong> Simple."
 msgstr ""
 
-#: appliances.html:342
-msgid "<strong>Status.</strong> Not in a channel yet. The next release round builds 19.0-3 and runs the commissioning test on BR1 and BR2. The real tests of the source passed on Proxmox VE and on Incus."
+#: appliances.html:337
+msgid "<strong>Status.</strong> Stable release 2026-12-17, signed. The commissioning test ran 6 passes on BR1 and BR2: 214 checks, all passed."
 msgstr ""
+
+#: appliances.html:338
+msgid "Page of Keel MdBook"
+msgstr ""
+
+#: appliances.html:338
+msgid "Template 19.0-3"
+msgstr ""
+
+#: appliances.html:338
+msgid "ISO 19.0-3"
+msgstr ""
+
+#: appliances.html:341
+msgid "The 30 images of the stable channel are signed: the template and the ISO of each of the 15 applications. Nextcloud, OpenCloud and MdBook are new in the stable channel."
+msgstr ""
+
+#: appliances.html:342
+msgid "The testing channel"
+msgstr "El canal de pruebas"
 
 #: appliances.html:343
-msgid "Source of Keel MdBook"
+msgid "The testing channel makes no promise. Now it holds release 2026-12-17, the same images as the stable channel."
 msgstr ""
 
-#: appliances.html:352
+#: appliances.html:350
 msgid "In development"
 msgstr "En desarrollo"
 
-#: appliances.html:353
+#: appliances.html:351
 msgid "33 appliances on the roadmap"
 msgstr "33 appliances en la hoja de ruta"
 
-#: appliances.html:354
+#: appliances.html:352
 msgid "Each of these will be a mesh-native Proxmox container with the same pair, VIP and etcd support as the current images. They are listed by category, not by release order."
 msgstr "Cada una de ellas será un contenedor de Proxmox nativo de malla con el mismo soporte de par, VIP y etcd que las imágenes actuales. Se enumeran por categoría, no por orden de publicación."
 
-#: appliances.html:357
+#: appliances.html:355
 msgid "Infrastructure &amp; network"
 msgstr "Infraestructura &amp; red"
 
-#: appliances.html:361
+#: appliances.html:359
 msgid "Tayga"
 msgstr "Tayga"
 
-#: appliances.html:361
+#: appliances.html:359
 msgid "NAT64 gateway for IPv6-only networks"
 msgstr "Pasarela NAT64 para redes solo IPv6"
 
-#: appliances.html:365
+#: appliances.html:363
 msgid "PowerDNS"
 msgstr "PowerDNS"
 
-#: appliances.html:365
+#: appliances.html:363
 msgid "Authoritative or recursive DNS with PostgreSQL"
 msgstr "DNS autoritativo o recursivo con PostgreSQL"
 
-#: appliances.html:369
+#: appliances.html:367
 msgid "MinIO"
 msgstr "MinIO"
 
-#: appliances.html:369
+#: appliances.html:367
 msgid "S3-compatible object storage"
 msgstr "Almacenamiento de objetos compatible con S3"
 
-#: appliances.html:373
+#: appliances.html:371
 msgid "Grafana + Prometheus"
 msgstr "Grafana + Prometheus"
 
-#: appliances.html:373
+#: appliances.html:371
 msgid "Monitoring, metrics and dashboards"
 msgstr "Monitorización, métricas y paneles"
 
-#: appliances.html:377
+#: appliances.html:375
 msgid "Observium"
 msgstr "Observium"
 
-#: appliances.html:377
+#: appliances.html:375
 msgid "Network monitoring with autodiscovery"
 msgstr "Monitorización de red con descubrimiento automático"
 
-#: appliances.html:381
+#: appliances.html:379
 msgid "Ansible"
 msgstr "Ansible"
 
-#: appliances.html:381
+#: appliances.html:379
 msgid "Automation and configuration management"
 msgstr "Automatización y gestión de la configuración"
 
-#: appliances.html:385
+#: appliances.html:383
 msgid "COTURN"
 msgstr "COTURN"
 
-#: appliances.html:385
+#: appliances.html:383
 msgid "TURN/STUN relay for NAT traversal"
 msgstr "Relé TURN/STUN para atravesar NAT"
 
-#: appliances.html:389
+#: appliances.html:387
 msgid "File Server"
 msgstr "Servidor de archivos"
 
-#: appliances.html:389
+#: appliances.html:387
 msgid "Samba and NFS file sharing"
 msgstr "Compartición de archivos con Samba y NFS"
 
-#: appliances.html:393
+#: appliances.html:391
 msgid "Identity, security &amp; email"
 msgstr "Identidad, seguridad &amp; correo"
 
-#: appliances.html:397
+#: appliances.html:395
 msgid "Vaultwarden"
 msgstr "Vaultwarden"
 
-#: appliances.html:397
+#: appliances.html:395
 msgid "Bitwarden-compatible password manager"
 msgstr "Gestor de contraseñas compatible con Bitwarden"
 
-#: appliances.html:401
+#: appliances.html:399
 msgid "Zitadel"
 msgstr "Zitadel"
 
-#: appliances.html:401
+#: appliances.html:399
 msgid "Identity and access management (IAM)"
 msgstr "Gestión de identidades y accesos (IAM)"
 
-#: appliances.html:405
+#: appliances.html:403
 msgid "Stalwart + Bulwark"
 msgstr "Stalwart + Bulwark"
 
-#: appliances.html:405
+#: appliances.html:403
 msgid "Mail server with spam and threat filtering"
 msgstr "Servidor de correo con filtrado de spam y amenazas"
 
-#: appliances.html:409
+#: appliances.html:407
 msgid "Communication &amp; collaboration"
 msgstr "Comunicación &amp; colaboración"
 
-#: appliances.html:413
+#: appliances.html:411
 msgid "Jitsi Meet"
 msgstr "Jitsi Meet"
 
-#: appliances.html:413
+#: appliances.html:411
 msgid "Video conferencing with screen sharing"
 msgstr "Videoconferencia con pantalla compartida"
 
-#: appliances.html:417
+#: appliances.html:415
 msgid "Mattermost"
 msgstr "Mattermost"
 
-#: appliances.html:417
+#: appliances.html:415
 msgid "Team messaging and collaboration"
 msgstr "Mensajería y colaboración en equipo"
 
-#: appliances.html:421
+#: appliances.html:419
 msgid "SimpleX + Tor"
 msgstr "SimpleX + Tor"
 
-#: appliances.html:421
+#: appliances.html:419
 msgid "Private messaging with onion routing"
 msgstr "Mensajería privada con enrutamiento cebolla"
 
-#: appliances.html:425
+#: appliances.html:423
 msgid "Etherpad"
 msgstr "Etherpad"
 
-#: appliances.html:425
+#: appliances.html:423
 msgid "Real-time collaborative text editor"
 msgstr "Editor de texto colaborativo en tiempo real"
 
-#: appliances.html:429
+#: appliances.html:427
 msgid "FusionPBX"
 msgstr "FusionPBX"
 
-#: appliances.html:429
+#: appliances.html:427
 msgid "PBX and VoIP on FreeSWITCH"
 msgstr "Centralita y VoIP sobre FreeSWITCH"
 
-#: appliances.html:433
+#: appliances.html:431
 msgid "Fediverse (ActivityPub)"
 msgstr "Fediverso (ActivityPub)"
 
-#: appliances.html:437 architecture.html:192
+#: appliances.html:435 architecture.html:192
 msgid "Mastodon"
 msgstr "Mastodon"
 
-#: appliances.html:437
+#: appliances.html:435
 msgid "Federated social network"
 msgstr "Red social federada"
 
-#: appliances.html:441
+#: appliances.html:439
 msgid "PeerTube"
 msgstr "PeerTube"
 
-#: appliances.html:441
+#: appliances.html:439
 msgid "Federated video hosting"
 msgstr "Alojamiento de vídeo federado"
 
-#: appliances.html:445
+#: appliances.html:443
 msgid "Loops"
 msgstr "Loops"
 
-#: appliances.html:445
+#: appliances.html:443
 msgid "Federated short video sharing"
 msgstr "Vídeos cortos compartidos de forma federada"
 
-#: appliances.html:449
+#: appliances.html:447
 msgid "PieFed"
 msgstr "PieFed"
 
-#: appliances.html:449
+#: appliances.html:447
 msgid "Federated link aggregator"
 msgstr "Agregador de enlaces federado"
 
-#: appliances.html:453
+#: appliances.html:451
 msgid "CMS, education &amp; wiki"
 msgstr "CMS, educación &amp; wiki"
 
-#: appliances.html:457
+#: appliances.html:455
 msgid "Moodle"
 msgstr "Moodle"
 
-#: appliances.html:457
+#: appliances.html:455
 msgid "Learning management system"
 msgstr "Sistema de gestión del aprendizaje"
 
-#: appliances.html:461
+#: appliances.html:459
 msgid "MediaWiki"
 msgstr "MediaWiki"
 
-#: appliances.html:461
+#: appliances.html:459
 msgid "Wiki engine behind Wikipedia"
 msgstr "El motor de wiki de Wikipedia"
 
-#: appliances.html:465
+#: appliances.html:463
 msgid "LimeSurvey"
 msgstr "LimeSurvey"
 
-#: appliances.html:465
+#: appliances.html:463
 msgid "Online survey and questionnaire platform"
 msgstr "Plataforma de encuestas y cuestionarios en línea"
 
-#: appliances.html:469
+#: appliances.html:467
 msgid "Analytics &amp; business intelligence"
 msgstr "Analítica &amp; inteligencia de negocio"
 
-#: appliances.html:473
+#: appliances.html:471
 msgid "Apache Superset"
 msgstr "Apache Superset"
 
-#: appliances.html:473
+#: appliances.html:471
 msgid "Data exploration and visualization with Celery"
 msgstr "Exploración y visualización de datos con Celery"
 
-#: appliances.html:477
+#: appliances.html:475
 msgid "Plausible"
 msgstr "Plausible"
 
-#: appliances.html:477
+#: appliances.html:475
 msgid "Privacy-first web analytics"
 msgstr "Analítica web que respeta la privacidad"
 
-#: appliances.html:481
+#: appliances.html:479
 msgid "Development &amp; runtime"
 msgstr "Desarrollo &amp; entornos de ejecución"
 
-#: appliances.html:485
+#: appliances.html:483
 msgid "Forgejo"
 msgstr "Forgejo"
 
-#: appliances.html:485
+#: appliances.html:483
 msgid "Self-hosted Git forge"
 msgstr "Forja Git autoalojada"
 
-#: appliances.html:489
+#: appliances.html:487
 msgid "Node.js"
 msgstr "Node.js"
 
-#: appliances.html:489
+#: appliances.html:487
 msgid "JavaScript and TypeScript runtime"
 msgstr "Entorno de ejecución de JavaScript y TypeScript"
 
-#: appliances.html:493
+#: appliances.html:491
 msgid "Ruby on Rails"
 msgstr "Ruby on Rails"
 
-#: appliances.html:493
+#: appliances.html:491
 msgid "Web framework with PostgreSQL"
 msgstr "Framework web con PostgreSQL"
 
-#: appliances.html:497
+#: appliances.html:495
 msgid "Django"
 msgstr "Django"
 
-#: appliances.html:497
+#: appliances.html:495
 msgid "Python web framework with PostgreSQL"
 msgstr "Framework web de Python con PostgreSQL"
 
-#: appliances.html:501
+#: appliances.html:499
 msgid "Tomcat"
 msgstr "Tomcat"
 
-#: appliances.html:501
+#: appliances.html:499
 msgid "Java web application server"
 msgstr "Servidor de aplicaciones web Java"
 
-#: appliances.html:505
+#: appliances.html:503
 msgid "Media, IoT &amp; database"
 msgstr "Multimedia, IoT &amp; bases de datos"
 
-#: appliances.html:509
+#: appliances.html:507
 msgid "Media Server"
 msgstr "Servidor multimedia"
 
-#: appliances.html:509
+#: appliances.html:507
 msgid "Jellyfin media streaming"
 msgstr "Streaming multimedia con Jellyfin"
 
-#: appliances.html:513
+#: appliances.html:511
 msgid "Zigbee2MQTT"
 msgstr "Zigbee2MQTT"
 
-#: appliances.html:513
+#: appliances.html:511
 msgid "IoT bridge from Zigbee to MQTT"
 msgstr "Puente IoT de Zigbee a MQTT"
 
-#: appliances.html:517
+#: appliances.html:515
 msgid "CouchDB"
 msgstr "CouchDB"
 
-#: appliances.html:517
+#: appliances.html:515
 msgid "Document database with built-in replication"
 msgstr "Base de datos de documentos con replicación integrada"
 
-#: appliances.html:526 start.html:88
+#: appliances.html:524 start.html:88
 msgid "Get an image"
 msgstr "Obtener una imagen"
 
-#: appliances.html:527
+#: appliances.html:525
 msgid "Download, check, create the container"
 msgstr "Descargar, comprobar, crear el contenedor"
 
-#: appliances.html:528
+#: appliances.html:526
 msgid "The Templates dialog of the Proxmox web interface does not show Keel templates. Use <code>keel-pve</code>, or download the file from the mirror. The commands are the same as on the page of each application."
 msgstr "El diálogo Templates de la interfaz web de Proxmox no muestra las plantillas de Keel. Use <code>keel-pve</code> o descargue el archivo del espejo. Los comandos son los mismos que en la página de cada aplicación."
 
-#: appliances.html:531
+#: appliances.html:529
 msgid "With keel-pve"
 msgstr "Con keel-pve"
 
-#: appliances.html:532
+#: appliances.html:530
 msgid "<code>keel-pve</code> gets the signed index of the Keel templates and checks the template against it. Install <code>keel-pve</code> from the Keel archive, suite <code>trixie-testing</code>. Then run these commands on the Proxmox node:"
 msgstr "<code>keel-pve</code> obtiene el índice firmado de las plantillas de Keel y comprueba la plantilla con él. Instale <code>keel-pve</code> desde el archivo de Keel, suite <code>trixie-testing</code>. Después ejecute estos comandos en el nodo de Proxmox:"
 
-#: appliances.html:533
+#: appliances.html:531
 msgid "Commands that download a Keel LNMP template with keel-pve"
 msgstr "Comandos que descargan una plantilla de Keel LNMP con keel-pve"
 
-#: appliances.html:536
+#: appliances.html:534
 msgid "With the file"
 msgstr "Con el archivo"
 
-#: appliances.html:538 start.html:130
+#: appliances.html:536 start.html:134
 msgid "Download the template, its <code>.sha512</code> and its <code>.sha512.asc</code> from the mirror."
 msgstr "Descargue del espejo la plantilla, su <code>.sha512</code> y su <code>.sha512.asc</code>."
 
-#: appliances.html:539 start.html:131
+#: appliances.html:537 start.html:135
 msgid "Check the signature."
 msgstr "Compruebe la firma."
 
-#: appliances.html:540 start.html:132
+#: appliances.html:538 start.html:136
 msgid "Check the digest."
 msgstr "Compruebe el resumen criptográfico."
 
-#: appliances.html:541 start.html:133
+#: appliances.html:539 start.html:137
 msgid "Copy the template to <code>/var/lib/vz/template/cache/</code> on the Proxmox node."
 msgstr "Copie la plantilla en <code>/var/lib/vz/template/cache/</code> en el nodo de Proxmox."
 
-#: appliances.html:542 start.html:134
+#: appliances.html:540 start.html:138
 msgid "Make the container."
 msgstr "Cree el contenedor."
 
-#: appliances.html:544
+#: appliances.html:542
 msgid "Commands that download and check a Keel LNMP template, then make a container"
 msgstr "Comandos que descargan y comprueban una plantilla de Keel LNMP y después crean un contenedor"
 
-#: appliances.html:557
+#: appliances.html:555
 msgid "The <code>.sha512.asc</code> file holds two signatures: one by the archive key and one by the images key. The command uses the images keyring, so <code>sqv</code> prints \"Missing key\" for the archive key. This is expected. If <code>sqv</code> prints the fingerprint <code>E71DB9C3CA6AC18075395CC3ED3A709C4F3E2F3C</code>, the signature is good."
 msgstr "El archivo <code>.sha512.asc</code> contiene dos firmas: una de la clave del archivo y otra de la clave de imágenes. El comando usa el anillo de claves de imágenes, por lo que <code>sqv</code> muestra \"Missing key\" para la clave del archivo. Es lo esperado. Si <code>sqv</code> muestra la huella <code>E71DB9C3CA6AC18075395CC3ED3A709C4F3E2F3C</code>, la firma es correcta."
 
-#: appliances.html:558
+#: appliances.html:556
 msgid "Start the container and log in on its console as root. The first boot asks its questions there."
 msgstr "Inicie el contenedor y entre en su consola como root. El primer arranque hace allí sus preguntas."
 
-#: appliances.html:559
+#: appliances.html:557
 msgid "The ISO has the same 3 files: change <code>.tar.zst</code> to <code>.iso</code> in the names. Boot the machine from the ISO and install. The first boot of the installed system asks the same questions as the template."
 msgstr "La ISO tiene los mismos 3 archivos: cambie <code>.tar.zst</code> por <code>.iso</code> en los nombres. Arranque la máquina desde la ISO e instale. El primer arranque del sistema instalado hace las mismas preguntas que la plantilla."
 
-#: appliances.html:560
+#: appliances.html:558
 msgid "Cloud simple needs 2 nodes of the same appliance. Cloud advanced needs 2 data nodes and a witness. The page of each application has a guide for each mode, with one column for each node. The <a href=\"cloud.html#failover\">cloud page</a> describes the modes."
 msgstr "Cloud simple necesita 2 nodos de la misma appliance. Cloud advanced necesita 2 nodos de datos y un testigo. La página de cada aplicación tiene una guía para cada modo, con una columna para cada nodo. La <a href=\"cloud.html#failover\">página de nube</a> describe los modos."
 
-#: appliances.html:568
+#: appliances.html:566
 msgid "Test an image and tell us"
 msgstr "Pruebe una imagen y cuéntenoslo"
 
-#: appliances.html:569
+#: appliances.html:567
 msgid "Open an issue or a pull request on <a href=\"https://git.pop.coop/Keel-Linux\">git.pop.coop</a>, or on <a href=\"https://github.com/Keel-Linux\">GitHub</a>. A bridge copies issues, comments and pull requests between the two. You can also write in the <a href=\"https://forum.proxmox.com/threads/186841/\">Proxmox forum thread</a>."
 msgstr "Abra una incidencia o una pull request en <a href=\"https://git.pop.coop/Keel-Linux\">git.pop.coop</a> o en <a href=\"https://github.com/Keel-Linux\">GitHub</a>. Un puente copia las incidencias, los comentarios y las pull requests entre los dos. También puede escribir en el <a href=\"https://forum.proxmox.com/threads/186841/\">hilo del foro de Proxmox</a>."
 
-#: appliances.html:571 appliances.html:606 architecture.html:325 cloud.html:252 community.html:211 guidelines.html:198 index.html:134 index.html:523 packages.html:175 roadmap.html:235 security.html:246 start.html:329
+#: appliances.html:569 appliances.html:604 architecture.html:325 cloud.html:252 community.html:211 guidelines.html:198 index.html:134 index.html:529 packages.html:175 roadmap.html:236 security.html:246 start.html:333
 msgid "Proxmox forum thread"
 msgstr "Hilo del foro de Proxmox"
 
-#: appliances.html:572 index.html:143
+#: appliances.html:570 index.html:143
 msgid "News"
 msgstr "Novedades"
 
-#: appliances.html:584 architecture.html:303 cloud.html:230 community.html:189 guidelines.html:176 index.html:501 packages.html:153 roadmap.html:213 security.html:224 start.html:307
+#: appliances.html:582 architecture.html:303 cloud.html:230 community.html:189 guidelines.html:176 index.html:507 packages.html:153 roadmap.html:214 security.html:224 start.html:311
 msgid "Composable, mesh-native appliances on Debian 13. IPv6-first and declarative. An independent fork of TurnKey Linux 19."
 msgstr "Appliances componibles y nativas de malla sobre Debian 13. IPv6 primero y declarativas. Un fork independiente de TurnKey Linux 19."
 
-#: appliances.html:586 appliances.html:587 architecture.html:305 architecture.html:306 cloud.html:232 cloud.html:233 community.html:191 community.html:192 guidelines.html:178 guidelines.html:179 index.html:503 index.html:504 packages.html:155 packages.html:156 roadmap.html:215 roadmap.html:216 security.html:226 security.html:227 start.html:309 start.html:310
+#: appliances.html:584 appliances.html:585 architecture.html:305 architecture.html:306 cloud.html:232 cloud.html:233 community.html:191 community.html:192 guidelines.html:178 guidelines.html:179 index.html:509 index.html:510 packages.html:155 packages.html:156 roadmap.html:216 roadmap.html:217 security.html:226 security.html:227 start.html:313 start.html:314
 msgid "Site"
 msgstr "Sitio"
 
-#: appliances.html:589 architecture.html:308 cloud.html:235 community.html:194 guidelines.html:181 index.html:506 packages.html:158 roadmap.html:218 security.html:229 start.html:312
+#: appliances.html:587 architecture.html:308 cloud.html:235 community.html:194 guidelines.html:181 index.html:512 packages.html:158 roadmap.html:219 security.html:229 start.html:316
 msgid "Home"
 msgstr "Inicio"
 
-#: appliances.html:595 architecture.html:314 cloud.html:241 community.html:200 guidelines.html:187 index.html:512 packages.html:78 packages.html:164 roadmap.html:224 security.html:235 start.html:318
+#: appliances.html:593 architecture.html:314 cloud.html:241 community.html:200 guidelines.html:187 index.html:518 packages.html:78 packages.html:164 roadmap.html:225 security.html:235 start.html:322
 msgid "Packages and Debian"
 msgstr "Paquetes y Debian"
 
-#: appliances.html:598 architecture.html:317 cloud.html:244 community.html:203 guidelines.html:78 guidelines.html:190 index.html:515 packages.html:167 roadmap.html:227 security.html:238 start.html:321
+#: appliances.html:596 architecture.html:317 cloud.html:244 community.html:203 guidelines.html:78 guidelines.html:190 index.html:521 packages.html:167 roadmap.html:228 security.html:238 start.html:325
 msgid "Guidelines"
 msgstr "Directrices"
 
-#: appliances.html:601 appliances.html:602 architecture.html:320 architecture.html:321 cloud.html:247 cloud.html:248 community.html:206 community.html:207 guidelines.html:193 guidelines.html:194 index.html:518 index.html:519 packages.html:170 packages.html:171 roadmap.html:230 roadmap.html:231 security.html:241 security.html:242 start.html:324 start.html:325
+#: appliances.html:599 appliances.html:600 architecture.html:320 architecture.html:321 cloud.html:247 cloud.html:248 community.html:206 community.html:207 guidelines.html:193 guidelines.html:194 index.html:524 index.html:525 packages.html:170 packages.html:171 roadmap.html:231 roadmap.html:232 security.html:241 security.html:242 start.html:328 start.html:329
 msgid "Source"
 msgstr "Código fuente"
 
-#: appliances.html:604 architecture.html:323 cloud.html:250 community.html:209 guidelines.html:196 index.html:521 packages.html:173 roadmap.html:233 security.html:244 start.html:327
+#: appliances.html:602 architecture.html:323 cloud.html:250 community.html:209 guidelines.html:196 index.html:527 packages.html:173 roadmap.html:234 security.html:244 start.html:331
 msgid "git.pop.coop, the source"
 msgstr "git.pop.coop, el código fuente"
 
-#: appliances.html:605 architecture.html:324 cloud.html:251 community.html:210 guidelines.html:197 index.html:522 packages.html:174 roadmap.html:234 security.html:245 start.html:328
+#: appliances.html:603 architecture.html:324 cloud.html:251 community.html:210 guidelines.html:197 index.html:528 packages.html:174 roadmap.html:235 security.html:245 start.html:332
 msgid "github.com/keel-linux, the mirror"
 msgstr "github.com/keel-linux, el espejo"
 
-#: appliances.html:607 architecture.html:326 cloud.html:253 community.html:212 guidelines.html:199 index.html:524 packages.html:176 roadmap.html:236 security.html:247 start.html:330
+#: appliances.html:605 architecture.html:326 cloud.html:253 community.html:212 guidelines.html:199 index.html:530 packages.html:176 roadmap.html:237 security.html:247 start.html:334
 msgid "keel, the spec and the command"
 msgstr "keel, la especificación y el comando"
 
-#: appliances.html:608 architecture.html:327 cloud.html:254 community.html:213 guidelines.html:200 index.html:525 packages.html:177 roadmap.html:237 security.html:248 start.html:331
+#: appliances.html:606 architecture.html:327 cloud.html:254 community.html:213 guidelines.html:200 index.html:531 packages.html:177 roadmap.html:238 security.html:248 start.html:335
 msgid "The tracker"
 msgstr "El gestor de incidencias"
 
-#: appliances.html:609 architecture.html:328 cloud.html:255 community.html:214 guidelines.html:201 index.html:526 packages.html:178 roadmap.html:238 security.html:249 start.html:332
+#: appliances.html:607 architecture.html:328 cloud.html:255 community.html:214 guidelines.html:201 index.html:532 packages.html:178 roadmap.html:239 security.html:249 start.html:336
 msgid "Roadmap, tracker#46"
 msgstr "Hoja de ruta, tracker#46"
 
-#: appliances.html:613 architecture.html:332 cloud.html:259 community.html:218 guidelines.html:205 index.html:530 packages.html:182 roadmap.html:242 security.html:253 start.html:336
+#: appliances.html:611 architecture.html:332 cloud.html:259 community.html:218 guidelines.html:205 index.html:536 packages.html:182 roadmap.html:243 security.html:253 start.html:340
 msgid "Keel Linux is compatible with TurnKey Linux appliances. TurnKey Linux is a trademark of its owners; Keel Linux is an independent project."
 msgstr "Keel Linux es compatible con las appliances de TurnKey Linux. TurnKey Linux es una marca de sus propietarios; Keel Linux es un proyecto independiente."
 
@@ -1221,7 +1177,7 @@ msgstr "En esta página"
 msgid "How Keel is built"
 msgstr "Cómo se construye Keel"
 
-#: architecture.html:90 architecture.html:115 architecture.html:168 index.html:250
+#: architecture.html:90 architecture.html:115 architecture.html:168 index.html:256
 msgid "Composition"
 msgstr "Composición"
 
@@ -1285,11 +1241,11 @@ msgstr "La regla"
 msgid "What two or more images use is an overlay, kept in <code>common</code> with its configuration and first boot scripts. A named combination with an identity is an appliance."
 msgstr "Lo que usan dos o más imágenes es un overlay, guardado en <code>common</code> con su configuración y sus scripts de primer arranque. Una combinación con nombre e identidad es una appliance."
 
-#: architecture.html:123 index.html:256
+#: architecture.html:123 index.html:262
 msgid "An appliance, top to bottom"
 msgstr "Una appliance, de arriba abajo"
 
-#: architecture.html:125 architecture.html:187 index.html:258 start.html:103
+#: architecture.html:125 architecture.html:187 index.html:264 start.html:103
 msgid "Application"
 msgstr "Aplicación"
 
@@ -1301,7 +1257,7 @@ msgstr "un manifiesto y un inithook de la aplicación"
 msgid "Phases 4 and 6"
 msgstr "Fases 4 y 6"
 
-#: architecture.html:126 index.html:259
+#: architecture.html:126 index.html:265
 msgid "Runtime"
 msgstr "Entorno de ejecución"
 
@@ -1313,7 +1269,7 @@ msgstr "Keel PHP, Python, Ruby o Node: Keel Web y el entorno de ejecución"
 msgid "Phase 4"
 msgstr "Fase 4"
 
-#: architecture.html:127 architecture.html:171 index.html:157 index.html:260 start.html:106
+#: architecture.html:127 architecture.html:171 index.html:163 index.html:266 start.html:106
 msgid "Keel Web"
 msgstr "Keel Web"
 
@@ -1325,7 +1281,7 @@ msgstr "Core, nginx, coraza, anubis"
 msgid "Phase 3"
 msgstr "Fase 3"
 
-#: architecture.html:128 architecture.html:170 index.html:261 start.html:105
+#: architecture.html:128 architecture.html:170 index.html:267 start.html:105
 msgid "Keel Core"
 msgstr "Keel Core"
 
@@ -1337,11 +1293,11 @@ msgstr "Debian, wireguard, etcd, crowdsec, el instalador"
 msgid "Phase 1"
 msgstr "Fase 1"
 
-#: architecture.html:131 index.html:264
+#: architecture.html:131 index.html:270
 msgid "WireGuard<br>mesh"
 msgstr "Malla<br>WireGuard"
 
-#: architecture.html:133 index.html:266
+#: architecture.html:133 index.html:272
 msgid "Data services, beside it"
 msgstr "Servicios de datos, al lado"
 
@@ -1353,7 +1309,7 @@ msgstr "Keel PostgreSQL, Keel MariaDB"
 msgid "Core, the database, vip, syncthing"
 msgstr "Core, la base de datos, vip, syncthing"
 
-#: architecture.html:136 architecture.html:173 index.html:163 start.html:111
+#: architecture.html:136 architecture.html:173 index.html:169 start.html:111
 msgid "Keel Redis"
 msgstr "Keel Redis"
 
@@ -1361,7 +1317,7 @@ msgstr "Keel Redis"
 msgid "Core, redis"
 msgstr "Core, redis"
 
-#: architecture.html:137 index.html:270
+#: architecture.html:137 index.html:276
 msgid "Search"
 msgstr "Búsqueda"
 
@@ -1369,7 +1325,7 @@ msgstr "Búsqueda"
 msgid "Elasticsearch or OpenSearch, not yet chosen"
 msgstr "Elasticsearch u OpenSearch, aún sin elegir"
 
-#: architecture.html:138 index.html:271
+#: architecture.html:138 index.html:277
 msgid "Object storage"
 msgstr "Almacenamiento de objetos"
 
@@ -1385,7 +1341,7 @@ msgstr "Integrado en una instalación simple; descubierto en la malla en una ava
 msgid "An overlay is one component: its packages, its configuration and its first boot scripts. Under decision 0039 each overlay is its own Debian source package, <code>keel-overlay-&lt;name&gt;</code>, released on its own with its own changelog."
 msgstr "Un overlay es un componente: sus paquetes, su configuración y sus scripts de primer arranque. Según la decisión 0039, cada overlay es su propio paquete fuente de Debian, <code>keel-overlay-&lt;name&gt;</code>, publicado por separado con su propio registro de cambios."
 
-#: architecture.html:148 architecture.html:166 architecture.html:185 architecture.html:230 cloud.html:166 security.html:145 start.html:101 start.html:281
+#: architecture.html:148 architecture.html:166 architecture.html:185 architecture.html:230 cloud.html:166 security.html:145 start.html:101 start.html:285
 msgid "Scrollable table"
 msgstr "Tabla desplazable"
 
@@ -1673,7 +1629,7 @@ msgstr "<strong>En la malla,</strong> <code>keel network wireguard suggest-addre
 msgid "<strong>In the spec,</strong> nameservers are listed IPv6 first, and a database listens on literal addresses such as <code>::1</code>, because on Debian <code>localhost</code> is an IPv4-only name."
 msgstr "<strong>En la especificación,</strong> los servidores de nombres se enumeran con IPv6 primero, y una base de datos escucha en direcciones literales como <code>::1</code>, porque en Debian <code>localhost</code> es un nombre solo IPv4."
 
-#: architecture.html:272 index.html:399
+#: architecture.html:272 index.html:405
 msgid "Signed, content-addressed layers"
 msgstr "Capas firmadas y direccionadas por contenido"
 
@@ -1757,7 +1713,7 @@ msgstr "De una sola máquina a una nube privada, con la misma imagen"
 msgid "The appliance that runs alone is the one that joins a mesh. What changes is the mode chosen at first boot, and what the nodes write about themselves in a shared registry. Most of this page is decided and on the roadmap; each part says so."
 msgstr "La appliance que funciona sola es la misma que se une a una malla. Lo que cambia es el modo elegido en el primer arranque y lo que los nodos escriben sobre sí mismos en un registro compartido. Casi todo lo de esta página está decidido y en la hoja de ruta; cada parte lo indica."
 
-#: cloud.html:88 cloud.html:101 index.html:282
+#: cloud.html:88 cloud.html:101 index.html:288
 msgid "Installation modes"
 msgstr "Modos de instalación"
 
@@ -1793,11 +1749,11 @@ msgstr "Lo que no promete"
 msgid "The installer uses two terms, simple and advanced installation, and offers three modes at first boot. <span class=\"badge badge-decided\">Decided, 0028</span>"
 msgstr "El instalador usa dos términos, instalación simple y avanzada, y ofrece tres modos en el primer arranque. <span class=\"badge badge-decided\">Decidido, 0028</span>"
 
-#: cloud.html:105 index.html:288
+#: cloud.html:105 index.html:294
 msgid "LXC"
 msgstr "LXC"
 
-#: cloud.html:106 index.html:289 security.html:147 start.html:247
+#: cloud.html:106 index.html:295 security.html:147 start.html:251
 msgid "Simple"
 msgstr "Simple"
 
@@ -1805,15 +1761,15 @@ msgstr "Simple"
 msgid "Everything in one LXC. No mesh and no etcd. The data services are embedded on the machine."
 msgstr "Todo en un LXC. Sin malla y sin etcd. Los servicios de datos están integrados en la máquina."
 
-#: cloud.html:110 index.html:298 start.html:251 start.html:256
+#: cloud.html:110 index.html:304 start.html:255 start.html:260
 msgid "primary"
 msgstr "primario"
 
-#: cloud.html:110 index.html:298
+#: cloud.html:110 index.html:304
 msgid "standby"
 msgstr "standby"
 
-#: cloud.html:111 security.html:147 start.html:252
+#: cloud.html:111 security.html:147 start.html:256
 msgid "Cloud simple"
 msgstr "Cloud simple"
 
@@ -1821,15 +1777,15 @@ msgstr "Cloud simple"
 msgid "The database replicated from a primary to a standby; the application's files in a single LXC. Failover is by hand."
 msgstr "La base de datos se replica de un primario a un standby; los archivos de la aplicación, en un único LXC. La conmutación por error es manual."
 
-#: cloud.html:115 cloud.html:115 index.html:308 index.html:308 start.html:246
+#: cloud.html:115 cloud.html:115 index.html:314 index.html:314 start.html:250
 msgid "node"
 msgstr "nodo"
 
-#: cloud.html:115 index.html:308
+#: cloud.html:115 index.html:314
 msgid "arbiter"
 msgstr "árbitro"
 
-#: cloud.html:116 security.html:147 start.html:257
+#: cloud.html:116 security.html:147 start.html:261
 msgid "Cloud advanced"
 msgstr "Cloud advanced"
 
@@ -2278,8 +2234,8 @@ msgid "Try the cloud modes: a pair, or a set of three on different sites."
 msgstr "Pruebe los modos cloud: un par, o un conjunto de tres en sitios distintos."
 
 #: community.html:175
-msgid "Try the testing channel: Keel Nextcloud and Keel NodeBB. It makes no promise."
-msgstr "Pruebe el canal de pruebas: Keel Nextcloud y Keel NodeBB. No ofrece ninguna garantía."
+msgid "Try the testing channel. It makes no promise."
+msgstr ""
 
 #: community.html:176
 msgid "Try the admin access from your computer, on Linux or macOS."
@@ -2482,8 +2438,8 @@ msgid "IPv6-first, declarative appliances that run alone or join a private cloud
 msgstr "Appliances declarativas con IPv6 primero que funcionan solas o se unen a una nube privada a través de una malla WireGuard."
 
 #: index.html:78
-msgid "<strong>Stable</strong> The stable channel: 11 applications, signed. Read the status"
-msgstr "<strong>Estable</strong> El canal estable: 11 aplicaciones, firmadas. Ver el estado"
+msgid "<strong>Stable</strong> The stable channel: 15 applications, signed. Read the status"
+msgstr ""
 
 #: index.html:79
 msgid "Composable, <span class=\"accent\">mesh-native</span> appliances on Debian."
@@ -2550,8 +2506,8 @@ msgid "Appliances that keep a database up across two sites"
 msgstr "Appliances que mantienen una base de datos activa en dos sitios"
 
 #: index.html:116
-msgid "The stable channel holds 11 applications for Proxmox VE: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, ntfy, Laravel, WordPress and Odoo. Laravel, WordPress and Odoo run on the LNMP and LNPP stacks."
-msgstr "El canal estable contiene 11 aplicaciones para Proxmox VE: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, ntfy, Laravel, WordPress y Odoo. Laravel, WordPress y Odoo funcionan sobre las pilas LNMP y LNPP."
+msgid "The stable channel holds 15 applications for Proxmox VE: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, ntfy, Laravel, WordPress, Odoo, NodeBB, Nextcloud, OpenCloud and MdBook. Laravel, WordPress, Odoo and Nextcloud run on the LNMP and LNPP stacks."
+msgstr ""
 
 #: index.html:120
 msgid "nginx only"
@@ -2574,8 +2530,8 @@ msgid "Signed images"
 msgstr "Imágenes firmadas"
 
 #: index.html:129
-msgid "The 22 images of the stable channel, a template and an ISO of each application, carry two signatures: one by the archive key and one by the images key."
-msgstr "Las 22 imágenes del canal estable, una plantilla y una ISO de cada aplicación, llevan dos firmas: una de la clave del archivo y otra de la clave de imágenes."
+msgid "The 30 images of the stable channel, a template and an ISO of each application, carry two signatures: one by the archive key and one by the images key."
+msgstr ""
 
 #: index.html:133
 msgid "Appliances, tests and downloads"
@@ -2590,610 +2546,634 @@ msgid "Latest"
 msgstr "Lo último"
 
 #: index.html:148
+msgid "18 December 2026"
+msgstr ""
+
+#: index.html:149
+msgid "Release 2026-12-17: 15 stable applications, with Nextcloud, OpenCloud and MdBook"
+msgstr ""
+
+#: index.html:150
+msgid "Release 2026-12-17 of the stable channel gives a new revision to the 12 applications and adds 3: Keel Nextcloud 19.0-16, Keel OpenCloud 19.0-10 and Keel MdBook 19.0-3. Each of the 30 images is signed. Before the release, the images passed 110 of 110 commissioning passes on 2 sites, BR1 and BR2. The testing channel holds the same release."
+msgstr ""
+
+#: index.html:151 start.html:117
+msgid "Keel Nextcloud"
+msgstr ""
+
+#: index.html:151 start.html:118
+msgid "Keel OpenCloud"
+msgstr ""
+
+#: index.html:151 start.html:119
+msgid "Keel MdBook"
+msgstr ""
+
+#: index.html:154
 msgid "3 December 2026"
 msgstr "3 de diciembre de 2026"
 
-#: index.html:149
+#: index.html:155
 msgid "Release 2026-12-03: 11 stable applications with admin access through WireGuard"
 msgstr "Versión 2026-12-03: 11 aplicaciones estables con acceso de administración a través de WireGuard"
 
-#: index.html:150
+#: index.html:156
 msgid "Release 2026-12-03 of the stable channel gives a new revision to the 11 applications: Keel Core 19.0-16, Web 19.0-16, LNMP 19.0-9, LNPP 19.0-12, PostgreSQL 19.0-12, MariaDB 19.0-14, Redis 19.0-15, Laravel 19.0-10, WordPress 19.0-24, Odoo 19.0-21 and ntfy 19.0-9. Each of the 22 images is signed. In each image, the administration services answer only on the Keel access network (decision 0098), and no public port serves Webmin. Keel Nextcloud 19.0-6 and Keel NodeBB 19.0-11 are in the testing channel. Before the release, each image passed the commissioning test on 2 sites."
 msgstr "La versión 2026-12-03 del canal estable da una nueva revisión a las 11 aplicaciones: Keel Core 19.0-16, Web 19.0-16, LNMP 19.0-9, LNPP 19.0-12, PostgreSQL 19.0-12, MariaDB 19.0-14, Redis 19.0-15, Laravel 19.0-10, WordPress 19.0-24, Odoo 19.0-21 y ntfy 19.0-9. Cada una de las 22 imágenes está firmada. En cada imagen, los servicios de administración responden solo en la red de acceso de Keel (decisión 0098), y ningún puerto público sirve Webmin. Keel Nextcloud 19.0-6 y Keel NodeBB 19.0-11 están en el canal de pruebas. Antes de la versión, cada imagen superó la prueba de puesta en servicio en 2 sitios."
 
-#: index.html:151
+#: index.html:157
 msgid "Admin access"
 msgstr "Acceso de administración"
 
-#: index.html:154
+#: index.html:160
 msgid "13 November 2026"
 msgstr "13 de noviembre de 2026"
 
-#: index.html:155
+#: index.html:161
 msgid "Release 2026-11-12: a correction of the Coraza WAF in 7 images"
 msgstr "Versión 2026-11-12: una corrección del WAF Coraza en 7 imágenes"
 
-#: index.html:156
+#: index.html:162
 msgid "Release 2026-11-12 of the stable channel gives a new revision to the 7 images that hold the Coraza WAF: Keel Web 19.0-14, Keel LNMP 19.0-7, Keel LNPP 19.0-10, Keel Laravel 19.0-8, Keel WordPress 19.0-22, Keel Odoo 19.0-19 and Keel ntfy 19.0-7. Each one holds keel-overlay-coraza 0.1.5, which corrects the inspection of a request body that has no Content-Type. Before the release, each image passed the commissioning test again on 2 sites, BR1 and BR2. A node that runs an earlier image gets the correction with <code>apt upgrade</code>."
 msgstr "La versión 2026-11-12 del canal estable da una nueva revisión a las 7 imágenes que contienen el WAF Coraza: Keel Web 19.0-14, Keel LNMP 19.0-7, Keel LNPP 19.0-10, Keel Laravel 19.0-8, Keel WordPress 19.0-22, Keel Odoo 19.0-19 y Keel ntfy 19.0-7. Cada una contiene keel-overlay-coraza 0.1.5, que corrige la inspección del cuerpo de una petición sin Content-Type. Antes de la versión, cada imagen volvió a superar la prueba de puesta en servicio en 2 sitios, BR1 y BR2. Un nodo con una imagen anterior obtiene la corrección con <code>apt upgrade</code>."
 
-#: index.html:157 start.html:107
+#: index.html:163 start.html:107
 msgid "Keel LNMP"
 msgstr "Keel LNMP"
 
-#: index.html:157 start.html:114
+#: index.html:163 start.html:114
 msgid "Keel Odoo"
 msgstr "Keel Odoo"
 
-#: index.html:160 index.html:166
+#: index.html:166 index.html:172
 msgid "10 November 2026"
 msgstr "10 de noviembre de 2026"
 
-#: index.html:161
+#: index.html:167
 msgid "Release 2026-11-11: MariaDB, Redis and ntfy, stable and signed"
 msgstr "Versión 2026-11-11: MariaDB, Redis y ntfy, estables y firmadas"
 
-#: index.html:162
+#: index.html:168
 msgid "Release 2026-11-11 of the stable channel adds Keel MariaDB 19.0-12, Keel Redis 19.0-13 and Keel ntfy 19.0-6. Each one is an LXC template for Proxmox VE and an ISO, and each of the 6 images is signed. The stable channel now holds 11 applications. Before the release, each image passed the commissioning test on 2 sites, BR1 and BR2."
 msgstr "La versión 2026-11-11 del canal estable añade Keel MariaDB 19.0-12, Keel Redis 19.0-13 y Keel ntfy 19.0-6. Cada una es una plantilla LXC para Proxmox VE y una ISO, y cada una de las 6 imágenes está firmada. El canal estable contiene ahora 11 aplicaciones. Antes de la versión, cada imagen superó la prueba de puesta en servicio en 2 sitios, BR1 y BR2."
 
-#: index.html:163 start.html:110
+#: index.html:169 start.html:110
 msgid "Keel MariaDB"
 msgstr "Keel MariaDB"
 
-#: index.html:163 start.html:115
+#: index.html:169 start.html:115
 msgid "Keel ntfy"
 msgstr "Keel ntfy"
 
-#: index.html:167
+#: index.html:173
 msgid "Release 2026-11-10: 8 applications, stable and signed"
 msgstr "Versión 2026-11-10: 8 aplicaciones, estables y firmadas"
 
-#: index.html:168
+#: index.html:174
 msgid "Release 2026-11-10 of the stable channel holds Core, Web, LNMP, LNPP, PostgreSQL, Laravel, WordPress and Odoo. Each application is an LXC template for Proxmox VE and an ISO, and each of the 16 images is signed. Before the release, each image passed the commissioning test on 2 sites, BR1 and BR2."
 msgstr "La versión 2026-11-10 del canal estable contiene Core, Web, LNMP, LNPP, PostgreSQL, Laravel, WordPress y Odoo. Cada aplicación es una plantilla LXC para Proxmox VE y una ISO, y cada una de las 16 imágenes está firmada. Antes de la versión, cada imagen superó la prueba de puesta en servicio en 2 sitios, BR1 y BR2."
 
-#: index.html:169
+#: index.html:175
 msgid "Download"
 msgstr "Descargar"
 
-#: index.html:172
+#: index.html:178
 msgid "4 November 2026"
 msgstr "4 de noviembre de 2026"
 
-#: index.html:173
+#: index.html:179
 msgid "keel 0.23.82 promoted to stable"
 msgstr "keel 0.23.82 promovido a estable"
 
-#: index.html:174
+#: index.html:180
 msgid "The core package reached the stable track after a real-node MariaDB pair test across BR1 and BR2 under 250&thinsp;ms netem. Six scenarios passed: write replication, primary crash (the replica stays read-only), full node failover with VIP takeover, primary return by GTID, semi-synchronous replication under delay, and manual failback. 0 acknowledged writes lost."
 msgstr "El paquete central llegó a la rama estable después de una prueba de un par de MariaDB en nodos reales entre BR1 y BR2 con netem de 250&thinsp;ms. Se superaron seis escenarios: replicación de escrituras, caída del primario (la réplica sigue en solo lectura), conmutación por error completa del nodo con toma de la VIP, regreso del primario por GTID, replicación semisíncrona con retardo y retorno manual. 0 escrituras confirmadas perdidas."
 
-#: index.html:175
+#: index.html:181
 msgid "Archive"
 msgstr "Archivo"
 
-#: index.html:184
+#: index.html:190
 msgid "What changes"
 msgstr "Qué cambia"
 
-#: index.html:185
+#: index.html:191
 msgid "Six things an appliance should already do"
 msgstr "Seis cosas que una appliance ya debería hacer"
 
-#: index.html:186
+#: index.html:192
 msgid "TurnKey appliances are excellent on day zero and built for one machine. Keel keeps the appliances and changes the model around them. Each point says how far it is built."
 msgstr "Las appliances de TurnKey son excelentes el primer día y están hechas para una sola máquina. Keel conserva las appliances y cambia el modelo que las rodea. Cada punto indica cuánto está construido."
 
-#: index.html:192 index.html:237
+#: index.html:198 index.html:243
 msgid "Decided"
 msgstr "Decidido"
 
-#: index.html:194
+#: index.html:200
 msgid "Composed, not pre-cooked"
 msgstr "Compuestas, no precocinadas"
 
-#: index.html:195
+#: index.html:201
 msgid "PostgreSQL, MariaDB, Redis, Nginx and the language runtimes are components of their own, each able to run alone or serve another appliance. An appliance is a manifest that names what it is built on. Apache is retired. nginx is the only web server, and LNMP and LNPP are the two base stacks."
 msgstr "PostgreSQL, MariaDB, Redis, Nginx y los entornos de ejecución de lenguajes son componentes propios, cada uno capaz de funcionar solo o de servir a otra appliance. Una appliance es un manifiesto que nombra sobre qué se construye. Apache queda retirado. nginx es el único servidor web, y LNMP y LNPP son las dos pilas base."
 
-#: index.html:196
+#: index.html:202
 msgid "0041, the manifest"
 msgstr "0041, el manifiesto"
 
-#: index.html:201 index.html:210 index.html:219
+#: index.html:207 index.html:216 index.html:225
 msgid "Partly built"
 msgstr "Construido en parte"
 
-#: index.html:203
+#: index.html:209
 msgid "The mesh is built in"
 msgstr "La malla viene integrada"
 
-#: index.html:204
+#: index.html:210
 msgid "WireGuard ships in Keel Core, so every appliance can join a mesh, even alone. Tunnels are opened from the inside out, so a node behind NAT needs only outbound UDP. Native IPv6 goes direct, <code>2001:db8:a::10</code> to <code>2001:db8:b::10</code>; IPv4-only nodes enter through a rendezvous point that translates."
 msgstr "WireGuard se distribuye en Keel Core, por lo que cualquier appliance puede unirse a una malla, incluso sola. Los túneles se abren desde dentro hacia fuera, por lo que un nodo detrás de NAT solo necesita UDP saliente. El IPv6 nativo va directo, de <code>2001:db8:a::10</code> a <code>2001:db8:b::10</code>; los nodos solo IPv4 entran a través de un punto de encuentro que traduce."
 
-#: index.html:205
+#: index.html:211
 msgid "How the mesh works"
 msgstr "Cómo funciona la malla"
 
-#: index.html:212
+#: index.html:218
 msgid "Secure by default"
 msgstr "Seguro por defecto"
 
-#: index.html:213
+#: index.html:219
 msgid "Layers are exported with no host keys, certificates or machine-id, and each machine makes its own at first boot. CrowdSec ships in Core; Keel Web adds a WAF and Anubis. Every listening port is declared loopback, mesh or public, and the firewall is derived from that."
 msgstr "Las capas se exportan sin claves de host, certificados ni machine-id, y cada máquina crea los suyos en el primer arranque. CrowdSec se distribuye en Core; Keel Web añade un WAF y Anubis. Cada puerto de escucha se declara como loopback, malla o público, y el cortafuegos se deriva de ello."
 
-#: index.html:214
+#: index.html:220
 msgid "Security in detail"
 msgstr "La seguridad en detalle"
 
-#: index.html:221
+#: index.html:227
 msgid "A real cloud, not a single box"
 msgstr "Una nube real, no una sola máquina"
 
-#: index.html:222
+#: index.html:228
 msgid "A primary and a hot standby, the standby seeded from the primary and kept read-only. Failover is the operator's call, and automatic failback after full catch-up is a goal. Directories replicate over the mesh, and an etcd registry records every node and its site."
 msgstr "Un primario y un standby en caliente, con el standby sembrado desde el primario y en solo lectura. La conmutación por error la decide el operador, y el retorno automático tras ponerse al día por completo es un objetivo. Los directorios se replican a través de la malla, y un registro etcd anota cada nodo y su sitio."
 
-#: index.html:228
+#: index.html:234
 msgid "Working today"
 msgstr "Funciona hoy"
 
-#: index.html:230
+#: index.html:236
 msgid "One file is the truth"
 msgstr "Un archivo es la verdad"
 
-#: index.html:231
+#: index.html:237
 msgid "A YAML instance spec declares the machine: its name, IPv6 network, certificates, users, database role and monitoring. <code>keel inspect</code> writes it from a running machine, <code>keel diff</code> shows drift field by field, and <code>keel spec apply</code> converges. Re-applying changes nothing."
 msgstr "Una especificación de instancia en YAML declara la máquina: su nombre, su red IPv6, sus certificados, sus usuarios, su papel de base de datos y su monitorización. <code>keel inspect</code> la escribe a partir de una máquina en ejecución, <code>keel diff</code> muestra las diferencias campo por campo y <code>keel spec apply</code> aplica los cambios. Volver a aplicarla no cambia nada."
 
-#: index.html:232
+#: index.html:238
 msgid "keel"
 msgstr "keel"
 
-#: index.html:239
+#: index.html:245
 msgid "Upgraded with apt, backed up off-site"
 msgstr "Actualizada con apt, con copia de seguridad fuera del sitio"
 
-#: index.html:240
+#: index.html:246
 msgid "Everything Keel installs is to become a <code>.deb</code> in the Keel repository, on a stable or a testing track declared in the YAML. Today most applications are still installed when the image is built. A database primary hands over before it upgrades. Backups go to a Keel Backup appliance in another site, and restores are tested on a schedule."
 msgstr "Todo lo que Keel instala debe convertirse en un <code>.deb</code> en el repositorio de Keel, en una pista stable o testing declarada en el YAML. Hoy la mayoría de las aplicaciones todavía se instala cuando se construye la imagen. Un primario de base de datos cede el papel antes de actualizarse. Las copias de seguridad van a un appliance Keel Backup en otro sitio, y las restauraciones se prueban según un calendario."
 
-#: index.html:251
+#: index.html:257
 msgid "Small components, joined by the mesh"
 msgstr "Componentes pequeños, unidos por la malla"
 
-#: index.html:252
+#: index.html:258
 msgid "An application sits on a runtime, the runtime on Keel Web, and Keel Web on Keel Core. The data services stand beside the stack as appliances of their own, and the WireGuard mesh joins them."
 msgstr "Una aplicación se apoya en un entorno de ejecución, el entorno de ejecución en Keel Web, y Keel Web en Keel Core. Los servicios de datos están junto a la pila como appliances propias, y la malla WireGuard los une."
 
-#: index.html:258
-msgid "Laravel, WordPress and Odoo in release 2026-11-10; Nextcloud and Mastodon planned"
-msgstr "Laravel, WordPress y Odoo en la versión 2026-11-10; Nextcloud y Mastodon previstos"
+#: index.html:264
+msgid "Laravel, WordPress, Odoo, NodeBB, Nextcloud, OpenCloud and MdBook in release 2026-12-17; Mastodon planned"
+msgstr ""
 
-#: index.html:258 index.html:259
+#: index.html:264 index.html:265
 msgid "stable"
 msgstr "estable"
 
-#: index.html:259
-msgid "LNMP (PHP-FPM) and LNPP (Python) in release 2026-11-10; Ruby, Node.js and Go planned"
-msgstr "LNMP (PHP-FPM) y LNPP (Python) en la versión 2026-11-10; Ruby, Node.js y Go previstos"
+#: index.html:265
+msgid "LNMP (PHP-FPM), LNPP (Python) and Node.js in release 2026-12-17; Ruby and Go planned"
+msgstr ""
 
-#: index.html:260
+#: index.html:266
 msgid "Nginx, the Coraza WAF and Anubis"
 msgstr "Nginx, el WAF Coraza y Anubis"
 
-#: index.html:260 index.html:261
+#: index.html:266 index.html:267
 msgid "focus now"
 msgstr "en foco ahora"
 
-#: index.html:261
+#: index.html:267
 msgid "Debian 13, WireGuard, etcd, CrowdSec, the installer"
 msgstr "Debian 13, WireGuard, etcd, CrowdSec, el instalador"
 
-#: index.html:268
+#: index.html:274
 msgid "PostgreSQL, MariaDB"
 msgstr "PostgreSQL, MariaDB"
 
-#: index.html:268
+#: index.html:274
 msgid "a primary and a hot standby"
 msgstr "un primario y un standby en caliente"
 
-#: index.html:269
+#: index.html:275
 msgid "Redis"
 msgstr "Redis"
 
-#: index.html:269
+#: index.html:275
 msgid "sessions, queues and caches"
 msgstr "sesiones, colas y cachés"
 
-#: index.html:270
+#: index.html:276
 msgid "derived data, rebuilt when a node joins"
 msgstr "datos derivados, reconstruidos cuando un nodo se une"
 
-#: index.html:271
+#: index.html:277
 msgid "Garage, for media, attachments and backups"
 msgstr "Garage, para multimedia, adjuntos y copias de seguridad"
 
-#: index.html:275
+#: index.html:281
 msgid "In a simple installation the data services are embedded on the same machine. In an advanced one they are appliances of their own, found on the mesh. <a href=\"architecture.html#composition\">The composition in detail</a>."
 msgstr "En una instalación simple, los servicios de datos están integrados en la misma máquina. En una avanzada, son appliances propias que se encuentran en la malla. <a href=\"architecture.html#composition\">La composición en detalle</a>."
 
-#: index.html:283
+#: index.html:289
 msgid "One image, three ways to install it"
 msgstr "Una imagen, tres formas de instalarla"
 
-#: index.html:284
+#: index.html:290
 msgid "The image is the same in every mode; the mode chosen at first boot decides what runs. <span class=\"badge badge-decided\">Decided, 0028</span>"
 msgstr "La imagen es la misma en todos los modos; el modo elegido en el primer arranque decide lo que se ejecuta. <span class=\"badge badge-decided\">Decidido, 0028</span>"
 
-#: index.html:291
+#: index.html:297
 msgid "Everything in one LXC"
 msgstr "Todo en un LXC"
 
-#: index.html:292
+#: index.html:298
 msgid "No mesh and no etcd"
 msgstr "Sin malla y sin etcd"
 
-#: index.html:293
+#: index.html:299
 msgid "CrowdSec installed and disabled"
 msgstr "CrowdSec instalado y desactivado"
 
-#: index.html:294
+#: index.html:300
 msgid "Keel Web is Nginx only"
 msgstr "Keel Web es solo Nginx"
 
-#: index.html:299
+#: index.html:305
 msgid "Advanced, cloud simple"
 msgstr "Avanzada, cloud simple"
 
-#: index.html:301
+#: index.html:307
 msgid "The database replicated from a primary to a standby"
 msgstr "La base de datos se replica de un primario a un standby"
 
-#: index.html:302
+#: index.html:308
 msgid "The application's files in a single LXC"
 msgstr "Los archivos de la aplicación en un único LXC"
 
-#: index.html:303
+#: index.html:309
 msgid "The primary hands the standby its key, password and WireGuard endpoint"
 msgstr "El primario entrega al standby su clave, su contraseña y su endpoint de WireGuard"
 
-#: index.html:304
+#: index.html:310
 msgid "Two nodes cannot elect, so failover is by hand"
 msgstr "Dos nodos no pueden elegir, por lo que la conmutación por error es manual"
 
-#: index.html:309
+#: index.html:315
 msgid "Advanced, cloud advanced"
 msgstr "Avanzada, cloud advanced"
 
-#: index.html:311
+#: index.html:317
 msgid "Three LXC at least, with an etcd quorum"
 msgstr "Tres LXC como mínimo, con un quórum de etcd"
 
-#: index.html:312
+#: index.html:318
 msgid "Directory replication over the mesh"
 msgstr "Replicación de directorios a través de la malla"
 
-#: index.html:313
+#: index.html:319
 msgid "Three sites, or two plus an external arbiter"
 msgstr "Tres sitios, o dos más un árbitro externo"
 
-#: index.html:314
+#: index.html:320
 msgid "Later nodes install by discovery, not by typing"
 msgstr "Los nodos posteriores se instalan por descubrimiento, no tecleando"
 
-#: index.html:318
+#: index.html:324
 msgid "<a href=\"cloud.html#modes\">Installation modes and replication in detail</a>."
 msgstr "<a href=\"cloud.html#modes\">Modos de instalación y replicación en detalle</a>."
 
-#: index.html:326
+#: index.html:332
 msgid "Three gates before the application"
 msgstr "Tres barreras antes de la aplicación"
 
-#: index.html:327
+#: index.html:333
 msgid "In an advanced installation, a request meets CrowdSec first, then Nginx with the WAF inline, then Anubis, and only then the application. <span class=\"badge badge-decided\">Decided, 0030</span>"
 msgstr "En una instalación avanzada, una petición pasa primero por CrowdSec, después por Nginx con el WAF en línea, después por Anubis y solo entonces llega a la aplicación. <span class=\"badge badge-decided\">Decidido, 0030</span>"
 
-#: index.html:332 security.html:120
+#: index.html:338 security.html:120
 msgid "<strong>Internet</strong>A request arrives, over IPv6 first."
 msgstr "<strong>Internet</strong>Llega una petición, primero por IPv6."
 
-#: index.html:333
+#: index.html:339
 msgid "<strong>CrowdSec</strong>Bans known bad addresses before anything else runs."
 msgstr "<strong>CrowdSec</strong>Bloquea las direcciones maliciosas conocidas antes de que se ejecute nada más."
 
-#: index.html:334
+#: index.html:340
 msgid "<strong>Nginx + WAF</strong>Terminates TLS, serves static files and runs Coraza with the OWASP Core Rule Set."
 msgstr "<strong>Nginx + WAF</strong>Termina TLS, sirve los archivos estáticos y ejecuta Coraza con el OWASP Core Rule Set."
 
-#: index.html:335
+#: index.html:341
 msgid "<strong>Anubis</strong>Proof of work, behind Nginx and never at the edge. Search crawlers are exempt."
 msgstr "<strong>Anubis</strong>Prueba de trabajo, detrás de Nginx y nunca en el borde. Los rastreadores de buscadores están exentos."
 
-#: index.html:336 security.html:124
+#: index.html:342 security.html:124
 msgid "<strong>Application</strong>Only what passed the gates reaches it."
 msgstr "<strong>Aplicación</strong>Solo llega lo que ha pasado las barreras."
 
-#: index.html:339 security.html:127
+#: index.html:345 security.html:127
 msgid "<i class=\"ban\" aria-hidden=\"true\"></i>banned by CrowdSec"
 msgstr "<i class=\"ban\" aria-hidden=\"true\"></i>bloqueado por CrowdSec"
 
-#: index.html:340 security.html:128
+#: index.html:346 security.html:128
 msgid "<i class=\"waf\" aria-hidden=\"true\"></i>refused by the WAF"
 msgstr "<i class=\"waf\" aria-hidden=\"true\"></i>rechazado por el WAF"
 
-#: index.html:341 security.html:129
+#: index.html:347 security.html:129
 msgid "<i class=\"pow\" aria-hidden=\"true\"></i>challenged by Anubis"
 msgstr "<i class=\"pow\" aria-hidden=\"true\"></i>desafiado por Anubis"
 
-#: index.html:342 security.html:130
+#: index.html:348 security.html:130
 msgid "<i class=\"ok\" aria-hidden=\"true\"></i>exempt crawler"
 msgstr "<i class=\"ok\" aria-hidden=\"true\"></i>rastreador exento"
 
-#: index.html:343
+#: index.html:349
 msgid "In a simple installation Keel Web is Nginx only and CrowdSec is off."
 msgstr "En una instalación simple, Keel Web es solo Nginx y CrowdSec está desactivado."
 
-#: index.html:346
+#: index.html:352
 msgid "<a href=\"security.html\">Keys, the pipeline, exposure classes and what each mode enables</a>."
 msgstr "<a href=\"security.html\">Claves, la cadena de compilación, clases de exposición y lo que activa cada modo</a>."
 
-#: index.html:353
+#: index.html:359
 msgid "Declarative"
 msgstr "Declarativo"
 
-#: index.html:354
+#: index.html:360
 msgid "Declared in one file, converged by one command"
 msgstr "Declarado en un archivo, aplicado con un comando"
 
-#: index.html:355
+#: index.html:361
 msgid "The instance spec, <code>/etc/keel/instance.yaml</code>, is the machine written down. Keel reads the machine into it, compares the two and converges the machine to it."
 msgstr "La especificación de instancia, <code>/etc/keel/instance.yaml</code>, es la máquina por escrito. Keel lee la máquina en ella, compara las dos y lleva la máquina a lo que dice el archivo."
 
-#: index.html:357
+#: index.html:363
 msgid "<strong>Inspect.</strong> Write a spec from a running machine, every field with its source, secrets never read."
 msgstr "<strong>Inspect.</strong> Escribe una especificación a partir de una máquina en ejecución, cada campo con su origen, sin leer nunca los secretos."
 
-#: index.html:358
+#: index.html:364
 msgid "<strong>Diff.</strong> Report drift field by field: same, drift, unknown or not declared."
 msgstr "<strong>Diff.</strong> Informa de las diferencias campo por campo: igual, diferente, desconocido o no declarado."
 
-#: index.html:359
+#: index.html:365
 msgid "<strong>Apply.</strong> Converge only what differs. A second run changes nothing."
 msgstr "<strong>Apply.</strong> Aplica solo lo que difiere. Una segunda ejecución no cambia nada."
 
-#: index.html:360
+#: index.html:366
 msgid "<strong>Emit.</strong> Every installation will write its complete YAML, defaults included, so one answer file replays many installations. <span class=\"badge badge-decided\">Decided, 0027</span>"
 msgstr "<strong>Emit.</strong> Cada instalación escribirá su YAML completo, valores predeterminados incluidos, para que un archivo de respuestas reproduzca muchas instalaciones. <span class=\"badge badge-decided\">Decidido, 0027</span>"
 
-#: index.html:367
+#: index.html:373
 msgid "root@blog: ~"
 msgstr "root@blog: ~"
 
-#: index.html:368
+#: index.html:374
 msgid "Replay"
 msgstr "Repetir"
 
-#: index.html:370
+#: index.html:376
 msgid "A keel session: inspect the machine, declare a name, find the drift, apply it, and diff clean"
 msgstr "Una sesión de keel: inspeccionar la máquina, declarar un nombre, encontrar la diferencia, aplicarla y obtener un diff limpio"
 
-#: index.html:390
+#: index.html:396
 msgid "Commands and output lines as the <a href=\"https://github.com/Keel-Linux/keel\">keel documentation</a> gives them; the session is abridged."
 msgstr "Comandos y líneas de salida tal como los da la <a href=\"https://github.com/Keel-Linux/keel\">documentación de keel</a>; la sesión está abreviada."
 
-#: index.html:398
+#: index.html:404
 msgid "How it is built"
 msgstr "Cómo se construye"
 
-#: index.html:400
+#: index.html:406
 msgid "Every appliance is assembled from read-only layers. Each is a deterministic tarball with a sha256, listed in a plain-text layer manifest that is signed by the project key and tied to a git commit."
 msgstr "Cada appliance se ensambla a partir de capas de solo lectura. Cada una es un tarball determinista con un sha256, incluido en un manifiesto de capas de texto plano firmado con la clave del proyecto y vinculado a un commit de git."
 
-#: index.html:402
+#: index.html:408
 msgid "<strong>Reproducible.</strong> The same commit and the same manifest give the same bytes."
 msgstr "<strong>Reproducible.</strong> El mismo commit y el mismo manifiesto dan los mismos bytes."
 
-#: index.html:403
+#: index.html:409
 msgid "<strong>Incremental.</strong> An update downloads only the layer that changed: a new WordPress release is the app layer, not the base."
 msgstr "<strong>Incremental.</strong> Una actualización descarga solo la capa que cambió: una nueva versión de WordPress es la capa de la aplicación, no la base."
 
-#: index.html:404
+#: index.html:410
 msgid "<strong>Verified.</strong> <code>keel pull</code> checks every digest, and <code>keel verify</code> checks installed layers against their manifests."
 msgstr "<strong>Verificado.</strong> <code>keel pull</code> comprueba cada resumen criptográfico, y <code>keel verify</code> comprueba las capas instaladas con sus manifiestos."
 
-#: index.html:408
+#: index.html:414
 msgid "Measured on the build host"
 msgstr "Medido en el host de compilación"
 
-#: index.html:409
+#: index.html:415
 msgid "Unmodified TurnKey 19.0 recipes built as layers, before the composition redesign. One build host, one measurement each."
 msgstr "Recetas de TurnKey 19.0 sin modificar construidas como capas, antes del rediseño de composición. Un host de compilación, una medición de cada una."
 
-#: index.html:410
+#: index.html:416
 msgid "Layer sizes"
 msgstr "Tamaños de capa"
 
-#: index.html:411
+#: index.html:417
 msgid "Core layer"
 msgstr "Capa core"
 
-#: index.html:411
+#: index.html:417
 msgid "326 MB"
 msgstr "326 MB"
 
-#: index.html:412
+#: index.html:418
 msgid "LAMP stack delta"
 msgstr "Delta de la pila LAMP"
 
-#: index.html:412
+#: index.html:418
 msgid "80 MB"
 msgstr "80 MB"
 
-#: index.html:413
+#: index.html:419
 msgid "WordPress app delta"
 msgstr "Delta de la aplicación WordPress"
 
-#: index.html:413
+#: index.html:419
 msgid "133 MB"
 msgstr "133 MB"
 
-#: index.html:415
+#: index.html:421
 msgid "WordPress build time"
 msgstr "Tiempo de compilación de WordPress"
 
-#: index.html:416
+#: index.html:422
 msgid "WordPress, rebuilt on cached layers"
 msgstr "WordPress, reconstruido sobre capas en caché"
 
-#: index.html:416
+#: index.html:422
 msgid "69 s"
 msgstr "69 s"
 
-#: index.html:417
+#: index.html:423
 msgid "WordPress, built from scratch"
 msgstr "WordPress, construido desde cero"
 
-#: index.html:417
+#: index.html:423
 msgid "451 s"
 msgstr "451 s"
 
-#: index.html:426
+#: index.html:432
 msgid "Standards"
 msgstr "Normas"
 
-#: index.html:427
+#: index.html:433
 msgid "Rules every change follows"
 msgstr "Reglas que sigue cada cambio"
 
-#: index.html:431
+#: index.html:437
 msgid "90 percent test coverage minimum, 95 for project code"
 msgstr "Cobertura de pruebas mínima del 90 por ciento, 95 para el código del proyecto"
 
-#: index.html:432
+#: index.html:438
 msgid "Every change ships with tests. The forked repositories keep at least 90 percent coverage; code the project writes keeps 95 percent. The check is required on every pull request."
 msgstr "Cada cambio incluye pruebas. Los repositorios derivados mantienen al menos un 90 por ciento de cobertura; el código que escribe el proyecto mantiene el 95 por ciento. La comprobación es obligatoria en cada pull request."
 
-#: index.html:435
+#: index.html:441
 msgid "IPv6 in every example"
 msgstr "IPv6 en cada ejemplo"
 
-#: index.html:436
+#: index.html:442
 msgid "Commands, defaults and configuration examples use IPv6 addresses, such as <code>[2001:db8:4b1::10]:22</code>. IPv4 is optional and never assumed."
 msgstr "Los comandos, los valores predeterminados y los ejemplos de configuración usan direcciones IPv6, como <code>[2001:db8:4b1::10]:22</code>. IPv4 es opcional y nunca se da por supuesto."
 
-#: index.html:439
+#: index.html:445
 msgid "English"
 msgstr "Inglés"
 
-#: index.html:440
+#: index.html:446
 msgid "Commits, code comments, documentation and pull requests are written in English."
 msgstr "Los commits, los comentarios del código, la documentación y las pull requests se escriben en inglés."
 
-#: index.html:443
+#: index.html:449
 msgid "History is never rewritten"
 msgstr "El historial nunca se reescribe"
 
-#: index.html:444
+#: index.html:450
 msgid "Forks keep the upstream history and the upstream remote. No squashing, no force pushes, cherry-picks with attribution."
 msgstr "Los forks conservan el historial upstream y el remoto upstream. Sin squash, sin force push, cherry-picks con atribución."
 
-#: index.html:447
+#: index.html:453
 msgid "System containers only"
 msgstr "Solo contenedores de sistema"
 
-#: index.html:448
+#: index.html:454
 msgid "Full init, journal, cron, SSH and filesystem-level backup. Tests run on LXC with native systemd against real databases. No other container model is involved."
 msgstr "Init completo, diario, cron, SSH y copia de seguridad a nivel de sistema de archivos. Las pruebas se ejecutan en LXC con systemd nativo contra bases de datos reales. No interviene ningún otro modelo de contenedor."
 
-#: index.html:457
+#: index.html:463
 msgid "Status"
 msgstr "Estado"
 
-#: index.html:458
+#: index.html:464
 msgid "Published, and plain about it"
 msgstr "Publicado, y con claridad"
 
-#: index.html:459
-msgid "The stable channel holds 12 applications, from release 2026-12-08: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo, ntfy and NodeBB. Each application is an LXC template for Proxmox VE and an ISO. All 24 images are signed. OpenCloud is in the testing channel, from release 2026-12-11. The <a href=\"appliances.html\">appliances page</a> lists every image and the test behind it."
+#: index.html:465
+msgid "The stable channel holds 15 applications, from release 2026-12-17: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo, ntfy, NodeBB, Nextcloud, OpenCloud and MdBook. Each application is an LXC template for Proxmox VE and an ISO. All 30 images are signed. The testing channel holds the same release. The <a href=\"appliances.html\">appliances page</a> lists every image and the test behind it."
 msgstr ""
 
-#: index.html:460
+#: index.html:466
 msgid "Each image passed the commissioning test on 2 sites, BR1 and BR2, in every installation mode of the application."
 msgstr "Cada imagen superó la prueba de puesta en servicio en 2 sitios, BR1 y BR2, en todos los modos de instalación de la aplicación."
 
-#: index.html:461
+#: index.html:467
 msgid "Packages come from <a href=\"https://archive.keellinux.org/\">archive.keellinux.org</a>, signed, on a testing track that everything reaches first and a stable track the maintainer promotes to."
 msgstr "Los paquetes vienen de <a href=\"https://archive.keellinux.org/\">archive.keellinux.org</a>, firmados, en una rama de pruebas a la que todo llega primero y una rama estable a la que el mantenedor los promueve."
 
-#: index.html:462
+#: index.html:468
 msgid "Earlier failover tests, on earlier builds, cut or stopped one database node of a pair across 2 sites, including a full container shutdown, and lost no acknowledged write. A disconnected replica stays read-only until the primary returns or the VIP fails over."
 msgstr "Pruebas anteriores de conmutación por error, sobre compilaciones anteriores, cortaron o detuvieron un nodo de base de datos de un par en 2 sitios, incluido un apagado completo del contenedor, y no perdieron ninguna escritura confirmada. Una réplica desconectada permanece en solo lectura hasta que vuelve el primario o la VIP conmuta."
 
-#: index.html:463
+#: index.html:469
 msgid "The composition architecture on this site was decided on 30 September 2026. Where a point says <em>decided</em> or <em>goal</em>, it is on the roadmap and not yet in the code."
 msgstr "La arquitectura de composición de este sitio se decidió el 30 de septiembre de 2026. Donde un punto dice <em>decidido</em> u <em>objetivo</em>, está en la hoja de ruta y aún no en el código."
 
-#: index.html:465
+#: index.html:471
 msgid "The roadmap, phase by phase"
 msgstr "La hoja de ruta, fase a fase"
 
-#: index.html:466
+#: index.html:472
 msgid "tracker#46"
 msgstr "tracker#46"
 
-#: index.html:470
+#: index.html:476
 msgid "The focus now"
 msgstr "El foco actual"
 
-#: index.html:472
+#: index.html:478
 msgid "P4"
 msgstr "P4"
 
-#: index.html:472
+#: index.html:478
 msgid "Laravel, WordPress and Odoo on nginx"
 msgstr "Laravel, WordPress y Odoo sobre nginx"
 
-#: index.html:472
+#: index.html:478
 msgid "All 3 are in the stable channel, on LNMP and LNPP. Each one has the modes simple, cloud simple and cloud advanced."
 msgstr "Las 3 están en el canal estable, sobre LNMP y LNPP. Cada una tiene los modos simple, cloud simple y cloud advanced."
 
-#: index.html:473
+#: index.html:479
 msgid "P5"
 msgstr "P5"
 
-#: index.html:473
+#: index.html:479
 msgid "The mesh and the pair"
 msgstr "La malla y el par"
 
-#: index.html:473
+#: index.html:479
 msgid "In the images of the stable channel, the first boot of a cloud node makes the mesh or joins it. The first node shows an invite line, and the next node joins with that line."
 msgstr "En las imágenes del canal estable, el primer arranque de un nodo cloud crea la malla o se une a ella. El primer nodo muestra una línea de invitación, y el siguiente nodo se une con esa línea."
 
-#: index.html:474
+#: index.html:480
 msgid "P1"
 msgstr "P1"
 
-#: index.html:474
+#: index.html:480
 msgid "Application releases"
 msgstr "Versiones de aplicaciones"
 
-#: index.html:474
-msgid "Release 2026-12-08 gave a new revision to the applications of the stable channel, and NodeBB joined them. OpenCloud is in the testing channel only."
+#: index.html:480
+msgid "Release 2026-12-17 gave a new revision to the applications of the stable channel, and Nextcloud, OpenCloud and MdBook joined them."
 msgstr ""
 
-#: index.html:476
+#: index.html:482
 msgid "Decisions: <a href=\"https://github.com/Keel-Linux/tracker/issues?q=is%3Aissue+ADR\">0023 to 0040 on the tracker</a>, and <a href=\"https://github.com/Keel-Linux/tracker/issues/39\">the manifest, tracker#39</a>."
 msgstr "Decisiones: <a href=\"https://github.com/Keel-Linux/tracker/issues?q=is%3Aissue+ADR\">0023 a 0040 en el gestor de incidencias</a>, y <a href=\"https://github.com/Keel-Linux/tracker/issues/39\">el manifiesto, tracker#39</a>."
 
-#: index.html:484
+#: index.html:490
 msgid "Read how it fits together"
 msgstr "Lea cómo encaja todo"
 
-#: index.html:485
+#: index.html:491
 msgid "The architecture, the security model and the cloud are each on a page of their own, with every claim tied to the code or to a decision on the tracker."
 msgstr "La arquitectura, el modelo de seguridad y la nube tienen cada uno su propia página, con cada afirmación vinculada al código o a una decisión del gestor de incidencias."
 
@@ -3338,16 +3318,16 @@ msgid "Roadmap, Keel Linux"
 msgstr "Hoja de ruta, Keel Linux"
 
 #: roadmap.html:7
-msgid "The Keel Linux roadmap, status as of 2026-12-04: the work done since September 2026, the work in progress, the next work and the parked ideas."
-msgstr "La hoja de ruta de Keel Linux, estado a 2026-12-04: el trabajo hecho desde septiembre de 2026, el trabajo en curso, el trabajo siguiente y las ideas aparcadas."
+msgid "The Keel Linux roadmap, status as of 2026-12-18: the work done since September 2026, the work in progress, the next work and the parked ideas."
+msgstr ""
 
 #: roadmap.html:18 roadmap.html:23
 msgid "Keel Linux roadmap"
 msgstr "Hoja de ruta de Keel Linux"
 
 #: roadmap.html:19 roadmap.html:24
-msgid "Status as of 2026-12-04: done since September, in progress, next, and parked ideas."
-msgstr "Estado a 2026-12-04: lo hecho desde septiembre, lo que está en curso, lo siguiente y las ideas aparcadas."
+msgid "Status as of 2026-12-18: done since September, in progress, next, and parked ideas."
+msgstr ""
 
 #: roadmap.html:77
 msgid "<a href=\"index.html\">Home</a> / Roadmap"
@@ -3358,7 +3338,7 @@ msgid "One layer at a time"
 msgstr "Una capa cada vez"
 
 #: roadmap.html:80
-msgid "<strong>Status as of 2026-12-10.</strong> The stable channel holds release 2026-12-08 with 12 applications. The testing channel holds release 2026-12-11: the 12 layers of release 2026-12-08 and Keel OpenCloud 19.0-7. The APT suite <code>trixie</code> holds keel 0.23.165."
+msgid "<strong>Status as of 2026-12-18.</strong> The stable channel holds release 2026-12-17 with 15 applications. The testing channel holds the same release. The APT suite <code>trixie</code> holds keel 0.23.179."
 msgstr ""
 
 #: roadmap.html:81
@@ -3410,174 +3390,178 @@ msgid "Release 2026-12-03 holds 11 images: Core, Web, LNMP, LNPP, PostgreSQL, Ma
 msgstr "La versión 2026-12-03 contiene 11 imágenes: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo y ntfy. Cada imagen superó la prueba de puesta en servicio de la decisión <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0075-commissioning-test.md\">0075</a> antes de la firma (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-12-04-release-2026-12-03.md\">evidencia</a>)."
 
 #: roadmap.html:107
-msgid "The testing channel holds the laboratory images of decision <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0095-laboratory-and-product-one-queue.md\">0095</a>. Release 2026-12-11 holds <a href=\"https://git.pop.coop/Keel-Linux/keel-opencloud/releases/tag/19.0-7\">Keel OpenCloud 19.0-7</a>. <a href=\"https://git.pop.coop/Keel-Linux/keel-nextcloud/releases/tag/19.0-6\">Keel Nextcloud 19.0-6</a> waits for its fix of the cloud seed."
+msgid "The testing channel holds the laboratory images of decision <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0095-laboratory-and-product-one-queue.md\">0095</a>. Now the testing channel holds release 2026-12-17, the same release as the stable channel."
 msgstr ""
 
-#: roadmap.html:110
+#: roadmap.html:108
+msgid "Release 2026-12-17 holds 15 applications. It adds <a href=\"https://keellinux.org/apps/nextcloud/\">Keel Nextcloud</a>, <a href=\"https://keellinux.org/apps/opencloud/\">Keel OpenCloud</a> and <a href=\"https://keellinux.org/apps/mdbook/\">Keel MdBook</a> to the stable channel. Its 30 images passed 110 of 110 commissioning passes on BR1 and BR2 before the signature."
+msgstr ""
+
+#: roadmap.html:111
 msgid "Cloud modes and failover on poor networks"
 msgstr "Modos cloud y conmutación por error en redes deficientes"
 
-#: roadmap.html:112
+#: roadmap.html:113
 msgid "All work that spans nodes is designed and tested for 250 ms with jitter and loss. Application files replicate with Syncthing, with one writer for each application (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0050-the-keel-poor-networks-and-file-replication.md\">0050</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-24-syncthing-0050-wordpress-odoo-cross-site.md\">evidence</a>)."
 msgstr "Todo el trabajo que abarca varios nodos se diseña y se prueba para 250 ms con jitter y pérdida. Los archivos de las aplicaciones se replican con Syncthing, con un solo escritor por aplicación (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0050-the-keel-poor-networks-and-file-replication.md\">0050</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-24-syncthing-0050-wordpress-odoo-cross-site.md\">evidencia</a>)."
 
-#: roadmap.html:113
+#: roadmap.html:114
 msgid "A node joins the mesh with one command: <code>keel mesh invite</code> on the first node and <code>keel mesh join</code> on the new node (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0048-joining-the-mesh-with-one-command.md\">0048</a>)."
 msgstr "Un nodo se une a la malla con un solo comando: <code>keel mesh invite</code> en el primer nodo y <code>keel mesh join</code> en el nodo nuevo (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0048-joining-the-mesh-with-one-command.md\">0048</a>)."
 
-#: roadmap.html:114
+#: roadmap.html:115
 msgid "The PostgreSQL pair promotes its standby, and the old primary comes back as a replica (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0054-the-postgresql-database-pair.md\">0054</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-18-postgresql-pg-rewind.md\">evidence</a>). The MariaDB pair passed its test on real Proxmox nodes (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-08-mariadb-pair-real.md\">evidence</a>)."
 msgstr "El par de PostgreSQL promueve su standby, y el antiguo primario vuelve como réplica (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0054-the-postgresql-database-pair.md\">0054</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-18-postgresql-pg-rewind.md\">evidencia</a>). El par de MariaDB superó su prueba en nodos reales de Proxmox (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-08-mariadb-pair-real.md\">evidencia</a>)."
 
-#: roadmap.html:115
+#: roadmap.html:116
 msgid "An etcd witness on a third site moves a pair to cloud advanced (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0057-an-etcd-witness-and-a-pair-that-moves-to-cloud-advanced.md\">0057</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-15-pair-etcd-failover-real.md\">evidence</a>)."
 msgstr "Un testigo etcd en un tercer sitio pasa un par a cloud advanced (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0057-an-etcd-witness-and-a-pair-that-moves-to-cloud-advanced.md\">0057</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/evidence/2026-10-15-pair-etcd-failover-real.md\">evidencia</a>)."
 
-#: roadmap.html:116
+#: roadmap.html:117
 msgid "For release 2026-12-03, each application with a cloud mode passed cloud simple and cloud advanced on 2 sites."
 msgstr "Para la versión 2026-12-03, cada aplicación con modo cloud superó cloud simple y cloud advanced en 2 sitios."
 
-#: roadmap.html:119
+#: roadmap.html:120
 msgid "The firewall and the init fence"
 msgstr "El cortafuegos y la barrera de inicio"
 
-#: roadmap.html:121
+#: roadmap.html:122
 msgid "keel writes the firewall in every mode: one nftables table with a drop policy for inbound traffic (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0097-keel-writes-the-firewall-in-every-mode.md\">0097</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-24-keel-314-firewall-real-test-8.md\">evidence</a>). The <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/advisories/2026-11-23-no-inbound-firewall.md\">advisory of 2026-11-23</a> tells what to do on an older node."
 msgstr "keel escribe el cortafuegos en todos los modos: una tabla de nftables con política de descarte para el tráfico de entrada (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0097-keel-writes-the-firewall-in-every-mode.md\">0097</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-24-keel-314-firewall-real-test-8.md\">evidencia</a>). El <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/advisories/2026-11-23-no-inbound-firewall.md\">aviso del 2026-11-23</a> indica qué hacer en un nodo anterior."
 
-#: roadmap.html:122
+#: roadmap.html:123
 msgid "The init fence of the first boot writes its own nftables table and fails closed. If the fence cannot start, it opens no port (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-26-keel-0.23.112-round-2-real-test.md\">evidence</a>)."
 msgstr "La barrera de inicio del primer arranque escribe su propia tabla de nftables y falla en cerrado. Si la barrera no puede iniciarse, no abre ningún puerto (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-26-keel-0.23.112-round-2-real-test.md\">evidencia</a>)."
 
-#: roadmap.html:125
+#: roadmap.html:126
 msgid "Administrator access by WireGuard"
 msgstr "Acceso de administración por WireGuard"
 
-#: roadmap.html:127
+#: roadmap.html:128
 msgid "Administrator access goes only through a Keel WireGuard network. The computer of the administrator is a restricted access peer, not a mesh member (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0098-administrator-access-through-wireguard.md\">0098</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-25-keel-0.23.105-access-and-certificate-real-test.md\">evidence</a>). The test did not include macOS."
 msgstr "El acceso de administración pasa solo por una red WireGuard de Keel. El ordenador del administrador es un par de acceso restringido, no un miembro de la malla (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0098-administrator-access-through-wireguard.md\">0098</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-25-keel-0.23.105-access-and-certificate-real-test.md\">evidencia</a>). La prueba no incluyó macOS."
 
-#: roadmap.html:128
+#: roadmap.html:129
 msgid "The images of release 2026-12-03 show the access network on the usage screen, and no Webmin address."
 msgstr "Las imágenes de la versión 2026-12-03 muestran la red de acceso en la pantalla de uso, y ninguna dirección de Webmin."
 
-#: roadmap.html:131
+#: roadmap.html:132
 msgid "The Proxmox cloud-init drive and the guest agent"
 msgstr "La unidad cloud-init de Proxmox y el agente invitado"
 
-#: roadmap.html:133
+#: roadmap.html:134
 msgid "A VM reads the cloud-init drive of Proxmox VE at the first boot, without the cloud-init package (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-26-keel-0.23.112-round-2-real-test.md\">evidence</a>)."
 msgstr "Una VM lee la unidad cloud-init de Proxmox VE en el primer arranque, sin el paquete cloud-init (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-26-keel-0.23.112-round-2-real-test.md\">evidencia</a>)."
 
-#: roadmap.html:134
+#: roadmap.html:135
 msgid "The QEMU guest agent accepts only an allow-list of commands: the commands that Proxmox VE sends by itself, and read-only information (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0099-the-qemu-guest-agent-accepts-an-allow-list.md\">0099</a>)."
 msgstr "El agente invitado de QEMU solo acepta una lista de comandos permitidos: los comandos que Proxmox VE envía por sí mismo y la información de solo lectura (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0099-the-qemu-guest-agent-accepts-an-allow-list.md\">0099</a>)."
 
-#: roadmap.html:137
+#: roadmap.html:138
 msgid "Signed channels and the 0090 upgrade test"
 msgstr "Canales firmados y la prueba de actualización 0090"
 
-#: roadmap.html:139
+#: roadmap.html:140
 msgid "Each purpose has its own key: main, security, testing and images (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0055-one-key-per-purpose-signed-on-the-build-host.md\">0055</a>). For releases 2026-12-03 and 2026-12-04, a public check found 26 of 26 checksum signatures good."
 msgstr "Cada propósito tiene su propia clave: main, security, testing e images (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0055-one-key-per-purpose-signed-on-the-build-host.md\">0055</a>). Para las versiones 2026-12-03 y 2026-12-04, una comprobación pública encontró correctas 26 de 26 firmas de sumas de comprobación."
 
-#: roadmap.html:140
+#: roadmap.html:141
 msgid "Before a core package goes to <code>trixie</code>, an upgrade test runs on one node of each published application (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0090-an-upgrade-test-before-a-package-goes-to-stable.md\">0090</a>). The test ran for keel <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-13-upgrade-test-keel-0.23.97-confconsole-keel25.md\">0.23.97</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-24-keel-0.23.98-upgrade-test.md\">0.23.98</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-24-keel-0.23.100-upgrade-test.md\">0.23.100</a> and <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-26-keel-0.23.115-0090-upgrade-test.md\">0.23.115</a>. A person runs the test. The automatic test is not built."
 msgstr "Antes de que un paquete central pase a <code>trixie</code>, se ejecuta una prueba de actualización en un nodo de cada aplicación publicada (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0090-an-upgrade-test-before-a-package-goes-to-stable.md\">0090</a>). La prueba se ejecutó para keel <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-13-upgrade-test-keel-0.23.97-confconsole-keel25.md\">0.23.97</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-24-keel-0.23.98-upgrade-test.md\">0.23.98</a>, <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-24-keel-0.23.100-upgrade-test.md\">0.23.100</a> y <a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-26-keel-0.23.115-0090-upgrade-test.md\">0.23.115</a>. Una persona ejecuta la prueba. La prueba automática no está construida."
 
-#: roadmap.html:143
+#: roadmap.html:144
 msgid "ISO images"
 msgstr "Imágenes ISO"
 
-#: roadmap.html:145
+#: roadmap.html:146
 msgid "Each release ships the container template and the ISO image from one build, and publishes them only when both pass (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0052-every-release-ships-both-formats.md\">0052</a>). The commissioning test installs a VM from each ISO image."
 msgstr "Cada versión distribuye la plantilla de contenedor y la imagen ISO de una misma compilación, y solo las publica cuando ambas pasan (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0052-every-release-ships-both-formats.md\">0052</a>). La prueba de puesta en servicio instala una VM a partir de cada imagen ISO."
 
-#: roadmap.html:148
+#: roadmap.html:149
 msgid "The new site and the community note"
 msgstr "El nuevo sitio y la nota de la comunidad"
 
-#: roadmap.html:150
+#: roadmap.html:151
 msgid "The site has new pages: <a href=\"start.html\">Start here</a>, <a href=\"packages.html\">Packages and Debian</a> and <a href=\"community.html\">Community</a>. Each application has a documentation page at <code>keellinux.org/apps/NAME/</code> (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0077-application-pages.md\">0077</a>)."
 msgstr "El sitio tiene páginas nuevas: <a href=\"start.html\">Empezar aquí</a>, <a href=\"packages.html\">Paquetes y Debian</a> y <a href=\"community.html\">Comunidad</a>. Cada aplicación tiene una página de documentación en <code>keellinux.org/apps/NAME/</code> (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0077-application-pages.md\">0077</a>)."
 
-#: roadmap.html:151
+#: roadmap.html:152
 msgid "The community note is accepted: Mailman 3 lists with HyperKitty, and accounts on git.pop.coop that a person approves (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0100-community-lists-accounts-and-conduct.md\">0100</a>)."
 msgstr "La nota de la comunidad está aceptada: listas de Mailman 3 con HyperKitty, y cuentas en git.pop.coop que aprueba una persona (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0100-community-lists-accounts-and-conduct.md\">0100</a>)."
 
-#: roadmap.html:160
+#: roadmap.html:161
 msgid "In progress"
 msgstr "En curso"
 
-#: roadmap.html:163
+#: roadmap.html:164
 msgid "<strong>PowerDNS failover.</strong> Keel DNS on PowerDNS Authoritative, with an automatic failover of names (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0045-keel-dns-powerdns-authoritative.md\">0045</a>, accepted 2026-12-03). Work item 1 is merged: the replica of a pair gets the web certificate of the primary (keel 0.23.119). keel 0.23.119 is in no APT suite. Its test on real nodes has no result yet (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/50\">tracker#50</a>)."
 msgstr "<strong>Conmutación por error de PowerDNS.</strong> Keel DNS sobre PowerDNS Authoritative, con conmutación por error automática de los nombres (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0045-keel-dns-powerdns-authoritative.md\">0045</a>, aceptada el 2026-12-03). La tarea 1 está fusionada: la réplica de un par recibe el certificado web del primario (keel 0.23.119). keel 0.23.119 no está en ninguna suite APT. Su prueba en nodos reales aún no tiene resultado (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/50\">tracker#50</a>)."
 
-#: roadmap.html:164
+#: roadmap.html:165
 msgid "<strong>Webmin retirement.</strong> The administrator uses SSH, confconsole and SFTP. The confconsole menus call keel, which writes the instance file (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0094-webmin-retired.md\">0094</a>). Webmin is no longer on the usage screen. The removal of Webmin is not built."
 msgstr "<strong>Retirada de Webmin.</strong> El administrador usa SSH, confconsole y SFTP. Los menús de confconsole llaman a keel, que escribe el archivo de instancia (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0094-webmin-retired.md\">0094</a>). Webmin ya no está en la pantalla de uso. La eliminación de Webmin no está construida."
 
-#: roadmap.html:165
+#: roadmap.html:166
 msgid "<strong>Community lists.</strong> The lists of decision 0100 wait for a decision for inbound mail and for the Mailman 3 image. Until then, use the issues on git.pop.coop (<a href=\"community.html\">Community</a>)."
 msgstr "<strong>Listas de la comunidad.</strong> Las listas de la decisión 0100 esperan una decisión sobre el correo entrante y la imagen de Mailman 3. Hasta entonces, use las incidencias de git.pop.coop (<a href=\"community.html\">Comunidad</a>)."
 
-#: roadmap.html:166
+#: roadmap.html:167
 msgid "<strong>Site translation.</strong> The site gets 6 more languages: pt-BR, es, zh-CN, fr, ru and ar. A pull request for this work is in progress (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/68\">tracker#68</a>)."
 msgstr "<strong>Traducción del sitio.</strong> El sitio recibe 6 idiomas más: pt-BR, es, zh-CN, fr, ru y ar. Una pull request para este trabajo está en curso (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/68\">tracker#68</a>)."
 
-#: roadmap.html:175
+#: roadmap.html:176
 msgid "Next"
 msgstr "Siguiente"
 
-#: roadmap.html:178
-msgid "<strong>Nextcloud migration from TurnKey.</strong> A migration guide, and a path tested on a real copy before Keel Nextcloud goes to the stable channel (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/64\">tracker#64</a>)."
-msgstr "<strong>Migración de Nextcloud desde TurnKey.</strong> Una guía de migración y un camino probado en una copia real antes de que Keel Nextcloud pase al canal estable (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/64\">tracker#64</a>)."
-
 #: roadmap.html:179
+msgid "<strong>Nextcloud migration from TurnKey.</strong> A migration guide, and a path tested on a real copy of a TurnKey Nextcloud (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/64\">tracker#64</a>)."
+msgstr ""
+
+#: roadmap.html:180
 msgid "<strong>Odoo migration guide.</strong> A guide to move a TurnKey Odoo to Keel Odoo (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/65\">tracker#65</a>)."
 msgstr "<strong>Guía de migración de Odoo.</strong> Una guía para pasar de un Odoo de TurnKey a Keel Odoo (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/65\">tracker#65</a>)."
 
-#: roadmap.html:180
+#: roadmap.html:181
 msgid "<strong>Upstream package pipeline.</strong> A daily check looks for a new upstream version. An automated repair step makes the update, and the CI judges it (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0096-upstream-packages-update-by-themselves.md\">0096</a>, not built). The pilot is Anubis 1.28.2, to <code>trixie-testing</code> only."
 msgstr "<strong>Cadena de paquetes upstream.</strong> Una comprobación diaria busca una nueva versión upstream. Un paso de reparación automatizado hace la actualización, y la CI la evalúa (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0096-upstream-packages-update-by-themselves.md\">0096</a>, no construida). El piloto es Anubis 1.28.2, solo hacia <code>trixie-testing</code>."
 
-#: roadmap.html:181
+#: roadmap.html:182
 msgid "<strong>Loops image.</strong> Loops, federated short videos, on LNMP with MariaDB, in the testing channel only, because upstream is a beta (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0086-loops-on-lnmp.md\">0086</a>, proposed). The first pair test in cloud advanced passed after 3 defects (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-12-loops-pair-test.md\">evidence</a>)."
 msgstr "<strong>Imagen de Loops.</strong> Loops, vídeos cortos federados, sobre LNMP con MariaDB, solo en el canal de pruebas, porque upstream es una beta (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0086-loops-on-lnmp.md\">0086</a>, propuesta). La primera prueba de par en cloud advanced se superó después de 3 defectos (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-12-loops-pair-test.md\">evidencia</a>)."
 
-#: roadmap.html:182
+#: roadmap.html:183
 msgid "<strong>OJS.</strong> Open Journal Systems 3.5 LTS as Keel packages on LNMP, so that <code>apt upgrade</code> moves a journal to the next build (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0084-ojs-as-a-keel-package-upgrade-with-apt.md\">0084</a>). 8 tests on real machines come before the release. Tests 1 to 5 are done."
 msgstr "<strong>OJS.</strong> Open Journal Systems 3.5 LTS como paquetes de Keel sobre LNMP, para que <code>apt upgrade</code> lleve una revista a la siguiente compilación (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0084-ojs-as-a-keel-package-upgrade-with-apt.md\">0084</a>). Antes de la versión hay 8 pruebas en máquinas reales. Las pruebas 1 a 5 están hechas."
 
-#: roadmap.html:183
+#: roadmap.html:184
 msgid "<strong>LNMN and LNPN.</strong> Two Node.js bases for an application of the user: <code>lnmn</code> on Keel Web with MariaDB, <code>lnpn</code> on LNPP (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0091-nodejs-bases-lnmn-and-lnpn.md\">0091</a>)."
 msgstr "<strong>LNMN y LNPN.</strong> Dos bases de Node.js para una aplicación del usuario: <code>lnmn</code> sobre Keel Web con MariaDB, <code>lnpn</code> sobre LNPP (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0091-nodejs-bases-lnmn-and-lnpn.md\">0091</a>)."
 
-#: roadmap.html:184
+#: roadmap.html:185
 msgid "<strong>keellinux-dev build host.</strong> A Keel image for the build host, which replaces the TurnKey tkldev VM. A decision note comes first (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/66\">tracker#66</a>)."
 msgstr "<strong>Host de compilación keellinux-dev.</strong> Una imagen de Keel para el host de compilación, que sustituye a la VM tkldev de TurnKey. Primero viene una nota de decisión (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/66\">tracker#66</a>)."
 
-#: roadmap.html:185
+#: roadmap.html:186
 msgid "<strong>Project mail addresses.</strong> Addresses of the project on keellinux.org, one for contact and one for security reports, which forward to the maintainer. Then the site and the handbook use them (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/69\">tracker#69</a>)."
 msgstr "<strong>Direcciones de correo del proyecto.</strong> Direcciones del proyecto en keellinux.org, una para contacto y una para informes de seguridad, que reenvían al mantenedor. Después, el sitio y el handbook usan esas direcciones (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/69\">tracker#69</a>)."
 
-#: roadmap.html:194
+#: roadmap.html:195
 msgid "Parked ideas"
 msgstr "Ideas aparcadas"
 
-#: roadmap.html:196
+#: roadmap.html:197
 msgid "Each idea has a note or an issue. No work on it is in progress."
 msgstr "Cada idea tiene una nota o una incidencia. No hay trabajo en curso sobre ellas."
 
-#: roadmap.html:198
+#: roadmap.html:199
 msgid "<strong>Pixelfed.</strong> Federated photos on LNMP with MariaDB (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0088-pixelfed-on-lnmp.md\">0088</a>, proposed). One test by hand ran. No image is built."
 msgstr "<strong>Pixelfed.</strong> Fotos federadas sobre LNMP con MariaDB (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0088-pixelfed-on-lnmp.md\">0088</a>, propuesta). Se ejecutó una prueba a mano. No hay ninguna imagen construida."
 
-#: roadmap.html:199
+#: roadmap.html:200
 msgid "<strong>Mailman 3 image.</strong> The image uses the Debian 13 packages. It needs a decision for inbound mail first, because Postfix listens on the loopback only (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0092-mail-local-mta-keel-relay.md\">0092</a>, <a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/20\">tracker#20</a>)."
 msgstr "<strong>Imagen de Mailman 3.</strong> La imagen usa los paquetes de Debian 13. Primero necesita una decisión sobre el correo entrante, porque Postfix solo escucha en loopback (<a href=\"https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0092-mail-local-mta-keel-relay.md\">0092</a>, <a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/20\">tracker#20</a>)."
 
-#: roadmap.html:200
+#: roadmap.html:201
 msgid "<strong>OCI images.</strong> Each LXC template also as an OCI image with one layer. It needs a decision note first, because the project has a rule against Docker (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/67\">tracker#67</a>)."
 msgstr "<strong>Imágenes OCI.</strong> Cada plantilla LXC también como imagen OCI de una sola capa. Primero necesita una nota de decisión, porque el proyecto tiene una regla contra Docker (<a href=\"https://git.pop.coop/Keel-Linux/tracker/issues/67\">tracker#67</a>)."
 
@@ -3901,7 +3885,7 @@ msgstr "El archivo de instancia"
 msgid "The cloud modes"
 msgstr "Los modos cloud"
 
-#: start.html:93 start.html:277
+#: start.html:93 start.html:281
 msgid "Coming from TurnKey"
 msgstr "Si viene de TurnKey"
 
@@ -3910,8 +3894,8 @@ msgid "1. Get an image"
 msgstr "1. Obtener una imagen"
 
 #: start.html:100
-msgid "Release 2026-12-03 of the stable channel holds 11 applications. Each application is an LXC template for Proxmox VE and an ISO for a virtual or a real machine. All 22 images are signed. The page of each application gives its exact file names and digests."
-msgstr "La versión 2026-12-03 del canal estable contiene 11 aplicaciones. Cada aplicación es una plantilla LXC para Proxmox VE y una ISO para una máquina virtual o real. Las 22 imágenes están firmadas. La página de cada aplicación indica los nombres exactos de sus archivos y sus resúmenes criptográficos."
+msgid "Release 2026-12-17 of the stable channel holds 15 applications. Each application is an LXC template for Proxmox VE and an ISO for a virtual or a real machine. All 30 images are signed. The page of each application gives its exact file names and digests."
+msgstr ""
 
 #: start.html:103
 msgid "Version"
@@ -3937,398 +3921,402 @@ msgstr "Keel Laravel"
 msgid "Keel WordPress"
 msgstr "Keel WordPress"
 
-#: start.html:119
-msgid "Keel OpenCloud 19.0-7 is in the testing channel only, from release 2026-12-11. Keel Nextcloud is out of the testing channel until its fix of the cloud seed passes the commissioning test again. The testing channel makes no promise."
+#: start.html:116
+msgid "Keel NodeBB"
 msgstr ""
 
-#: start.html:121
+#: start.html:123
+msgid "The testing channel holds the same release, 2026-12-17. The testing channel makes no promise."
+msgstr ""
+
+#: start.html:125
 msgid "The LXC template, with keel-pve"
 msgstr "La plantilla LXC, con keel-pve"
 
-#: start.html:122
+#: start.html:126
 msgid "The Templates dialog of the Proxmox web interface does not show Keel templates. <code>keel-pve</code> gets the signed index of the Keel templates and checks each template against it. Install <code>keel-pve</code> on the Proxmox node from the Keel archive, suite <code>trixie-testing</code>, as <a href=\"https://git.pop.coop/Keel-Linux/keel-pve\">its README</a> says. Then run these commands on the Proxmox node:"
 msgstr "El diálogo Templates de la interfaz web de Proxmox no muestra las plantillas de Keel. <code>keel-pve</code> obtiene el índice firmado de las plantillas de Keel y comprueba cada plantilla con él. Instale <code>keel-pve</code> en el nodo de Proxmox desde el archivo de Keel, suite <code>trixie-testing</code>, como indica <a href=\"https://git.pop.coop/Keel-Linux/keel-pve\">su README</a>. Después ejecute estos comandos en el nodo de Proxmox:"
 
-#: start.html:123
+#: start.html:127
 msgid "Commands that download the Keel WordPress template with keel-pve"
 msgstr "Comandos que descargan la plantilla de Keel WordPress con keel-pve"
 
-#: start.html:128
+#: start.html:132
 msgid "The LXC template, with the file"
 msgstr "La plantilla LXC, con el archivo"
 
-#: start.html:136
+#: start.html:140
 msgid "Commands that download and check the Keel WordPress template, then make a container"
 msgstr "Comandos que descargan y comprueban la plantilla de Keel WordPress y después crean un contenedor"
 
-#: start.html:149
+#: start.html:153
 msgid "If <code>sqv</code> prints the fingerprint <code>E71DB9C3CA6AC18075395CC3ED3A709C4F3E2F3C</code>, the signature is good. <code>sqv</code> also prints \"Missing key\" for the archive key. This is expected."
 msgstr "Si <code>sqv</code> muestra la huella <code>E71DB9C3CA6AC18075395CC3ED3A709C4F3E2F3C</code>, la firma es correcta. <code>sqv</code> también muestra \"Missing key\" para la clave del archivo. Es lo esperado."
 
-#: start.html:151
+#: start.html:155
 msgid "The ISO"
 msgstr "La ISO"
 
-#: start.html:152
+#: start.html:156
 msgid "The ISO has the same 3 files: change <code>.tar.zst</code> to <code>.iso</code> in the names. Check it in the same way. Boot the machine from the ISO and install. The installed system then starts its first boot."
 msgstr "La ISO tiene los mismos 3 archivos: cambie <code>.tar.zst</code> por <code>.iso</code> en los nombres. Compruébela de la misma manera. Arranque la máquina desde la ISO e instale. El sistema instalado inicia entonces su primer arranque."
 
-#: start.html:156
+#: start.html:160
 msgid "2. The first boot"
 msgstr "2. El primer arranque"
 
-#: start.html:157
+#: start.html:161
 msgid "The first boot asks a short set of questions in text dialogs. A node asks only the questions of its mode and its role."
 msgstr "El primer arranque hace una breve serie de preguntas en diálogos de texto. Un nodo solo hace las preguntas de su modo y su papel."
 
-#: start.html:159
+#: start.html:163
 msgid "Start the container: <code>pct start 200</code>."
 msgstr "Inicie el contenedor: <code>pct start 200</code>."
 
-#: start.html:160
+#: start.html:164
 msgid "Open its console: <code>pct console 200</code>. For a VM, open the console of the VM."
 msgstr "Abra su consola: <code>pct console 200</code>. Para una VM, abra la consola de la VM."
 
-#: start.html:161
+#: start.html:165
 msgid "When the console shows \"press Enter within 5 s to answer first-boot questions\", press Enter."
 msgstr "Cuando la consola muestre \"press Enter within 5 s to answer first-boot questions\", pulse Intro."
 
-#: start.html:162
+#: start.html:166
 msgid "Answer the questions."
 msgstr "Responda a las preguntas."
 
-#: start.html:164
+#: start.html:168
 msgid "The questions, in the order a node asks them:"
 msgstr "Las preguntas, en el orden en que las hace un nodo:"
 
-#: start.html:166
+#: start.html:170
 msgid "<strong>Root password.</strong> Generate a strong password, or type your own. A generated password shows once. Save it before you continue."
 msgstr "<strong>Contraseña de root.</strong> Genere una contraseña robusta o escriba la suya. Una contraseña generada se muestra una sola vez. Guárdela antes de continuar."
 
-#: start.html:167
+#: start.html:171
 msgid "<strong>The passwords of the application.</strong> For example the MariaDB password and the WordPress password. Each node makes its own."
 msgstr "<strong>Las contraseñas de la aplicación.</strong> Por ejemplo, la contraseña de MariaDB y la de WordPress. Cada nodo crea las suyas."
 
-#: start.html:168
+#: start.html:172
 msgid "<strong>Domain name.</strong> The full name of the node, for example blog.example.org. Leave it empty to keep the name. Without a domain, the node cannot get a certificate."
 msgstr "<strong>Nombre de dominio.</strong> El nombre completo del nodo, por ejemplo blog.example.org. Déjelo vacío para conservar el nombre. Sin dominio, el nodo no puede obtener un certificado."
 
-#: start.html:169
+#: start.html:173
 msgid "<strong>Installation mode.</strong> Simple, cloud simple or cloud advanced. Choose the same mode on each node of a set."
 msgstr "<strong>Modo de instalación.</strong> Simple, cloud simple o cloud advanced. Elija el mismo modo en cada nodo de un conjunto."
 
-#: start.html:170
+#: start.html:174
 msgid "<strong>Role of this node.</strong> Primary, replica or witness, in the cloud modes only."
 msgstr "<strong>Papel de este nodo.</strong> Primary, Replica o Witness (primario, réplica o testigo), solo en los modos cloud."
 
-#: start.html:171
+#: start.html:175
 msgid "<strong>Invite a node</strong> on the primary, and <strong>Join a mesh</strong> on the other nodes, in the cloud modes only."
 msgstr "<strong>Invite a node</strong> en el primario, y <strong>Join a mesh</strong> en los demás nodos, solo en los modos cloud."
 
-#: start.html:172
+#: start.html:176
 msgid "<strong>System notifications.</strong> An email address for security alerts, or Skip."
 msgstr "<strong>Notificaciones del sistema.</strong> Una dirección de correo electrónico para las alertas de seguridad, o Skip."
 
-#: start.html:173
+#: start.html:177
 msgid "<strong>Security updates.</strong> Install them now, or Skip. The node installs security updates every day."
 msgstr "<strong>Actualizaciones de seguridad.</strong> Instálelas ahora, o Skip. El nodo instala las actualizaciones de seguridad cada día."
 
-#: start.html:175
+#: start.html:179
 msgid "If nobody presses Enter, the first boot asks nothing on the console. Then the first login as root starts <code>keel-init</code>, which asks the questions on that terminal. You can also run <code>keel-init</code> yourself. Until the first boot is complete, the web ports of the node show a page that says so."
 msgstr "Si nadie pulsa Intro, el primer arranque no pregunta nada en la consola. Entonces el primer inicio de sesión como root ejecuta <code>keel-init</code>, que hace las preguntas en ese terminal. También puede ejecutar <code>keel-init</code> usted mismo. Hasta que termina el primer arranque, los puertos web del nodo muestran una página que lo indica."
 
-#: start.html:176
+#: start.html:180
 msgid "On a VM, the first boot reads the cloud-init drive of Proxmox VE, if there is one. It takes only the SSH keys, the password and the name from it. With an SSH key from the drive, log in over SSH as root, and <code>keel-init</code> asks the questions there."
 msgstr "En una VM, el primer arranque lee la unidad cloud-init de Proxmox VE, si existe. Solo toma de ella las claves SSH, la contraseña y el nombre. Con una clave SSH de la unidad, inicie sesión por SSH como root, y <code>keel-init</code> hace allí las preguntas."
 
-#: start.html:180
+#: start.html:184
 msgid "3. Admin access through WireGuard"
 msgstr "3. Acceso de administración a través de WireGuard"
 
-#: start.html:181
+#: start.html:185
 msgid "You administer a Keel node through the Keel access network. This is a WireGuard network between the node and the computers of its administrators. The administration services answer on this network and not on the public addresses of the node. Keel uses no SSH tunnel: SSH forwarding stays off. <span class=\"badge badge-live\">Decision 0098, in the stable images</span>"
 msgstr "Un nodo de Keel se administra a través de la red de acceso de Keel. Es una red WireGuard entre el nodo y los ordenadores de sus administradores. Los servicios de administración responden en esta red y no en las direcciones públicas del nodo. Keel no usa ningún túnel SSH: el reenvío de SSH sigue desactivado. <span class=\"badge badge-live\">Decisión 0098, en las imágenes estables</span>"
 
-#: start.html:183
+#: start.html:187
 msgid "<strong>Webmin is retired</strong>Keel retires Webmin (decision 0094). Do not use it as your admin path. Use SSH, <code>confconsole</code>, SFTP and the instance file. For a database, use a database tool on your computer through the access network."
 msgstr "<strong>Webmin queda retirado</strong>Keel retira Webmin (decisión 0094). No lo use como vía de administración. Use SSH, <code>confconsole</code>, SFTP y el archivo de instancia. Para una base de datos, use una herramienta de base de datos en su ordenador a través de la red de acceso."
 
-#: start.html:185
+#: start.html:189
 msgid "Add your computer"
 msgstr "Añadir su ordenador"
 
-#: start.html:186
+#: start.html:190
 msgid "Your computer needs Linux or macOS, with <code>wireguard-tools</code>, <code>curl</code> and <code>openssl</code>. The node needs a stable global IPv6 address and an IPv6 default route."
 msgstr "Su ordenador necesita Linux o macOS, con <code>wireguard-tools</code>, <code>curl</code> y <code>openssl</code>. El nodo necesita una dirección IPv6 global estable y una ruta IPv6 predeterminada."
 
-#: start.html:187
+#: start.html:191
 msgid "The enrolment is tested on Linux. It is not yet tested on macOS."
 msgstr "El registro está probado en Linux. Aún no está probado en macOS."
 
-#: start.html:189
+#: start.html:193
 msgid "Log in on the console of the node as root."
 msgstr "Inicie sesión en la consola del nodo como root."
 
-#: start.html:190
+#: start.html:194
 msgid "Run <code>keel access invite --name laptop</code>. You can also open <code>confconsole</code> and select Instance, then Admin access."
 msgstr "Ejecute <code>keel access invite --name laptop</code>. También puede abrir <code>confconsole</code> y seleccionar Instance y después Admin access."
 
-#: start.html:191
+#: start.html:195
 msgid "Copy the line that the node prints. It is valid once, for 15 minutes."
 msgstr "Copie la línea que muestra el nodo. Es válida una sola vez, durante 15 minutos."
 
-#: start.html:192
+#: start.html:196
 msgid "Paste the line in a terminal on your computer. It asks for your <code>sudo</code> password."
 msgstr "Pegue la línea en un terminal de su ordenador. Le pide su contraseña de <code>sudo</code>."
 
-#: start.html:193
+#: start.html:197
 msgid "Read the last lines of the script. They give the address of the node on the access network."
 msgstr "Lea las últimas líneas del script. Indican la dirección del nodo en la red de acceso."
 
-#: start.html:194
+#: start.html:198
 msgid "Connect: <code>ssh root@ADDRESS</code>, with the address from step 5."
 msgstr "Conéctese: <code>ssh root@ADDRESS</code>, con la dirección del paso 5."
 
-#: start.html:196
+#: start.html:200
 msgid "The commands of the enrolment, on the node and on the computer"
 msgstr "Los comandos del registro, en el nodo y en el ordenador"
 
-#: start.html:205
+#: start.html:209
 msgid "The names and addresses above are an example. The interface on your computer is <code>ka-</code> with a part of the access prefix of the node. On the node, the interface is <code>keel-access</code>, and the node has the address <code>::1</code> in a unique local /64 of its own."
 msgstr "Los nombres y las direcciones de arriba son un ejemplo. La interfaz de su ordenador es <code>ka-</code> con una parte del prefijo de acceso del nodo. En el nodo, la interfaz es <code>keel-access</code>, y el nodo tiene la dirección <code>::1</code> en una /64 local única propia."
 
-#: start.html:206
+#: start.html:210
 msgid "The private key of your computer stays on your computer. The node keeps only the public key."
 msgstr "La clave privada de su ordenador se queda en su ordenador. El nodo solo guarda la clave pública."
 
-#: start.html:207
+#: start.html:211
 msgid "Look after the access network"
 msgstr "Mantener la red de acceso"
 
-#: start.html:209
+#: start.html:213
 msgid "<code>keel access list</code> shows each computer, its address, the day of its enrolment and its last handshake."
 msgstr "<code>keel access list</code> muestra cada ordenador, su dirección, el día de su registro y su último handshake."
 
-#: start.html:210
+#: start.html:214
 msgid "<code>keel access remove NAME</code> removes a computer. From then on, the node does not answer its packets."
 msgstr "<code>keel access remove NAME</code> elimina un ordenador. A partir de entonces, el nodo no responde a sus paquetes."
 
-#: start.html:211
+#: start.html:215
 msgid "<code>keel access invites</code> shows the enrolments that wait, and <code>keel access cancel ID</code> cancels one."
 msgstr "<code>keel access invites</code> muestra los registros pendientes, y <code>keel access cancel ID</code> cancela uno."
 
-#: start.html:212
+#: start.html:216
 msgid "If the node has no usable global IPv6 address, give the address with <code>keel access invite --name laptop --endpoint ADDRESS</code>."
 msgstr "Si el nodo no tiene ninguna dirección IPv6 global utilizable, indique la dirección con <code>keel access invite --name laptop --endpoint ADDRESS</code>."
 
-#: start.html:214
+#: start.html:218
 msgid "In a pair, each node has its own access network. Enrol your computer on each node. Connect a database tool to the access address of the primary for a write: MariaDB on port 3306, PostgreSQL on port 5432."
 msgstr "En un par, cada nodo tiene su propia red de acceso. Registre su ordenador en cada nodo. Para escribir, conecte una herramienta de base de datos a la dirección de acceso del primario: MariaDB en el puerto 3306, PostgreSQL en el puerto 5432."
 
-#: start.html:215
+#: start.html:219
 msgid "SSH also accepts the root login on the global IPv6 address of the node. On a node with a global IPv6 address, the firewall closes TCP 22 on IPv4 when the first boot is complete. Before that, TCP 22 is open on IPv4 too. The console screen of the node still shows an IPv4 SSH line."
 msgstr "SSH también acepta el inicio de sesión de root en la dirección IPv6 global del nodo. En un nodo con dirección IPv6 global, el cortafuegos cierra el TCP 22 en IPv4 cuando termina el primer arranque. Antes, el TCP 22 también está abierto en IPv4. La pantalla de consola del nodo aún muestra una línea de SSH por IPv4."
 
-#: start.html:219
+#: start.html:223
 msgid "4. The instance file"
 msgstr "4. El archivo de instancia"
 
-#: start.html:220
+#: start.html:224
 msgid "The file <code>/etc/keel/instance.yaml</code> declares the node: its name, its network, its users, its certificate, its database role, its access network and its mode. The first boot writes it when you answer the installation mode. <code>keel</code> compares the node with the file and changes the node to match it. A second run changes nothing."
 msgstr "El archivo <code>/etc/keel/instance.yaml</code> declara el nodo: su nombre, su red, sus usuarios, su certificado, su papel de base de datos, su red de acceso y su modo. El primer arranque lo escribe cuando se responde al modo de instalación. <code>keel</code> compara el nodo con el archivo y cambia el nodo para que coincida. Una segunda ejecución no cambia nada."
 
-#: start.html:221
+#: start.html:225
 msgid "On a new Keel Core node in simple mode, the file holds the appliance name, the mode, the overlays and <code>firewall.state: enforce</code>. The first enrolment adds <code>network.access</code>."
 msgstr "En un nodo nuevo de Keel Core en modo simple, el archivo contiene el nombre de la appliance, el modo, las overlays y <code>firewall.state: enforce</code>. El primer registro añade <code>network.access</code>."
 
-#: start.html:223
+#: start.html:227
 msgid "Show the drift between the file and the node: <code>keel diff</code>."
 msgstr "Mostrar las diferencias entre el archivo y el nodo: <code>keel diff</code>."
 
-#: start.html:224
+#: start.html:228
 msgid "Edit <code>/etc/keel/instance.yaml</code>."
 msgstr "Editar <code>/etc/keel/instance.yaml</code>."
 
-#: start.html:225
+#: start.html:229
 msgid "Show the plan and change nothing: <code>keel spec apply --system-only --dry-run</code>."
 msgstr "Mostrar el plan sin cambiar nada: <code>keel spec apply --system-only --dry-run</code>."
 
-#: start.html:226
+#: start.html:230
 msgid "Apply the file: <code>keel spec apply --system-only</code>."
 msgstr "Aplicar el archivo: <code>keel spec apply --system-only</code>."
 
-#: start.html:227
+#: start.html:231
 msgid "Run <code>keel diff</code> again. It reports no drift."
 msgstr "Ejecute <code>keel diff</code> de nuevo. No informa de diferencias."
 
-#: start.html:229
+#: start.html:233
 msgid "Commands that compare the node with its instance file and apply it"
 msgstr "Comandos que comparan el nodo con su archivo de instancia y lo aplican"
 
-#: start.html:236
+#: start.html:240
 msgid "<strong>A network change waits for you</strong>If the file changes the network, run <code>keel network confirm</code> within 120 s. If you do not, the node goes back to its earlier network."
 msgstr "<strong>Un cambio de red espera su confirmación</strong>Si el archivo cambia la red, ejecute <code>keel network confirm</code> en menos de 120 s. Si no lo hace, el nodo vuelve a su red anterior."
 
-#: start.html:238
+#: start.html:242
 msgid "<code>--system-only</code> is for a node that has completed its first boot. If the file is not there, <code>keel inspect --output /etc/keel/instance.yaml</code> writes it from the node. The <a href=\"https://git.pop.coop/Keel-Linux/keel/src/branch/main/docs/spec.md\">spec reference</a> gives each field."
 msgstr "<code>--system-only</code> es para un nodo que ha terminado su primer arranque. Si el archivo no existe, <code>keel inspect --output /etc/keel/instance.yaml</code> lo escribe a partir del nodo. La <a href=\"https://git.pop.coop/Keel-Linux/keel/src/branch/main/docs/spec.md\">referencia de la especificación</a> describe cada campo."
 
-#: start.html:242
+#: start.html:246
 msgid "5. The cloud modes"
 msgstr "5. Los modos cloud"
 
-#: start.html:243
+#: start.html:247
 msgid "The image is the same in each mode. The mode that you choose at the first boot decides what runs."
 msgstr "La imagen es la misma en cada modo. El modo que se elige en el primer arranque decide lo que se ejecuta."
 
-#: start.html:248
+#: start.html:252
 msgid "One node. Everything is on this machine, with no mesh."
 msgstr "Un nodo. Todo está en esta máquina, sin malla."
 
-#: start.html:251 start.html:256
+#: start.html:255 start.html:260
 msgid "replica"
 msgstr "réplica"
 
-#: start.html:253
+#: start.html:257
 msgid "A primary and a replica on a WireGuard mesh. The data follows the primary. When the primary stops, you promote the replica by hand."
 msgstr "Un primario y una réplica en una malla WireGuard. Los datos siguen al primario. Cuando el primario se detiene, la réplica se promueve a mano."
 
-#: start.html:256
+#: start.html:260
 msgid "witness"
 msgstr "testigo"
 
-#: start.html:258
+#: start.html:262
 msgid "Two data nodes and a witness, on three sites, with an etcd of three. When the primary stops, the replica takes over by itself."
 msgstr "Dos nodos de datos y un testigo, en tres sitios, con un etcd de tres. Cuando el primario se detiene, la réplica toma el control por sí sola."
 
-#: start.html:261
+#: start.html:265
 msgid "Make a set of three"
 msgstr "Crear un conjunto de tres"
 
-#: start.html:262
+#: start.html:266
 msgid "Cloud advanced needs 3 LXCs or 3 VMs: two nodes of the application and one Keel Core node as the witness. Put each node on its own site, if you can."
 msgstr "Cloud advanced necesita 3 LXC o 3 VM: dos nodos de la aplicación y un nodo de Keel Core como testigo. Ponga cada nodo en su propio sitio, si es posible."
 
-#: start.html:263
+#: start.html:267
 msgid "The commissioning test ran the cloud modes on LXC. A set of 3 VMs from the ISO is not yet tested."
 msgstr "La prueba de puesta en servicio ejecutó los modos cloud en LXC. Un conjunto de 3 VM a partir de la ISO aún no está probado."
 
-#: start.html:265
+#: start.html:269
 msgid "Make the 3 machines: two from the image of the application, one from Keel Core."
 msgstr "Cree las 3 máquinas: dos a partir de la imagen de la aplicación y una a partir de Keel Core."
 
-#: start.html:266
+#: start.html:270
 msgid "On node 1, choose Cloud advanced, then Primary. It shows a line for the replica."
 msgstr "En el nodo 1, elija Cloud advanced y después Primary. Muestra una línea para la réplica."
 
-#: start.html:267
+#: start.html:271
 msgid "On node 2, choose Cloud advanced, then Replica. Paste the line in the Join a mesh screen."
 msgstr "En el nodo 2, elija Cloud advanced y después Replica. Pegue la línea en la pantalla Join a mesh."
 
-#: start.html:268
+#: start.html:272
 msgid "On node 1, copy the second line, for the witness."
 msgstr "En el nodo 1, copie la segunda línea, para el testigo."
 
-#: start.html:269
+#: start.html:273
 msgid "On node 3, the Keel Core node, choose Cloud advanced, then Witness. Paste the second line."
 msgstr "En el nodo 3, el nodo de Keel Core, elija Cloud advanced y después Witness. Pegue la segunda línea."
 
-#: start.html:271
+#: start.html:275
 msgid "Each line is valid once and for a short time. A line is a secret: it lets one node join the mesh. No password goes from one node to another. The line also carries the service address of the pair, the VIP."
 msgstr "Cada línea es válida una sola vez y durante poco tiempo. Una línea es un secreto: permite que un nodo se una a la malla. Ninguna contraseña pasa de un nodo a otro. La línea también lleva la dirección de servicio del par, la VIP."
 
-#: start.html:272
+#: start.html:276
 msgid "For cloud simple, make 2 nodes and skip the witness. If the primary stops, run <code>keel database promote</code> on the replica. If the old primary does not answer and you know that it is gone, add <code>--old-primary-gone</code>."
 msgstr "Para cloud simple, cree 2 nodos y omita el testigo. Si el primario se detiene, ejecute <code>keel database promote</code> en la réplica. Si el antiguo primario no responde y sabe que ya no está, añada <code>--old-primary-gone</code>."
 
-#: start.html:273
+#: start.html:277
 msgid "The <a href=\"cloud.html\">cloud page</a> tells how the mesh, the registry, failover and replication work. The page of each application has a guide for each mode, with one column for each node."
 msgstr "La <a href=\"cloud.html\">página de nube</a> explica cómo funcionan la malla, el registro, la conmutación por error y la replicación. La página de cada aplicación tiene una guía para cada modo, con una columna para cada nodo."
 
-#: start.html:278
+#: start.html:282
 msgid "Keel Linux started as a fork of TurnKey Linux 19. The TurnKey team made the appliance idea work for many years: an image that boots and asks a few questions, then serves an application. Keel keeps that idea, and the tools that make it: the build with <code>fab</code>, <code>inithooks</code> for the first boot and <code>confconsole</code> on the console. We thank the TurnKey team for this work. TurnKey Linux is a trademark of its owners, and Keel Linux is an independent project."
 msgstr "Keel Linux empezó como un fork de TurnKey Linux 19. El equipo de TurnKey hizo funcionar la idea de appliance durante muchos años: una imagen que arranca, hace unas pocas preguntas y después sirve una aplicación. Keel conserva esa idea y las herramientas que la hacen posible: la compilación con <code>fab</code>, <code>inithooks</code> para el primer arranque y <code>confconsole</code> en la consola. Agradecemos este trabajo al equipo de TurnKey. TurnKey Linux es una marca de sus propietarios, y Keel Linux es un proyecto independiente."
 
-#: start.html:279
+#: start.html:283
 msgid "What is different"
 msgstr "Qué es diferente"
 
-#: start.html:280
+#: start.html:284
 msgid "TurnKey Linux 19 and Keel Linux share the same base, Debian 13. This table compares only what the public documentation and code of TurnKey show."
 msgstr "TurnKey Linux 19 y Keel Linux comparten la misma base, Debian 13. Esta tabla compara solo lo que muestran la documentación pública y el código de TurnKey."
 
-#: start.html:283
+#: start.html:287
 msgid "Topic"
 msgstr "Tema"
 
-#: start.html:283
+#: start.html:287
 msgid "TurnKey Linux"
 msgstr "TurnKey Linux"
 
-#: start.html:285
+#: start.html:289
 msgid "Packages"
 msgstr "Paquetes"
 
-#: start.html:285
+#: start.html:289
 msgid "Debian and the TurnKey archive"
 msgstr "Debian y el archivo de TurnKey"
 
-#: start.html:285
+#: start.html:289
 msgid "Debian and the signed Keel archive only"
 msgstr "Solo Debian y el archivo firmado de Keel"
 
-#: start.html:286
+#: start.html:290
 msgid "Web server"
 msgstr "Servidor web"
 
-#: start.html:286
+#: start.html:290
 msgid "Apache or nginx, by appliance"
 msgstr "Apache o nginx, según la appliance"
 
-#: start.html:286
+#: start.html:290
 msgid "nginx only, with the Coraza WAF and Anubis"
 msgstr "Solo nginx, con el WAF Coraza y Anubis"
 
-#: start.html:287
+#: start.html:291
 msgid "Administration"
 msgstr "Administración"
 
-#: start.html:287
+#: start.html:291
 msgid "Webmin on TCP 12321, which its firewall rules allow from the network"
 msgstr "Webmin en TCP 12321, que sus reglas de cortafuegos permiten desde la red"
 
-#: start.html:287
+#: start.html:291
 msgid "SSH, <code>confconsole</code> and SFTP, through the WireGuard access network. Webmin is retired"
 msgstr "SSH, <code>confconsole</code> y SFTP, a través de la red de acceso WireGuard. Webmin queda retirado"
 
-#: start.html:288
+#: start.html:292
 msgid "Backup"
 msgstr "Copia de seguridad"
 
-#: start.html:288
+#: start.html:292
 msgid "TKLBAM, with the TurnKey Hub"
 msgstr "TKLBAM, con TurnKey Hub"
 
-#: start.html:288
+#: start.html:292
 msgid "Not included. Keel Backup is on the roadmap"
 msgstr "No incluida. Keel Backup está en la hoja de ruta"
 
-#: start.html:292
+#: start.html:296
 msgid "Sources: the <a href=\"https://github.com/turnkeylinux/common\">TurnKey common code</a> (the archive in <code>conf/bootstrap_apt</code>, Webmin and its firewall rules in <code>conf/turnkey.d/webmin-fw</code>), the <a href=\"https://www.turnkeylinux.org/lamp\">LAMP</a> and <a href=\"https://www.turnkeylinux.org/nginx-php-fastcgi\">nginx PHP FastCGI</a> appliance pages, and the <a href=\"https://www.turnkeylinux.org/tklbam\">TKLBAM</a> page."
 msgstr "Fuentes: el <a href=\"https://github.com/turnkeylinux/common\">código common de TurnKey</a> (el archivo en <code>conf/bootstrap_apt</code>, Webmin y sus reglas de cortafuegos en <code>conf/turnkey.d/webmin-fw</code>), las páginas de las appliances <a href=\"https://www.turnkeylinux.org/lamp\">LAMP</a> y <a href=\"https://www.turnkeylinux.org/nginx-php-fastcgi\">nginx PHP FastCGI</a>, y la página de <a href=\"https://www.turnkeylinux.org/tklbam\">TKLBAM</a>."
 
-#: start.html:293
+#: start.html:297
 msgid "Keel also adds what the other sections of this page show: one declared instance file, the cloud modes with failover, a firewall that keel writes from the declared ports, and two signatures with a commissioning test before each release."
 msgstr "Keel también añade lo que muestran las demás secciones de esta página: un archivo de instancia declarado, los modos cloud con conmutación por error, un cortafuegos que keel escribe a partir de los puertos declarados, y dos firmas con una prueba de puesta en servicio antes de cada versión."
 
-#: start.html:294
+#: start.html:298
 msgid "Migration help"
 msgstr "Ayuda con la migración"
 
-#: start.html:295
+#: start.html:299
 msgid "A migration guide from TurnKey is planned, Odoo first. It has no date yet. For help now, send an email to <span class=\"email\" dir=\"ltr\" data-user=\"navigator\" data-domain=\"keellinux.org\">navigator [at] keellinux.org</span>, or ask on the lists when they run. The <a href=\"community.html\">community page</a> gives the ways."
 msgstr "Está prevista una guía de migración desde TurnKey, empezando por Odoo. Aún no tiene fecha. Para obtener ayuda ahora, envíe un correo electrónico a <span class=\"email\" dir=\"ltr\" data-user=\"navigator\" data-domain=\"keellinux.org\">navigator [at] keellinux.org</span>, o pregunte en las listas cuando funcionen. La <a href=\"community.html\">página de la comunidad</a> indica las formas de hacerlo."
 
-#: start.html:296
+#: start.html:300
 msgid "For a TurnKey 19.0 machine, the tool <a href=\"https://git.pop.coop/Keel-Linux/keel-transition\">keel-transition</a> writes the Keel instance file and reports what it finds. Its first phase changes no apt source and installs nothing."
 msgstr "Para una máquina TurnKey 19.0, la herramienta <a href=\"https://git.pop.coop/Keel-Linux/keel-transition\">keel-transition</a> escribe el archivo de instancia de Keel e informa de lo que encuentra. Su primera fase no cambia ninguna fuente de apt y no instala nada."
