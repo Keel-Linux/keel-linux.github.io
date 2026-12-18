@@ -102,7 +102,7 @@
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div>
-          <a class="status-pill" href="#status"><strong>稳定</strong> 稳定通道：11 个应用，已签名。查看状态</a>
+          <a class="status-pill" href="#status"><strong>Stable</strong> The stable channel: 15 applications, signed. Read the status</a>
           <h1 id="hero-title">基于 Debian 的可组合、<span class="accent">原生网状网络</span>的应用设备。</h1>
           <p class="sub">Keel Linux 是一组签名的 Debian 13 应用设备，面向 Proxmox VE，可在单个节点上运行，也可以作为能够故障切换的主备对或三节点集合运行。</p>
           <ul class="checks" aria-label="您可以验证的三件事">
@@ -140,7 +140,7 @@
         <div class="section-head" data-reveal>
           <span class="eyebrow">当前</span>
           <h2 id="now-title">在两个站点间保持数据库可用的应用设备</h2>
-          <p class="lead">稳定通道有 11 个面向 Proxmox VE 的应用：Core、Web、LNMP、LNPP、PostgreSQL、MariaDB、Redis、ntfy、Laravel、WordPress 和 Odoo。Laravel、WordPress 和 Odoo 运行在 LNMP 和 LNPP 栈上。</p>
+          <p class="lead">The stable channel holds 15 applications for Proxmox VE: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, ntfy, Laravel, WordPress, Odoo, NodeBB, Nextcloud, OpenCloud and MdBook. Laravel, WordPress, Odoo and Nextcloud run on the LNMP and LNPP stacks.</p>
         </div>
         <ul class="grid grid-3">
           <li class="card" data-reveal>
@@ -153,7 +153,7 @@
           </li>
           <li class="card" data-reveal data-reveal-delay="2">
             <h3 style="margin-top:0">签名的镜像</h3>
-            <p>稳定通道的 22 个镜像（每个应用一个模板和一个 ISO）都带有两个签名：一个由仓库密钥签名，一个由镜像密钥签名。</p>
+            <p>The 30 images of the stable channel, a template and an ISO of each application, carry two signatures: one by the archive key and one by the images key.</p>
           </li>
         </ul>
         <div class="actions" style="margin-top:1.5rem">
@@ -172,6 +172,12 @@
         </div>
         <ul class="grid grid-2">
           <li class="card" data-reveal>
+            <p class="hint" style="margin:0"><time datetime="2026-12-18">18 December 2026</time></p>
+            <h3>Release 2026-12-17: 15 stable applications, with Nextcloud, OpenCloud and MdBook</h3>
+            <p>Release 2026-12-17 of the stable channel gives a new revision to the 12 applications and adds 3: Keel Nextcloud 19.0-16, Keel OpenCloud 19.0-10 and Keel MdBook 19.0-3. Each of the 30 images is signed. Before the release, the images passed 110 of 110 commissioning passes on 2 sites, BR1 and BR2. The testing channel holds the same release.</p>
+            <p class="refs"><a href="appliances.html#nextcloud">Keel Nextcloud</a><a href="appliances.html#opencloud">Keel OpenCloud</a><a href="appliances.html#mdbook">Keel MdBook</a></p>
+          </li>
+          <li class="card" data-reveal data-reveal-delay="1">
             <p class="hint" style="margin:0"><time datetime="2026-12-03">2026 年 12 月 3 日</time></p>
             <h3>发布版 2026-12-03：11 个稳定应用，通过 WireGuard 进行管理访问</h3>
             <p>稳定通道的发布版 2026-12-03 为 11 个应用提供了新修订版：Keel Core 19.0-16、Web 19.0-16、LNMP 19.0-9、LNPP 19.0-12、PostgreSQL 19.0-12、MariaDB 19.0-14、Redis 19.0-15、Laravel 19.0-10、WordPress 19.0-24、Odoo 19.0-21 和 ntfy 19.0-9。22 个镜像都已签名。在每个镜像中，管理服务只在 Keel 访问网络上响应（决策 0098），没有公开端口提供 Webmin。Keel Nextcloud 19.0-6 和 Keel NodeBB 19.0-11 在测试通道中。发布之前，每个镜像都在 2 个站点上通过了验收测试。</p>
@@ -282,8 +288,8 @@
           <div>
             <p class="stack-title" id="stack-label">一个应用设备，从上到下</p>
             <ul class="stack" aria-labelledby="stack-label">
-              <li class="layer layer-app"><strong>应用</strong><span>Laravel、WordPress 和 Odoo 在发布版 2026-11-10 中；Nextcloud 和 Mastodon 在计划中</span><em>稳定</em></li>
-              <li class="layer layer-runtime"><strong>运行时</strong><span>LNMP（PHP-FPM）和 LNPP（Python）在发布版 2026-11-10 中；Ruby、Node.js 和 Go 在计划中</span><em>稳定</em></li>
+              <li class="layer layer-app"><strong>应用</strong><span>Laravel, WordPress, Odoo, NodeBB, Nextcloud, OpenCloud and MdBook in release 2026-12-17; Mastodon planned</span><em>稳定</em></li>
+              <li class="layer layer-runtime"><strong>运行时</strong><span>LNMP (PHP-FPM), LNPP (Python) and Node.js in release 2026-12-17; Ruby and Go planned</span><em>稳定</em></li>
               <li class="layer layer-web"><strong>Keel Web</strong><span>Nginx、Coraza WAF 和 Anubis</span><em>当前重点</em></li>
               <li class="layer layer-core"><strong>Keel Core</strong><span>Debian 13、WireGuard、etcd、CrowdSec、安装程序</span><em>当前重点</em></li>
             </ul>
@@ -483,7 +489,7 @@
         <div data-reveal>
           <span class="eyebrow">状态</span>
           <h2 id="status-title">已发布，并如实说明</h2>
-          <p>The stable channel holds 12 applications, from release 2026-12-08: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo, ntfy and NodeBB. Each application is an LXC template for Proxmox VE and an ISO. All 24 images are signed. OpenCloud is in the testing channel, from release 2026-12-11. The <a href="appliances.html">appliances page</a> lists every image and the test behind it.</p>
+          <p>The stable channel holds 15 applications, from release 2026-12-17: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo, ntfy, NodeBB, Nextcloud, OpenCloud and MdBook. Each application is an LXC template for Proxmox VE and an ISO. All 30 images are signed. The testing channel holds the same release. The <a href="appliances.html">appliances page</a> lists every image and the test behind it.</p>
           <p>每个镜像都在 2 个站点 BR1 和 BR2 上，以该应用的每种安装模式通过了验收测试。</p>
           <p>软件包来自 <a href="https://archive.keellinux.org/">archive.keellinux.org</a>，已签名：所有软件包先进入 testing 轨道，再由维护者提升到 stable 轨道。</p>
           <p>较早的故障切换测试在较早的构建上进行：在跨 2 个站点的主备对中切断或停止一个数据库节点，包括完全关闭容器，没有丢失任何已确认的写入。断开连接的副本保持只读，直到主节点恢复或 VIP 切换。</p>
@@ -498,7 +504,7 @@
           <ol class="focus-list">
             <li><span class="num">P4</span><div><strong>基于 nginx 的 Laravel、WordPress 和 Odoo</strong><p>这 3 个应用都在稳定通道中，基于 LNMP 和 LNPP。每个都有 simple、cloud simple 和 cloud advanced 模式。</p></div></li>
             <li><span class="num">P5</span><div><strong>网状网络和主备对</strong><p>在稳定通道的镜像中，云节点的首次启动会创建或加入网状网络。第一个节点显示一个邀请行，下一个节点用该行加入。</p></div></li>
-            <li><span class="num">P1</span><div><strong>应用发布</strong><p>Release 2026-12-08 gave a new revision to the applications of the stable channel, and NodeBB joined them. OpenCloud is in the testing channel only.</p></div></li>
+            <li><span class="num">P1</span><div><strong>应用发布</strong><p>Release 2026-12-17 gave a new revision to the applications of the stable channel, and Nextcloud, OpenCloud and MdBook joined them.</p></div></li>
           </ol>
           <p class="hint" style="margin-top:1rem">决策：<a href="https://github.com/Keel-Linux/tracker/issues?q=is%3Aissue+ADR">tracker 上的 0023 到 0040</a>，以及<a href="https://github.com/Keel-Linux/tracker/issues/39">清单，tracker#39</a>。</p>
         </div>

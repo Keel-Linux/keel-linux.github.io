@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>План развития, Keel Linux</title>
-  <meta name="description" content="План развития Keel Linux, состояние на 2026-12-04: работа, сделанная с сентября 2026 года, текущая работа, следующая работа и отложенные идеи.">
+  <meta name="description" content="The Keel Linux roadmap, status as of 2026-12-18: the work done since September 2026, the work in progress, the next work and the parked ideas.">
   <link rel="canonical" href="https://keellinux.org/ru/roadmap.html">
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://keellinux.org/roadmap.html">
@@ -26,12 +26,12 @@
   <meta property="og:site_name" content="Keel Linux">
   <meta property="og:url" content="https://keellinux.org/ru/roadmap.html">
   <meta property="og:title" content="План развития Keel Linux">
-  <meta property="og:description" content="Состояние на 2026-12-04: сделано с сентября, в работе, далее и отложенные идеи.">
+  <meta property="og:description" content="Status as of 2026-12-18: done since September, in progress, next, and parked ideas.">
   <meta property="og:image" content="https://keellinux.org/assets/keel-social.png">
   <meta property="og:image:alt" content="Знак Keel Linux">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="План развития Keel Linux">
-  <meta name="twitter:description" content="Состояние на 2026-12-04: сделано с сентября, в работе, далее и отложенные идеи.">
+  <meta name="twitter:description" content="Status as of 2026-12-18: done since September, in progress, next, and parked ideas.">
   <meta name="twitter:image" content="https://keellinux.org/assets/keel-social.png">
   <link rel="stylesheet" href="../style.css?v=2026120401">
   <script>
@@ -104,7 +104,7 @@
         <p class="crumbs"><a href="index.html">Главная</a> / План развития</p>
         <span class="eyebrow">План развития</span>
         <h1 id="page-title">По одному слою за раз</h1>
-        <p class="lead"><strong>Status as of 2026-12-10.</strong> The stable channel holds release 2026-12-08 with 12 applications. The testing channel holds release 2026-12-11: the 12 layers of release 2026-12-08 and Keel OpenCloud 19.0-7. The APT suite <code>trixie</code> holds keel 0.23.165.</p>
+        <p class="lead"><strong>Status as of 2026-12-18.</strong> The stable channel holds release 2026-12-17 with 15 applications. The testing channel holds the same release. The APT suite <code>trixie</code> holds keel 0.23.179.</p>
         <p>Эта страница показывает работу, сделанную с сентября 2026 года, текущую работу, следующую работу и отложенные идеи. У следующей работы и отложенных идей нет даты и нет обещаний. Образы перечисляет <a href="appliances.html">страница устройств</a>.</p>
         <p class="hint">Каждый пункт ведёт на свою заметку о решении, своё подтверждение или свой выпуск. Заметки и подтверждения находятся в <a href="https://git.pop.coop/Keel-Linux/handbook">справочнике</a>. Если эта страница и справочник расходятся, прав справочник.</p>
       </div>
@@ -131,7 +131,8 @@
               <li class="done">Выпуск 2026-11-11 добавляет Keel MariaDB, Keel Redis и Keel ntfy (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-10-release-2026-11-11.md">подтверждение</a>).</li>
               <li class="done">Выпуск 2026-11-12 даёт новую ревизию 7 образам, которые содержат Coraza. Новая ревизия исправляет дефект Coraza с телом запроса без типа содержимого (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-13-release-2026-11-12.md">подтверждение</a>).</li>
               <li class="done">Выпуск 2026-12-03 содержит 11 образов: Core, Web, LNMP, LNPP, PostgreSQL, MariaDB, Redis, Laravel, WordPress, Odoo и ntfy. Каждый образ прошёл приёмочный тест решения <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0075-commissioning-test.md">0075</a> до подписи (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-12-04-release-2026-12-03.md">подтверждение</a>).</li>
-              <li class="done">The testing channel holds the laboratory images of decision <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0095-laboratory-and-product-one-queue.md">0095</a>. Release 2026-12-11 holds <a href="https://git.pop.coop/Keel-Linux/keel-opencloud/releases/tag/19.0-7">Keel OpenCloud 19.0-7</a>. <a href="https://git.pop.coop/Keel-Linux/keel-nextcloud/releases/tag/19.0-6">Keel Nextcloud 19.0-6</a> waits for its fix of the cloud seed.</li>
+              <li class="done">The testing channel holds the laboratory images of decision <a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0095-laboratory-and-product-one-queue.md">0095</a>. Now the testing channel holds release 2026-12-17, the same release as the stable channel.</li>
+              <li class="done">Release 2026-12-17 holds 15 applications. It adds <a href="https://keellinux.org/apps/nextcloud/">Keel Nextcloud</a>, <a href="https://keellinux.org/apps/opencloud/">Keel OpenCloud</a> and <a href="https://keellinux.org/apps/mdbook/">Keel MdBook</a> to the stable channel. Its 30 images passed 110 of 110 commissioning passes on BR1 and BR2 before the signature.</li>
             </ul>
 
             <h3 id="cloud">Облачные режимы и переключение при отказе в плохих сетях</h3>
@@ -202,7 +203,7 @@
               <h2>Далее</h2>
             </div>
             <ul class="tasks">
-              <li><strong>Миграция Nextcloud с TurnKey.</strong> Руководство по миграции и путь, проверенный на реальной копии, прежде чем Keel Nextcloud попадёт в стабильный канал (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/64">tracker#64</a>).</li>
+              <li><strong>Nextcloud migration from TurnKey.</strong> A migration guide, and a path tested on a real copy of a TurnKey Nextcloud (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/64">tracker#64</a>).</li>
               <li><strong>Руководство по миграции Odoo.</strong> Руководство по переносу TurnKey Odoo на Keel Odoo (<a href="https://git.pop.coop/Keel-Linux/tracker/issues/65">tracker#65</a>).</li>
               <li><strong>Конвейер пакетов upstream.</strong> Ежедневная проверка ищет новую версию upstream. Автоматический шаг исправления делает обновление, а CI оценивает его (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0096-upstream-packages-update-by-themselves.md">0096</a>, не реализовано). Пилотный пакет: Anubis 1.28.2, только в <code>trixie-testing</code>.</li>
               <li><strong>Образ Loops.</strong> Loops, федеративные короткие видео, на LNMP с MariaDB, только в тестовом канале, потому что upstream находится в бета-версии (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/docs/decisions/0086-loops-on-lnmp.md">0086</a>, предложено). Первый тест пары в режиме cloud advanced прошёл после исправления 3 дефектов (<a href="https://git.pop.coop/Keel-Linux/handbook/src/branch/main/evidence/2026-11-12-loops-pair-test.md">подтверждение</a>).</li>
